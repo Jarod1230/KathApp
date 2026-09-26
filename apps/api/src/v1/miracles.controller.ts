@@ -8,6 +8,7 @@ import type {
 import { MIRACLE_POINTS_MAX, SEARCH_DEFAULT_LIMIT, SEARCH_MAX_LIMIT } from '@kathapp/shared';
 import { EntitiesService } from './entities.service';
 import { DirectoryService } from './directory.service';
+import { RESPONSE_SCHEMAS } from '../openapi/schemas';
 
 const FILTER_QUERIES = [
   { name: 'locale', description: 'Content locale' },
@@ -52,6 +53,7 @@ export class MiraclesController {
   @ApiQuery({ name: 'offset', required: false, description: 'Clamped to >= 0.' })
   @ApiOkResponse({
     description: 'Published miracles with location and current recognition standing (ADR 0006).',
+    schema: RESPONSE_SCHEMAS.MiracleListResponse,
   })
   list(
     @Query('locale') locale?: string,
@@ -80,6 +82,7 @@ export class MiraclesController {
   @ApiFilterQueries()
   @ApiOkResponse({
     description: `Located published miracles for the map, at most ${MIRACLE_POINTS_MAX}. \`truncated\` says when more exist.`,
+    schema: RESPONSE_SCHEMAS.MiraclePointsResponse,
   })
   points(
     @Query('locale') locale?: string,
@@ -93,7 +96,9 @@ export class MiraclesController {
 
   @Get(':id')
   @ApiQuery({ name: 'locale', required: false, description: 'Content locale' })
-  @ApiOkResponse({ description: 'Published miracle detail' })
+  @ApiOkResponse({ description: 'Published miracle detail',
+    schema: RESPONSE_SCHEMAS.EntityDetailResponse,
+  })
   @ApiNotFoundResponse({ description: 'Not found, draft, or soft-deleted' })
   getOne(
     @Param('id') id: string,
