@@ -1306,5 +1306,430 @@
         }
       }
     ]
+  },
+  {
+    "key": "heilung-finkbonner-2006",
+    "approxDate": "2006-02",
+    "countryCode": "US",
+    "location": {
+      "latitude": 47.60621,
+      "longitude": -122.33207,
+      "precision": "locality"
+    },
+    "locationNote": "GeoNames (cities.json 1.1.67): Seattle, Ort der Behandlung im Seattle Children’s Hospital",
+    "title": {
+      "de": "Genesung von Jake Finkbonner (Heiligsprechung von Kateri Tekakwitha)",
+      "en": "Recovery of Jake Finkbonner (canonization of Kateri Tekakwitha)"
+    },
+    "summary": {
+      "de": "Der fünfjährige Jake Finkbonner aus Bellingham (Washington) verletzte sich am 11. Februar 2006 beim Basketball am Mund; über die Wunde drangen Strep-A-Bakterien ein und lösten eine nekrotisierende Fasziitis aus. Die Ärzte im Seattle Children’s Hospital konnten die Infektion nicht aufhalten, dann kam sie plötzlich zum Stillstand. Am 19. Dezember 2011 wurde das Dekret über das Wunder auf die Fürsprache von Kateri Tekakwitha veröffentlicht.",
+      "en": "On 11 February 2006 five-year-old Jake Finkbonner of Bellingham (Washington) cut his mouth during a basketball game; Strep A bacteria entered the wound and caused necrotizing fasciitis. Doctors at Seattle Children’s Hospital could not stop the infection, then it suddenly halted. On 19 December 2011 the decree on the miracle attributed to the intercession of Kateri Tekakwitha was promulgated."
+    },
+    "placeName": {
+      "de": "Seattle (Washington, USA)",
+      "en": "Seattle (Washington, USA)"
+    },
+    "citations": [
+      {
+        "source": "heraldnet-2011-finkbonner",
+        "locus": "Article",
+        "excerpt": "They thought every night he was going to die."
+      },
+      {
+        "source": "npr-2011-finkbonner",
+        "locus": "Article"
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "un miracolo, attribuito all'intercessione della Beata Caterina Tekakwitha",
+        "decidedOn": "2011-12-19",
+        "authority": {
+          "de": "Papst Benedikt XVI., Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Benedict XVI, decree of the Congregation for the Causes of Saints"
+        },
+        "citation": {
+          "source": "holysee-press-2011-12-19",
+          "locus": "Promulgazione di decreti",
+          "excerpt": "un miracolo, attribuito all'intercessione della Beata Caterina Tekakwitha, Laica"
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "kateri-tekakwitha",
+        "note": "Fürsprecherin / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-smith-2005",
+    "approxDate": "2005",
+    "countryCode": "US",
+    "location": {
+      "latitude": 43.04812,
+      "longitude": -76.14742,
+      "precision": "locality"
+    },
+    "locationNote": "GeoNames (cities.json 1.1.67): Syracuse (New York)",
+    "title": {
+      "de": "Heilung von Sharon Smith (Heiligsprechung von Marianne Cope)",
+      "en": "Cure of Sharon Smith (canonization of Marianne Cope)"
+    },
+    "summary": {
+      "de": "Sharon Smith aus Syracuse (New York) erkrankte an einer lebensgefährlichen Infektion infolge einer Bauchspeicheldrüsenentzündung, die Teile ihres Verdauungstrakts zerstörte. Sie genas 2005 im St. Joseph’s Hospital. Ihre Heilung wurde als zweites Wunder auf die Fürsprache von Marianne Cope anerkannt; das Dekret erschien am 19. Dezember 2011.",
+      "en": "Sharon Smith of Syracuse (New York) suffered a near-fatal infection following pancreatitis that ate away part of her gastrointestinal tract. She recovered at St Joseph’s Hospital in 2005. Her cure was recognised as the second miracle attributed to the intercession of Marianne Cope; the decree appeared on 19 December 2011."
+    },
+    "placeName": {
+      "de": "Syracuse (New York, USA)",
+      "en": "Syracuse (New York, USA)"
+    },
+    "citations": [
+      {
+        "source": "cns-2012-sharon-smith",
+        "locus": "Article",
+        "excerpt": "Sharon, you're not going to make it."
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "un miracolo, attribuito all'intercessione della Beata Marianna (al secolo: Barbara Cope)",
+        "decidedOn": "2011-12-19",
+        "authority": {
+          "de": "Papst Benedikt XVI., Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Benedict XVI, decree of the Congregation for the Causes of Saints"
+        },
+        "citation": {
+          "source": "holysee-press-2011-12-19",
+          "locus": "Promulgazione di decreti",
+          "excerpt": "un miracolo, attribuito all'intercessione della Beata Marianna (al secolo: Barbara Cope), Religiosa professa"
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "marianne-cope",
+        "note": "Fürsprecherin / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-carmen-2008",
+    "approxDate": "2008",
+    "countryCode": "ES",
+    "location": {
+      "latitude": 39.47391,
+      "longitude": -0.37966,
+      "precision": "region"
+    },
+    "locationNote": "GeoNames (cities.json 1.1.67): Valencia; die Quellen nennen Stadt bzw. Provinz Valencia, aber kein Krankenhaus",
+    "title": {
+      "de": "Heilung des Frühgeborenen Carmen (Heiligsprechung von Louis und Zélie Martin)",
+      "en": "Healing of the premature baby Carmen (canonization of Louis and Zélie Martin)"
+    },
+    "summary": {
+      "de": "Carmen kam am 15. Oktober 2008 in Spanien nach 28 Schwangerschaftswochen zur Welt, mit einer Hirnblutung und weiteren schweren Komplikationen. Ihre Familie betete zu Louis und Zélie Martin, auch im Kloster St. Joseph und St. Teresa in Serra (Provinz Valencia). Die Hirnblutung verschwand ohne bleibende Schäden. Am 18. März 2015 genehmigte Papst Franziskus das Dekret über das Wunder.",
+      "en": "Carmen was born in Spain on 15 October 2008 after 28 weeks of pregnancy, with a cerebral haemorrhage and other severe complications. Her family prayed to Louis and Zélie Martin, including at the Monastery of St Joseph and St Teresa in Serra (province of Valencia). The haemorrhage disappeared without lasting damage. On 18 March 2015 Pope Francis approved the decree on the miracle."
+    },
+    "placeName": {
+      "de": "Valencia (Spanien)",
+      "en": "Valencia (Spain)"
+    },
+    "citations": [
+      {
+        "source": "aleteia-2015-martin-miracle",
+        "locus": "Article"
+      },
+      {
+        "source": "ewtn-2015-martin-miracle",
+        "locus": "Article"
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "a miracle attributed to the intercession of Blessed Louis Martin",
+        "decidedOn": "2015-03-18",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "citation": {
+          "source": "radiovaticana-2015-03-18",
+          "locus": "Article",
+          "excerpt": "a miracle attributed to the intercession of Blessed Louis Martin"
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "louis-martin",
+        "note": "Fürsprecher / intercessor"
+      },
+      {
+        "saint": "zelie-martin",
+        "note": "Fürsprecherin / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-gutierrez-2017",
+    "approxDate": "2017",
+    "countryCode": "US",
+    "location": {
+      "latitude": 34.21639,
+      "longitude": -119.0376,
+      "precision": "locality"
+    },
+    "locationNote": "GeoNames (cities.json 1.1.67): Camarillo (Kalifornien), Sitz des St. John’s Seminary",
+    "title": {
+      "de": "Heilung des Seminaristen Juan Gutierrez (Heiligsprechung von Pier Giorgio Frassati)",
+      "en": "Healing of seminarian Juan Gutierrez (canonization of Pier Giorgio Frassati)"
+    },
+    "summary": {
+      "de": "Juan Gutierrez, Seminarist im St. John’s Seminary in Camarillo (Kalifornien), riss sich 2017 beim Basketball die Achillessehne. Nach der MRT begann er eine Novene zu Pier Giorgio Frassati; beim Gebet in der Seminarkapelle spürte er Wärme an der Verletzung und konnte danach ohne Schiene normal gehen. Am 25. November 2024 billigte Papst Franziskus das Dekret über das Wunder.",
+      "en": "Juan Gutierrez, a seminarian at St John’s Seminary in Camarillo (California), tore his Achilles tendon playing basketball in 2017. After the MRI he began a novena to Pier Giorgio Frassati; while praying in the seminary chapel he felt heat around the injury and afterwards could walk normally without a brace. On 25 November 2024 Pope Francis approved the decree on the miracle."
+    },
+    "placeName": {
+      "de": "Camarillo (Kalifornien, USA)",
+      "en": "Camarillo (California, USA)"
+    },
+    "citations": [
+      {
+        "source": "ewtn-2025-frassati-miracle",
+        "locus": "Article",
+        "excerpt": "I was praying, and I started to feel a sensation of heat around the area of my injury."
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "the miracle attributed to the intercession of Blessed Pier Giorgio Frassati",
+        "decidedOn": "2024-11-25",
+        "authority": {
+          "de": "Papst Franziskus, Dekret des Dikasteriums für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Dicastery for the Causes of Saints"
+        },
+        "citation": {
+          "source": "holysee-press-2024-11-25",
+          "locus": "Promulgation of Decrees",
+          "excerpt": "the miracle attributed to the intercession of Blessed Pier Giorgio Frassati"
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "pier-giorgio-frassati",
+        "note": "Fürsprecher / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-solorzano-2017",
+    "approxDate": "2017-03",
+    "countryCode": "VE",
+    "location": {
+      "latitude": 9.91246,
+      "longitude": -67.35398,
+      "precision": "region"
+    },
+    "locationNote": "GeoNames (cities.json 1.1.67): San Juan de los Morros, Hauptstadt des Bundesstaats Guárico; der Weiler Mangas Coveras steht nicht in GeoNames",
+    "title": {
+      "de": "Heilung von Yaxury Solórzano (Seligsprechung von José Gregorio Hernández)",
+      "en": "Healing of Yaxury Solórzano (beatification of José Gregorio Hernández)"
+    },
+    "summary": {
+      "de": "Die zehnjährige Yaxury Solórzano aus dem Weiler Mangas Coveras (Bundesstaat Guárico, Venezuela) wurde im März 2017 bei einem Überfall von einem Schuss in den Kopf getroffen. Die Ärzte rechneten nicht mit ihrem Überleben; ihre Mutter betete zu José Gregorio Hernández. Innerhalb einer Woche nach der Operation war das Mädchen vollständig genesen. Am 19. Juni 2020 wurde das Dekret über das Wunder veröffentlicht, das den Weg zur Seligsprechung öffnete.",
+      "en": "In March 2017 ten-year-old Yaxury Solórzano from the hamlet of Mangas Coveras (Guárico state, Venezuela) was shot in the head during a mugging. Her doctors did not expect her to survive; her mother prayed to José Gregorio Hernández. Within a week of surgery the girl had recovered completely. On 19 June 2020 the decree on the miracle was promulgated, opening the way to beatification."
+    },
+    "placeName": {
+      "de": "Mangas Coveras, Guárico (Venezuela)",
+      "en": "Mangas Coveras, Guárico (Venezuela)"
+    },
+    "citations": [
+      {
+        "source": "natgeo-2021-hernandez",
+        "locus": "Article",
+        "excerpt": "Within a week of surgery, the girl had recovered completely."
+      },
+      {
+        "source": "aciprensa-2020-solorzano",
+        "locus": "Artículo",
+        "excerpt": "la niña se curó totalmente, de manera inexplicable"
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "the miracle attributed to the intercession of the venerable Servant of God José Gregorio Hernandez",
+        "decidedOn": "2020-06-19",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "citation": {
+          "source": "holysee-press-2020-06-19",
+          "locus": "Promulgation of Decrees",
+          "excerpt": "the miracle attributed to the intercession of the venerable Servant of God José Gregorio Hernandez"
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "jose-gregorio-hernandez",
+        "note": "Fürsprecher / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "litmanova-zvir-1990",
+    "approxDate": "1990–1995",
+    "countryCode": "SK",
+    "location": {
+      "latitude": 49.29859,
+      "longitude": 20.6862,
+      "precision": "region"
+    },
+    "locationNote": "GeoNames (cities.json 1.1.67): Stará Ľubovňa, nächste Stadt; Litmanová und der Berg Zvir stehen nicht in GeoNames",
+    "title": {
+      "de": "Marienverehrung auf dem Berg Zvir (Litmanová)",
+      "en": "Marian devotion on Mount Zvir (Litmanová)"
+    },
+    "summary": {
+      "de": "Auf dem Berg Zvir bei Litmanová in der Slowakei sollen zwischen 1990 und 1995 Marienerscheinungen stattgefunden haben. Am 4. Juli 2025 nahm das Dikasterium für die Glaubenslehre den Vorschlag des Erzbischofs von Prešov für die Katholiken des byzantinischen Ritus an, das Nihil obstat für die dort entstandene Marienverehrung zu erklären. Das bedeutet ausdrücklich keine Anerkennung der Übernatürlichkeit der Erscheinungen.",
+      "en": "Marian apparitions are said to have taken place on Mount Zvir near Litmanová in Slovakia between 1990 and 1995. On 4 July 2025 the Dicastery for the Doctrine of the Faith accepted the proposal of the Archbishop of Prešov for Catholics of the Byzantine rite to declare the nihil obstat for the Marian devotion that arose there. This expressly does not recognise the apparitions as supernatural."
+    },
+    "placeName": {
+      "de": "Berg Zvir, Litmanová (Slowakei)",
+      "en": "Mount Zvir, Litmanová (Slovakia)"
+    },
+    "citations": [
+      {
+        "source": "ddf-2025-litmanova-letter",
+        "locus": "Letter",
+        "excerpt": "Although this declaration does not imply recognition of the supernatural authenticity of the alleged apparitions"
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "alleged_phenomenon",
+        "standing": "approved",
+        "determination": "nihil obstat",
+        "decidedOn": "2025-07-04",
+        "authority": {
+          "de": "Erzbischof von Prešov (byzantinischer Ritus), bestätigt durch das Dikasterium für die Glaubenslehre",
+          "en": "Archbishop of Prešov (Byzantine rite), confirmed by the Dicastery for the Doctrine of the Faith"
+        },
+        "citation": {
+          "source": "ddf-2025-litmanova-letter",
+          "locus": "Letter",
+          "excerpt": "proceed with the declaration of “nihil obstat” for the Marian devotion that arose on Mount Zvir"
+        }
+      }
+    ]
+  },
+  {
+    "key": "monte-sant-onofrio-agnone",
+    "approxDate": "ab 2010",
+    "countryCode": "IT",
+    "location": {
+      "latitude": 41.81043,
+      "longitude": 14.37524,
+      "precision": "region"
+    },
+    "locationNote": "GeoNames (cities.json 1.1.67): Agnone; der Monte S. Onofrio liegt in der Nähe",
+    "title": {
+      "de": "Angebliche Phänomene am Monte Sant’Onofrio (Agnone)",
+      "en": "Alleged phenomena at Mount Sant’Onofrio (Agnone)"
+    },
+    "summary": {
+      "de": "Am Monte S. Onofrio bei Agnone (Bistum Trivento) berichtet eine angebliche Seherin aus einem Familienkreis seit Dezember 2010 von Botschaften. Am 25. Juli 2025 bestätigte das Dikasterium für die Glaubenslehre die vom Bischof vorgeschlagene Bestimmung „prae oculis habeatur“: Es gibt positive Zeichen, aber auch kritische Punkte. Öffentlicher Kult ist nicht erlaubt, private Verehrung schon.",
+      "en": "At Mount S. Onofrio near Agnone (Diocese of Trivento) an alleged visionary within a family group has reported messages since December 2010. On 25 July 2025 the Dicastery for the Doctrine of the Faith confirmed the determination “prae oculis habeatur” proposed by the bishop: there are positive signs but also critical points. Public worship is not permitted, private devotion is."
+    },
+    "placeName": {
+      "de": "Monte S. Onofrio, Agnone (Italien)",
+      "en": "Mount S. Onofrio, Agnone (Italy)"
+    },
+    "citations": [
+      {
+        "source": "ddf-2025-monte-s-onofrio-letter",
+        "locus": "Letter",
+        "excerpt": "given that no serious concerns have emerged that would require further intervention, private worship is permitted"
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "alleged_phenomenon",
+        "standing": "cautioned",
+        "determination": "prae oculis habeatur",
+        "decidedOn": "2025-07-25",
+        "authority": {
+          "de": "Bischof von Isernia-Venafro und Trivento, bestätigt durch das Dikasterium für die Glaubenslehre",
+          "en": "Bishop of Isernia-Venafro and Trivento, confirmed by the Dicastery for the Doctrine of the Faith"
+        },
+        "citation": {
+          "source": "ddf-2025-monte-s-onofrio-letter",
+          "locus": "Letter",
+          "excerpt": "the determination proposed by the diocesan Ordinary (cf. Art. 20), which is that of prae oculis habeatur"
+        }
+      }
+    ]
+  },
+  {
+    "key": "dozule-1972",
+    "approxDate": "1972",
+    "countryCode": "FR",
+    "location": {
+      "latitude": 49.23132,
+      "longitude": -0.04454,
+      "precision": "locality"
+    },
+    "locationNote": "GeoNames (cities.json 1.1.67): Dozulé",
+    "title": {
+      "de": "Angebliche Erscheinungen in Dozulé",
+      "en": "Alleged apparitions at Dozulé"
+    },
+    "summary": {
+      "de": "Madeleine Aumont gab an, ab 1972 auf der Haute-Butte in Dozulé (Frankreich) seien ihr Erscheinungen Jesu zuteilgeworden; die Botschaften verlangten ein 738 Meter hohes leuchtendes „Glorreiches Kreuz“. Am 3. November 2025 erklärte das Dikasterium für die Glaubenslehre mit Billigung des Papstes, das Phänomen sei endgültig als nicht übernatürlich anzusehen.",
+      "en": "Madeleine Aumont claimed that from 1972 Jesus appeared to her on the Haute-Butte at Dozulé (France); the messages asked for a luminous “Glorious Cross” 738 metres high. On 3 November 2025 the Dicastery for the Doctrine of the Faith, with the Pope’s approval, declared that the phenomenon is to be regarded definitively as not supernatural in origin."
+    },
+    "placeName": {
+      "de": "Dozulé, Haute-Butte (Frankreich)",
+      "en": "Dozulé, Haute-Butte (France)"
+    },
+    "citations": [
+      {
+        "source": "ddf-2025-dozule-letter",
+        "locus": "Letter"
+      },
+      {
+        "source": "vaticannews-2025-dozule",
+        "locus": "Article"
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "alleged_phenomenon",
+        "standing": "not_approved",
+        "determination": "is to be regarded, definitively, as not supernatural in origin",
+        "decidedOn": "2025-11-03",
+        "authority": {
+          "de": "Dikasterium für die Glaubenslehre, vom Papst gebilligt; Dekret des Bischofs von Bayeux-Lisieux",
+          "en": "Dicastery for the Doctrine of the Faith, approved by the Pope; decree of the Bishop of Bayeux-Lisieux"
+        },
+        "citation": {
+          "source": "ddf-2025-dozule-letter",
+          "locus": "Letter",
+          "excerpt": "is to be regarded, definitively, as not supernatural in origin"
+        }
+      }
+    ]
   }
 ]

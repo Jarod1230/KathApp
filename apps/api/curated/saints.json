@@ -257,5 +257,152 @@
         "excerpt": "Papal Chapel for the Canonization of Ten Blesseds"
       }
     ]
+  },
+  {
+    "key": "kateri-tekakwitha",
+    "deathYear": 1680,
+    "name": {
+      "de": "Hl. Kateri Tekakwitha",
+      "en": "St Kateri Tekakwitha"
+    },
+    "shortBio": {
+      "de": "Geboren 1656 in Ossernenon (heute Auriesville, USA) als Tochter eines Mohawk-Vaters und einer christlichen Algonkin-Mutter, mit zwanzig Jahren getauft. Sie starb am 17. April 1680 in Sault (Kanada) und wurde am 21. Oktober 2012 von Papst Benedikt XVI. heiliggesprochen.",
+      "en": "Born in 1656 at Ossernenon (today Auriesville, USA) to a Mohawk father and a Christian Algonquin mother, baptised at twenty. She died at Sault (Canada) on 17 April 1680 and was canonized by Pope Benedict XVI on 21 October 2012."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-2011-12-19",
+        "locus": "Promulgazione di decreti",
+        "excerpt": "nata nel 1656 ad Ossernenon (oggi Auriesville, Stati Uniti d'America) e morta a Sault (Canada) il 17 aprile 1680"
+      },
+      {
+        "source": "holysee-homily-2012-canonizations",
+        "locus": "Predigt / homily",
+        "excerpt": "Leading a simple life, Kateri remained faithful to her love for Jesus, to prayer and to daily Mass."
+      }
+    ]
+  },
+  {
+    "key": "marianne-cope",
+    "deathYear": 1918,
+    "name": {
+      "de": "Hl. Marianne Cope",
+      "en": "St Marianne Cope"
+    },
+    "shortBio": {
+      "de": "Geboren am 23. Januar 1838 in Heppenheim als Barbara Koob, als Kind in die USA gebracht. 1862 trat sie in Syracuse (New York) bei den Franziskanerinnen ein, kam 1883 nach Hawaii und 1888 zu den Leprakranken in Kalaupapa (Molokai). Sie starb dort am 9. August 1918 und wurde am 21. Oktober 2012 heiliggesprochen.",
+      "en": "Born Barbara Koob in Heppenheim on 23 January 1838 and taken to the United States as a child. In 1862 she entered the Franciscan Sisters at Syracuse (New York), came to Hawaii in 1883 and to the leprosy patients at Kalaupapa (Molokai) in 1888. She died there on 9 August 1918 and was canonized on 21 October 2012."
+    },
+    "citations": [
+      {
+        "source": "holysee-biography-marianne-cope",
+        "locus": "Biographie / biography",
+        "excerpt": "She died in Hawaii on 9 August 1918 of natural causes and was buried on the grounds of Bishop Home."
+      },
+      {
+        "source": "holysee-press-2011-12-19",
+        "locus": "Promulgazione di decreti",
+        "excerpt": "nata a Heppenheim (Germania) il 23 gennaio 1838 e morta a Molokai (Stati Uniti d'America) il 9 agosto 1918"
+      },
+      {
+        "source": "holysee-homily-2012-canonizations",
+        "locus": "Predigt / homily",
+        "excerpt": "Marianne Cope showed the highest love, courage and enthusiasm."
+      }
+    ]
+  },
+  {
+    "key": "louis-martin",
+    "deathYear": 1894,
+    "name": {
+      "de": "Hl. Louis Martin",
+      "en": "St Louis Martin"
+    },
+    "shortBio": {
+      "de": "Geboren 1823; in Alençon lernte er 1858 Zélie Guérin kennen und heiratete sie; Vater der hl. Thérèse von Lisieux. Er starb im Juli 1894 und wurde am 18. Oktober 2015 zusammen mit seiner Frau von Papst Franziskus heiliggesprochen.",
+      "en": "Born in 1823; in Alençon he met Zélie Guérin in 1858 and married her; father of St Thérèse of Lisieux. He died in July 1894 and was canonized together with his wife by Pope Francis on 18 October 2015."
+    },
+    "citations": [
+      {
+        "source": "holysee-biography-martin-guerin",
+        "locus": "Biografia"
+      },
+      {
+        "source": "holysee-homily-2015-canonizations",
+        "locus": "Predigt / homily",
+        "excerpt": "The holy spouses Louis Martin and Marie-Azélie Guérin practised Christian service in the family,"
+      }
+    ]
+  },
+  {
+    "key": "zelie-martin",
+    "deathYear": 1877,
+    "name": {
+      "de": "Hl. Zélie Martin",
+      "en": "St Zélie Martin"
+    },
+    "shortBio": {
+      "de": "Marie-Azélie Guérin, geboren 1831, lernte 1858 in Alençon Louis Martin kennen und heiratete ihn; Mutter der hl. Thérèse von Lisieux. Sie starb im August 1877 an einer Krankheit und wurde am 18. Oktober 2015 zusammen mit ihrem Mann heiliggesprochen.",
+      "en": "Marie-Azélie Guérin, born in 1831, met Louis Martin in Alençon in 1858 and married him; mother of St Thérèse of Lisieux. She died of illness in August 1877 and was canonized together with her husband on 18 October 2015."
+    },
+    "citations": [
+      {
+        "source": "holysee-biography-martin-guerin",
+        "locus": "Biografia",
+        "excerpt": "Vive la malattia con ferma speranza cristiana fino alla morte avvenuta nell'agosto 1877."
+      },
+      {
+        "source": "holysee-homily-2015-canonizations",
+        "locus": "Predigt / homily",
+        "excerpt": "The holy spouses Louis Martin and Marie-Azélie Guérin practised Christian service in the family,"
+      }
+    ]
+  },
+  {
+    "key": "pier-giorgio-frassati",
+    "deathYear": 1925,
+    "name": {
+      "de": "Hl. Pier Giorgio Frassati",
+      "en": "St Pier Giorgio Frassati"
+    },
+    "shortBio": {
+      "de": "Laie und Mitglied des Dritten Ordens des hl. Dominikus, geboren am 6. April 1901 in Turin und dort am 4. Juli 1925 gestorben. Am 7. September 2025 von Papst Leo XIV. zusammen mit Carlo Acutis heiliggesprochen.",
+      "en": "Layman and member of the Third Order of St Dominic, born in Turin on 6 April 1901 and died there on 4 July 1925. Canonized by Pope Leo XIV together with Carlo Acutis on 7 September 2025."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-2024-11-25",
+        "locus": "Promulgation of Decrees",
+        "excerpt": "born on 6 April 1901 in Turin, Italy, and died there on 4 July 1925"
+      },
+      {
+        "source": "holysee-homily-2025-acutis",
+        "locus": "Titel / title",
+        "excerpt": "Holy Mass with Canonizations (7 September 2025)"
+      }
+    ]
+  },
+  {
+    "key": "jose-gregorio-hernandez",
+    "deathYear": 1919,
+    "name": {
+      "de": "Hl. José Gregorio Hernández",
+      "en": "St José Gregorio Hernández"
+    },
+    "shortBio": {
+      "de": "José Gregorio Hernández Cisneros, Laie, geboren am 26. Oktober 1864 in Isnotú (Venezuela), gestorben am 29. Juni 1919 in Caracas. Am 19. Oktober 2025 von Papst Leo XIV. heiliggesprochen, der ihn einen Wohltäter der Menschheit nannte.",
+      "en": "José Gregorio Hernández Cisneros, layman, born at Isnotú (Venezuela) on 26 October 1864, died in Caracas on 29 June 1919. Canonized on 19 October 2025 by Pope Leo XIV, who called him a benefactor of humanity."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-2020-06-19",
+        "locus": "Promulgation of Decrees"
+      },
+      {
+        "source": "holysee-homily-2025-10-19",
+        "locus": "Predigt / homily",
+        "excerpt": "they are benefactors of humanity, like Bartolo Longo and José Gregorio Hernández Cisneros."
+      }
+    ]
   }
 ]

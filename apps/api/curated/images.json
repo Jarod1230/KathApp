@@ -873,6 +873,158 @@
           "sha256": "07f0366d7931451b46fa212af6f2ea331a0f24e4dfe57b477023899ce7303981"
         }
       }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "kateri-tekakwitha"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Tekakwitha.jpg",
+      "translations": {
+        "de": {
+          "alt": "Gemälde: Kateri Tekakwitha mit Kreuz, gemalt von Pater Claude Chauchetière (um 1682–1693)",
+          "caption": "Kateri Tekakwitha (Gemälde von Claude Chauchetière)"
+        },
+        "en": {
+          "alt": "Painting: Kateri Tekakwitha holding a cross, painted by Father Claude Chauchetière (c. 1682–1693)",
+          "caption": "Kateri Tekakwitha (painting by Claude Chauchetière)"
+        }
+      },
+      "creator": "Father Chauchetière",
+      "license": "PD",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tekakwitha.jpg",
+      "files": {
+        "large": {
+          "file": "saint-kateri-tekakwitha-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 423,
+          "height": 471,
+          "sha256": "dd3fba1fa1834c438ee48e36f2ef84cf399b98c3be3799a5ec046f5b6601c137"
+        },
+        "thumb": {
+          "file": "saint-kateri-tekakwitha-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 423,
+          "height": 471,
+          "sha256": "dd3fba1fa1834c438ee48e36f2ef84cf399b98c3be3799a5ec046f5b6601c137"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "marianne-cope"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Mother Marianne Cope.jpg",
+      "translations": {
+        "de": {
+          "alt": "Schwarzweißfoto von Mutter Marianne Cope im Ordensgewand (1886)",
+          "caption": "Mutter Marianne Cope, 1886"
+        },
+        "en": {
+          "alt": "Black-and-white photograph of Mother Marianne Cope in religious habit (1886)",
+          "caption": "Mother Marianne Cope, 1886"
+        }
+      },
+      "creator": null,
+      "license": "PD",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mother_Marianne_Cope.jpg",
+      "files": {
+        "large": {
+          "file": "saint-marianne-cope-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 291,
+          "height": 432,
+          "sha256": "a06e5b4ca79c8304ab67941e230110bac3b1f10920820716f46136074b9924cf"
+        },
+        "thumb": {
+          "file": "saint-marianne-cope-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 291,
+          "height": 432,
+          "sha256": "a06e5b4ca79c8304ab67941e230110bac3b1f10920820716f46136074b9924cf"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "pier-giorgio-frassati"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:PierGiorgioFrassati-Présentation.jpg",
+      "translations": {
+        "de": {
+          "alt": "Schwarzweißfoto von Pier Giorgio Frassati mit verschränkten Armen",
+          "caption": "Pier Giorgio Frassati"
+        },
+        "en": {
+          "alt": "Black-and-white photograph of Pier Giorgio Frassati with arms folded",
+          "caption": "Pier Giorgio Frassati"
+        }
+      },
+      "creator": "Luciana Frassati",
+      "license": "PD",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:PierGiorgioFrassati-Pr%C3%A9sentation.jpg",
+      "files": {
+        "large": {
+          "file": "saint-pier-giorgio-frassati-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 773,
+          "height": 1280,
+          "sha256": "498741aeca449fa3bf57ffe11519daa304bf13c5bfe0dbea37db95363816ccdc"
+        },
+        "thumb": {
+          "file": "saint-pier-giorgio-frassati-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 290,
+          "height": 480,
+          "sha256": "88af35f5b0d5c81c6c978b493998bef2e8cdf33ece82d56ca73a070dbaadf1d5"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "jose-gregorio-hernandez"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:José Gregorio Hernández.jpg",
+      "translations": {
+        "de": {
+          "alt": "Altes Schwarzweißfoto: José Gregorio Hernández stehend, im Anzug mit Hut",
+          "caption": "José Gregorio Hernández"
+        },
+        "en": {
+          "alt": "Old black-and-white photograph: José Gregorio Hernández standing, in a suit and hat",
+          "caption": "José Gregorio Hernández"
+        }
+      },
+      "creator": null,
+      "license": "PD",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Gregorio_Hern%C3%A1ndez.jpg",
+      "files": {
+        "large": {
+          "file": "saint-jose-gregorio-hernandez-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 668,
+          "height": 1000,
+          "sha256": "ce436525302048b04700da9f07b6f10e5de1ad2441d33df90c8525e148a0b88d"
+        },
+        "thumb": {
+          "file": "saint-jose-gregorio-hernandez-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 320,
+          "height": 480,
+          "sha256": "a0841e5b542ac4d40d5ec2bdb238d764df431a64ff0eb4fd10068164c36ced54"
+        }
+      }
     }
   ]
 }
