@@ -441,6 +441,31 @@ nicht, und in Tutorials taucht die Frage nie auf.
 
 ---
 
+## 2026-12-11 — Ein offenes JSON-Schema meldet neue Felder nicht
+
+**Kontext:** Der OpenAPI-PR lag drei Monate offen, in der Zeit bekam die
+Wunder-Detailantwort `location`, `placeName` und `recognitions` (ADR 0006).
+
+**Problem:** Der Vertragstest blieb trotzdem grün. Ein JSON-Schema ohne
+`additionalProperties: false` erlaubt jedes zusätzliche Feld, also bemerkte
+der Test nicht, dass die veröffentlichte Spezifikation die neuen Felder gar
+nicht beschrieb. Er prüft nur, dass Beschriebenes stimmt, nicht dass alles
+beschrieben ist.
+
+**Konsequenz:**
+
+- Neue Antwortschemata schließen ihre Eigenschaften
+  (`additionalProperties: false`). Dann scheitert der Vertragstest, sobald die
+  API ein Feld ohne Schema-Update zurückgibt.
+- Ein lange offener PR wird nach dem Rebase gegen die neuen Endpunkte geprüft,
+  nicht nur gegen die Konflikte. Konfliktfrei heißt nicht vollständig.
+
+**Belege:** `apps/api/src/openapi/schemas.ts`,
+`apps/api/test/integration/openapi.contract.spec.ts`, PR
+[#22](https://github.com/Jarod1230/KathApp/pull/22).
+
+---
+
 ## 2026-12-11 — Länder über der Datumsgrenze malen ein Band über die Karte
 
 **Kontext:** Eigene Grundkarte aus `world-atlas` (Natural Earth) als GeoJSON in
