@@ -768,5 +768,320 @@
       "de": "Katechese von Papst Benedikt XVI. bei der Generalaudienz vom 17.11.2010 über die hl. Juliana von Cornillon und die Einführung des Fronleichnamsfests; erwähnt das eucharistische Wunder von Bolsena (vatican.va).",
       "en": "Catechesis of Pope Benedict XVI at the General Audience of 17 November 2010 on St Juliana of Cornillon and the institution of Corpus Christi; mentions the Eucharistic miracle of Bolsena (vatican.va)."
     }
+  },
+  {
+    "key": "holysee-press-2011-12-19",
+    "language": "it",
+    "author": "Sala Stampa della Santa Sede",
+    "year": 2011,
+    "url": "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2011/12/19/0760.pdf",
+    "title": {
+      "de": "Presseamt des Heiligen Stuhls, 19.12.2011: Promulgation von Dekreten der Kongregation für die Selig- und Heiligsprechungsprozesse",
+      "en": "Holy See Press Office, 19 December 2011: Promulgation of Decrees of the Congregation for the Causes of Saints"
+    },
+    "notes": {
+      "de": "Bulletin Nr. 0760 des Presseamts des Heiligen Stuhls vom 19.12.2011 (italienisch) mit den Dekreten über die Wunder auf die Fürsprache von Kateri Tekakwitha und Marianne Cope, samt Lebensdaten.",
+      "en": "Bulletin no. 0760 of the Holy See Press Office of 19 December 2011 (Italian) with the decrees on the miracles attributed to the intercession of Kateri Tekakwitha and Marianne Cope, including their dates of birth and death."
+    }
+  },
+  {
+    "key": "holysee-homily-2012-canonizations",
+    "language": "en",
+    "author": "Papst Benedikt XVI. / Pope Benedict XVI",
+    "year": 2012,
+    "url": "https://www.vatican.va/content/benedict-xvi/en/homilies/2012/documents/hf_ben-xvi_hom_20121021_canonizzazioni.html",
+    "title": {
+      "de": "Predigt bei der Heiligsprechung von sieben Seligen, 21.10.2012",
+      "en": "Homily at the canonization of seven Blesseds (21 October 2012)"
+    },
+    "notes": {
+      "de": "Predigt von Papst Benedikt XVI. bei der Heiligsprechung u. a. von Kateri Tekakwitha und Marianne Cope am 21.10.2012 (vatican.va), mit kurzen Lebensbildern.",
+      "en": "Homily of Pope Benedict XVI at the canonization of, among others, Kateri Tekakwitha and Marianne Cope on 21 October 2012 (vatican.va), with short portraits of their lives."
+    }
+  },
+  {
+    "key": "holysee-biography-marianne-cope",
+    "language": "en",
+    "author": "Heiliger Stuhl / Holy See",
+    "year": 2005,
+    "url": "https://www.vatican.va/news_services/liturgy/saints/ns_lit_doc_20050514_molokai_en.html",
+    "title": {
+      "de": "Biographie: Marianne Cope (1838–1918)",
+      "en": "Biography: Marianne Cope (1838–1918)"
+    },
+    "notes": {
+      "de": "Biographie von Marianne Cope auf vatican.va, veröffentlicht zu ihrer Seligsprechung 2005: Herkunft, Wirken auf Hawaii und in Kalaupapa, Tod 1918.",
+      "en": "Biography of Marianne Cope on vatican.va, published for her beatification in 2005: origins, work in Hawaii and at Kalaupapa, death in 1918."
+    }
+  },
+  {
+    "key": "heraldnet-2011-finkbonner",
+    "language": "en",
+    "author": "Kie Relyea, McClatchy Newspapers (The Herald, Everett)",
+    "year": 2011,
+    "url": "https://www.heraldnet.com/news/pope-calls-bellingham-boys-recovery-a-miracle",
+    "title": {
+      "de": "The Herald, 20.12.2011: Papst nennt die Genesung eines Jungen aus Bellingham ein Wunder",
+      "en": "The Herald, 20 December 2011: Pope calls Bellingham boy’s recovery a ‘miracle’"
+    },
+    "notes": {
+      "de": "Zeitungsbericht über Jake Finkbonner aus Bellingham (Washington), der 2006 an einer nekrotisierenden Fasziitis erkrankte und dessen Genesung als Wunder für Kateri Tekakwitha anerkannt wurde.",
+      "en": "Newspaper report on Jake Finkbonner of Bellingham (Washington), who contracted necrotizing fasciitis in 2006 and whose recovery was recognised as the miracle for Kateri Tekakwitha."
+    }
+  },
+  {
+    "key": "npr-2011-finkbonner",
+    "language": "en",
+    "author": "Barbara Bradley Hagerty, NPR",
+    "year": 2011,
+    "url": "https://www.npr.org/2011/12/20/143981760/vatican-declares-boys-recovery-a-miracle",
+    "title": {
+      "de": "NPR, 20.12.2011: Vatikan erklärt die Genesung eines Jungen zum Wunder",
+      "en": "NPR, 20 December 2011: Vatican declares boy’s recovery a miracle"
+    },
+    "notes": {
+      "de": "Radiobericht des US-Senders NPR über Jake Finkbonners Erkrankung mit Strep-A-Bakterien, die Behandlung im Seattle Children’s Hospital und das plötzliche Stillstehen der Infektion.",
+      "en": "Report by the US broadcaster NPR on Jake Finkbonner’s Strep A infection, his treatment at Seattle Children’s Hospital and the sudden halt of the infection."
+    }
+  },
+  {
+    "key": "cns-2012-sharon-smith",
+    "language": "en",
+    "author": "Carol Glatz, Catholic News Service (CatholicPhilly)",
+    "year": 2012,
+    "url": "https://catholicphilly.com/2012/10/news/world-news/people-need-to-believe-in-miracles-says-woman-cured-of-infection/",
+    "title": {
+      "de": "Catholic News Service, 19.10.2012: „Die Menschen müssen an Wunder glauben“, sagt die geheilte Sharon Smith",
+      "en": "Catholic News Service, 19 October 2012: People need to believe in miracles, says woman cured of infection"
+    },
+    "notes": {
+      "de": "Bericht über Sharon Smith aus Syracuse (New York), deren Heilung 2005 im St. Joseph’s Hospital als zweites Wunder für Marianne Cope anerkannt wurde.",
+      "en": "Report on Sharon Smith of Syracuse (New York), whose cure at St. Joseph’s Hospital in 2005 was recognised as the second miracle for Marianne Cope."
+    }
+  },
+  {
+    "key": "radiovaticana-2015-03-18",
+    "language": "en",
+    "author": "Radio Vatikan / Vatican Radio",
+    "year": 2015,
+    "url": "https://www.archivioradiovaticana.va/storico/2015/03/18/pope_authorizes_promulgation_of_miracle,_heroic_virtue/en-1130266",
+    "title": {
+      "de": "Radio Vatikan, 18.03.2015: Papst genehmigt Dekrete über ein Wunder und heroische Tugenden",
+      "en": "Vatican Radio, 18 March 2015: Pope authorizes promulgation of miracle, heroic virtue"
+    },
+    "notes": {
+      "de": "Meldung von Radio Vatikan (Archiv auf archivioradiovaticana.va) über das Dekret zum Wunder auf die Fürsprache von Louis Martin und Marie-Azélie Guérin, den Eltern der hl. Thérèse von Lisieux.",
+      "en": "Vatican Radio report (archive at archivioradiovaticana.va) on the decree on the miracle attributed to the intercession of Louis Martin and Marie-Azélie Guérin, the parents of St Thérèse of Lisieux."
+    }
+  },
+  {
+    "key": "holysee-biography-martin-guerin",
+    "language": "it",
+    "author": "Heiliger Stuhl / Holy See",
+    "year": 2008,
+    "url": "https://www.vatican.va/news_services/liturgy/saints/2008/ns_lit_doc_20081019_martin-guerin_it.html",
+    "title": {
+      "de": "Biographie: Luigi Martin (1823–1894) und Zelia Guérin (1831–1877)",
+      "en": "Biography: Luigi Martin (1823–1894) and Zelia Guérin (1831–1877)"
+    },
+    "notes": {
+      "de": "Italienische Biographie des Ehepaars Martin auf vatican.va, veröffentlicht zu ihrer Seligsprechung 2008: Lebensdaten, Kennenlernen in Alençon, Krankheit und Tod.",
+      "en": "Italian biography of the Martin couple on vatican.va, published for their beatification in 2008: dates, their meeting in Alençon, illness and death."
+    }
+  },
+  {
+    "key": "holysee-homily-2015-canonizations",
+    "language": "en",
+    "author": "Papst Franziskus / Pope Francis",
+    "year": 2015,
+    "url": "https://www.vatican.va/content/francesco/en/homilies/2015/documents/papa-francesco_20151018_omelia-canonizzazioni.html",
+    "title": {
+      "de": "Messe und Heiligsprechung von vier Seligen, 18.10.2015",
+      "en": "Holy Mass and Canonization of four Blesseds (18 October 2015)"
+    },
+    "notes": {
+      "de": "Predigt von Papst Franziskus bei der Heiligsprechung u. a. von Louis Martin und Marie-Azélie Guérin am 18.10.2015 (vatican.va).",
+      "en": "Homily of Pope Francis at the canonization of, among others, Louis Martin and Marie-Azélie Guérin on 18 October 2015 (vatican.va)."
+    }
+  },
+  {
+    "key": "aleteia-2015-martin-miracle",
+    "language": "fr",
+    "author": "Sanctuaire d’Alençon (Aleteia)",
+    "year": 2015,
+    "url": "https://fr.aleteia.org/2015/03/20/quel-est-exactement-le-miracle-attribue-a-louis-et-zelie-martin/",
+    "title": {
+      "de": "Aleteia, 20.03.2015: Worin genau besteht das Wunder, das Louis und Zélie Martin zugeschrieben wird?",
+      "en": "Aleteia, 20 March 2015: What exactly is the miracle attributed to Louis and Zélie Martin?"
+    },
+    "notes": {
+      "de": "Französischer Bericht des Heiligtums von Alençon über die Heilung der frühgeborenen Carmen in Valencia (Spanien), das Wunder zur Heiligsprechung des Ehepaars Martin.",
+      "en": "French report by the Sanctuary of Alençon on the healing of the premature baby Carmen in Valencia (Spain), the miracle for the canonization of the Martin couple."
+    }
+  },
+  {
+    "key": "ewtn-2015-martin-miracle",
+    "language": "en",
+    "author": "EWTN News",
+    "year": 2015,
+    "url": "https://www.ewtnnews.com/vatican/the-miracle-behind-the-canonization-of-the-parents-of-st-therese-of-lisieux",
+    "title": {
+      "de": "EWTN News, 17.10.2015: Das Wunder hinter der Heiligsprechung der Eltern der hl. Thérèse",
+      "en": "EWTN News, 17 October 2015: The miracle behind the canonization of the parents of St Therese of Lisieux"
+    },
+    "notes": {
+      "de": "Englischer Bericht über die Heilung der kleinen Carmen in Spanien und das Gebet der Familie zu Louis und Zélie Martin.",
+      "en": "English report on the healing of little Carmen in Spain and her family’s prayer to Louis and Zélie Martin."
+    }
+  },
+  {
+    "key": "holysee-press-2024-11-25",
+    "language": "en",
+    "author": "Holy See Press Office",
+    "year": 2024,
+    "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2024/11/25/241125g.html",
+    "title": {
+      "de": "Presseamt des Heiligen Stuhls, 25.11.2024: Promulgation von Dekreten des Dikasteriums für die Selig- und Heiligsprechungsprozesse",
+      "en": "Holy See Press Office, 25 November 2024: Promulgation of Decrees of the Dicastery for the Causes of Saints"
+    },
+    "notes": {
+      "de": "Tagesbulletin des Presseamts vom 25.11.2024 mit dem Dekret über das Wunder auf die Fürsprache von Pier Giorgio Frassati, samt Lebensdaten.",
+      "en": "Daily bulletin of the Press Office of 25 November 2024 with the decree on the miracle attributed to the intercession of Pier Giorgio Frassati, including his dates."
+    }
+  },
+  {
+    "key": "ewtn-2025-frassati-miracle",
+    "language": "en",
+    "author": "Courtney Mares, Kate Quiñones (EWTN News / CNA)",
+    "year": 2025,
+    "url": "https://www.ewtnnews.com/vatican/the-miracle-that-makes-possible-pier-giorgio-frassati-s-canonization",
+    "title": {
+      "de": "EWTN News, 13.06.2025: Das Wunder, das die Heiligsprechung von Pier Giorgio Frassati möglich macht",
+      "en": "EWTN News, 13 June 2025: The miracle that makes possible Pier Giorgio Frassati’s canonization"
+    },
+    "notes": {
+      "de": "Bericht über die Heilung des Seminaristen Juan Gutierrez im Seminar St. John’s in Camarillo (Kalifornien) 2017, das Wunder zur Heiligsprechung von Pier Giorgio Frassati.",
+      "en": "Report on the healing of seminarian Juan Gutierrez at St John’s Seminary in Camarillo (California) in 2017, the miracle for the canonization of Pier Giorgio Frassati."
+    }
+  },
+  {
+    "key": "holysee-press-2020-06-19",
+    "language": "en",
+    "author": "Holy See Press Office",
+    "year": 2020,
+    "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2020/06/19/200619c.html",
+    "title": {
+      "de": "Presseamt des Heiligen Stuhls, 19.06.2020: Promulgation von Dekreten der Kongregation für die Selig- und Heiligsprechungsprozesse",
+      "en": "Holy See Press Office, 19 June 2020: Promulgation of Decrees of the Congregation for the Causes of Saints"
+    },
+    "notes": {
+      "de": "Tagesbulletin des Presseamts vom 19.06.2020 mit dem Dekret über das Wunder auf die Fürsprache von José Gregorio Hernández Cisneros, samt Lebensdaten.",
+      "en": "Daily bulletin of the Press Office of 19 June 2020 with the decree on the miracle attributed to the intercession of José Gregorio Hernández Cisneros, including his dates."
+    }
+  },
+  {
+    "key": "aciprensa-2020-solorzano",
+    "language": "es",
+    "author": "ACI Prensa (EWTN News)",
+    "year": 2020,
+    "url": "https://www.ewtnnews.com/es/mundo/america/esta-es-la-nina-que-habria-recibido-presunto-milagro-atribuido-a-medico-jose-hernandez",
+    "title": {
+      "de": "ACI Prensa, 19.02.2020: Das Mädchen, das das José Gregorio Hernández zugeschriebene Wunder erfahren haben soll",
+      "en": "ACI Prensa, 19 February 2020: The girl who is said to have received the miracle attributed to José Gregorio Hernández"
+    },
+    "notes": {
+      "de": "Spanischer Bericht über Yaxury Solórzano aus Mangas Coveras (Bundesstaat Guárico, Venezuela), die 2017 durch einen Schuss in den Kopf verletzt wurde, mit Aussagen der Kardinäle Urosa und Porras.",
+      "en": "Spanish report on Yaxury Solórzano of Mangas Coveras (Guárico state, Venezuela), who was shot in the head in 2017, with statements by Cardinals Urosa and Porras."
+    }
+  },
+  {
+    "key": "natgeo-2021-hernandez",
+    "language": "en",
+    "author": "Amy McKeever, National Geographic",
+    "year": 2021,
+    "url": "https://www.nationalgeographic.com/culture/news/article/how-to-become-saint-catholic-church-proof-of-miracles",
+    "title": {
+      "de": "National Geographic, 03.05.2021: In Venezuela bietet ein Heiligsprechungsverfahren Belege für Wunder",
+      "en": "National Geographic, 3 May 2021: In Venezuela, a quest for sainthood offers proof of miracles"
+    },
+    "notes": {
+      "de": "Reportage über das Verfahren für José Gregorio Hernández und die Heilung der zehnjährigen Yaxury Solórzano nach einer Schussverletzung 2017.",
+      "en": "Feature on the cause of José Gregorio Hernández and the healing of ten-year-old Yaxury Solórzano after a gunshot wound in 2017."
+    }
+  },
+  {
+    "key": "holysee-homily-2025-10-19",
+    "language": "en",
+    "author": "Papst Leo XIV. / Pope Leo XIV",
+    "year": 2025,
+    "url": "https://www.vatican.va/content/leo-xiv/en/homilies/2025/documents/20251019-canonizzazioni.html",
+    "title": {
+      "de": "Messe und Heiligsprechung, 19.10.2025",
+      "en": "Holy Mass and canonisation (19 October 2025)"
+    },
+    "notes": {
+      "de": "Predigt von Papst Leo XIV. bei der Heiligsprechung u. a. von José Gregorio Hernández Cisneros und Bartolo Longo am 19.10.2025 (vatican.va).",
+      "en": "Homily of Pope Leo XIV at the canonization of, among others, José Gregorio Hernández Cisneros and Bartolo Longo on 19 October 2025 (vatican.va)."
+    }
+  },
+  {
+    "key": "ddf-2025-litmanova-letter",
+    "language": "en",
+    "author": "Dicastery for the Doctrine of the Faith",
+    "year": 2025,
+    "url": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20250704_lettera-esperienza-litmanova_en.html",
+    "title": {
+      "de": "„Lasst euch von Jesus befreien“: Brief zur geistlichen Erfahrung auf dem Berg Zvir (Litmanová, Slowakei), 04.07.2025",
+      "en": "“Let Jesus set you free”: Letter on the spiritual experience on Mount Zvir (Litmanová, Slovakia), 4 July 2025"
+    },
+    "notes": {
+      "de": "Brief des Dikasteriums für die Glaubenslehre an den Erzbischof von Prešov (byzantinischer Ritus) vom 04.07.2025: Nihil obstat für die Marienverehrung auf dem Berg Zvir, ohne Anerkennung der Übernatürlichkeit.",
+      "en": "Letter of the Dicastery for the Doctrine of the Faith to the Archbishop of Prešov (Byzantine rite) of 4 July 2025: nihil obstat for the Marian devotion on Mount Zvir, without recognising supernatural authenticity."
+    }
+  },
+  {
+    "key": "ddf-2025-monte-s-onofrio-letter",
+    "language": "en",
+    "author": "Dicastery for the Doctrine of the Faith",
+    "year": 2025,
+    "url": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20250725_lettera-monte-s-onofrio_en.html",
+    "title": {
+      "de": "„Die Erde ist nicht vom Himmel getrennt“: Brief an den Bischof von Trivento zum Monte S. Onofrio (Agnone), 25.07.2025",
+      "en": "“The earth is not separate from the sky”: Letter to the Bishop of Trivento on Mount S. Onofrio (Agnone), 25 July 2025"
+    },
+    "notes": {
+      "de": "Brief des Dikasteriums für die Glaubenslehre vom 25.07.2025 zu angeblichen übernatürlichen Phänomenen am Monte S. Onofrio bei Agnone: Bestimmung „prae oculis habeatur“, nur private Verehrung erlaubt.",
+      "en": "Letter of the Dicastery for the Doctrine of the Faith of 25 July 2025 on alleged supernatural phenomena at Mount S. Onofrio near Agnone: determination “prae oculis habeatur”, only private worship permitted."
+    }
+  },
+  {
+    "key": "ddf-2025-dozule-letter",
+    "language": "en",
+    "author": "Dicastery for the Doctrine of the Faith",
+    "year": 2025,
+    "url": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20251103_unica-croce-salvezza_en.html",
+    "title": {
+      "de": "„Das einzige Kreuz des Heils“: Brief an den Bischof von Bayeux-Lisieux zu den angeblichen Erscheinungen in Dozulé, 03.11.2025",
+      "en": "“The Only Cross of Salvation”: Letter to the Bishop of Bayeux-Lisieux on the alleged apparitions in Dozulé, 3 November 2025"
+    },
+    "notes": {
+      "de": "Brief des Dikasteriums für die Glaubenslehre vom 03.11.2025: Das Phänomen von Dozulé ist endgültig als nicht übernatürlich anzusehen.",
+      "en": "Letter of the Dicastery for the Doctrine of the Faith of 3 November 2025: the Dozulé phenomenon is to be regarded definitively as not supernatural in origin."
+    }
+  },
+  {
+    "key": "vaticannews-2025-dozule",
+    "language": "en",
+    "author": "Vatican News",
+    "year": 2025,
+    "url": "https://www.vaticannews.va/en/vatican-city/news/2025-11/not-of-supernatural-origin-ddf-issues-ruling-on-dozule.print.html",
+    "title": {
+      "de": "Vatican News, 12.11.2025: „Nicht übernatürlichen Ursprungs“: Entscheidung des Dikasteriums zu Dozulé",
+      "en": "Vatican News, 12 November 2025: “Not of supernatural origin”: DDF issues ruling on Dozulé"
+    },
+    "notes": {
+      "de": "Meldung von Vatican News zur Entscheidung über Dozulé: Madeleine Aumont gab an, Jesus sei ihr ab 1972 erschienen; der Papst billigte die Entscheidung am 3. November 2025.",
+      "en": "Vatican News report on the Dozulé ruling: Madeleine Aumont claimed that Jesus appeared to her from 1972; the Pope approved the decision on 3 November 2025."
+    }
   }
 ]
