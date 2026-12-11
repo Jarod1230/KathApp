@@ -525,3 +525,26 @@ und schreibt das in `locationNote`. Das Paket wird nur zum Nachschlagen
 geladen, nicht als Abhängigkeit eingetragen.
 
 **Belege:** `apps/api/curated/README.md`, `apps/api/curated/miracles.json`.
+
+---
+
+## 2026-12-11 — Wikimedia drosselt Abrufe ohne Kontaktangabe
+
+**Kontext:** Bilder und Lizenzangaben von Wikimedia Commons per Skript holen
+(ADR 0007).
+
+**Problem:** Nach zwei, drei Anfragen kam nur noch HTTP 429, auch nach langem
+Warten. Die Meldung nennt den Grund erst beim Bildserver: „does not comply
+with our robot policy“. Wikimedia verlangt im User-Agent eine
+**Kontaktangabe** (URL oder E-Mail) und drosselt alle anderen so stark, dass
+nichts mehr geht. Ein Name wie `KathApp-fetch/0.1` allein reicht nicht.
+
+**Konsequenz:**
+
+- Das Abrufskript verlangt `WIKIMEDIA_CONTACT` und bricht ohne ab, statt mit
+  429 ins Leere zu laufen.
+- Eine 429 von Wikimedia ist zuerst eine Frage des User-Agents, erst dann des
+  Tempos.
+
+**Belege:** `apps/api/scripts/fetch-commons-images.mjs`,
+[Robot Policy](https://w.wiki/4wJS).

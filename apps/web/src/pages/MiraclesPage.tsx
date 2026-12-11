@@ -11,6 +11,7 @@ import {
   Banner,
   Button,
   EmptyState,
+  ImageThumb,
   PageHeader,
   StandingBadge,
   StandingDot,
@@ -259,8 +260,14 @@ function MiracleList({
                 to="/$locale/miracles/$id"
                 params={{ locale, id: item.id }}
                 search={{ contentLocale }}
-                className="card card-interactive flex w-full flex-col gap-3 p-6 no-underline"
+                className="card card-interactive flex w-full flex-col gap-3 overflow-hidden p-6 no-underline"
               >
+                {item.image ? (
+                  <ImageThumb
+                    image={item.image}
+                    className="-mx-6 -mt-6 mb-1 aspect-[16/9] w-[calc(100%+3rem)] max-w-none border-b border-border"
+                  />
+                ) : null}
                 <StandingBadge
                   variant="pill"
                   standing={item.standing}

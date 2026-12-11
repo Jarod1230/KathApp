@@ -291,7 +291,16 @@ function SiteFooter({ locale }: { locale: string }) {
       <div className="border-t border-ink-border">
         <div className="mx-auto flex max-w-6xl flex-wrap justify-between gap-2 px-5 py-5 text-xs text-on-ink-muted md:px-8">
           <span>{t('footer.license')}</span>
-          <span>{t('footer.mapData')}</span>
+          <span className="flex flex-wrap gap-x-4">
+            <Link
+              to="/$locale/credits"
+              params={{ locale }}
+              className="text-on-ink-muted no-underline hover:text-on-ink"
+            >
+              {t('footer.credits')}
+            </Link>
+            <span>{t('footer.mapData')}</span>
+          </span>
         </div>
       </div>
     </footer>

@@ -19,6 +19,7 @@ import {
 } from '@prisma/client';
 import { PrismaService } from '../prisma/prisma.service';
 import { normalizeContentLocale, pickLocaleValue } from './locale.util';
+import { ImagesService } from './images.service';
 
 const LABEL_FIELD: Record<PublicEntityKind, string> = {
   saint: 'name',
@@ -75,7 +76,10 @@ function relatedKindForEdge(
 
 @Injectable()
 export class EntitiesService {
-  constructor(private readonly prisma: PrismaService) {}
+  constructor(
+    private readonly prisma: PrismaService,
+    private readonly images: ImagesService,
+  ) {}
 
   async getDetail(
     kind: PublicEntityKind,
@@ -128,6 +132,10 @@ export class EntitiesService {
       citations,
       edges,
     };
+
+    if (kind === 'saint' || kind === 'miracle') {
+      base.images = await this.images.imagesOf(kind, id, locale);
+    }
 
     if (kind === 'saint' && 'slug' in entity) {
       base.saint = {

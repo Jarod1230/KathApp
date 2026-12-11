@@ -109,6 +109,24 @@ im Pull Request prüfen.
 
 Filters on public reads: `status=published`, `deletedAt IS NULL`. CORS allows `http://localhost:5173`.
 
+### Bilder (ADR 0007)
+
+Fotos kommen nur über den kuratierten Bild-Import herein:
+
+```bash
+# 1. Einträge in apps/api/curated/images.json eintragen (Ziel, Position,
+#    Commons-Dateiname, Alt-Text/Bildunterschrift).
+# 2. Urheber, Lizenz und Dateien von Wikimedia Commons holen. Die Robot Policy
+#    von Wikimedia verlangt eine Kontaktangabe im User-Agent:
+WIKIMEDIA_CONTACT=<url-oder-mail> npm run images:fetch -w @kathapp/api
+# 3. Nach dem kuratierten Inhalte-Import in die Datenbank schreiben (ohne Netz):
+npm run import:images -w @kathapp/api
+```
+
+Schritt 2 schreibt die Angaben in die JSON-Datei und die Bilder nach
+`apps/api/curated/media/`; beides wird im PR geprüft und eingecheckt.
+Die API liefert die Dateien unter `GET /v1/images/:id/{thumb|large}` selbst aus.
+
 
 ## Auth + Suggestions (dev)
 

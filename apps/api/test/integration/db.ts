@@ -69,7 +69,7 @@ export function migrateTestSchema(): void {
 /** Remove every domain row between tests. CASCADE handles the foreign keys. */
 export async function resetDomainTables(): Promise<void> {
   await prisma().$executeRawUnsafe(
-    'TRUNCATE TABLE "Suggestion", "Recognition", "Edge", "Citation", "Translation", "Saint", "Miracle", "Source", "User" RESTART IDENTITY CASCADE',
+    'TRUNCATE TABLE "Suggestion", "ImageFile", "Image", "Recognition", "Edge", "Citation", "Translation", "Saint", "Miracle", "Source", "User" RESTART IDENTITY CASCADE',
   );
 }
 

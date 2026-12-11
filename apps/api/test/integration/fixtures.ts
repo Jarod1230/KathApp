@@ -155,3 +155,50 @@ export async function seedRecognition(opts: {
   await addTranslations(EntityType.recognition, recognition.id, opts.authority ?? []);
   return recognition.id;
 }
+
+/**
+ * An image with both stored sizes (ADR 0007). The defaults make it public;
+ * each test turns off exactly one condition. The bytes are a stub, not a
+ * picture: nothing here decodes them.
+ */
+export async function seedImage(opts: {
+  subjectType: 'saint' | 'miracle';
+  subjectId: string;
+  position?: number;
+  status?: PublishStatus;
+  deleted?: boolean;
+  variants?: Array<'thumb' | 'large'>;
+  license?: string;
+  creator?: string | null;
+  translations?: TranslationInput[];
+}): Promise<string> {
+  const image = await prisma().image.create({
+    data: {
+      subjectType: opts.subjectType,
+      subjectId: opts.subjectId,
+      position: opts.position ?? 0,
+      status: opts.status ?? PublishStatus.published,
+      deletedAt: opts.deleted ? new Date() : null,
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Stub_(dev).jpg',
+      creator: opts.creator === undefined ? 'Stub Creator (dev)' : opts.creator,
+      license: opts.license ?? 'CC-BY-SA-4.0',
+    },
+  });
+  for (const variant of opts.variants ?? ['thumb', 'large']) {
+    const data = Buffer.from(`stub-${variant}-${image.id}`);
+    await prisma().imageFile.create({
+      data: {
+        imageId: image.id,
+        variant,
+        mimeType: 'image/jpeg',
+        width: variant === 'thumb' ? 480 : 1280,
+        height: variant === 'thumb' ? 320 : 853,
+        byteSize: data.length,
+        sha256: `sha-${variant}-${image.id}`,
+        data,
+      },
+    });
+  }
+  await addTranslations(EntityType.image, image.id, opts.translations ?? []);
+  return image.id;
+}

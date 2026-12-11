@@ -2,8 +2,6 @@ import { Injectable } from '@nestjs/common';
 import {
   MIRACLE_POINTS_MAX,
   RECOGNITION_STANDINGS,
-  SEARCH_DEFAULT_LIMIT,
-  SEARCH_MAX_LIMIT,
   STANDING_UNKNOWN,
   parseBoundingBox,
   type BoundingBox,
@@ -19,6 +17,8 @@ import {
 import { Prisma } from '@prisma/client';
 import { PrismaService } from '../prisma/prisma.service';
 import { normalizeContentLocale } from './locale.util';
+import { clampLimit, clampOffset } from './paging.util';
+import { ImagesService } from './images.service';
 
 /**
  * Public browse lists (ADR 0006): the miracle list, the map points and the
@@ -51,24 +51,7 @@ export type SaintListParams = {
 
 type Kind = 'saint' | 'miracle';
 
-function toNumber(raw: number | string | undefined): number {
-  if (typeof raw === 'number') return raw;
-  if (typeof raw !== 'string' || raw.trim() === '') return Number.NaN;
-  return Number(raw);
-}
-
-/** Same clamping rule as ADR 0004: never a 400 for a bad page cursor. */
-export function clampLimit(raw: number | string | undefined): number {
-  const value = toNumber(raw);
-  if (!Number.isFinite(value)) return SEARCH_DEFAULT_LIMIT;
-  return Math.min(SEARCH_MAX_LIMIT, Math.max(1, Math.trunc(value)));
-}
-
-export function clampOffset(raw: number | string | undefined): number {
-  const value = toNumber(raw);
-  if (!Number.isFinite(value)) return 0;
-  return Math.max(0, Math.trunc(value));
-}
+export { clampLimit, clampOffset } from './paging.util';
 
 /** Accepts `standing=a&standing=b` and `standing=a,b`; drops unknown values. */
 export function parseStandings(raw: string | string[] | undefined): StandingFilter[] {
@@ -206,7 +189,10 @@ type MiracleRow = {
 
 @Injectable()
 export class DirectoryService {
-  constructor(private readonly prisma: PrismaService) {}
+  constructor(
+    private readonly prisma: PrismaService,
+    private readonly images: ImagesService,
+  ) {}
 
   private miracleFilter(params: MiracleListParams): MiracleFilter {
     return {
@@ -268,6 +254,11 @@ export class DirectoryService {
       this.miracleRows(filter, locale, { limit, offset }),
     ]);
 
+    const images = await this.images.titleImages(
+      'miracle',
+      rows.map((row) => row.id),
+      locale,
+    );
     const items: MiracleListItem[] = rows.map((row) => ({
       id: row.id,
       label: row.label ?? row.id,
@@ -285,6 +276,7 @@ export class DirectoryService {
           : null,
       standing: row.standing,
       determination: row.determination,
+      image: images.get(row.id) ?? null,
     }));
 
     return {
@@ -309,6 +301,11 @@ export class DirectoryService {
       this.miracleRows(filter, locale, { limit: MIRACLE_POINTS_MAX, offset: 0 }),
     ]);
 
+    const images = await this.images.titleImages(
+      'miracle',
+      rows.map((row) => row.id),
+      locale,
+    );
     const items: MiraclePoint[] = rows
       .filter(
         (row): row is MiracleRow & {
@@ -328,6 +325,7 @@ export class DirectoryService {
         longitude: row.longitude,
         precision: row.locationPrecision,
         standing: row.standing,
+        image: images.get(row.id) ?? null,
       }));
 
     return { locale, items, total, truncated: total > items.length };
@@ -384,6 +382,11 @@ export class DirectoryService {
       `,
     ]);
 
+    const images = await this.images.titleImages(
+      'saint',
+      rows.map((row) => row.id),
+      locale,
+    );
     return {
       locale,
       q,
@@ -394,6 +397,7 @@ export class DirectoryService {
         deathYear: row.deathYear,
         deathYearApprox: row.deathYearApprox,
         miracleCount: row.miracleCount,
+        image: images.get(row.id) ?? null,
       })),
       total: Number(countRows[0]?.count ?? 0),
       limit,

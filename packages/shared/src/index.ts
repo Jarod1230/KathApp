@@ -18,7 +18,8 @@ export type EntityType =
   | 'edge'
   | 'translation'
   | 'suggestion'
-  | 'recognition';
+  | 'recognition'
+  | 'image';
 
 /** Publish lifecycle for Saint, Miracle, Source (Contract-v1). */
 export type PublishStatus = 'draft' | 'published';
@@ -204,6 +205,8 @@ export interface EntityDetailResponse {
   placeName?: string | null;
   /** Miracles only: published recognitions, newest first. */
   recognitions?: RecognitionView[];
+  /** Saints and miracles (ADR 0007): published images, by position. */
+  images?: ImageView[];
 }
 
 export const PUBLISH_STATUSES: readonly PublishStatus[] = [
@@ -574,6 +577,8 @@ export interface MiraclePoint {
   precision: LocationPrecision;
   /** Null: no published, backed recognition. Shown as unknown. */
   standing: RecognitionStanding | null;
+  /** Title image (ADR 0007), or null. */
+  image: ImageView | null;
 }
 
 /** Upper bound for one points response (ADR 0006). */
@@ -599,6 +604,8 @@ export interface MiracleListItem {
   location: MiracleLocation | null;
   standing: RecognitionStanding | null;
   determination: string | null;
+  /** Title image (ADR 0007), or null. */
+  image: ImageView | null;
 }
 
 export interface MiracleListResponse {
@@ -621,6 +628,8 @@ export interface SaintListItem {
   deathYearApprox: boolean | null;
   /** Published, non-deleted miracles linked by a saint_miracle edge. */
   miracleCount: number;
+  /** Title image (ADR 0007), or null. */
+  image: ImageView | null;
 }
 
 export interface SaintListResponse {
@@ -647,4 +656,170 @@ export interface SuggestionRecognitionPayloadV1 {
   citationId?: string | null;
   /** Translations of the recognition, e.g. field `authority`. */
   translations?: SuggestionTranslationInputV1[];
+}
+
+
+// ---------------------------------------------------------------------------
+// Images (ADR 0007)
+// ---------------------------------------------------------------------------
+
+/** Entity kinds an image can belong to. */
+export type ImageSubjectType = 'saint' | 'miracle';
+
+export const IMAGE_SUBJECT_TYPES: readonly ImageSubjectType[] = [
+  'saint',
+  'miracle',
+] as const;
+
+export type ImageVariant = 'thumb' | 'large';
+
+export const IMAGE_VARIANTS: readonly ImageVariant[] = ['thumb', 'large'] as const;
+
+/** Longest edge in pixels per stored variant. */
+export const IMAGE_VARIANT_MAX_EDGE: Record<ImageVariant, number> = {
+  thumb: 480,
+  large: 1280,
+};
+
+/**
+ * The only file types the API stores and serves. Never SVG: an SVG can carry
+ * script, and it would be served from the API's own origin.
+ */
+export const IMAGE_MIME_TYPES = ['image/jpeg', 'image/png', 'image/webp'] as const;
+export type ImageMimeType = (typeof IMAGE_MIME_TYPES)[number];
+
+/** Public view of an image (ADR 0007). */
+export interface ImageView {
+  id: string;
+  /** 0 is the title image. */
+  position: number;
+  alt: string | null;
+  caption: string | null;
+  /** As the source names it. Null when unknown (public domain only). */
+  creator: string | null;
+  /** License code, see `parseImageLicense`. */
+  license: string;
+  /** File page at the source, e.g. on Wikimedia Commons. */
+  sourceUrl: string;
+  /** Path relative to the API base, e.g. `/v1/images/abc/large`. */
+  src: string;
+  width: number;
+  height: number;
+  thumbSrc: string;
+  thumbWidth: number;
+  thumbHeight: number;
+}
+
+/** Row of GET /v1/images: an image with the entity it belongs to. */
+export interface ImageCreditItem extends ImageView {
+  subjectType: ImageSubjectType;
+  subjectId: string;
+  subjectLabel: string;
+}
+
+export interface ImageListResponse {
+  locale: ContentLocale;
+  items: ImageCreditItem[];
+  total: number;
+  limit: number;
+  offset: number;
+}
+
+export interface ImageLicenseInfo {
+  /** Normalised code, e.g. `CC-BY-SA-4.0` or `CC-BY-3.0-DE`. */
+  code: string;
+  /** Display name, e.g. `CC BY-SA 4.0`. Public domain is `null`: the UI words it. */
+  label: string | null;
+  /** Deed URL, or null for public domain. */
+  url: string | null;
+  publicDomain: boolean;
+  /** CC BY and BY-SA: the creator must be named. */
+  attributionRequired: boolean;
+}
+
+const CC_VERSIONS = ['2.0', '2.5', '3.0', '4.0'];
+
+/**
+ * The license rule of ADR 0007 in one place. Returns null for anything that
+ * is not on the list (NC, ND, GFDL-only, fair use, unknown), so callers can
+ * reject it. Accepts the codes as stored (`CC-BY-SA-4.0`) and, for the
+ * Commons import, the short names Commons uses (`CC BY-SA 4.0`,
+ * `Public domain`, `CC0`).
+ */
+export function parseImageLicense(raw: unknown): ImageLicenseInfo | null {
+  if (typeof raw !== 'string') return null;
+  const value = raw.trim();
+  if (/^(pd|public domain)$/i.test(value)) {
+    return {
+      code: 'PD',
+      label: null,
+      url: null,
+      publicDomain: true,
+      attributionRequired: false,
+    };
+  }
+  if (/^cc0(?:[- ]1\.0)?$/i.test(value)) {
+    return {
+      code: 'CC0-1.0',
+      label: 'CC0 1.0',
+      url: 'https://creativecommons.org/publicdomain/zero/1.0/',
+      publicDomain: true,
+      attributionRequired: false,
+    };
+  }
+  const m = /^cc[- ]by(-sa)?[- ](\d\.\d)(?:[- ]([a-z]{2}))?$/i.exec(value);
+  if (!m) return null;
+  const sa = Boolean(m[1]);
+  const version = m[2];
+  const port = m[3]?.toLowerCase() ?? null;
+  if (!CC_VERSIONS.includes(version)) return null;
+  // CC 4.0 has no ported versions.
+  if (port && version === '4.0') return null;
+  const kind = sa ? 'by-sa' : 'by';
+  return {
+    code: `CC-${kind.toUpperCase()}-${version}${port ? `-${port.toUpperCase()}` : ''}`,
+    label: `CC ${kind.toUpperCase()} ${version}${port ? ` ${port.toUpperCase()}` : ''}`,
+    url: `https://creativecommons.org/licenses/${kind}/${version}/${port ? `${port}/` : ''}`,
+    publicDomain: false,
+    attributionRequired: true,
+  };
+}
+
+/** Error codes from validating an image record before it is written. */
+export type ImageRecordError =
+  | 'subject_type_invalid'
+  | 'license_not_allowed'
+  | 'creator_required'
+  | 'source_url_invalid'
+  | 'alt_de_required'
+  | 'position_invalid';
+
+export interface ImageRecordInput {
+  subjectType: string;
+  position: number;
+  license: string;
+  creator?: string | null;
+  sourceUrl: string;
+  /** Alt texts by content locale. */
+  alt: Record<string, string | undefined>;
+}
+
+/** The write-side rules of ADR 0007, shared by the import and its tests. */
+export function validateImageRecord(input: ImageRecordInput): ImageRecordError[] {
+  const errors: ImageRecordError[] = [];
+  if (!(IMAGE_SUBJECT_TYPES as readonly string[]).includes(input.subjectType)) {
+    errors.push('subject_type_invalid');
+  }
+  if (!Number.isInteger(input.position) || input.position < 0) {
+    errors.push('position_invalid');
+  }
+  const license = parseImageLicense(input.license);
+  if (!license || license.code !== input.license) {
+    errors.push('license_not_allowed');
+  } else if (license.attributionRequired && !(input.creator ?? '').trim()) {
+    errors.push('creator_required');
+  }
+  if (!/^https:\/\/\S+$/.test(input.sourceUrl)) errors.push('source_url_invalid');
+  if (!(input.alt.de ?? '').trim()) errors.push('alt_de_required');
+  return errors;
 }

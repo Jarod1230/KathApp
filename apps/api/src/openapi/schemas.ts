@@ -1,6 +1,7 @@
 import type { ApiResponseOptions } from '@nestjs/swagger';
 import {
   EDGE_TYPES,
+  IMAGE_SUBJECT_TYPES,
   LOCATION_PRECISIONS,
   MIRACLE_POINTS_MAX,
   PUBLIC_ENTITY_KINDS,
@@ -123,6 +124,44 @@ const recognitionView = {
     decidedOn: nullableString,
     authority: nullableString,
     citation: citationView,
+  },
+};
+
+/** ADR 0007. Closed, like the other shapes added after ADR 0006. */
+const imageViewProperties = {
+  id: { type: 'string' },
+  position: { type: 'integer', minimum: 0 },
+  alt: nullableString,
+  caption: nullableString,
+  creator: nullableString,
+  license: { type: 'string' },
+  sourceUrl: { type: 'string', format: 'uri' },
+  src: { type: 'string' },
+  width: { type: 'integer', minimum: 1 },
+  height: { type: 'integer', minimum: 1 },
+  thumbSrc: { type: 'string' },
+  thumbWidth: { type: 'integer', minimum: 1 },
+  thumbHeight: { type: 'integer', minimum: 1 },
+};
+
+const imageView = {
+  type: 'object',
+  additionalProperties: false,
+  required: Object.keys(imageViewProperties),
+  properties: imageViewProperties,
+};
+
+const nullableImageView = { oneOf: [imageView, { type: 'null' }] };
+
+const imageCreditItem = {
+  type: 'object',
+  additionalProperties: false,
+  required: [...Object.keys(imageViewProperties), 'subjectType', 'subjectId', 'subjectLabel'],
+  properties: {
+    ...imageViewProperties,
+    subjectType: { type: 'string', enum: [...IMAGE_SUBJECT_TYPES] },
+    subjectId: { type: 'string' },
+    subjectLabel: { type: 'string' },
   },
 };
 
@@ -309,6 +348,8 @@ const schemas = {
       location: { oneOf: [miracleLocation, { type: 'null' }] },
       placeName: nullableString,
       recognitions: { type: 'array', items: recognitionView },
+      // Saints and miracles (ADR 0007).
+      images: { type: 'array', items: imageView },
     },
   },
 
@@ -339,6 +380,7 @@ const schemas = {
             'location',
             'standing',
             'determination',
+            'image',
           ],
           properties: {
             id: { type: 'string' },
@@ -350,6 +392,7 @@ const schemas = {
             location: { oneOf: [miracleLocation, { type: 'null' }] },
             standing: nullableStanding,
             determination: nullableString,
+            image: nullableImageView,
           },
         },
       },
@@ -379,6 +422,7 @@ const schemas = {
             'longitude',
             'precision',
             'standing',
+            'image',
           ],
           properties: {
             id: { type: 'string' },
@@ -388,6 +432,7 @@ const schemas = {
             longitude: { type: 'number', minimum: -180, maximum: 180 },
             precision: { type: 'string', enum: [...LOCATION_PRECISIONS] },
             standing: nullableStanding,
+            image: nullableImageView,
           },
         },
       },
@@ -415,6 +460,7 @@ const schemas = {
             'deathYear',
             'deathYearApprox',
             'miracleCount',
+            'image',
           ],
           properties: {
             id: { type: 'string' },
@@ -423,9 +469,23 @@ const schemas = {
             deathYear: nullableInteger,
             deathYearApprox: nullableBoolean,
             miracleCount: { type: 'integer', minimum: 0 },
+            image: nullableImageView,
           },
         },
       },
+      total: { type: 'integer', minimum: 0 },
+      limit: { type: 'integer', minimum: 1 },
+      offset: { type: 'integer', minimum: 0 },
+    },
+  },
+
+  ImageListResponse: {
+    type: 'object',
+    additionalProperties: false,
+    required: ['locale', 'items', 'total', 'limit', 'offset'],
+    properties: {
+      locale: { type: 'string' },
+      items: { type: 'array', items: imageCreditItem },
       total: { type: 'integer', minimum: 0 },
       limit: { type: 'integer', minimum: 1 },
       offset: { type: 'integer', minimum: 0 },

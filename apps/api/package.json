@@ -19,7 +19,9 @@
     "openapi": "npm run build && node scripts/emit-openapi.mjs",
     "openapi:check": "node scripts/emit-openapi.mjs --check",
     "import:curated": "npm run build && dotenv -e ../../.env -- node dist/curated/cli.js",
-    "check:curated": "npm run build && node dist/curated/cli.js --check"
+    "check:curated": "npm run build && node dist/curated/cli.js --check",
+    "images:fetch": "npm run build && node scripts/fetch-commons-images.mjs",
+    "import:images": "npm run build && dotenv -e ../../.env -- node dist/curated/images/cli.js"
   },
   "dependencies": {
     "@kathapp/shared": "*",

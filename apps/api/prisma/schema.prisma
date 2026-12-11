@@ -39,6 +39,13 @@ enum EntityType {
   translation
   suggestion
   recognition
+  image
+}
+
+/// ADR 0007: stored sizes of an image file.
+enum ImageVariant {
+  thumb
+  large
 }
 
 /// ADR 0006: how precisely a miracle's coordinates are known.
@@ -226,4 +233,50 @@ model Suggestion {
 
   @@index([status])
   @@index([entityType, entityId])
+}
+
+/// ADR 0007: a freely licensed picture of a saint or miracle. Alt text and
+/// caption are translatable (fields `alt`, `caption`). Enters only through
+/// the curated import for now.
+model Image {
+  id          String        @id @default(cuid())
+  status      PublishStatus @default(draft)
+  /// saint | miracle (CHECK in the migration). Polymorphic like Citation.
+  subjectType EntityType
+  subjectId   String
+  /// 0 is the title image.
+  position    Int           @default(0)
+  /// File page at the source, e.g. on Wikimedia Commons.
+  sourceUrl   String
+  /// "File:…" on Wikimedia Commons, when it comes from there.
+  commonsFile String?
+  /// Creator as the source names it. Required for BY licenses (write path).
+  creator     String?
+  /// Normalised license code (parseImageLicense in @kathapp/shared).
+  license     String
+  createdAt   DateTime      @default(now())
+  updatedAt   DateTime      @updatedAt
+  deletedAt   DateTime?
+
+  files ImageFile[]
+
+  @@index([subjectType, subjectId])
+}
+
+/// The bytes of an Image in one stored size. Part of the Image, not a domain
+/// entity of its own: it is withdrawn by withdrawing the Image.
+model ImageFile {
+  imageId   String
+  image     Image        @relation(fields: [imageId], references: [id], onDelete: Cascade)
+  variant   ImageVariant
+  mimeType  String
+  width     Int
+  height    Int
+  byteSize  Int
+  sha256    String
+  data      Bytes
+  createdAt DateTime     @default(now())
+  updatedAt DateTime     @updatedAt
+
+  @@id([imageId, variant])
 }
