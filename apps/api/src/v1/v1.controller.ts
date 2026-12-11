@@ -13,7 +13,11 @@ export class V1Controller {
       prefix: API_VERSION_PREFIX,
       endpoints: {
         search: 'GET /v1/search?q=&locale=&type=',
+        saintList: 'GET /v1/saints?q=&locale=&limit=&offset=',
         saints: 'GET /v1/saints/:id?locale=',
+        miracleList:
+          'GET /v1/miracles?q=&locale=&standing=&country=&bbox=&hasLocation=&limit=&offset=',
+        miraclePoints: 'GET /v1/miracles/points?q=&locale=&standing=&country=&bbox=',
         miracles: 'GET /v1/miracles/:id?locale=',
         sources: 'GET /v1/sources/:id?locale=',
         authDevLogin: 'POST /v1/auth/dev-login',
@@ -30,6 +34,7 @@ export class V1Controller {
         'edge',
         'translation',
         'suggestion',
+        'recognition',
       ],
       note: 'Public reads return published entities only; empty DB → empty search / 404 detail. Auth mutations require Bearer JWT. No domain seed data.',
     };

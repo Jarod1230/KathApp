@@ -38,6 +38,30 @@ enum EntityType {
   edge
   translation
   suggestion
+  recognition
+}
+
+/// ADR 0006: how precisely a miracle's coordinates are known.
+enum LocationPrecision {
+  exact
+  locality
+  region
+  country
+}
+
+/// ADR 0006: which kind of ecclesiastical proceeding a Recognition records.
+enum RecognitionTrack {
+  alleged_phenomenon
+  cause_of_saints
+  other
+}
+
+/// ADR 0006: display grouping. The verbatim decision lives in `determination`.
+enum RecognitionStanding {
+  under_examination
+  approved
+  cautioned
+  not_approved
 }
 
 /// Contract-v1 edge kinds. fromId/toId follow type-name order
@@ -74,12 +98,46 @@ model Saint {
 }
 
 model Miracle {
-  id         String        @id @default(cuid())
-  status     PublishStatus @default(draft)
-  approxDate String?
-  createdAt  DateTime      @default(now())
-  updatedAt  DateTime      @updatedAt
-  deletedAt  DateTime?
+  id                String             @id @default(cuid())
+  status            PublishStatus      @default(draft)
+  approxDate        String?
+  /// WGS 84. Both or neither, and never without locationPrecision (ADR 0006).
+  latitude          Decimal?           @db.Decimal(9, 6)
+  longitude         Decimal?           @db.Decimal(9, 6)
+  locationPrecision LocationPrecision?
+  /// ISO 3166-1 alpha-2 of the present-day state.
+  countryCode       String?
+  createdAt         DateTime           @default(now())
+  updatedAt         DateTime           @updatedAt
+  deletedAt         DateTime?
+
+  recognitions Recognition[]
+
+  @@index([countryCode])
+}
+
+/// ADR 0006: one ecclesiastical proceeding or decision about a miracle, with
+/// mandatory provenance. Authority name is translatable (field `authority`).
+model Recognition {
+  id            String              @id @default(cuid())
+  status        PublishStatus       @default(draft)
+  miracleId     String
+  miracle       Miracle             @relation(fields: [miracleId], references: [id])
+  track         RecognitionTrack
+  standing      RecognitionStanding
+  /// The decision formula verbatim from the source, e.g. a Latin formula.
+  determination String?
+  /// Free text like Miracle.approxDate: historical dates are often imprecise.
+  decidedOn     String?
+  citationId    String
+  citation      Citation            @relation(fields: [citationId], references: [id])
+  createdAt     DateTime            @default(now())
+  updatedAt     DateTime            @updatedAt
+  deletedAt     DateTime?
+
+  @@index([miracleId])
+  @@index([standing])
+  @@index([citationId])
 }
 
 model Source {
@@ -110,7 +168,8 @@ model Citation {
   updatedAt    DateTime    @updatedAt
   deletedAt    DateTime?
 
-  edges Edge[]
+  edges        Edge[]
+  recognitions Recognition[]
 
   @@index([sourceId])
   @@index([entityType, entityId])
