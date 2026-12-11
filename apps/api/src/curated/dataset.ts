@@ -1,0 +1,335 @@
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
+import {
+  RECOGNITION_STANDINGS,
+  RECOGNITION_TRACKS,
+  validateLocationFields,
+  type LocationPrecision,
+  type RecognitionStanding,
+  type RecognitionTrack,
+} from '@kathapp/shared';
+import { CURATED_KEY_PATTERN } from './ids';
+
+/**
+ * The curated dataset (ADR 0008): reviewed knowledge content, kept as JSON in
+ * the repository so every fact arrives through a pull request with its source.
+ *
+ * The shape is deliberately close to what a reviewer reads, not to the tables:
+ * a miracle carries its recognitions and its saints inline. `applyDataset`
+ * turns it into rows.
+ */
+
+/** Both content locales are required. CLAUDE.md: DE and EN, never one alone. */
+export type Localized = { de: string; en: string };
+
+export type CuratedStatus = 'published' | 'draft';
+
+export interface CuratedCitation {
+  /** Key of an entry in sources.json. */
+  source: string;
+  /** Where in the source: a section, a heading, a page. Free text. */
+  locus: string;
+  /** Short verbatim quote from the source, in its original language. */
+  excerpt?: string;
+  excerptLatin?: string;
+}
+
+export interface CuratedSource {
+  key: string;
+  status?: CuratedStatus;
+  /** BCP 47 language of the source itself, e.g. "it", "pt". */
+  language: string;
+  author?: string;
+  year?: number;
+  url: string;
+  title: Localized;
+  notes?: Localized;
+}
+
+export interface CuratedSaint {
+  key: string;
+  status?: CuratedStatus;
+  deathYear?: number;
+  deathYearApprox?: boolean;
+  name: Localized;
+  shortBio: Localized;
+  citations: CuratedCitation[];
+}
+
+export interface CuratedLocation {
+  latitude: number;
+  longitude: number;
+  precision: LocationPrecision;
+}
+
+export interface CuratedRecognition {
+  status?: CuratedStatus;
+  track: RecognitionTrack;
+  standing: RecognitionStanding;
+  /** The decision as the source words it. Never paraphrased into a formula. */
+  determination?: string;
+  decidedOn?: string;
+  authority: Localized;
+  citation: CuratedCitation;
+}
+
+export interface CuratedSaintLink {
+  saint: string;
+  note?: string;
+  citation?: CuratedCitation;
+}
+
+export interface CuratedMiracle {
+  key: string;
+  status?: CuratedStatus;
+  approxDate?: string;
+  /** ISO 3166-1 alpha-2 of the present-day state. */
+  countryCode?: string;
+  location?: CuratedLocation;
+  /** Where the coordinates come from. For reviewers only; not stored. */
+  locationNote?: string;
+  title: Localized;
+  summary: Localized;
+  placeName?: Localized;
+  citations: CuratedCitation[];
+  recognitions?: CuratedRecognition[];
+  saints?: CuratedSaintLink[];
+}
+
+export interface CuratedDataset {
+  sources: CuratedSource[];
+  saints: CuratedSaint[];
+  miracles: CuratedMiracle[];
+}
+
+export const CURATED_FILES = {
+  sources: 'sources.json',
+  saints: 'saints.json',
+  miracles: 'miracles.json',
+} as const;
+
+export function loadDataset(dir: string): CuratedDataset {
+  const read = (file: string): unknown =>
+    JSON.parse(readFileSync(join(dir, file), 'utf8'));
+  return {
+    sources: read(CURATED_FILES.sources) as CuratedSource[],
+    saints: read(CURATED_FILES.saints) as CuratedSaint[],
+    miracles: read(CURATED_FILES.miracles) as CuratedMiracle[],
+  };
+}
+
+function isNonEmpty(v: unknown): v is string {
+  return typeof v === 'string' && v.trim().length > 0;
+}
+
+function isHttpsUrl(v: unknown): boolean {
+  if (typeof v !== 'string') return false;
+  try {
+    return new URL(v).protocol === 'https:';
+  } catch {
+    return false;
+  }
+}
+
+/**
+ * Checks everything that can be checked without a database. Returns readable
+ * messages, one per problem, each naming the entry it is about. An empty list
+ * means the dataset may be imported.
+ *
+ * The rules mirror the write path of the Suggestion workflow and the publish
+ * gates: a public read hides what lacks a translation, a citation or a
+ * published source, so the import rejects it instead of storing something
+ * that would silently not appear (CLAUDE.md, "the publish gate follows every
+ * hop").
+ */
+export function validateDataset(data: CuratedDataset): string[] {
+  const errors: string[] = [];
+  const err = (where: string, msg: string): void => {
+    errors.push(`${where}: ${msg}`);
+  };
+
+  for (const kind of ['sources', 'saints', 'miracles'] as const) {
+    if (!Array.isArray(data[kind])) {
+      err(kind, 'must be a JSON array');
+    }
+  }
+  if (errors.length > 0) return errors;
+
+  const checkKeys = (
+    kind: string,
+    rows: { key: unknown }[],
+  ): Set<string> => {
+    const seen = new Set<string>();
+    rows.forEach((row, i) => {
+      const where = `${kind}[${i}]`;
+      if (typeof row.key !== 'string' || !CURATED_KEY_PATTERN.test(row.key)) {
+        err(where, `key must match ${CURATED_KEY_PATTERN} (got ${JSON.stringify(row.key)})`);
+        return;
+      }
+      if (seen.has(row.key)) err(`${kind}.${row.key}`, 'duplicate key');
+      seen.add(row.key);
+    });
+    return seen;
+  };
+
+  const sourceKeys = checkKeys('sources', data.sources);
+  const saintKeys = checkKeys('saints', data.saints);
+  checkKeys('miracles', data.miracles);
+
+  const publishedSources = new Set(
+    data.sources
+      .filter((s) => (s.status ?? 'published') === 'published')
+      .map((s) => s.key),
+  );
+
+  const checkStatus = (where: string, status: unknown): void => {
+    if (status !== undefined && status !== 'published' && status !== 'draft') {
+      err(where, 'status must be "published" or "draft"');
+    }
+  };
+
+  const checkLocalized = (
+    where: string,
+    field: string,
+    value: unknown,
+    required: boolean,
+  ): void => {
+    if (value === undefined) {
+      if (required) err(where, `${field} is required with "de" and "en"`);
+      return;
+    }
+    const v = value as Partial<Localized>;
+    if (typeof value !== 'object' || value === null) {
+      err(where, `${field} must be an object with "de" and "en"`);
+      return;
+    }
+    for (const locale of ['de', 'en'] as const) {
+      if (!isNonEmpty(v[locale])) err(where, `${field}.${locale} is missing or empty`);
+    }
+    for (const extra of Object.keys(value)) {
+      if (extra !== 'de' && extra !== 'en') {
+        err(where, `${field} has unsupported locale "${extra}"`);
+      }
+    }
+  };
+
+  const checkCitation = (
+    where: string,
+    c: CuratedCitation | undefined,
+    ownerPublished: boolean,
+  ): void => {
+    if (!c || typeof c !== 'object') {
+      err(where, 'citation is required');
+      return;
+    }
+    if (!isNonEmpty(c.source) || !sourceKeys.has(c.source)) {
+      err(where, `citation source "${String(c.source)}" is not in sources.json`);
+    } else if (ownerPublished && !publishedSources.has(c.source)) {
+      // The read path drops a citation whose source is unpublished. A
+      // published entry would then show without its evidence.
+      err(where, `citation source "${c.source}" is not published`);
+    }
+    if (!isNonEmpty(c.locus)) err(where, 'citation locus is required');
+  };
+
+  data.sources.forEach((s, i) => {
+    const where = `sources.${s.key ?? i}`;
+    checkStatus(where, s.status);
+    if (!isNonEmpty(s.language) || !/^[a-z]{2,3}(-[A-Za-z0-9]+)*$/.test(s.language)) {
+      err(where, 'language must be a BCP 47 tag such as "de" or "pt"');
+    }
+    if (!isHttpsUrl(s.url)) err(where, 'url must be an https URL');
+    if (s.year !== undefined && !Number.isInteger(s.year)) err(where, 'year must be an integer');
+    checkLocalized(where, 'title', s.title, true);
+    checkLocalized(where, 'notes', s.notes, false);
+  });
+
+  data.saints.forEach((s, i) => {
+    const where = `saints.${s.key ?? i}`;
+    const published = (s.status ?? 'published') === 'published';
+    checkStatus(where, s.status);
+    checkLocalized(where, 'name', s.name, true);
+    checkLocalized(where, 'shortBio', s.shortBio, true);
+    if (s.deathYear !== undefined && !Number.isInteger(s.deathYear)) {
+      err(where, 'deathYear must be an integer');
+    }
+    if (!Array.isArray(s.citations) || s.citations.length === 0) {
+      err(where, 'at least one citation is required');
+    } else {
+      s.citations.forEach((c, j) => checkCitation(`${where}.citations[${j}]`, c, published));
+    }
+  });
+
+  const publishedSaints = new Set(
+    data.saints
+      .filter((s) => (s.status ?? 'published') === 'published')
+      .map((s) => s.key),
+  );
+
+  data.miracles.forEach((m, i) => {
+    const where = `miracles.${m.key ?? i}`;
+    const published = (m.status ?? 'published') === 'published';
+    checkStatus(where, m.status);
+    checkLocalized(where, 'title', m.title, true);
+    checkLocalized(where, 'summary', m.summary, true);
+    checkLocalized(where, 'placeName', m.placeName, false);
+
+    if (m.location !== undefined) {
+      const loc = m.location;
+      const problems = validateLocationFields({
+        latitude: typeof loc?.latitude === 'number' ? loc.latitude : Number.NaN,
+        longitude: typeof loc?.longitude === 'number' ? loc.longitude : Number.NaN,
+        locationPrecision: loc?.precision ?? null,
+        countryCode: m.countryCode ?? null,
+      });
+      for (const p of problems) err(where, `location: ${p}`);
+      if (!isNonEmpty(m.locationNote)) {
+        err(where, 'locationNote must say where the coordinates come from');
+      }
+    } else if (m.countryCode !== undefined) {
+      for (const p of validateLocationFields({ countryCode: m.countryCode })) {
+        err(where, `location: ${p}`);
+      }
+    }
+
+    if (!Array.isArray(m.citations) || m.citations.length === 0) {
+      err(where, 'at least one citation is required');
+    } else {
+      m.citations.forEach((c, j) => checkCitation(`${where}.citations[${j}]`, c, published));
+    }
+
+    (m.recognitions ?? []).forEach((r, j) => {
+      const rw = `${where}.recognitions[${j}]`;
+      const rPublished = published && (r.status ?? 'published') === 'published';
+      checkStatus(rw, r.status);
+      if (!(RECOGNITION_TRACKS as readonly string[]).includes(r.track)) {
+        err(rw, `track must be one of ${RECOGNITION_TRACKS.join('|')}`);
+      }
+      if (!(RECOGNITION_STANDINGS as readonly string[]).includes(r.standing)) {
+        err(rw, `standing must be one of ${RECOGNITION_STANDINGS.join('|')}`);
+      }
+      checkLocalized(rw, 'authority', r.authority, true);
+      checkCitation(`${rw}.citation`, r.citation, rPublished);
+    });
+
+    const linked = new Set<string>();
+    (m.saints ?? []).forEach((link, j) => {
+      const lw = `${where}.saints[${j}]`;
+      if (!isNonEmpty(link.saint) || !saintKeys.has(link.saint)) {
+        err(lw, `saint "${String(link.saint)}" is not in saints.json`);
+        return;
+      }
+      if (linked.has(link.saint)) err(lw, `saint "${link.saint}" is linked twice`);
+      linked.add(link.saint);
+      if (published && !publishedSaints.has(link.saint)) {
+        // The read path drops an edge to an unpublished saint without a trace.
+        err(lw, `saint "${link.saint}" is not published`);
+      }
+      if (link.citation !== undefined) {
+        checkCitation(`${lw}.citation`, link.citation, published);
+      }
+    });
+  });
+
+  return errors;
+}

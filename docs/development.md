@@ -55,6 +55,8 @@ npm run dev:web
 
 Empty database: search returns `{ items: [] }`; detail routes return **404** for unknown/draft/soft-deleted ids. **No invented saints/miracles seed** — prefer empty; optional stub rows only if clearly labeled `Stub Entity (dev)` + `draft`.
 
+To fill the database with the reviewed, source-backed starter content, run `npm run import:curated -w @kathapp/api` (idempotent; see [ADR 0008](decisions/0008-curated-import.md) and `apps/api/curated/README.md`). That dataset is the only seed; anything else stays a clearly labeled stub.
+
 ## Scripts
 
 | Script | Intent |
@@ -68,6 +70,8 @@ Empty database: search returns `{ items: [] }`; detail routes return **404** for
 | `npm test` | Vitest unit tests (api + web) |
 | `npm run test:watch -w @kathapp/api` | Vitest watch mode for one workspace |
 | `npm run prisma:generate -w @kathapp/api` | Generate Prisma client |
+| `npm run import:curated -w @kathapp/api` | Write the curated dataset (`apps/api/curated/`) into `DATABASE_URL` (ADR 0008) |
+| `npm run check:curated -w @kathapp/api` | Validate the curated dataset without a database |
 | `npm run prisma:migrate:deploy -w @kathapp/api` | Apply committed migrations |
 | `npm run prisma:migrate -w @kathapp/api` | Dev migrate (may prompt) |
 | `npm run prisma:studio -w @kathapp/api` | Prisma Studio |

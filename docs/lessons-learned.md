@@ -486,3 +486,42 @@ Ring läuft über den Pol, den Web-Mercator nicht abbilden kann.
   Fehler fällt bei einem Ausschnitt über Europa nicht auf.
 
 **Belege:** `apps/web/src/lib/basemap.ts`, `apps/web/test/basemap.spec.ts`.
+
+---
+
+## 2026-12-11 — Ein Ablehnungstest, der aus dem falschen Grund grün war
+
+**Kontext:** Test „ein ungültiger Datensatz schreibt nichts“ für den
+kuratierten Import (ADR 0008). Der kaputte Datensatz war ein Wunder ohne
+Citation.
+
+**Problem:** Als die Validierung absichtlich abgeschaltet wurde, blieb der
+Test grün. Die Publish-Gates am Ende der Transaktion fingen denselben Fehler
+ab und rollten zurück. Der Test prüfte also die Gates, nicht die Validierung.
+
+**Konsequenz:**
+
+- Für eine Prüfschicht einen Fehler wählen, den **nur** diese Schicht findet.
+  Hier: eine veröffentlichte Citation auf eine unveröffentlichte Quelle —
+  Datenbank und Gates nehmen das an, nur `validateDataset` nicht.
+- Bei mehreren Verteidigungslinien jede einzeln brechen.
+
+**Belege:** `apps/api/test/integration/curated.import.spec.ts`.
+
+---
+
+## 2026-12-11 — Koordinaten ohne Geocoder
+
+**Kontext:** Orte für den kuratierten Datensatz brauchen Koordinaten.
+
+**Problem:** Nominatim verbietet automatisierte Abfragen (robots.txt),
+Wikipedia und Wikidata sind aus der Agenten-Umgebung nicht erreichbar.
+Koordinaten aus dem Gedächtnis wären ein unbelegter Fakt.
+
+**Konsequenz:** GeoNames-Daten kommen über das npm-Paket `cities.json`
+(CC BY 4.0, Orte ab 1000 Einwohnern) aus der npm-Registry, die erreichbar
+ist. Fehlt ein kleiner Ort, nimmt man den Nachbarort mit `precision: region`
+und schreibt das in `locationNote`. Das Paket wird nur zum Nachschlagen
+geladen, nicht als Abhängigkeit eingetragen.
+
+**Belege:** `apps/api/curated/README.md`, `apps/api/curated/miracles.json`.

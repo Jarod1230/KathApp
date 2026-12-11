@@ -1,0 +1,619 @@
+[
+  {
+    "key": "lourdes-1858",
+    "approxDate": "1858",
+    "countryCode": "FR",
+    "location": { "latitude": 43.09461, "longitude": -0.04611, "precision": "locality" },
+    "locationNote": "GeoNames (cities.json 1.1.67): Ort Lourdes",
+    "title": {
+      "de": "Erscheinungen in Lourdes",
+      "en": "Apparitions at Lourdes"
+    },
+    "summary": {
+      "de": "Ab dem 11. Februar 1858 erschien Bernadette Soubirous achtzehnmal in der Grotte von Massabielle die Jungfrau Maria. Der Bischof von Tarbes erkannte die Erscheinungen am 18. Januar 1862 im Namen der Kirche an.",
+      "en": "From 11 February 1858 the Virgin Mary appeared eighteen times to Bernadette Soubirous in the Grotto of Massabielle. The Bishop of Tarbes recognised the apparitions in the name of the Church on 18 January 1862."
+    },
+    "placeName": { "de": "Lourdes, Grotte von Massabielle", "en": "Lourdes, Grotto of Massabielle" },
+    "citations": [
+      {
+        "source": "lourdes-recognition",
+        "locus": "The recognition of the Lourdes Apparitions",
+        "excerpt": "eighteen times in the Grotto of Massabielle"
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "alleged_phenomenon",
+        "standing": "approved",
+        "determination": "We judge that the Immaculate Mary, Mother of God, really appeared [to] Bernadette Soubirous on 11th February 1858",
+        "decidedOn": "1862-01-18",
+        "authority": { "de": "Bischof von Tarbes (Mgr Laurence)", "en": "Bishop of Tarbes (Mgr Laurence)" },
+        "citation": {
+          "source": "lourdes-recognition",
+          "locus": "Hirtenbrief vom 18.01.1862 / pastoral letter of 18 January 1862",
+          "excerpt": "the Bishop of Tarbes officially recognised the apparitions"
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "bernadette-soubirous",
+        "note": "Seherin / visionary",
+        "citation": { "source": "lourdes-recognition", "locus": "The recognition of the Lourdes Apparitions" }
+      }
+    ]
+  },
+  {
+    "key": "fatima-1917",
+    "approxDate": "1917",
+    "countryCode": "PT",
+    "location": { "latitude": 39.62071, "longitude": -8.65237, "precision": "locality" },
+    "locationNote": "GeoNames (cities.json 1.1.67): Ort Fátima",
+    "title": {
+      "de": "Erscheinungen in Fátima",
+      "en": "Apparitions at Fátima"
+    },
+    "summary": {
+      "de": "Am 13. Mai 1917 erschien in der Cova da Iria bei Fátima Hirtenkindern, darunter Francisco und Jacinta Marto, die Jungfrau Maria und bat sie, bis Oktober jeweils am 13. des Monats wiederzukommen. Der Bischof von Leiria erklärte die Visionen am 13. Oktober 1930 in einem Hirtenbrief für glaubwürdig.",
+      "en": "On 13 May 1917 the Virgin Mary appeared to shepherd children, among them Francisco and Jacinta Marto, at the Cova da Iria near Fátima, and asked them to return on the 13th of each month until October. On 13 October 1930 the Bishop of Leiria declared the visions worthy of belief in a pastoral letter."
+    },
+    "placeName": { "de": "Fátima, Cova da Iria", "en": "Fátima, Cova da Iria" },
+    "citations": [
+      {
+        "source": "fatima-marto-biography",
+        "locus": "Aparições"
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "alleged_phenomenon",
+        "standing": "approved",
+        "determination": "dignas de crédito as visões das crianças na Cova da Iria",
+        "decidedOn": "1930-10-13",
+        "authority": { "de": "Bischof von Leiria (D. José Alves Correia da Silva)", "en": "Bishop of Leiria (D. José Alves Correia da Silva)" },
+        "citation": {
+          "source": "fatima-first-bishop",
+          "locus": "Carta pastoral sobre o culto de Nossa Senhora de Fátima",
+          "excerpt": "dignas de crédito as visões das crianças na Cova da Iria"
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "francisco-marto",
+        "note": "Seher / visionary",
+        "citation": { "source": "fatima-marto-biography", "locus": "Aparições" }
+      },
+      {
+        "saint": "jacinta-marto",
+        "note": "Seherin / visionary",
+        "citation": { "source": "fatima-marto-biography", "locus": "Aparições" }
+      }
+    ]
+  },
+  {
+    "key": "la-salette-1846",
+    "approxDate": "1846-09-19",
+    "countryCode": "FR",
+    "location": { "latitude": 44.90145, "longitude": 5.78874, "precision": "region" },
+    "locationNote": "GeoNames (cities.json 1.1.67) enthält La Salette-Fallavaux nicht; Koordinaten des Nachbarorts La Mure, daher Genauigkeit 'region'",
+    "title": {
+      "de": "Erscheinung von La Salette",
+      "en": "Apparition of La Salette"
+    },
+    "summary": {
+      "de": "Am 19. September 1846 sahen die Hirtenkinder Maximin Giraud und Mélanie Calvat auf den Almen oberhalb des Dorfes La Salette (Isère) die Jungfrau Maria. Der Bischof von Grenoble erklärte am 19. September 1851, die Erscheinung trage alle Merkmale der Wahrheit.",
+      "en": "On 19 September 1846 the shepherd children Maximin Giraud and Mélanie Calvat saw the Virgin Mary in the mountain pastures above the village of La Salette (Isère). On 19 September 1851 the Bishop of Grenoble declared that the apparition had all the characteristics of truth."
+    },
+    "placeName": { "de": "La Salette (Isère)", "en": "La Salette (Isère)" },
+    "citations": [
+      {
+        "source": "lasalette-history",
+        "locus": "The Apparition of the Virgin Mary",
+        "excerpt": "On 19 September 1846, in the mountain pastures above the village of La Salette in Isère"
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "alleged_phenomenon",
+        "standing": "approved",
+        "determination": "had all of the characteristics of truth and that the faithful had good grounds to believe in it",
+        "decidedOn": "1851-09-19",
+        "authority": { "de": "Bischof von Grenoble (Mgr Philibert de Bruillard)", "en": "Bishop of Grenoble (Mgr Philibert de Bruillard)" },
+        "citation": {
+          "source": "lasalette-history",
+          "locus": "History",
+          "excerpt": "had all of the characteristics of truth and that the faithful had good grounds to believe in it"
+        }
+      }
+    ]
+  },
+  {
+    "key": "pontmain-1871",
+    "approxDate": "1871-01-17",
+    "countryCode": "FR",
+    "location": { "latitude": 48.47963, "longitude": -1.03406, "precision": "region" },
+    "locationNote": "GeoNames (cities.json 1.1.67) enthält Pontmain nicht; Koordinaten des Nachbarorts Landivy, daher Genauigkeit 'region'",
+    "title": {
+      "de": "Erscheinung von Pontmain",
+      "en": "Apparition of Pontmain"
+    },
+    "summary": {
+      "de": "Am Abend des 17. Januar 1871 sahen in Pontmain (Mayenne) Kinder, darunter Eugène und Joseph Barbedette, die Jungfrau Maria am Himmel. Die Erscheinung wurde am 2. Februar 1872 vom Bischof von Laval anerkannt, der zugleich die Verehrung Unserer Lieben Frau der Hoffnung von Pontmain genehmigte.",
+      "en": "On the evening of 17 January 1871 children in Pontmain (Mayenne), among them Eugène and Joseph Barbedette, saw the Virgin Mary in the sky. The Bishop of Laval recognised the apparition on 2 February 1872 and approved the devotion to Our Lady of Hope of Pontmain."
+    },
+    "placeName": { "de": "Pontmain (Mayenne)", "en": "Pontmain (Mayenne)" },
+    "citations": [
+      {
+        "source": "lille-pontmain",
+        "locus": "Pontmain",
+        "excerpt": "deux enfants, Eugène et Joseph Barbedette"
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "alleged_phenomenon",
+        "standing": "approved",
+        "determination": "Il reconnaissait l'authenticité de l'apparition, approuvait le culte de Notre Dame de l'Espérance de Pontmain",
+        "decidedOn": "1872-02-02",
+        "authority": { "de": "Bischof von Laval (Mgr Casimir Wicart)", "en": "Bishop of Laval (Mgr Casimir Wicart)" },
+        "citation": {
+          "source": "etoilenotredame-pontmain",
+          "locus": "Position de l'Église",
+          "excerpt": "Il reconnaissait l'authenticité de l'apparition, approuvait le culte de Notre Dame de l'Espérance de Pontmain"
+        }
+      }
+    ]
+  },
+  {
+    "key": "knock-1879",
+    "approxDate": "1879-08-21",
+    "countryCode": "IE",
+    "location": { "latitude": 53.85, "longitude": -9.0, "precision": "region" },
+    "locationNote": "GeoNames (cities.json 1.1.67) enthält Knock nicht; Koordinaten des Nachbarorts Kiltimagh, daher Genauigkeit 'region'",
+    "title": {
+      "de": "Erscheinung von Knock",
+      "en": "Apparition at Knock"
+    },
+    "summary": {
+      "de": "Am Abend des 21. August 1879 sahen in Knock (County Mayo) fünfzehn Zeugen etwa zwei Stunden lang Maria mit dem hl. Josef und dem hl. Evangelisten Johannes sowie ein Lamm auf einem Altar vor einem Kreuz. Eine vom Erzbischof von Tuam am 8. Oktober 1879 eingesetzte Kommission hielt die Aussagen insgesamt für glaubwürdig.",
+      "en": "On the evening of 21 August 1879 fifteen witnesses in Knock (County Mayo) saw Our Lady with St Joseph and St John the Evangelist, and a lamb on an altar before a cross, for about two hours. A commission set up by the Archbishop of Tuam on 8 October 1879 found the testimony, taken as a whole, trustworthy."
+    },
+    "placeName": { "de": "Knock (County Mayo)", "en": "Knock (County Mayo)" },
+    "citations": [
+      {
+        "source": "knock-shrine-about",
+        "locus": "About Knock Shrine",
+        "excerpt": "the evening of the 21st of August 1879"
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "alleged_phenomenon",
+        "standing": "approved",
+        "determination": "testimony of all, taken as a whole, was trustworthy and satisfactory",
+        "authority": {
+          "de": "Untersuchungskommission des Erzbischofs von Tuam (John MacHale), eingesetzt am 8. Oktober 1879",
+          "en": "Commission of inquiry of the Archbishop of Tuam (John MacHale), set up on 8 October 1879"
+        },
+        "citation": {
+          "source": "knock-shrine-about",
+          "locus": "Commission of Inquiry 1879",
+          "excerpt": "testimony of all, taken as a whole, was trustworthy and satisfactory"
+        }
+      }
+    ]
+  },
+  {
+    "key": "banneux-1933",
+    "approxDate": "1933",
+    "countryCode": "BE",
+    "location": { "latitude": 50.53015, "longitude": 5.71547, "precision": "region" },
+    "locationNote": "GeoNames (cities.json 1.1.67) enthält Banneux nicht; Koordinaten des Nachbarorts Louveigné (Gemeinde Sprimont), daher Genauigkeit 'region'",
+    "title": {
+      "de": "Erscheinungen in Banneux",
+      "en": "Apparitions at Banneux"
+    },
+    "summary": {
+      "de": "Zwischen dem 15. Januar und dem 2. März 1933 erschien Mariette Beco in Banneux achtmal die Jungfrau Maria. Der Bischof von Lüttich erkannte die Erscheinungen 1942 und 1947 mit Vorbehalten und am 22. August 1949 ohne Vorbehalt an.",
+      "en": "Between 15 January and 2 March 1933 the Virgin Mary appeared eight times to Mariette Beco in Banneux. The Bishop of Liège recognised the apparitions with reservations in 1942 and 1947, and without reservation on 22 August 1949."
+    },
+    "placeName": { "de": "Banneux (Provinz Lüttich)", "en": "Banneux (Province of Liège)" },
+    "citations": [
+      {
+        "source": "banneux-recognition",
+        "locus": "Recognition of apparitions",
+        "excerpt": "the 15th, January 18, 19 and 20, February 11, 15 and 20 and March 2, 1933"
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "alleged_phenomenon",
+        "standing": "approved",
+        "determination": "we believe in conscience that we can and must recognize this reality without reserve",
+        "decidedOn": "1949-08-22",
+        "authority": { "de": "Bischof von Lüttich (Mgr Louis-Joseph Kerkhofs)", "en": "Bishop of Liège (Mgr Louis-Joseph Kerkhofs)" },
+        "citation": {
+          "source": "banneux-recognition",
+          "locus": "Hirtenbrief vom 22.08.1949 / pastoral letter of 22 August 1949",
+          "excerpt": "we believe in conscience that we can and must recognize this reality without reserve"
+        }
+      }
+    ]
+  },
+  {
+    "key": "kibeho-1981",
+    "approxDate": "1981-11-28",
+    "countryCode": "RW",
+    "location": { "latitude": -2.46397, "longitude": 29.57389, "precision": "region" },
+    "locationNote": "GeoNames (cities.json 1.1.67) enthält Kibeho nicht; Koordinaten von Gikongoro (Bischofssitz), daher Genauigkeit 'region'",
+    "title": {
+      "de": "Erscheinungen in Kibeho",
+      "en": "Apparitions at Kibeho"
+    },
+    "summary": {
+      "de": "Ab dem 28. November 1981 erschien die Jungfrau Maria am Kolleg von Kibeho (Ruanda). Der Bischof von Gikongoro erkannte die Erscheinungen am 29. Juni 2001 an, für die Seherinnen Alphonsine Mumureke, Nathalie Mukamazimpaka und Marie Claire Mukangango.",
+      "en": "From 28 November 1981 the Virgin Mary appeared at the college of Kibeho (Rwanda). On 29 June 2001 the Bishop of Gikongoro recognised the apparitions to the seers Alphonsine Mumureke, Nathalie Mukamazimpaka and Marie Claire Mukangango."
+    },
+    "placeName": { "de": "Kibeho (Ruanda)", "en": "Kibeho (Rwanda)" },
+    "citations": [
+      {
+        "source": "holysee-press-2001-kibeho",
+        "locus": "Déclaration",
+        "excerpt": "Oui, la Vierge Marie est apparue à Kibeho dans la journée du 28 Novembre 1981 et au cours des mois qui ont suivi."
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "alleged_phenomenon",
+        "standing": "approved",
+        "determination": "Oui, la Vierge Marie est apparue à Kibeho dans la journée du 28 Novembre 1981 et au cours des mois qui ont suivi.",
+        "decidedOn": "2001-06-29",
+        "authority": { "de": "Bischof von Gikongoro (Mgr Augustin Misago)", "en": "Bishop of Gikongoro (Mgr Augustin Misago)" },
+        "citation": {
+          "source": "holysee-press-2001-kibeho",
+          "locus": "Déclaration",
+          "excerpt": "Oui, la Vierge Marie est apparue à Kibeho dans la journée du 28 Novembre 1981 et au cours des mois qui ont suivi."
+        }
+      }
+    ]
+  },
+  {
+    "key": "medjugorje-1981",
+    "approxDate": "seit 1981",
+    "countryCode": "BA",
+    "location": { "latitude": 43.19576, "longitude": 17.67554, "precision": "locality" },
+    "locationNote": "GeoNames (cities.json 1.1.67): Ort Međugorje",
+    "title": {
+      "de": "Medjugorje",
+      "en": "Medjugorje"
+    },
+    "summary": {
+      "de": "Seit Juni 1981 werden in Medjugorje Erscheinungen der Gottesmutter berichtet; die ersten sieben fallen nach den Befunden der Ruini-Kommission in die Zeit vom 24. Juni bis 3. Juli 1981. Am 19. September 2024 erteilte das Dikasterium für die Glaubenslehre mit Billigung von Papst Franziskus ein Nihil obstat für die geistliche Erfahrung. Es erklärt damit ausdrücklich keine Übernatürlichkeit, und niemand ist verpflichtet, daran zu glauben.",
+      "en": "Since June 1981 apparitions of the Mother of God have been reported in Medjugorje; according to the findings of the Ruini Commission the first seven took place between 24 June and 3 July 1981. On 19 September 2024 the Dicastery for the Doctrine of the Faith, with the approval of Pope Francis, granted a Nihil obstat for the spiritual experience. It expressly does not declare the phenomenon supernatural, and the faithful are not obliged to believe in it."
+    },
+    "placeName": { "de": "Medjugorje (Bosnien und Herzegowina)", "en": "Medjugorje (Bosnia and Herzegovina)" },
+    "citations": [
+      {
+        "source": "ddf-2024-medjugorje-presentation",
+        "locus": "Presentazione",
+        "excerpt": "nelle prime sette apparizioni, tra il 24 giugno e il 3 luglio 1981"
+      },
+      {
+        "source": "ddf-2024-medjugorje-note",
+        "locus": "Note",
+        "excerpt": "does not imply a declaration of the supernatural character of the phenomenon"
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "alleged_phenomenon",
+        "standing": "approved",
+        "determination": "Nihil obstat",
+        "decidedOn": "2024-09-19",
+        "authority": { "de": "Dikasterium für die Glaubenslehre, gebilligt von Papst Franziskus", "en": "Dicastery for the Doctrine of the Faith, approved by Pope Francis" },
+        "citation": {
+          "source": "ddf-2024-medjugorje-note",
+          "locus": "Note, conclusion",
+          "excerpt": "the conditions are present to proceed with the determination of a Nihil obstat"
+        }
+      }
+    ]
+  },
+  {
+    "key": "guadalupe-1531",
+    "approxDate": "1531-12-09",
+    "countryCode": "MX",
+    "location": { "latitude": 19.49392, "longitude": -99.11075, "precision": "region" },
+    "locationNote": "GeoNames (cities.json 1.1.67): Bezirk Gustavo A. Madero (Mexiko-Stadt), in dem der Tepeyac liegt; Genauigkeit 'region'",
+    "title": {
+      "de": "Erscheinung auf dem Tepeyac (Guadalupe)",
+      "en": "Apparition on Tepeyac Hill (Guadalupe)"
+    },
+    "summary": {
+      "de": "Am 9. Dezember 1531 erschien die Gottesmutter dem Indigenen Juan Diego Cuauhtlatoatzin auf dem Hügel Tepeyac, heute in Mexiko-Stadt. Juan Diego wurde 2002 in der Basilika Unserer Lieben Frau von Guadalupe heiliggesprochen. Eine förmliche Anerkennungsentscheidung zur Erscheinung ist hier noch nicht mit Beleg erfasst.",
+      "en": "On 9 December 1531 the Mother of God appeared to the indigenous Juan Diego Cuauhtlatoatzin on Tepeyac Hill, today in Mexico City. Juan Diego was canonized in 2002 in the Basilica of Our Lady of Guadalupe. A formal decision on the apparition is not yet recorded here with a source."
+    },
+    "placeName": { "de": "Tepeyac, Mexiko-Stadt", "en": "Tepeyac, Mexico City" },
+    "citations": [
+      {
+        "source": "holysee-juan-diego-biography",
+        "locus": "Biographie / biography",
+        "excerpt": "On 9 December 1531"
+      }
+    ],
+    "saints": [
+      {
+        "saint": "juan-diego",
+        "note": "Seher / visionary",
+        "citation": { "source": "holysee-juan-diego-biography", "locus": "Biographie / biography" }
+      }
+    ]
+  },
+  {
+    "key": "maccio-trinita-misericordia",
+    "countryCode": "IT",
+    "location": { "latitude": 45.77505, "longitude": 9.02321, "precision": "locality" },
+    "locationNote": "GeoNames (cities.json 1.1.67): Gemeinde Villa Guardia, zu der Maccio gehört",
+    "title": {
+      "de": "Heiligtum von Maccio: „Trinità Misericordia“",
+      "en": "Sanctuary of Maccio: “Trinity Mercy”"
+    },
+    "summary": {
+      "de": "Geistliche Erfahrung am Heiligtum von Maccio in Villa Guardia (Bistum Como), verbunden mit den Schriften von Gioacchino Genovese; ihre zentrale Botschaft lautet, die Dreifaltigkeit sei die Quelle der Barmherzigkeit. Am 15. Juli 2024 bestätigte das Dikasterium für die Glaubenslehre das vom Bischof von Como vorgeschlagene Nihil obstat.",
+      "en": "Spiritual experience at the Sanctuary of Maccio in Villa Guardia (Diocese of Como), connected with the writings of Gioacchino Genovese, whose central message is that the Trinity is the source of mercy. On 15 July 2024 the Dicastery for the Doctrine of the Faith confirmed the Nihil obstat proposed by the Bishop of Como."
+    },
+    "placeName": { "de": "Maccio, Villa Guardia (Como)", "en": "Maccio, Villa Guardia (Como)" },
+    "citations": [
+      {
+        "source": "ddf-2024-maccio-letter",
+        "locus": "Letter",
+        "excerpt": "The Trinity is the source of mercy and its perfect realization."
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "alleged_phenomenon",
+        "standing": "approved",
+        "determination": "Nihil obstat",
+        "decidedOn": "2024-07-15",
+        "authority": { "de": "Bischof von Como, bestätigt durch das Dikasterium für die Glaubenslehre", "en": "Bishop of Como, confirmed by the Dicastery for the Doctrine of the Faith" },
+        "citation": {
+          "source": "ddf-2024-maccio-letter",
+          "locus": "Letter",
+          "excerpt": "receiving with this letter confirmation for the determination of the Nihil obstat proposed by you"
+        }
+      }
+    ]
+  },
+  {
+    "key": "placanica-madonna-dello-scoglio",
+    "countryCode": "IT",
+    "location": { "latitude": 38.41078, "longitude": 16.45274, "precision": "locality" },
+    "locationNote": "GeoNames (cities.json 1.1.67): Gemeinde Placanica, zu der Santa Domenica gehört",
+    "title": {
+      "de": "Madonna dello Scoglio, Santa Domenica di Placanica",
+      "en": "Madonna dello Scoglio, Santa Domenica di Placanica"
+    },
+    "summary": {
+      "de": "Das Heiligtum „Madonna dello Scoglio“ (Muttergottes vom Felsen) in Santa Domenica di Placanica (Bistum Locri-Gerace) entstand aus einer schlichten Kapelle nach der geistlichen Erfahrung eines jungen Gläubigen. Am 5. Juli 2024 bestätigte das Dikasterium für die Glaubenslehre das vom Bischof vorgeschlagene Nihil obstat.",
+      "en": "The sanctuary “Madonna dello Scoglio” (Our Lady of the Rock) in Santa Domenica di Placanica (Diocese of Locri-Gerace) grew from a simple chapel after a young believer’s spiritual experience. On 5 July 2024 the Dicastery for the Doctrine of the Faith confirmed the Nihil obstat proposed by the Bishop."
+    },
+    "placeName": { "de": "Santa Domenica di Placanica (Kalabrien)", "en": "Santa Domenica di Placanica (Calabria)" },
+    "citations": [
+      {
+        "source": "ddf-2024-placanica-letter",
+        "locus": "Letter"
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "alleged_phenomenon",
+        "standing": "approved",
+        "determination": "Nihil obstat",
+        "decidedOn": "2024-07-05",
+        "authority": { "de": "Bischof von Locri-Gerace, bestätigt durch das Dikasterium für die Glaubenslehre", "en": "Bishop of Locri-Gerace, confirmed by the Dicastery for the Doctrine of the Faith" },
+        "citation": {
+          "source": "ddf-2024-placanica-letter",
+          "locus": "Letter",
+          "excerpt": "this Dicastery confirms the Nihil Obstat determination that you have proposed"
+        }
+      }
+    ]
+  },
+  {
+    "key": "legnica-2013",
+    "approxDate": "2013-12-25",
+    "countryCode": "PL",
+    "location": { "latitude": 51.21006, "longitude": 16.1619, "precision": "locality" },
+    "locationNote": "GeoNames (cities.json 1.1.67): Stadt Legnica",
+    "title": {
+      "de": "Eucharistisches Wunder von Legnica",
+      "en": "Eucharistic miracle of Legnica"
+    },
+    "summary": {
+      "de": "Am 25. Dezember 2013 fiel in der Kirche St. Hyazinth in Legnica bei der Kommunionausteilung eine konsekrierte Hostie zu Boden. Die gerichtsmedizinische Untersuchung fand Gewebe, das Herzmuskel am ähnlichsten war. Der Bischof von Legnica legte den Fall im Januar 2016 der Glaubenskongregation vor und erklärte im April 2016, die Hostie trage die Merkmale eines eucharistischen Wunders.",
+      "en": "On 25 December 2013 a consecrated host fell to the floor during Communion in St Hyacinth’s church in Legnica. The forensic examination found tissue most similar to heart muscle. The Bishop of Legnica presented the case to the Congregation for the Doctrine of the Faith in January 2016 and stated in April 2016 that the host has the hallmarks of a Eucharistic miracle."
+    },
+    "placeName": { "de": "Legnica, Heiligtum St. Hyazinth", "en": "Legnica, Sanctuary of St Hyacinth" },
+    "citations": [
+      {
+        "source": "gosc-legnica-2018",
+        "locus": "Znak Boga",
+        "excerpt": "25 grudnia 2013 r. kapłanowi rozdającemu Komunię św. spadł na ziemię jeden komunikat."
+      },
+      {
+        "source": "ewtn-2016-legnica",
+        "locus": "Forensic findings",
+        "excerpt": "the fragmented parts of the cross striated muscle"
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "other",
+        "standing": "approved",
+        "determination": "has the hallmarks of a Eucharistic miracle",
+        "decidedOn": "2016-04",
+        "authority": { "de": "Bischof von Legnica (Zbigniew Kiernikowski)", "en": "Bishop of Legnica (Zbigniew Kiernikowski)" },
+        "citation": {
+          "source": "ewtn-2016-legnica",
+          "locus": "Statement of the bishop",
+          "excerpt": "has the hallmarks of a Eucharistic miracle"
+        }
+      }
+    ]
+  },
+  {
+    "key": "heilung-moriau-2008",
+    "approxDate": "2008-07-11",
+    "countryCode": "FR",
+    "title": {
+      "de": "Heilung von Sr. Bernadette Moriau (70. anerkanntes Lourdes-Wunder)",
+      "en": "Healing of Sr Bernadette Moriau (70th recognised Lourdes miracle)"
+    },
+    "summary": {
+      "de": "Die französische Ordensfrau Bernadette Moriau, seit Jahren schwer gelähmt, nahm 2008 an einer Diözesanwallfahrt nach Lourdes teil. Nach ihrer Rückkehr wurde sie am 11. Juli 2008 geheilt. Das Internationale Ärztebüro von Lourdes nannte die Heilung beim heutigen Wissensstand unerklärlich; am 11. Februar 2018 wurde sie als 70. Wunder von Lourdes anerkannt.",
+      "en": "The French religious sister Bernadette Moriau, severely paralysed for years, took part in a diocesan pilgrimage to Lourdes in 2008. After her return she was healed on 11 July 2008. The International Medical Bureau of Lourdes called the healing unexplained in the current state of knowledge; on 11 February 2018 it was recognised as the 70th Lourdes miracle."
+    },
+    "placeName": { "de": "Frankreich (Bistum Beauvais)", "en": "France (Diocese of Beauvais)" },
+    "citations": [
+      {
+        "source": "vaticannews-2018-moriau",
+        "locus": "Articolo",
+        "excerpt": "inspiegabile allo stato attuale"
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "other",
+        "standing": "approved",
+        "decidedOn": "2018-02-11",
+        "authority": { "de": "Bistum Beauvais", "en": "Diocese of Beauvais" },
+        "citation": {
+          "source": "lourdes-healings",
+          "locus": "Nr. 70 / no. 70",
+          "excerpt": "Sister Bernadette MORIAU from Beauvais (France). Date of recognition : 11th February 2018."
+        }
+      }
+    ]
+  },
+  {
+    "key": "heilung-lucas-2013",
+    "approxDate": "2013-03-03",
+    "countryCode": "BR",
+    "location": { "latitude": -24.42028, "longitude": -52.84306, "precision": "region" },
+    "locationNote": "GeoNames (cities.json 1.1.67): Juranda (Paraná); Behandlung später in Campo Mourão, daher Genauigkeit 'region'",
+    "title": {
+      "de": "Heilung des Jungen Lucas (Heiligsprechung von Francisco und Jacinta Marto)",
+      "en": "Healing of the boy Lucas (canonization of Francisco and Jacinta Marto)"
+    },
+    "summary": {
+      "de": "Der fünfjährige Lucas stürzte am 3. März 2013 in Juranda (Paraná, Brasilien) aus etwa sechs Metern Höhe aus einem Fenster und erlitt eine schwere Kopfverletzung mit Verlust von Hirngewebe. Er wurde nach Campo Mourão verlegt und genas ohne Folgeschäden. Am 23. März 2017 wurde das Wunder auf die Fürsprache der seligen Francisco und Jacinta Marto anerkannt.",
+      "en": "On 3 March 2013 five-year-old Lucas fell out of a window from about 20 feet in Juranda (Paraná, Brazil) and suffered a severe head injury with loss of brain tissue. He was transferred to Campo Mourão and recovered without after-effects. On 23 March 2017 the miracle was recognised as attributed to the intercession of Blesseds Francisco and Jacinta Marto."
+    },
+    "placeName": { "de": "Juranda (Paraná, Brasilien)", "en": "Juranda (Paraná, Brazil)" },
+    "citations": [
+      {
+        "source": "ewtn-2017-fatima-miracle",
+        "locus": "Article",
+        "excerpt": "fell out of a window from a height of 20 feet"
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "the miracle attributed to the intercession of Blessed Francisco Marto ... and Blessed Jacinta Marto",
+        "decidedOn": "2017-03-23",
+        "authority": { "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse", "en": "Pope Francis, decree of the Congregation for the Causes of Saints" },
+        "citation": {
+          "source": "holysee-press-2017-03-23",
+          "locus": "Promulgation of Decrees",
+          "excerpt": "the miracle attributed to the intercession of Blessed Francisco Marto, born on 11 June 1908 and died on 4 April 1919"
+        }
+      }
+    ],
+    "saints": [
+      { "saint": "francisco-marto", "note": "Fürsprecher / intercessor" },
+      { "saint": "jacinta-marto", "note": "Fürsprecherin / intercessor" }
+    ]
+  },
+  {
+    "key": "heilung-mora-2011",
+    "approxDate": "2011",
+    "countryCode": "CR",
+    "title": {
+      "de": "Heilung von Floribeth Mora Díaz (Heiligsprechung Johannes Pauls II.)",
+      "en": "Healing of Floribeth Mora Díaz (canonization of John Paul II)"
+    },
+    "summary": {
+      "de": "Bei der Costa-Ricanerin Floribeth Mora Díaz wurde 2011 ein nicht operierbares Hirnaneurysma festgestellt. Ihre Genesung steht im Zusammenhang mit der Übertragung der Seligsprechung Johannes Pauls II. am 1. Mai 2011. Am 5. Juli 2013 erkannte Papst Franziskus das Wunder an; es ebnete den Weg zur Heiligsprechung.",
+      "en": "In 2011 the Costa Rican Floribeth Mora Díaz was diagnosed with an inoperable brain aneurysm. Her recovery is linked to watching the broadcast of John Paul II’s beatification on 1 May 2011. On 5 July 2013 Pope Francis approved the miracle, which opened the way to the canonization."
+    },
+    "placeName": { "de": "Costa Rica", "en": "Costa Rica" },
+    "citations": [
+      {
+        "source": "ncregister-2013-mora",
+        "locus": "Article",
+        "excerpt": "an inoperable brain aneurysm"
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "il miracolo, attribuito all'intercessione del Beato Giovanni Paolo II",
+        "decidedOn": "2013-07-05",
+        "authority": { "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse", "en": "Pope Francis, decree of the Congregation for the Causes of Saints" },
+        "citation": {
+          "source": "holysee-press-2013-07-05",
+          "locus": "Promulgazione di Decreti",
+          "excerpt": "il miracolo, attribuito all'intercessione del Beato Giovanni Paolo II (Carlo Giuseppe Wojtyła), Sommo Pontefice"
+        }
+      }
+    ],
+    "saints": [
+      { "saint": "johannes-paul-ii", "note": "Fürsprecher / intercessor" }
+    ]
+  },
+  {
+    "key": "heilung-santos-2008",
+    "approxDate": "2008-12-09",
+    "countryCode": "BR",
+    "location": { "latitude": -23.96083, "longitude": -46.33361, "precision": "locality" },
+    "locationNote": "GeoNames (cities.json 1.1.67): Stadt Santos (São Paulo)",
+    "title": {
+      "de": "Heilung in Santos (Heiligsprechung Mutter Teresas)",
+      "en": "Healing in Santos (canonization of Mother Teresa)"
+    },
+    "summary": {
+      "de": "Ein Mann in Santos (Brasilien) litt 2008 an einer viralen Hirninfektion mit mehreren Abszessen und Hydrozephalus und lag im Sterben. Am 9. Dezember 2008 fand ihn der Neurochirurg unerklärlich wach und schmerzfrei. Am 17. Dezember 2015 wurde das Wunder auf die Fürsprache der seligen Teresa von Kalkutta anerkannt.",
+      "en": "In 2008 a man in Santos (Brazil) suffered from a viral brain infection with multiple abscesses and hydrocephalus and was dying. On 9 December 2008 the neurosurgeon found him inexplicably awake and without pain. On 17 December 2015 the miracle was recognised as attributed to the intercession of Blessed Teresa of Calcutta."
+    },
+    "placeName": { "de": "Santos (São Paulo, Brasilien)", "en": "Santos (São Paulo, Brazil)" },
+    "citations": [
+      {
+        "source": "asianews-2015-teresa-miracle",
+        "locus": "Article",
+        "excerpt": "inexplicably awake and without pain"
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "il miracolo, attribuito all'intercessione della Beata Teresa di Calcutta",
+        "decidedOn": "2015-12-17",
+        "authority": { "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse", "en": "Pope Francis, decree of the Congregation for the Causes of Saints" },
+        "citation": {
+          "source": "holysee-press-2015-12-17",
+          "locus": "Promulgazione di Decreti",
+          "excerpt": "il miracolo, attribuito all'intercessione della Beata Teresa di Calcutta (al secolo: Agnese Gonxha Bojaxhiu)"
+        }
+      }
+    ],
+    "saints": [
+      { "saint": "teresa-von-kalkutta", "note": "Fürsprecherin / intercessor" }
+    ]
+  }
+]

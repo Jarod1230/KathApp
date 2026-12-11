@@ -1,0 +1,141 @@
+[
+  {
+    "key": "bernadette-soubirous",
+    "deathYear": 1879,
+    "name": {
+      "de": "Hl. Bernadette Soubirous",
+      "en": "St Bernadette Soubirous"
+    },
+    "shortBio": {
+      "de": "Geboren am 7. Januar 1844 in der Boly-Mühle in Lourdes. Ihr erschien 1858 in der Grotte von Massabielle Maria. Sie starb am 16. April 1879 in Nevers, wurde am 14. Juni 1925 seliggesprochen und am 8. Dezember 1933 heiliggesprochen.",
+      "en": "Born on 7 January 1844 at the Boly Mill in Lourdes. In 1858 Mary appeared to her in the Grotto of Massabielle. She died at Nevers on 16 April 1879, was beatified on 14 June 1925 and canonized on 8 December 1933."
+    },
+    "citations": [
+      {
+        "source": "lourdes-bernadette",
+        "locus": "Lebensdaten / key dates",
+        "excerpt": "The Church proclaimed her a saint on 8th December, 1933."
+      }
+    ]
+  },
+  {
+    "key": "francisco-marto",
+    "deathYear": 1919,
+    "name": {
+      "de": "Hl. Francisco Marto",
+      "en": "St Francisco Marto"
+    },
+    "shortBio": {
+      "de": "Geboren am 11. Juni 1908 in Aljustrel (Fátima), gestorben am 4. April 1919. Einer der drei Seherkinder von Fátima. Am 13. Mai 2000 in Fátima von Johannes Paul II. seliggesprochen, am 13. Mai 2017 in Fátima von Papst Franziskus heiliggesprochen.",
+      "en": "Born on 11 June 1908 in Aljustrel (Fátima), died on 4 April 1919. One of the three child seers of Fátima. Beatified in Fátima by John Paul II on 13 May 2000, canonized in Fátima by Pope Francis on 13 May 2017."
+    },
+    "citations": [
+      {
+        "source": "fatima-marto-biography",
+        "locus": "Francisco Marto",
+        "excerpt": "Francisco Marto nasceu em 11 de junho de 1908"
+      },
+      {
+        "source": "holysee-homily-2017-fatima",
+        "locus": "Überschrift / heading",
+        "excerpt": "HOLY MASS AND RITE OF CANONIZATION OF BLESSEDS FRANCISCO MARTO AND JACINTA MARTO"
+      }
+    ]
+  },
+  {
+    "key": "jacinta-marto",
+    "deathYear": 1920,
+    "name": {
+      "de": "Hl. Jacinta Marto",
+      "en": "St Jacinta Marto"
+    },
+    "shortBio": {
+      "de": "Geboren am 5. März 1910 in Aljustrel (Fátima), gestorben am 20. Februar 1920. Schwester von Francisco Marto und eines der drei Seherkinder von Fátima. Am 13. Mai 2000 seliggesprochen, am 13. Mai 2017 in Fátima heiliggesprochen.",
+      "en": "Born on 5 March 1910 in Aljustrel (Fátima), died on 20 February 1920. Sister of Francisco Marto and one of the three child seers of Fátima. Beatified on 13 May 2000, canonized in Fátima on 13 May 2017."
+    },
+    "citations": [
+      {
+        "source": "fatima-marto-biography",
+        "locus": "Jacinta Marto",
+        "excerpt": "nasceu em 05 de Março de 1910"
+      },
+      {
+        "source": "holysee-homily-2017-fatima",
+        "locus": "Überschrift / heading",
+        "excerpt": "HOLY MASS AND RITE OF CANONIZATION OF BLESSEDS FRANCISCO MARTO AND JACINTA MARTO"
+      }
+    ]
+  },
+  {
+    "key": "juan-diego",
+    "deathYear": 1548,
+    "name": {
+      "de": "Hl. Juan Diego Cuauhtlatoatzin",
+      "en": "St Juan Diego Cuauhtlatoatzin"
+    },
+    "shortBio": {
+      "de": "Geboren 1474 in Cuautlitlán (heute Teil von Mexiko-Stadt), gestorben 1548. Am 9. Dezember 1531 erschien ihm Maria auf dem Hügel Tepeyac. Am 6. Mai 1990 seliggesprochen, am 31. Juli 2002 in Mexiko-Stadt von Johannes Paul II. heiliggesprochen, als erster indigener Heiliger des amerikanischen Kontinents.",
+      "en": "Born in 1474 in Cuautlitlán (today part of Mexico City), died in 1548. On 9 December 1531 Mary appeared to him on Tepeyac Hill. Beatified on 6 May 1990 and canonized by John Paul II in Mexico City on 31 July 2002, the first indigenous saint of the American continent."
+    },
+    "citations": [
+      {
+        "source": "holysee-juan-diego-biography",
+        "locus": "Biographie / biography",
+        "excerpt": "He was beatified on 6 May 1990 by Pope John Paul II."
+      },
+      {
+        "source": "holysee-homily-2002-juan-diego",
+        "locus": "Predigt / homily",
+        "excerpt": "the first indigenous Saint of the American Continent"
+      }
+    ]
+  },
+  {
+    "key": "johannes-paul-ii",
+    "deathYear": 2005,
+    "name": {
+      "de": "Hl. Johannes Paul II.",
+      "en": "St John Paul II"
+    },
+    "shortBio": {
+      "de": "Karol Józef Wojtyła, Papst. Geboren am 18. Mai 1920 in Wadowice (Polen), gestorben am 2. April 2005 in Rom. Am 27. April 2014 zusammen mit Johannes XXIII. von Papst Franziskus heiliggesprochen.",
+      "en": "Karol Józef Wojtyła, Pope. Born on 18 May 1920 in Wadowice (Poland), died in Rome on 2 April 2005. Canonized by Pope Francis together with John XXIII on 27 April 2014."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-2013-07-05",
+        "locus": "Promulgazione di Decreti",
+        "excerpt": "nato a Wadowice (Polonia) il 18 maggio 1920 e morto a Roma il 2 aprile 2005"
+      },
+      {
+        "source": "holysee-homily-2014-canonizations",
+        "locus": "Titel / title",
+        "excerpt": "27 April 2014: Holy Mass and the Canonization of Blesseds John XXIII and John Paul II"
+      }
+    ]
+  },
+  {
+    "key": "teresa-von-kalkutta",
+    "deathYear": 1997,
+    "name": {
+      "de": "Hl. Teresa von Kalkutta",
+      "en": "St Teresa of Calcutta"
+    },
+    "shortBio": {
+      "de": "Agnes Gonxha Bojaxhiu, bekannt als Mutter Teresa. Geboren am 26. August 1910, gestorben am 5. September 1997. Am 4. September 2016 von Papst Franziskus heiliggesprochen.",
+      "en": "Agnes Gonxha Bojaxhiu, known as Mother Teresa. Born on 26 August 1910, died on 5 September 1997. Canonized by Pope Francis on 4 September 2016."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-2015-12-17",
+        "locus": "Promulgazione di Decreti",
+        "excerpt": "nata il 26 agosto 1910 e morta il 5 settembre 1997"
+      },
+      {
+        "source": "holysee-homily-2016-teresa",
+        "locus": "Titel / title",
+        "excerpt": "Holy Mass and Canonization of Blessed Mother Teresa of Calcutta (4 September 2016)"
+      }
+    ]
+  }
+]
