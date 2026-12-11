@@ -233,10 +233,16 @@ describe.skipIf(!hasTestDatabase)('published schemas match real responses', () =
       data: { status: 'published', language: 'la', author: 'Stub (dev)', year: 630 },
     });
 
+    const saint = await prisma().saint.create({ data: { status: 'published' } });
+    await prisma().citation.create({
+      data: { sourceId: source.id, locus: 'p. 1 (stub)', entityType: 'saint', entityId: saint.id },
+    });
+
     const res = await get(`/v1/sources/${source.id}`);
     const body = await res.json();
 
     expect(body.source).toBeDefined();
+    expect(body.citedBy).toHaveLength(1);
     check('EntityDetailResponse', body);
   });
 

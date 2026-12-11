@@ -11,6 +11,7 @@ import {
   type RecognitionTrack,
   type RecognitionView,
   type ResolvedTranslationField,
+  type SourceUsage,
 } from '@kathapp/shared';
 import {
   EntityType,
@@ -186,6 +187,7 @@ export class EntitiesService {
         updatedAt: entity.updatedAt.toISOString(),
         deletedAt: iso(entity.deletedAt),
       };
+      base.citedBy = await this.loadCitedBy(id, locale);
     }
 
     return base;
@@ -330,6 +332,135 @@ export class EntitiesService {
         },
       };
     });
+  }
+
+  /**
+   * ADR 0009: where published saints and miracles cite a source. The publish
+   * gate follows every hop: the citation, the owning saint or miracle, and for
+   * a recognition both the recognition and its miracle. Edge citations are
+   * left out; they back a link, not an entry.
+   */
+  private async loadCitedBy(
+    sourceId: string,
+    locale: string,
+  ): Promise<SourceUsage[]> {
+    const live = { deletedAt: null, status: PublishStatus.published };
+    const [direct, recognitions] = await Promise.all([
+      this.prisma.citation.findMany({
+        where: {
+          sourceId,
+          deletedAt: null,
+          entityType: { in: [EntityType.saint, EntityType.miracle] },
+          entityId: { not: null },
+        },
+        orderBy: { createdAt: 'asc' },
+      }),
+      this.prisma.recognition.findMany({
+        where: {
+          ...live,
+          miracle: live,
+          citation: { sourceId, deletedAt: null },
+        },
+        include: { citation: true },
+        orderBy: { createdAt: 'asc' },
+      }),
+    ]);
+
+    const saintIds = direct
+      .filter((c) => c.entityType === EntityType.saint)
+      .map((c) => c.entityId!);
+    const miracleIds = [
+      ...direct
+        .filter((c) => c.entityType === EntityType.miracle)
+        .map((c) => c.entityId!),
+      ...recognitions.map((r) => r.miracleId),
+    ];
+    const [saints, miracles] = await Promise.all([
+      this.prisma.saint.findMany({
+        where: { ...live, id: { in: [...new Set(saintIds)] } },
+        select: { id: true },
+      }),
+      this.prisma.miracle.findMany({
+        where: { ...live, id: { in: [...new Set(miracleIds)] } },
+        select: { id: true },
+      }),
+    ]);
+    const published = new Set([
+      ...saints.map((s) => refKey('saint', s.id)),
+      ...miracles.map((m) => refKey('miracle', m.id)),
+    ]);
+
+    const usages: Omit<SourceUsage, 'label'>[] = [];
+    for (const c of direct) {
+      const entityType =
+        c.entityType === EntityType.saint ? 'saint' : 'miracle';
+      if (!published.has(refKey(entityType, c.entityId!))) continue;
+      usages.push({
+        entityType,
+        id: c.entityId!,
+        locus: c.locus,
+        excerpt: c.excerpt,
+        viaRecognition: false,
+      });
+    }
+    for (const r of recognitions) {
+      if (!published.has(refKey('miracle', r.miracleId))) continue;
+      usages.push({
+        entityType: 'miracle',
+        id: r.miracleId,
+        locus: r.citation.locus,
+        excerpt: r.citation.excerpt,
+        viaRecognition: true,
+      });
+    }
+    if (usages.length === 0) return [];
+
+    const labels = await this.prisma.translation.findMany({
+      where: {
+        deletedAt: null,
+        OR: [
+          {
+            entityType: EntityType.saint,
+            field: 'name',
+            entityId: { in: saints.map((s) => s.id) },
+          },
+          {
+            entityType: EntityType.miracle,
+            field: 'title',
+            entityId: { in: miracles.map((m) => m.id) },
+          },
+        ],
+      },
+      select: {
+        entityType: true,
+        entityId: true,
+        locale: true,
+        field: true,
+        value: true,
+      },
+    });
+    const byOwner = new Map<string, typeof labels>();
+    for (const row of labels) {
+      const key = refKey(row.entityType as PublicEntityKind, row.entityId);
+      const bucket = byOwner.get(key);
+      if (bucket) bucket.push(row);
+      else byOwner.set(key, [row]);
+    }
+
+    return usages
+      .map((u) => {
+        const rows = byOwner.get(refKey(u.entityType, u.id)) ?? [];
+        const field = u.entityType === 'saint' ? 'name' : 'title';
+        return {
+          ...u,
+          label: pickLocaleValue(rows, field, locale)?.value ?? u.id,
+        };
+      })
+      .sort(
+        (a, b) =>
+          a.label.localeCompare(b.label, locale) ||
+          a.locus.localeCompare(b.locus),
+      );
   }
 
   /** One translation query for every cited source, not one per citation. */

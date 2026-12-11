@@ -12,10 +12,13 @@ import { StandingBadge } from './StandingBadge';
 export function RecognitionHistory({
   recognitions,
   sourceLink,
+  originalLabel,
 }: {
   recognitions: RecognitionView[];
   /** Builds the router link to a citation's source. */
   sourceLink: (recognition: RecognitionView) => ReactNode;
+  /** Label of the link to the original document, when the source has a URL. */
+  originalLabel?: string;
 }) {
   const { t } = useTranslation('entity');
   const [current, ...older] = recognitions;
@@ -62,7 +65,13 @@ export function RecognitionHistory({
                   </span>
                 ) : null}
               </p>
-              <Citation citation={r.citation}>{sourceLink(r)}</Citation>
+              <Citation
+                citation={r.citation}
+                externalUrl={r.citation.source?.url}
+                externalLabel={originalLabel}
+              >
+                {sourceLink(r)}
+              </Citation>
             </li>
           ))}
         </ol>

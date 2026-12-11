@@ -43,7 +43,7 @@ export interface CuratedSource {
   year?: number;
   url: string;
   title: Localized;
-  notes?: Localized;
+  notes: Localized;
 }
 
 export interface CuratedSaint {
@@ -255,7 +255,9 @@ export function validateDataset(data: CuratedDataset): string[] {
     if (!isHttpsUrl(s.url)) err(where, 'url must be an https URL');
     if (s.year !== undefined && !Number.isInteger(s.year)) err(where, 'year must be an integer');
     checkLocalized(where, 'title', s.title, true);
-    checkLocalized(where, 'notes', s.notes, false);
+    // The source page shows this as its description; a source without one
+    // is a bare link nobody can judge before opening it.
+    checkLocalized(where, 'notes', s.notes, true);
   });
 
   data.saints.forEach((s, i) => {

@@ -48,7 +48,8 @@ export function EntityDetailPage({ kind }: { kind: DetailKind }) {
   const notFound =
     query.error instanceof ApiError && query.error.status === 404;
 
-  const facts = query.data ? entityFacts(query.data) : [];
+  const facts = query.data ? entityFacts(query.data, locale) : [];
+  const sourceUrl = kind === 'source' ? (query.data?.source?.url ?? null) : null;
   const [titleImage, ...moreImages] = query.data?.images ?? [];
 
   return (
@@ -89,6 +90,15 @@ export function EntityDetailPage({ kind }: { kind: DetailKind }) {
                   variant="pill"
                   standing={query.data.recognitions?.[0]?.standing ?? null}
                 />
+              ) : sourceUrl ? (
+                <a
+                  href={sourceUrl}
+                  rel="noopener noreferrer"
+                  target="_blank"
+                  className="inline-flex items-center gap-2 rounded-md bg-accent px-4 py-2.5 text-sm font-semibold text-on-accent no-underline shadow-elev-1 hover:brightness-105"
+                >
+                  {t('detail.openOriginal')} <span aria-hidden="true">↗</span>
+                </a>
               ) : undefined
             }
           />
@@ -109,6 +119,7 @@ export function EntityDetailPage({ kind }: { kind: DetailKind }) {
                   <SectionRule label={t('standing.label')} />
                   <RecognitionHistory
                     recognitions={query.data.recognitions ?? []}
+                    originalLabel={t('slots.original')}
                     sourceLink={(r) => (
                       <Link
                         to="/$locale/sources/$id"
@@ -150,21 +161,53 @@ export function EntityDetailPage({ kind }: { kind: DetailKind }) {
                 </>
               ) : null}
 
-              <SectionRule label={t('slots.citations')} />
-              {query.data.citations.length === 0 ? (
-                <EmptyState message={t('slots.citationsEmpty')} />
+              {kind === 'source' ? (
+                <>
+                  <SectionRule label={t('slots.citedBy')} />
+                  {(query.data.citedBy ?? []).length === 0 ? (
+                    <EmptyState message={t('slots.citedByEmpty')} />
+                  ) : (
+                    (query.data.citedBy ?? []).map((u, i) => (
+                      <Citation
+                        key={`${u.entityType}-${u.id}-${i}`}
+                        citation={{ locus: u.locus, excerpt: u.excerpt, excerptLatin: null }}
+                      >
+                        <Link
+                          to={detailRoute(u.entityType)}
+                          params={{ locale, id: u.id }}
+                          search={{ contentLocale }}
+                        >
+                          {u.label}
+                          {u.viaRecognition ? ` · ${t('slots.viaRecognition')}` : ''}
+                        </Link>
+                      </Citation>
+                    ))
+                  )}
+                </>
               ) : (
-                query.data.citations.map((c) => (
-                  <Citation key={c.id} citation={c}>
-                    <Link
-                      to="/$locale/sources/$id"
-                      params={{ locale, id: c.sourceId }}
-                      search={{ contentLocale }}
-                    >
-                      {c.sourceTitle ?? c.sourceId}
-                    </Link>
-                  </Citation>
-                ))
+                <>
+                  <SectionRule label={t('slots.citations')} />
+                  {query.data.citations.length === 0 ? (
+                    <EmptyState message={t('slots.citationsEmpty')} />
+                  ) : (
+                    query.data.citations.map((c) => (
+                      <Citation
+                        key={c.id}
+                        citation={c}
+                        externalUrl={c.source?.url}
+                        externalLabel={t('slots.original')}
+                      >
+                        <Link
+                          to="/$locale/sources/$id"
+                          params={{ locale, id: c.sourceId }}
+                          search={{ contentLocale }}
+                        >
+                          {c.sourceTitle ?? c.sourceId}
+                        </Link>
+                      </Citation>
+                    ))
+                  )}
+                </>
               )}
             </div>
 
@@ -200,6 +243,7 @@ export function EntityDetailPage({ kind }: { kind: DetailKind }) {
                 </section>
               )}
 
+            {kind !== 'source' && (
             <RelationRail
               title={t('slots.relations')}
               emptyMessage={t('slots.relationsEmpty')}
@@ -221,15 +265,10 @@ export function EntityDetailPage({ kind }: { kind: DetailKind }) {
                 ),
               }))}
             />
+            )}
             </div>
           </div>
 
-          <footer className="flex flex-wrap gap-x-6 gap-y-1 border-t border-border pt-4 text-xs text-muted">
-            <span>
-              {t('detail.contentLocale')}: {query.data.locale}
-            </span>
-            <span className="font-mono">{query.data.id}</span>
-          </footer>
         </>
       )}
     </article>

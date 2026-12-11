@@ -207,6 +207,22 @@ export interface EntityDetailResponse {
   recognitions?: RecognitionView[];
   /** Saints and miracles (ADR 0007): published images, by position. */
   images?: ImageView[];
+  /** Sources only (ADR 0009): where published entries cite this source. */
+  citedBy?: SourceUsage[];
+}
+
+/**
+ * ADR 0009: one place where a published saint or miracle cites a source,
+ * either directly or through a published recognition of the miracle.
+ */
+export interface SourceUsage {
+  entityType: 'saint' | 'miracle';
+  id: string;
+  label: string;
+  locus: string;
+  excerpt: string | null;
+  /** True when the citation backs an ecclesiastical decision (recognition). */
+  viaRecognition: boolean;
 }
 
 export const PUBLISH_STATUSES: readonly PublishStatus[] = [

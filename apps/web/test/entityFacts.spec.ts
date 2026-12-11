@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import type { EntityDetailResponse } from '@kathapp/shared';
-import { entityFacts } from '../src/lib/entityFacts';
+import { entityFacts, languageName } from '../src/lib/entityFacts';
 
 function detail(over: Partial<EntityDetailResponse>): EntityDetailResponse {
   return {
@@ -100,7 +100,7 @@ describe('entityFacts', () => {
         source: { id: 'x', status: 'published', language: 'la', ...stamps },
       }),
     );
-    expect(facts).toEqual([{ labelKey: 'detail.language', value: 'la' }]);
+    expect(facts).toEqual([{ labelKey: 'detail.language', value: 'Latein' }]);
   });
 
   it('ignores a payload that does not match the entity type', () => {
@@ -127,5 +127,14 @@ describe('entityFacts', () => {
       { labelKey: 'detail.place', value: 'Stub place' },
       { labelKey: 'detail.country', value: 'XX' },
     ]);
+  });
+
+  it('names a source language in the interface language', () => {
+    expect(languageName('pl', 'de')).toBe('Polnisch');
+    expect(languageName('pl', 'en')).toBe('Polish');
+  });
+
+  it('keeps a tag it cannot name rather than inventing one', () => {
+    expect(languageName('not a tag', 'de')).toBe('not a tag');
   });
 });
