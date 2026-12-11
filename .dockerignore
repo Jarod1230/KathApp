@@ -1,0 +1,14 @@
+# Only what the image build needs. Secrets and local state stay out.
+**/node_modules
+**/dist
+**/*.tsbuildinfo
+**/coverage
+.git
+.github
+.claude
+.env
+**/.env
+!.env.example
+deploy
+docs
+*.log

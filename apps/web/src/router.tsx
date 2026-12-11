@@ -21,6 +21,7 @@ import {
 } from './pages/EntityDetailPage';
 import { SuggestPage } from './pages/SuggestPage';
 import { CreditsPage } from './pages/CreditsPage';
+import { ImprintPage, PrivacyPage } from './pages/LegalPages';
 import { SuggestionStatusPage } from './pages/SuggestionStatusPage';
 import {
   AdminDashboardPage,
@@ -195,6 +196,18 @@ const creditsRoute = createRoute({
   component: CreditsPage,
 });
 
+const imprintRoute = createRoute({
+  getParentRoute: () => publicLocaleRoute,
+  path: '/imprint',
+  component: ImprintPage,
+});
+
+const privacyRoute = createRoute({
+  getParentRoute: () => publicLocaleRoute,
+  path: '/privacy',
+  component: PrivacyPage,
+});
+
 const suggestRoute = createRoute({
   getParentRoute: () => publicLocaleRoute,
   path: '/suggest',
@@ -292,6 +305,8 @@ const routeTree = rootRoute.addChildren([
     miracleDetailRoute,
     sourceDetailRoute,
     creditsRoute,
+    imprintRoute,
+    privacyRoute,
     suggestRoute,
     suggestionStatusRoute,
   ]),

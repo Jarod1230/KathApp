@@ -571,3 +571,26 @@ neue Host wird gar nicht erst aufgelöst. Node meldet das nur in `err.cause`
   die den Host in `download()` umschreibt.
 
 **Belege:** `apps/api/scripts/fetch-commons-images.mjs` (`download`).
+
+---
+
+## 2026-12-11 — Docker-Build im Agenten-Container
+
+**Kontext:** Das Produktions-Image (ADR 0010) lokal bauen und testen.
+
+**Problem:** Zwei Hürden, beide aus der Umgebung, nicht aus dem Dockerfile.
+Erstens ist `deb.debian.org` nicht in der Netzwerk-Freigabe; `apt-get` im
+`node:20-bookworm-slim`-Image scheitert mit „Unable to locate package“.
+Zweitens erreichen Prozesse im Build-Container den Proxy nicht: `npm ci`
+endet mit „Exit handler never called!“, danach fehlt `tsc`.
+
+**Konsequenz:**
+
+- Lokal mit einer Kopie des Dockerfiles bauen: Basis `node:20-bookworm`
+  (bringt OpenSSL mit, also kein `apt-get`), den CA-Bundle per
+  `--build-context ccr=$HOME/.ccr` hineinkopieren, `HTTPS_PROXY` und
+  `NODE_EXTRA_CA_CERTS` setzen, `--network host`. Das eingecheckte Dockerfile
+  bleibt unverändert; die CI baut es so, wie es ist.
+- Der Daemon läuft nicht von selbst: `sudo dockerd &`.
+
+**Belege:** `Dockerfile`, CI-Job `image`, `~/.ccr/README.md`.

@@ -51,6 +51,11 @@ const de = {
       open: 'Menü öffnen',
       close: 'Menü schließen',
     },
+    legal: {
+      imprint: 'Impressum',
+      privacy: 'Datenschutz',
+      germanOnly: 'Der Rechtstext liegt nur auf Deutsch vor.',
+    },
   },
   entity: {
     images: {
@@ -422,6 +427,11 @@ const en = {
     menu: {
       open: 'Open menu',
       close: 'Close menu',
+    },
+    legal: {
+      imprint: 'Legal notice',
+      privacy: 'Privacy',
+      germanOnly: 'The legal text is provided in German only; the German version is binding.',
     },
   },
   entity: {

@@ -6,12 +6,15 @@ import { PrismaModule } from './prisma/prisma.module';
 import { AuthModule } from './auth/auth.module';
 import { SuggestionsModule } from './suggestions/suggestions.module';
 import { V1Module } from './v1/v1.module';
+import { rateLimitPerMinute } from './runtime-config';
 
 @Module({
   imports: [
     // A blanket per-IP limit. /v1/auth/dev-login mints tokens, so it carries a
     // tighter limit of its own on the controller.
-    ThrottlerModule.forRoot([{ name: 'default', ttl: 60_000, limit: 120 }]),
+    ThrottlerModule.forRoot([
+      { name: 'default', ttl: 60_000, limit: rateLimitPerMinute(process.env) },
+    ]),
     PrismaModule,
     AuthModule,
     SuggestionsModule,

@@ -1,0 +1,96 @@
+# KathApp auf einem eigenen Server (VPS): App, Datenbank, HTTPS, Sicherung.
+# Anleitung: docs/deployment.md
+#
+#   cd deploy
+#   cp .env.example .env      # Werte eintragen
+#   docker compose up -d --build
+#
+# Nur Caddy ist von außen erreichbar (Port 80/443). Caddy holt das
+# HTTPS-Zertifikat für DOMAIN selbst bei Let's Encrypt.
+
+name: kathapp
+
+services:
+  app:
+    build:
+      context: ..
+      args:
+        VITE_MAP_TILE_URL: ${VITE_MAP_TILE_URL:-}
+        VITE_MAP_TILE_ATTRIBUTION: ${VITE_MAP_TILE_ATTRIBUTION:-}
+        VITE_CONTRIBUTIONS: ${VITE_CONTRIBUTIONS:-}
+    image: kathapp:latest
+    restart: unless-stopped
+    environment:
+      DATABASE_URL: postgresql://kathapp:${POSTGRES_PASSWORD:?POSTGRES_PASSWORD fehlt in deploy/.env}@postgres:5432/kathapp?schema=public
+      JWT_SECRET: ${JWT_SECRET:?JWT_SECRET fehlt in deploy/.env}
+      # Genau ein Proxy (Caddy) steht davor.
+      TRUST_PROXY: '1'
+      # Web und API kommen von derselben Adresse; kein CORS nötig.
+      CORS_ORIGINS: none
+      RATE_LIMIT_PER_MINUTE: ${RATE_LIMIT_PER_MINUTE:-120}
+      CSP_IMG_SRC: ${CSP_IMG_SRC:-}
+      CURATED_IMPORT: ${CURATED_IMPORT:-on}
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  postgres:
+    image: postgres:16
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: kathapp
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?POSTGRES_PASSWORD fehlt in deploy/.env}
+      POSTGRES_DB: kathapp
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U kathapp']
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  caddy:
+    image: caddy:2
+    restart: unless-stopped
+    ports:
+      - '80:80'
+      - '443:443'
+      - '443:443/udp'
+    environment:
+      DOMAIN: ${DOMAIN:?DOMAIN fehlt in deploy/.env}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on:
+      - app
+
+  # Tägliche Datenbanksicherung nach deploy/backups/, 14 Tage aufbewahrt.
+  # Die kuratierten Inhalte liegen ohnehin im Repository; gesichert wird vor
+  # allem, was später über Vorschläge dazukommt.
+  backup:
+    image: postgres:16
+    restart: unless-stopped
+    environment:
+      PGPASSWORD: ${POSTGRES_PASSWORD:?POSTGRES_PASSWORD fehlt in deploy/.env}
+    volumes:
+      - ./backups:/backups
+    entrypoint:
+      - sh
+      - -c
+      - |
+        # Erst warten, bis die App Migrationen und Import erledigt hat.
+        sleep 600
+        while true; do
+          pg_dump -h postgres -U kathapp kathapp | gzip > /backups/kathapp-$$(date +%F).sql.gz \
+            && find /backups -name 'kathapp-*.sql.gz' -mtime +14 -delete
+          sleep 86400
+        done
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+volumes:
+  pgdata:
+  caddy_data:
+  caddy_config:
