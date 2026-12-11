@@ -1,4 +1,11 @@
-import { EdgeType, EntityType, PublishStatus } from '@prisma/client';
+import {
+  EdgeType,
+  EntityType,
+  LocationPrecision,
+  PublishStatus,
+  RecognitionStanding,
+  RecognitionTrack,
+} from '@prisma/client';
 import { prisma } from './db';
 
 /**
@@ -40,11 +47,24 @@ export async function seedSaint(opts: EntityOptions = {}): Promise<string> {
   return saint.id;
 }
 
-export async function seedMiracle(opts: EntityOptions = {}): Promise<string> {
+export async function seedMiracle(
+  opts: EntityOptions & {
+    latitude?: number;
+    longitude?: number;
+    locationPrecision?: LocationPrecision;
+    countryCode?: string;
+  } = {},
+): Promise<string> {
+  const hasCoordinates = opts.latitude !== undefined;
   const miracle = await prisma().miracle.create({
     data: {
       status: opts.status ?? PublishStatus.published,
       deletedAt: opts.deleted ? new Date() : null,
+      latitude: opts.latitude ?? null,
+      longitude: opts.longitude ?? null,
+      locationPrecision:
+        opts.locationPrecision ?? (hasCoordinates ? LocationPrecision.exact : null),
+      countryCode: opts.countryCode ?? null,
     },
   });
   await addTranslations(EntityType.miracle, miracle.id, opts.translations ?? []);
@@ -90,4 +110,48 @@ export async function seedEdge(opts: {
 }): Promise<string> {
   const edge = await prisma().edge.create({ data: opts });
   return edge.id;
+}
+
+/**
+ * A recognition with its own citation. The defaults make it fully public
+ * (recognition and source published); each test turns off exactly one hop.
+ */
+export async function seedRecognition(opts: {
+  miracleId: string;
+  standing: RecognitionStanding;
+  status?: PublishStatus;
+  deleted?: boolean;
+  sourceStatus?: PublishStatus;
+  sourceDeleted?: boolean;
+  citationDeleted?: boolean;
+  determination?: string;
+  createdAt?: Date;
+  authority?: TranslationInput[];
+}): Promise<string> {
+  const sourceId = await seedSource({
+    status: opts.sourceStatus ?? PublishStatus.published,
+    deleted: opts.sourceDeleted,
+  });
+  const citation = await prisma().citation.create({
+    data: {
+      sourceId,
+      locus: 'p. 1 (stub)',
+      entityType: EntityType.recognition,
+      deletedAt: opts.citationDeleted ? new Date() : null,
+    },
+  });
+  const recognition = await prisma().recognition.create({
+    data: {
+      miracleId: opts.miracleId,
+      status: opts.status ?? PublishStatus.published,
+      deletedAt: opts.deleted ? new Date() : null,
+      track: RecognitionTrack.other,
+      standing: opts.standing,
+      determination: opts.determination ?? null,
+      citationId: citation.id,
+      ...(opts.createdAt ? { createdAt: opts.createdAt } : {}),
+    },
+  });
+  await addTranslations(EntityType.recognition, recognition.id, opts.authority ?? []);
+  return recognition.id;
 }

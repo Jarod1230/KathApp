@@ -8,9 +8,11 @@ import {
   EmptyState,
   PageHeader,
   Prose,
+  RecognitionHistory,
   RelationRail,
   SectionRule,
 } from '../components';
+import { MiracleMap } from '../components/MiracleMap';
 import {
   contentLocaleFromSearch,
   resolveContentLocale,
@@ -83,6 +85,32 @@ export function EntityDetailPage({ kind }: { kind: DetailKind }) {
 
           <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_210px] lg:gap-10">
             <div>
+              {kind === 'miracle' && (
+                <>
+                  <SectionRule label={t('standing.label')} />
+                  <RecognitionHistory
+                    recognitions={query.data.recognitions ?? []}
+                    sourceLink={(r) => (
+                      <Link
+                        to="/$locale/sources/$id"
+                        params={{ locale, id: r.citation.sourceId }}
+                        search={{ contentLocale }}
+                      >
+                        {r.citation.sourceTitle ?? r.citation.sourceId}
+                      </Link>
+                    )}
+                  />
+                  <Link
+                    to="/$locale/suggest"
+                    params={{ locale }}
+                    search={{ kind: 'recognition', miracleId: query.data.id }}
+                    className="mt-2 inline-block text-sm text-accent-text"
+                  >
+                    {t('standing.suggest')}
+                  </Link>
+                </>
+              )}
+
               <SectionRule label={t('slots.body')} />
               {query.data.body ? (
                 <Prose>
@@ -90,6 +118,34 @@ export function EntityDetailPage({ kind }: { kind: DetailKind }) {
                 </Prose>
               ) : (
                 <EmptyState message={t('slots.bodyEmpty')} />
+              )}
+
+              {kind === 'miracle' && query.data.location && (
+                <>
+                  <SectionRule label={t('slots.location')} />
+                  <MiracleMap
+                    className="h-64"
+                    label={t('slots.location')}
+                    openLabel={t('miracles.open')}
+                    fitToPoints
+                    points={[
+                      {
+                        id: query.data.id,
+                        label: query.data.label,
+                        placeName: query.data.placeName ?? null,
+                        latitude: query.data.location.latitude,
+                        longitude: query.data.location.longitude,
+                        precision: query.data.location.precision,
+                        standing: query.data.recognitions?.[0]?.standing ?? null,
+                      },
+                    ]}
+                  />
+                  <p className="mt-2 text-xs text-muted">
+                    {[query.data.placeName, t(`precision.${query.data.location.precision}`)]
+                      .filter(Boolean)
+                      .join(' · ')}
+                  </p>
+                </>
               )}
 
               <SectionRule label={t('slots.citations')} />

@@ -3,10 +3,14 @@ import type {
   AuthUser,
   DevLoginRequest,
   EntityDetailResponse,
+  MiracleListResponse,
+  MiraclePointsResponse,
   PublicEntityKind,
   PublishGateCode,
   Role,
+  SaintListResponse,
   SearchResponse,
+  StandingFilter,
   SuggestionCreateRequest,
   SuggestionRejectRequest,
   SuggestionStatus,
@@ -206,6 +210,58 @@ export function searchEntities(params: SearchParams): Promise<SearchResponse> {
   if (params.offset) qs.set('offset', String(params.offset));
   const query = qs.toString();
   return apiFetch<SearchResponse>(`/v1/search${query ? `?${query}` : ''}`);
+}
+
+export type MiracleFilterParams = {
+  q?: string;
+  locale?: string;
+  standing?: readonly StandingFilter[];
+  country?: string;
+  bbox?: string;
+};
+
+function miracleQuery(
+  params: MiracleFilterParams & { limit?: number; offset?: number },
+): string {
+  const qs = new URLSearchParams();
+  if (params.q) qs.set('q', params.q);
+  if (params.locale) qs.set('locale', params.locale);
+  if (params.standing?.length) qs.set('standing', params.standing.join(','));
+  if (params.country) qs.set('country', params.country);
+  if (params.bbox) qs.set('bbox', params.bbox);
+  if (params.limit !== undefined) qs.set('limit', String(params.limit));
+  if (params.offset) qs.set('offset', String(params.offset));
+  const query = qs.toString();
+  return query ? `?${query}` : '';
+}
+
+export function listMiracles(
+  params: MiracleFilterParams & { limit?: number; offset?: number },
+): Promise<MiracleListResponse> {
+  return apiFetch<MiracleListResponse>(`/v1/miracles${miracleQuery(params)}`);
+}
+
+export function miraclePoints(
+  params: MiracleFilterParams,
+): Promise<MiraclePointsResponse> {
+  return apiFetch<MiraclePointsResponse>(
+    `/v1/miracles/points${miracleQuery(params)}`,
+  );
+}
+
+export function listSaints(params: {
+  q?: string;
+  locale?: string;
+  limit?: number;
+  offset?: number;
+}): Promise<SaintListResponse> {
+  const qs = new URLSearchParams();
+  if (params.q) qs.set('q', params.q);
+  if (params.locale) qs.set('locale', params.locale);
+  if (params.limit !== undefined) qs.set('limit', String(params.limit));
+  if (params.offset) qs.set('offset', String(params.offset));
+  const query = qs.toString();
+  return apiFetch<SaintListResponse>(`/v1/saints${query ? `?${query}` : ''}`);
 }
 
 const KIND_TO_PATH: Record<PublicEntityKind, string> = {

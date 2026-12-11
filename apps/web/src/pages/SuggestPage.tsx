@@ -1,13 +1,23 @@
 import { useState, type FormEvent } from 'react';
-import { useNavigate } from '@tanstack/react-router';
+import { useNavigate, useSearch } from '@tanstack/react-router';
 import { useTranslation } from 'react-i18next';
-import type {
-  PublicEntityKind,
-  PublishStatus,
-  Role,
-  SuggestionCreateRequest,
-  SuggestionEntityPayloadV1,
+import {
+  LOCATION_PRECISIONS,
+  RECOGNITION_STANDINGS,
+  RECOGNITION_TRACKS,
+  type PublicEntityKind,
+  type PublishStatus,
+  type RecognitionStanding,
+  type RecognitionTrack,
+  type Role,
+  type SuggestionCreateRequest,
+  type SuggestionEntityPayloadV1,
+  type SuggestionPayloadV1,
 } from '@kathapp/shared';
+import {
+  buildLocationFields,
+  buildRecognitionPayload,
+} from '../lib/suggestionPayload';
 import { ApiError, createSuggestion } from '../lib/api';
 import { useAuth } from '../lib/auth';
 import {
@@ -26,7 +36,12 @@ import {
   classifyApiError,
 } from '../lib/suggestionUi';
 
-const ENTITY_TYPES: PublicEntityKind[] = ['saint', 'miracle', 'source'];
+type SuggestKind = PublicEntityKind | 'recognition';
+const ENTITY_TYPES: SuggestKind[] = ['saint', 'miracle', 'source', 'recognition'];
+
+function isSuggestKind(value: unknown): value is SuggestKind {
+  return typeof value === 'string' && (ENTITY_TYPES as string[]).includes(value);
+}
 // Suggestions, not an exhaustive list: the field accepts any tag (Contract-v1
 // treats ContentLocale as an open string, and Latin sources are the point).
 const CONTENT_LOCALE_SUGGESTIONS = ['de', 'en', 'la'] as const;
@@ -53,7 +68,23 @@ export function SuggestPage() {
   const [loginBusy, setLoginBusy] = useState(false);
   const [loginError, setLoginError] = useState<string | null>(null);
 
-  const [entityType, setEntityType] = useState<PublicEntityKind>('saint');
+  const search = useSearch({ strict: false }) as Record<string, unknown>;
+  const [entityType, setEntityType] = useState<SuggestKind>(
+    isSuggestKind(search.kind) ? search.kind : 'saint',
+  );
+  const [miracleId, setMiracleId] = useState(
+    typeof search.miracleId === 'string' ? search.miracleId : '',
+  );
+  const [track, setTrack] = useState<RecognitionTrack>('alleged_phenomenon');
+  const [standing, setStanding] = useState<RecognitionStanding>('under_examination');
+  const [determination, setDetermination] = useState('');
+  const [decidedOn, setDecidedOn] = useState('');
+  const [authority, setAuthority] = useState('');
+  const [placeName, setPlaceName] = useState('');
+  const [latitude, setLatitude] = useState('');
+  const [longitude, setLongitude] = useState('');
+  const [precision, setPrecision] = useState('');
+  const [countryCode, setCountryCode] = useState('');
   const [contentLocale, setContentLocale] = useState<string>('de');
   const [label, setLabel] = useState('');
   const [body, setBody] = useState('');
@@ -90,6 +121,30 @@ export function SuggestPage() {
     setFormErrorKind(null);
     setGateCodes([]);
 
+    if (entityType === 'recognition') {
+      const { payload, errors } = buildRecognitionPayload({
+        miracleId,
+        track,
+        standing,
+        determination,
+        decidedOn,
+        authority,
+        contentLocale,
+        status: publishStatus,
+        sourceId,
+        locus,
+        excerpt,
+        excerptLatin,
+      });
+      if (!payload) {
+        setFormErrorKind('other');
+        setFormError(errors.map((code) => t(`form.recognition.errors.${code}`)).join(' '));
+        return;
+      }
+      await submit(payload);
+      return;
+    }
+
     const trimmedLabel = label.trim();
     const trimmedBody = body.trim();
     if (!trimmedLabel) {
@@ -98,6 +153,18 @@ export function SuggestPage() {
     }
     if (entityType === 'source' && !sourceLanguage.trim()) {
       setFormError(t('form.validation.languageRequired'));
+      return;
+    }
+
+    const location =
+      entityType === 'miracle'
+        ? buildLocationFields({ latitude, longitude, precision, countryCode })
+        : { fields: {}, errors: [] };
+    if (location.errors.length > 0) {
+      setFormErrorKind('other');
+      setFormError(
+        location.errors.map((code) => t(`form.location.errors.${code}`)).join(' '),
+      );
       return;
     }
 
@@ -110,6 +177,7 @@ export function SuggestPage() {
         ...(entityType === 'source'
           ? { language: sourceLanguage.trim() }
           : {}),
+        ...location.fields,
       },
       translations: [
         {
@@ -125,6 +193,9 @@ export function SuggestPage() {
                 value: trimmedBody,
               },
             ]
+          : []),
+        ...(entityType === 'miracle' && placeName.trim()
+          ? [{ locale: contentLocale, field: 'placeName', value: placeName.trim() }]
           : []),
       ],
     };
@@ -154,6 +225,10 @@ export function SuggestPage() {
       ];
     }
 
+    await submit(payload);
+  }
+
+  async function submit(payload: SuggestionPayloadV1) {
     const request: SuggestionCreateRequest = {
       schemaVersion: 1,
       payload,
@@ -250,7 +325,7 @@ export function SuggestPage() {
       >
         <SelectField label={t('form.entityType')}
             value={entityType}
-            onChange={(e) => setEntityType(e.target.value as PublicEntityKind)}
+            onChange={(e) => setEntityType(e.target.value as SuggestKind)}
             className="w-full rounded-md border border-border bg-bg px-3 py-2"
           >
             {ENTITY_TYPES.map((k) => (
@@ -279,15 +354,90 @@ export function SuggestPage() {
           </datalist>
         </div>
 
-        <TextField label={t('form.label')}
-            value={label}
-            onChange={(e) => setLabel(e.target.value)}
-            required />
+        {entityType !== 'recognition' && (
+          <>
+            <TextField label={t('form.label')}
+                value={label}
+                onChange={(e) => setLabel(e.target.value)}
+                required />
 
-        <TextAreaField label={t('form.body')}
-            value={body}
-            onChange={(e) => setBody(e.target.value)}
-            rows={4} />
+            <TextAreaField label={t('form.body')}
+                value={body}
+                onChange={(e) => setBody(e.target.value)}
+                rows={4} />
+          </>
+        )}
+
+        {entityType === 'recognition' && (
+          <fieldset className="space-y-3 rounded-md border border-border p-3">
+            <legend className="px-1 text-sm font-medium">
+              {t('form.recognition.legend')}
+            </legend>
+            <p className="text-xs text-muted">{t('form.recognition.hint')}</p>
+            <TextField label={t('form.recognition.miracleId')}
+                value={miracleId}
+                onChange={(e) => setMiracleId(e.target.value)}
+                required />
+            <SelectField label={t('form.recognition.track')}
+                value={track}
+                onChange={(e) => setTrack(e.target.value as RecognitionTrack)}>
+              {RECOGNITION_TRACKS.map((v) => (
+                <option key={v} value={v}>{t(`entity:track.${v}`)}</option>
+              ))}
+            </SelectField>
+            <SelectField label={t('form.recognition.standing')}
+                value={standing}
+                onChange={(e) => setStanding(e.target.value as RecognitionStanding)}>
+              {RECOGNITION_STANDINGS.map((v) => (
+                <option key={v} value={v}>{t(`entity:standing.${v}`)}</option>
+              ))}
+            </SelectField>
+            <TextField label={t('form.recognition.determination')}
+                hint={t('form.recognition.determinationHint')}
+                value={determination}
+                onChange={(e) => setDetermination(e.target.value)} />
+            <TextField label={t('form.recognition.authority')}
+                value={authority}
+                onChange={(e) => setAuthority(e.target.value)} />
+            <TextField label={t('form.recognition.decidedOn')}
+                value={decidedOn}
+                onChange={(e) => setDecidedOn(e.target.value)} />
+          </fieldset>
+        )}
+
+        {entityType === 'miracle' && (
+          <fieldset className="space-y-3 rounded-md border border-border p-3">
+            <legend className="px-1 text-sm font-medium">
+              {t('form.location.legend')}
+            </legend>
+            <TextField label={t('form.location.placeName')}
+                value={placeName}
+                onChange={(e) => setPlaceName(e.target.value)} />
+            <div className="grid grid-cols-2 gap-3">
+              <TextField label={t('form.location.latitude')}
+                  inputMode="decimal"
+                  value={latitude}
+                  onChange={(e) => setLatitude(e.target.value)} />
+              <TextField label={t('form.location.longitude')}
+                  inputMode="decimal"
+                  value={longitude}
+                  onChange={(e) => setLongitude(e.target.value)} />
+            </div>
+            <SelectField label={t('form.location.precision')}
+                value={precision}
+                onChange={(e) => setPrecision(e.target.value)}>
+              <option value="">{t('form.location.precisionNone')}</option>
+              {LOCATION_PRECISIONS.map((v) => (
+                <option key={v} value={v}>{t(`entity:precision.${v}`)}</option>
+              ))}
+            </SelectField>
+            <TextField label={t('form.location.countryCode')}
+                hint={t('form.location.countryCodeHint')}
+                maxLength={2}
+                value={countryCode}
+                onChange={(e) => setCountryCode(e.target.value)} />
+          </fieldset>
+        )}
 
         <SelectField label={t('form.publishStatus')}
             value={publishStatus}
@@ -316,7 +466,9 @@ export function SuggestPage() {
 
         <fieldset className="space-y-3 rounded-md border border-border p-3">
           <legend className="px-1 text-sm font-medium">
-            {t('form.citationOptional')}
+            {entityType === 'recognition'
+              ? t('form.citationRequired')
+              : t('form.citationOptional')}
           </legend>
           <TextField label={t('form.sourceId')}
               value={sourceId}

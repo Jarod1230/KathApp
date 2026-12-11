@@ -5,7 +5,11 @@ import {
   type EdgeChip,
   type EdgeType,
   type EntityDetailResponse,
+  type LocationPrecision,
   type PublicEntityKind,
+  type RecognitionStanding,
+  type RecognitionTrack,
+  type RecognitionView,
   type ResolvedTranslationField,
 } from '@kathapp/shared';
 import {
@@ -138,14 +142,29 @@ export class EntitiesService {
         deletedAt: iso(entity.deletedAt),
       };
     } else if (kind === 'miracle' && 'approxDate' in entity) {
+      const latitude = entity.latitude === null ? null : Number(entity.latitude);
+      const longitude =
+        entity.longitude === null ? null : Number(entity.longitude);
+      const precision = entity.locationPrecision as LocationPrecision | null;
       base.miracle = {
         id: entity.id,
         status: entity.status,
         approxDate: entity.approxDate,
+        latitude,
+        longitude,
+        locationPrecision: precision,
+        countryCode: entity.countryCode,
         createdAt: entity.createdAt.toISOString(),
         updatedAt: entity.updatedAt.toISOString(),
         deletedAt: iso(entity.deletedAt),
       };
+      base.location =
+        latitude !== null && longitude !== null && precision
+          ? { latitude, longitude, precision }
+          : null;
+      base.placeName =
+        pickLocaleValue(translations, 'placeName', locale)?.value ?? null;
+      base.recognitions = await this.loadRecognitions(id, locale);
     } else if (kind === 'source' && 'language' in entity) {
       base.source = {
         id: entity.id,
@@ -225,6 +244,84 @@ export class EntitiesService {
         : null,
       sourceTitle: titles.get(row.sourceId) ?? null,
     }));
+  }
+
+  /**
+   * Published recognitions of a miracle, newest first (ADR 0006). The gate
+   * follows the hop to the citation and on to its source: a recognition whose
+   * provenance is not public is not shown, because a status without a visible
+   * backing is exactly an unbacked domain claim.
+   */
+  private async loadRecognitions(
+    miracleId: string,
+    locale: string,
+  ): Promise<RecognitionView[]> {
+    const rows = await this.prisma.recognition.findMany({
+      where: {
+        miracleId,
+        status: PublishStatus.published,
+        deletedAt: null,
+        citation: {
+          deletedAt: null,
+          source: { deletedAt: null, status: PublishStatus.published },
+        },
+      },
+      include: { citation: { include: { source: true } } },
+      orderBy: [{ createdAt: 'desc' }, { id: 'desc' }],
+    });
+    if (rows.length === 0) return [];
+
+    const [titles, authorities] = await Promise.all([
+      this.sourceTitles(
+        [...new Set(rows.map((row) => row.citation.sourceId))],
+        locale,
+      ),
+      this.prisma.translation.findMany({
+        where: {
+          deletedAt: null,
+          entityType: EntityType.recognition,
+          entityId: { in: rows.map((row) => row.id) },
+        },
+        select: { entityId: true, locale: true, field: true, value: true },
+      }),
+    ]);
+    const authorityRows = groupByEntity(authorities);
+
+    return rows.map((row) => {
+      const c = row.citation;
+      return {
+        id: row.id,
+        track: row.track as RecognitionTrack,
+        standing: row.standing as RecognitionStanding,
+        determination: row.determination,
+        decidedOn: row.decidedOn,
+        authority:
+          pickLocaleValue(authorityRows.get(row.id) ?? [], 'authority', locale)
+            ?.value ?? null,
+        citation: {
+          id: c.id,
+          sourceId: c.sourceId,
+          locus: c.locus,
+          excerpt: c.excerpt,
+          excerptLatin: c.excerptLatin,
+          entityType: c.entityType,
+          entityId: c.entityId,
+          createdAt: c.createdAt.toISOString(),
+          updatedAt: c.updatedAt.toISOString(),
+          deletedAt: iso(c.deletedAt),
+          source: {
+            id: c.source.id,
+            language: c.source.language,
+            author: c.source.author,
+            year: c.source.year,
+            shelfmark: c.source.shelfmark,
+            url: c.source.url,
+            status: c.source.status,
+          },
+          sourceTitle: titles.get(c.sourceId) ?? null,
+        },
+      };
+    });
   }
 
   /** One translation query for every cited source, not one per citation. */

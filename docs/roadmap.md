@@ -13,6 +13,8 @@ Priorities are set by Stabschef / maintainer. This list is directional, not a co
 7. OpenAPI published and kept in sync — keep current with Auth/Suggestions PRs
 8. Minimal curation UI for reviewers/admins — **teilweise**: Review-Queue mit Annehmen/Ablehnen steht; Listen- und Bearbeitungsseiten sind bewusst Platzhalter, solange nicht entschieden ist, was sie tun sollen
 9. ~~Gestaltungsschicht für `apps/web`~~ **done** (Typografie, Dunkelschema, Komponentenschicht, Leseflächen — siehe `docs/design/`)
+10. ~~Ort und kirchlicher Stand eines Wunders, Kartenansicht, Wunderliste, Heiligenverzeichnis~~ **done** (ADR 0006)
+11. **Kachel-Anbieter für den Betrieb** wählen — die Karte nutzt bis dahin die OSM-Server, die nur für Entwicklung gedacht sind
 
 ## Later
 

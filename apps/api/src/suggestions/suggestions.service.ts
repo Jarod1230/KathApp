@@ -9,16 +9,25 @@ import type {
   PublicEntityKind,
   SuggestionCreateRequest,
   SuggestionPayloadV1,
+  SuggestionRecognitionPayloadV1,
   SuggestionRejectRequest,
   SuggestionStatus,
   SuggestionView,
 } from '@kathapp/shared';
 import {
-  EDGE_ENDPOINT_KINDS, PUBLIC_ENTITY_KINDS } from '@kathapp/shared';
+  EDGE_ENDPOINT_KINDS,
+  PUBLIC_ENTITY_KINDS,
+  RECOGNITION_STANDINGS,
+  RECOGNITION_TRACKS,
+  validateLocationFields,
+} from '@kathapp/shared';
 import {
   EntityType,
   EdgeType as PrismaEdgeType,
+  LocationPrecision,
   PublishStatus,
+  RecognitionStanding,
+  RecognitionTrack,
   SuggestionStatus as PrismaSuggestionStatus,
   Prisma,
 } from '@prisma/client';
@@ -65,6 +74,70 @@ function toView(row: {
 
 function isPublicKind(t: string): t is PublicEntityKind {
   return (PUBLIC_ENTITY_KINDS as readonly string[]).includes(t);
+}
+
+type AffectedEntity = {
+  entityType: PublicEntityKind | 'recognition';
+  entityId: string;
+};
+
+const LOCATION_KEYS = [
+  'latitude',
+  'longitude',
+  'locationPrecision',
+  'countryCode',
+] as const;
+
+/**
+ * ADR 0006 location fields of a miracle payload, merged over the stored
+ * values, validated with the same rules the database enforces. Returns the
+ * values to write, or throws a readable 400.
+ */
+function locationData(
+  fields: Record<string, unknown>,
+  current: {
+    latitude: number | null;
+    longitude: number | null;
+    locationPrecision: string | null;
+    countryCode: string | null;
+  },
+): Partial<{
+  latitude: number | null;
+  longitude: number | null;
+  locationPrecision: LocationPrecision | null;
+  countryCode: string | null;
+}> {
+  const touched = LOCATION_KEYS.filter((key) => fields[key] !== undefined);
+  if (touched.length === 0) return {};
+
+  for (const key of ['latitude', 'longitude'] as const) {
+    const v = fields[key];
+    if (v !== undefined && v !== null && typeof v !== 'number') {
+      throw new BadRequestException(`fields.${key} must be a number or null`);
+    }
+  }
+  for (const key of ['locationPrecision', 'countryCode'] as const) {
+    const v = fields[key];
+    if (v !== undefined && v !== null && typeof v !== 'string') {
+      throw new BadRequestException(`fields.${key} must be a string or null`);
+    }
+  }
+
+  const merged = { ...current };
+  for (const key of touched) {
+    (merged as Record<string, unknown>)[key] = fields[key];
+  }
+  const errors = validateLocationFields(merged);
+  if (errors.length > 0) {
+    throw new BadRequestException({
+      message: 'Invalid miracle location',
+      locationErrors: errors,
+    });
+  }
+
+  const data: Record<string, unknown> = {};
+  for (const key of touched) data[key] = merged[key];
+  return data;
 }
 
 @Injectable()
@@ -164,6 +237,7 @@ export class SuggestionsService {
 
       // Publish-gates on resulting public entity graph when published.
       for (const target of affected) {
+        if (target.entityType === 'recognition') continue;
         const status = await loadEntityStatus(
           tx,
           target.entityType,
@@ -235,6 +309,9 @@ export class SuggestionsService {
     if (payload.kind === 'edge') {
       return { entityType: EntityType.edge, entityId: null };
     }
+    if (payload.kind === 'recognition') {
+      return { entityType: EntityType.recognition, entityId: null };
+    }
     if (payload.kind === 'entity') {
       if (!isPublicKind(payload.entityType)) {
         throw new BadRequestException('payload.entityType must be saint|miracle|source');
@@ -244,7 +321,7 @@ export class SuggestionsService {
         entityId: payload.entityId ?? null,
       };
     }
-    throw new BadRequestException('payload.kind must be entity|edge');
+    throw new BadRequestException('payload.kind must be entity|edge|recognition');
   }
 
   /**
@@ -255,7 +332,11 @@ export class SuggestionsService {
     tx: Prisma.TransactionClient,
     payload: SuggestionPayloadV1,
     suggestion: { entityId: string | null },
-  ): Promise<Array<{ entityType: PublicEntityKind; entityId: string }>> {
+  ): Promise<AffectedEntity[]> {
+    if (payload.kind === 'recognition') {
+      const id = await this.applyRecognition(tx, payload);
+      return [{ entityType: 'recognition', entityId: id }];
+    }
     if (payload.kind === 'edge') {
       if (!payload.type || !payload.fromId || !payload.toId) {
         throw new BadRequestException('edge payload requires type, fromId, toId');
@@ -275,8 +356,7 @@ export class SuggestionsService {
           note: payload.note ?? null,
         },
       });
-      const affected: Array<{ entityType: PublicEntityKind; entityId: string }> =
-        [];
+      const affected: AffectedEntity[] = [];
       // Gate the miracle side of saint_miracle when present.
       if (payload.type === 'saint_miracle') {
         affected.push({ entityType: 'miracle', entityId: payload.toId });
@@ -402,6 +482,127 @@ export class SuggestionsService {
     return [{ entityType: payload.entityType, entityId }];
   }
 
+  /**
+   * ADR 0006: a recognition is only ever stored with provenance. Every
+   * reference is checked here because the read path silently hides a
+   * recognition whose citation or source is gone, and what the read path skips
+   * silently the write path must reject.
+   */
+  private async applyRecognition(
+    tx: Prisma.TransactionClient,
+    payload: SuggestionRecognitionPayloadV1,
+  ): Promise<string> {
+    if (!payload.miracleId) {
+      throw new BadRequestException('recognition requires miracleId');
+    }
+    if (!(RECOGNITION_TRACKS as readonly string[]).includes(payload.track)) {
+      throw new BadRequestException(
+        `recognition track must be one of ${RECOGNITION_TRACKS.join('|')}`,
+      );
+    }
+    if (!(RECOGNITION_STANDINGS as readonly string[]).includes(payload.standing)) {
+      throw new BadRequestException(
+        `recognition standing must be one of ${RECOGNITION_STANDINGS.join('|')}`,
+      );
+    }
+    const miracle = await tx.miracle.count({
+      where: { id: payload.miracleId, deletedAt: null },
+    });
+    if (miracle === 0) {
+      throw new BadRequestException('recognition miracleId must reference an existing miracle');
+    }
+
+    const hasNew = payload.citation !== undefined && payload.citation !== null;
+    const hasExisting = typeof payload.citationId === 'string' && payload.citationId !== '';
+    if (hasNew === hasExisting) {
+      throw new BadRequestException(
+        'recognition requires exactly one of citation or citationId',
+      );
+    }
+
+    let citationId: string;
+    let attachCitation = false;
+    if (hasExisting) {
+      const existing = await tx.citation.findFirst({
+        where: {
+          id: payload.citationId as string,
+          deletedAt: null,
+          source: { deletedAt: null },
+        },
+        select: { id: true },
+      });
+      if (!existing) {
+        throw new BadRequestException(
+          'recognition citationId must reference an existing citation with an existing source',
+        );
+      }
+      citationId = existing.id;
+    } else {
+      const c = payload.citation!;
+      if (!c.sourceId || !c.locus) {
+        throw new BadRequestException('citation requires sourceId and locus');
+      }
+      const source = await tx.source.count({
+        where: { id: c.sourceId, deletedAt: null },
+      });
+      if (source === 0) {
+        throw new BadRequestException('citation sourceId not found');
+      }
+      const created = await tx.citation.create({
+        data: {
+          sourceId: c.sourceId,
+          locus: c.locus,
+          excerpt: c.excerpt ?? null,
+          excerptLatin: c.excerptLatin ?? null,
+          entityType: EntityType.recognition,
+        },
+      });
+      citationId = created.id;
+      attachCitation = true;
+    }
+
+    const recognition = await tx.recognition.create({
+      data: {
+        status:
+          payload.status === 'published'
+            ? PublishStatus.published
+            : PublishStatus.draft,
+        miracleId: payload.miracleId,
+        track: payload.track as RecognitionTrack,
+        standing: payload.standing as RecognitionStanding,
+        determination: payload.determination ?? null,
+        decidedOn: payload.decidedOn ?? null,
+        citationId,
+      },
+    });
+
+    // The citation was created first because the recognition requires it;
+    // point it back at its recognition now that the id exists.
+    if (attachCitation) {
+      await tx.citation.update({
+        where: { id: citationId },
+        data: { entityId: recognition.id },
+      });
+    }
+
+    for (const t of payload.translations ?? []) {
+      if (!t.locale || !t.field || t.value === undefined) {
+        throw new BadRequestException('translation requires locale, field, value');
+      }
+      await tx.translation.create({
+        data: {
+          entityType: EntityType.recognition,
+          entityId: recognition.id,
+          locale: t.locale,
+          field: t.field,
+          value: t.value,
+        },
+      });
+    }
+
+    return recognition.id;
+  }
+
   private async entityExists(
     tx: Prisma.TransactionClient,
     kind: PublicEntityKind,
@@ -445,6 +646,12 @@ export class SuggestionsService {
         data: {
           status,
           approxDate: (fields.approxDate as string | null | undefined) ?? null,
+          ...locationData(fields, {
+            latitude: null,
+            longitude: null,
+            locationPrecision: null,
+            countryCode: null,
+          }),
         },
       });
       return row.id;
@@ -501,9 +708,25 @@ export class SuggestionsService {
       return;
     }
     if (kind === 'miracle') {
+      const current = await tx.miracle.findUniqueOrThrow({
+        where: { id },
+        select: {
+          latitude: true,
+          longitude: true,
+          locationPrecision: true,
+          countryCode: true,
+        },
+      });
       await tx.miracle.update({
         where: { id },
         data: {
+          ...locationData(fields, {
+            latitude: current.latitude === null ? null : Number(current.latitude),
+            longitude:
+              current.longitude === null ? null : Number(current.longitude),
+            locationPrecision: current.locationPrecision,
+            countryCode: current.countryCode,
+          }),
           ...(status !== undefined ? { status } : {}),
           ...(fields.approxDate !== undefined
             ? { approxDate: fields.approxDate as string | null }

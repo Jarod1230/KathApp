@@ -18,14 +18,36 @@ Person node. Display identity via **Translation** (`name`, `shortBio`).
 
 ## Miracle
 
-Event node. Narrative via **Translation** (`title`, `summary`). Linked to Saints via `saint_miracle` **Edge**.
+Event node. Narrative via **Translation** (`title`, `summary`, `placeName`). Linked to Saints via `saint_miracle` **Edge**.
 
 | Field | Notes |
 | --- | --- |
 | `id` | Stable id |
-| `status` | `draft` \| `published` |
+| `status` | `draft` \| `published` — publication in *this app*, never the Church's judgement |
 | `approxDate?` | Free-form approximate date string |
+| `latitude?`, `longitude?` | WGS 84, both or neither (ADR 0006) |
+| `locationPrecision?` | `exact` \| `locality` \| `region` \| `country`; required with coordinates |
+| `countryCode?` | ISO 3166-1 alpha-2 of the present-day state |
 | `deletedAt`, `createdAt`, `updatedAt` | Soft delete + timestamps |
+
+## Recognition
+
+One ecclesiastical proceeding or decision about a Miracle (ADR 0006). Always
+backed by a **Citation**. The deciding authority is translatable (`authority`).
+
+| Field | Notes |
+| --- | --- |
+| `miracleId` | The miracle it concerns |
+| `track` | `alleged_phenomenon` \| `cause_of_saints` \| `other` |
+| `standing` | Display group: `under_examination` \| `approved` \| `cautioned` \| `not_approved` |
+| `determination?` | The decision formula verbatim from the source |
+| `decidedOn?` | Free-form date |
+| `citationId` | Required provenance |
+| `status`, `deletedAt`, timestamps | As on every entity |
+
+**Kirchlicher Stand** (UI: „Kirchlicher Stand“): the newest published
+Recognition whose citation and source are public. Without one, the standing is
+*unknown* — the app never stores or shows "not examined" as a fact.
 
 ## Source
 

@@ -28,6 +28,14 @@ export function entityFacts(detail: EntityDetailResponse): Fact[] {
     });
   }
 
+  if (detail.entityType === 'miracle' && detail.placeName) {
+    facts.push({ labelKey: 'detail.place', value: detail.placeName });
+  }
+
+  if (detail.entityType === 'miracle' && detail.miracle?.countryCode) {
+    facts.push({ labelKey: 'detail.country', value: detail.miracle.countryCode });
+  }
+
   if (detail.entityType === 'source' && detail.source) {
     const { language, author, year } = detail.source;
     facts.push({ labelKey: 'detail.language', value: language });

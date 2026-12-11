@@ -1,7 +1,6 @@
 import type { PublishGateCode, PublicEntityKind } from '@kathapp/shared';
 import {
   EntityType,
-  EdgeType,
   PublishStatus,
   Prisma,
 } from '@prisma/client';
@@ -21,7 +20,6 @@ const CONTENT_LOCALES = new Set(['de', 'en']);
  * Contract-v1 publish gates for a resulting public entity.
  * 1. ≥1 Translation with locale de|en
  * 2. ≥1 Citation (exception: Source metadata-only — citation not required)
- * 3. Miracle: ≥1 Edge type saint_miracle
  */
 export async function evaluatePublishGates(
   db: Db,
@@ -59,19 +57,8 @@ export async function evaluatePublishGates(
     }
   }
 
-  if (entityType === 'miracle') {
-    const edge = await db.edge.findFirst({
-      where: {
-        deletedAt: null,
-        type: EdgeType.saint_miracle,
-        toId: entityId,
-      },
-      select: { id: true },
-    });
-    if (!edge) {
-      gates.push('saint_miracle_edge_required');
-    }
-  }
+  // A miracle no longer needs a linked saint to be published (ADR 0006,
+  // Nachtrag 2026-12-11): not every recorded event has one.
 
   return gates;
 }

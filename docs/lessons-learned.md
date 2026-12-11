@@ -415,3 +415,26 @@ vorher sichtbar.
 **Belege:** `apps/web/src/i18n.ts`, PRs
 [#18](https://github.com/Jarod1230/KathApp/pull/18) und
 [#19](https://github.com/Jarod1230/KathApp/pull/19).
+
+---
+
+## 2026-12-11 — Die naheliegende React-Bibliothek ist nicht GPL-verträglich
+
+**Kontext:** Kartenansicht mit Leaflet. Der übliche Weg in React ist
+`react-leaflet`.
+
+**Problem:** `react-leaflet` steht seit Version 4 unter der **Hippocratic
+License 2.1**, nicht unter MIT. Die Lizenz knüpft die Nutzung an ethische
+Bedingungen und ist damit nicht mit GPL-3.0 vereinbar. `npm install` warnt
+nicht, und in Tutorials taucht die Frage nie auf.
+
+**Konsequenz:**
+
+- Vor jeder neuen Abhängigkeit `npm view <paket> license` ausführen, auch bei
+  Paketen, die „jeder benutzt“. Die Lizenz kann zwischen Major-Versionen
+  wechseln.
+- Leaflet selbst (BSD-2) wird direkt in `MiracleMap.tsx` verwendet. Der
+  Wrapper hätte dort kaum Code gespart.
+
+**Belege:** `apps/web/src/components/MiracleMap.tsx`, ADR
+[0006](decisions/0006-miracle-location-and-recognition.md).

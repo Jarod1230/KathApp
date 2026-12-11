@@ -17,7 +17,8 @@ export type EntityType =
   | 'citation'
   | 'edge'
   | 'translation'
-  | 'suggestion';
+  | 'suggestion'
+  | 'recognition';
 
 /** Publish lifecycle for Saint, Miracle, Source (Contract-v1). */
 export type PublishStatus = 'draft' | 'published';
@@ -58,11 +59,17 @@ export interface Saint extends Timestamps {
   deathYearApprox?: boolean | null;
 }
 
-/** Title / summary via Translation (fields: title, summary). */
+/** Title / summary / placeName via Translation (fields: title, summary, placeName). */
 export interface Miracle extends Timestamps {
   id: string;
   status: PublishStatus;
   approxDate?: string | null;
+  /** WGS 84, ADR 0006. Both or neither. */
+  latitude?: number | null;
+  longitude?: number | null;
+  locationPrecision?: LocationPrecision | null;
+  /** ISO 3166-1 alpha-2 of the present-day state. */
+  countryCode?: string | null;
 }
 
 /** Title / notes via Translation (fields: title, notes). */
@@ -191,6 +198,12 @@ export interface EntityDetailResponse {
   translations: ResolvedTranslationField[];
   citations: CitationView[];
   edges: EdgeChip[];
+  /** Miracles only (ADR 0006). Null when no coordinates are recorded. */
+  location?: MiracleLocation | null;
+  /** Miracles only: localized place name, via the fallback chain. */
+  placeName?: string | null;
+  /** Miracles only: published recognitions, newest first. */
+  recognitions?: RecognitionView[];
 }
 
 export const PUBLISH_STATUSES: readonly PublishStatus[] = [
@@ -285,7 +298,7 @@ export interface AuthSession {
   user: AuthUser;
 }
 
-export type SuggestionPayloadKind = 'entity' | 'edge';
+export type SuggestionPayloadKind = 'entity' | 'edge' | 'recognition';
 
 /** Translation row proposed in a suggestion payload (schemaVersion 1). */
 export interface SuggestionTranslationInputV1 {
@@ -331,6 +344,10 @@ export interface SuggestionEntityPayloadV1 {
     deathYear?: number | null;
     deathYearApprox?: boolean | null;
     approxDate?: string | null;
+    latitude?: number | null;
+    longitude?: number | null;
+    locationPrecision?: LocationPrecision | null;
+    countryCode?: string | null;
     language?: string;
     author?: string | null;
     year?: number | null;
@@ -354,7 +371,8 @@ export interface SuggestionEdgePayloadV1 {
 
 export type SuggestionPayloadV1 =
   | SuggestionEntityPayloadV1
-  | SuggestionEdgePayloadV1;
+  | SuggestionEdgePayloadV1
+  | SuggestionRecognitionPayloadV1;
 
 export interface SuggestionCreateRequest {
   schemaVersion: number;
@@ -372,6 +390,7 @@ export interface SuggestionRejectRequest {
 export type PublishGateCode =
   | 'translation_required'
   | 'citation_required'
+  /** No longer emitted since ADR 0006 (Nachtrag); kept so old clients still type-check. */
   | 'saint_miracle_edge_required';
 
 export const PUBLISH_GATE_CODES: readonly PublishGateCode[] = [
@@ -379,3 +398,253 @@ export const PUBLISH_GATE_CODES: readonly PublishGateCode[] = [
   'citation_required',
   'saint_miracle_edge_required',
 ] as const;
+
+
+// ---------------------------------------------------------------------------
+// Location and ecclesiastical recognition (ADR 0006)
+// ---------------------------------------------------------------------------
+
+/** How precisely a miracle's coordinates are known. */
+export type LocationPrecision = 'exact' | 'locality' | 'region' | 'country';
+
+export const LOCATION_PRECISIONS: readonly LocationPrecision[] = [
+  'exact',
+  'locality',
+  'region',
+  'country',
+] as const;
+
+/** Which kind of ecclesiastical proceeding a Recognition records. */
+export type RecognitionTrack =
+  | 'alleged_phenomenon'
+  | 'cause_of_saints'
+  | 'other';
+
+export const RECOGNITION_TRACKS: readonly RecognitionTrack[] = [
+  'alleged_phenomenon',
+  'cause_of_saints',
+  'other',
+] as const;
+
+/**
+ * Display grouping of a Recognition. A simplification by design: the
+ * verbatim decision is `determination`, and the UI shows both (ADR 0006).
+ */
+export type RecognitionStanding =
+  | 'under_examination'
+  | 'approved'
+  | 'cautioned'
+  | 'not_approved';
+
+export const RECOGNITION_STANDINGS: readonly RecognitionStanding[] = [
+  'under_examination',
+  'approved',
+  'cautioned',
+  'not_approved',
+] as const;
+
+/**
+ * Filter value for "no published recognition". Not stored anywhere: the
+ * absence of a backed decision is shown as unknown, never as a fact.
+ */
+export const STANDING_UNKNOWN = 'unknown' as const;
+export type StandingFilter = RecognitionStanding | typeof STANDING_UNKNOWN;
+
+export interface Recognition extends Timestamps {
+  id: string;
+  status: PublishStatus;
+  miracleId: string;
+  track: RecognitionTrack;
+  standing: RecognitionStanding;
+  determination?: string | null;
+  decidedOn?: string | null;
+  citationId: string;
+}
+
+/** Public view of a Recognition on the miracle detail page. */
+export interface RecognitionView {
+  id: string;
+  track: RecognitionTrack;
+  standing: RecognitionStanding;
+  determination: string | null;
+  decidedOn: string | null;
+  /** Deciding authority, resolved through the content-locale fallback. */
+  authority: string | null;
+  citation: CitationView;
+}
+
+export interface MiracleLocation {
+  latitude: number;
+  longitude: number;
+  precision: LocationPrecision;
+}
+
+/** Bounding box as west, south, east, north (WGS 84). */
+export interface BoundingBox {
+  west: number;
+  south: number;
+  east: number;
+  north: number;
+}
+
+/**
+ * Parse `west,south,east,north`. Returns null for anything malformed, so a
+ * public read can ignore a bad filter rather than answer 400 (ADR 0004).
+ * A west greater than east is a box across the antimeridian and is allowed.
+ */
+export function parseBoundingBox(raw: unknown): BoundingBox | null {
+  if (typeof raw !== 'string') return null;
+  const parts = raw.split(',');
+  if (parts.length !== 4 || parts.some((p) => p.trim() === '')) return null;
+  const [west, south, east, north] = parts.map(Number);
+  if (![west, south, east, north].every(Number.isFinite)) return null;
+  if (south < -90 || north > 90 || south > north) return null;
+  if (west < -180 || west > 180 || east < -180 || east > 180) return null;
+  return { west, south, east, north };
+}
+
+export function formatBoundingBox(box: BoundingBox): string {
+  return [box.west, box.south, box.east, box.north]
+    .map((n) => String(Math.round(n * 1e6) / 1e6))
+    .join(',');
+}
+
+/** Error codes from validating proposed miracle location fields. */
+export type LocationFieldError =
+  | 'coordinates_unpaired'
+  | 'latitude_out_of_range'
+  | 'longitude_out_of_range'
+  | 'precision_required'
+  | 'precision_invalid'
+  | 'country_code_invalid';
+
+export interface LocationFieldsInput {
+  latitude?: number | null;
+  longitude?: number | null;
+  locationPrecision?: string | null;
+  countryCode?: string | null;
+}
+
+/**
+ * The location invariants of ADR 0006, in one place for the write path and
+ * the suggestion form. The database enforces the same rules as CHECK
+ * constraints; this exists so a violation is a readable 400, not a 500.
+ *
+ * Validates the state after applying the input, so pass the merged values
+ * when updating an existing miracle.
+ */
+export function validateLocationFields(
+  input: LocationFieldsInput,
+): LocationFieldError[] {
+  const errors: LocationFieldError[] = [];
+  const lat = input.latitude ?? null;
+  const lng = input.longitude ?? null;
+
+  if ((lat === null) !== (lng === null)) errors.push('coordinates_unpaired');
+  if (lat !== null && !(Number.isFinite(lat) && lat >= -90 && lat <= 90)) {
+    errors.push('latitude_out_of_range');
+  }
+  if (lng !== null && !(Number.isFinite(lng) && lng >= -180 && lng <= 180)) {
+    errors.push('longitude_out_of_range');
+  }
+
+  const precision = input.locationPrecision ?? null;
+  if (precision !== null) {
+    if (!(LOCATION_PRECISIONS as readonly string[]).includes(precision)) {
+      errors.push('precision_invalid');
+    }
+  } else if (lat !== null || lng !== null) {
+    errors.push('precision_required');
+  }
+
+  const country = input.countryCode ?? null;
+  if (country !== null && !/^[A-Z]{2}$/.test(country)) {
+    errors.push('country_code_invalid');
+  }
+  return errors;
+}
+
+/** Row of GET /v1/miracles/points. */
+export interface MiraclePoint {
+  id: string;
+  label: string;
+  placeName: string | null;
+  latitude: number;
+  longitude: number;
+  precision: LocationPrecision;
+  /** Null: no published, backed recognition. Shown as unknown. */
+  standing: RecognitionStanding | null;
+}
+
+/** Upper bound for one points response (ADR 0006). */
+export const MIRACLE_POINTS_MAX = 1000;
+
+export interface MiraclePointsResponse {
+  locale: ContentLocale;
+  items: MiraclePoint[];
+  /** All matching located miracles, independent of the cap. */
+  total: number;
+  /** True when total exceeds MIRACLE_POINTS_MAX and items were cut. */
+  truncated: boolean;
+}
+
+/** Row of GET /v1/miracles. */
+export interface MiracleListItem {
+  id: string;
+  label: string;
+  snippet: string | null;
+  approxDate: string | null;
+  placeName: string | null;
+  countryCode: string | null;
+  location: MiracleLocation | null;
+  standing: RecognitionStanding | null;
+  determination: string | null;
+}
+
+export interface MiracleListResponse {
+  locale: ContentLocale;
+  q: string;
+  standing: StandingFilter[];
+  country: string | null;
+  items: MiracleListItem[];
+  total: number;
+  limit: number;
+  offset: number;
+}
+
+/** Row of GET /v1/saints. */
+export interface SaintListItem {
+  id: string;
+  label: string;
+  snippet: string | null;
+  deathYear: number | null;
+  deathYearApprox: boolean | null;
+  /** Published, non-deleted miracles linked by a saint_miracle edge. */
+  miracleCount: number;
+}
+
+export interface SaintListResponse {
+  locale: ContentLocale;
+  q: string;
+  items: SaintListItem[];
+  total: number;
+  limit: number;
+  offset: number;
+}
+
+/** Recognition proposal (ADR 0006). Needs a citation: new or existing. */
+export interface SuggestionRecognitionPayloadV1 {
+  kind: 'recognition';
+  miracleId: string;
+  track: RecognitionTrack;
+  standing: RecognitionStanding;
+  determination?: string | null;
+  decidedOn?: string | null;
+  status?: PublishStatus;
+  /** Either a new citation… */
+  citation?: SuggestionCitationInputV1;
+  /** …or an existing one. Exactly one of the two. */
+  citationId?: string | null;
+  /** Translations of the recognition, e.g. field `authority`. */
+  translations?: SuggestionTranslationInputV1[];
+}

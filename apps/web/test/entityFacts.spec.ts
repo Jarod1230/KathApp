@@ -114,4 +114,18 @@ describe('entityFacts', () => {
     );
     expect(facts).toEqual([]);
   });
+
+  it('reports a miracle place and country', () => {
+    const facts = entityFacts(
+      detail({
+        entityType: 'miracle',
+        placeName: 'Stub place',
+        miracle: { id: 'x', status: 'published', countryCode: 'XX', ...stamps },
+      }),
+    );
+    expect(facts).toEqual([
+      { labelKey: 'detail.place', value: 'Stub place' },
+      { labelKey: 'detail.country', value: 'XX' },
+    ]);
+  });
 });

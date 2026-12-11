@@ -1,12 +1,31 @@
 import { Controller, Get, Param, Query } from '@nestjs/common';
 import { ApiNotFoundResponse, ApiOkResponse, ApiQuery, ApiTags } from '@nestjs/swagger';
-import type { EntityDetailResponse } from '@kathapp/shared';
+import type { EntityDetailResponse, SaintListResponse } from '@kathapp/shared';
 import { EntitiesService } from './entities.service';
+import { DirectoryService } from './directory.service';
 
 @ApiTags('v1-saints')
 @Controller('v1/saints')
 export class SaintsController {
-  constructor(private readonly entities: EntitiesService) {}
+  constructor(
+    private readonly entities: EntitiesService,
+    private readonly directory: DirectoryService,
+  ) {}
+
+  @Get()
+  @ApiQuery({ name: 'locale', required: false, description: 'Content locale' })
+  @ApiQuery({ name: 'q', required: false, description: 'Optional substring, any content locale' })
+  @ApiQuery({ name: 'limit', required: false, description: 'Clamped (ADR 0004)' })
+  @ApiQuery({ name: 'offset', required: false, description: 'Clamped (ADR 0004)' })
+  @ApiOkResponse({ description: 'Published saints, sorted by name, with their published miracle count' })
+  list(
+    @Query('locale') locale?: string,
+    @Query('q') q?: string,
+    @Query('limit') limit?: string,
+    @Query('offset') offset?: string,
+  ): Promise<SaintListResponse> {
+    return this.directory.listSaints({ locale, q, limit, offset });
+  }
 
   @Get(':id')
   @ApiQuery({ name: 'locale', required: false, description: 'Content locale' })

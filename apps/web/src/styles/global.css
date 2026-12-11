@@ -30,3 +30,20 @@ body {
     animation-duration: 0.01ms !important;
   }
 }
+
+/* Leaflet popup action (MiracleMap). Built as a DOM button, styled here. */
+.kath-map-open {
+  margin-top: 0.5rem;
+  display: inline-block;
+  border-radius: var(--radius-sm);
+  background: var(--color-accent);
+  color: var(--color-on-accent);
+  padding: 0.25rem 0.75rem;
+  font-size: var(--text-sm);
+  cursor: pointer;
+}
+
+.kath-map-open:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 2px;
+}
