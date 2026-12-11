@@ -1,6 +1,6 @@
 # Gestaltung, zweite Fassung — „Pergament und Tinte“
 
-- **Status:** Umgesetzt, Freigabe der Gestaltung durch Jarod steht aus
+- **Status:** Umgesetzt und von Jarod am 2026-12-11 freigegeben („Klar passt“). Fotos sind seit ADR 0007 Teil der Gestaltung, siehe unten.
 - **Datum:** 2026-12-11
 - **Betrifft:** nur `apps/web` und `docs/`
 - **Kein ADR nötig:** Contract-v1, Persistenz, Rollen und Extension Points bleiben unberührt.
@@ -14,7 +14,9 @@ Jarod (Maintainer) fand die Oberfläche nach den ersten Vorschaubildern „sehr 
 
 **Ein modernes Museum, kein Kirchenportal.** Großzügiger Weißraum, eine starke Titelschrift, ruhige Flächen, ein einziger Akzent in Blattgold. Ornament ja, aber geometrisch und sparsam: es schmückt, es behauptet nichts.
 
-Der Einwand der ersten Fassung gegen „sakral und ornamental“ bleibt richtig, wo es um Autorität geht: Die Oberfläche zeigt keine Heiligenbilder, keine Fotos von Orten, keine Symbole, die eine kirchliche Billigung nahelegen. Die Bildsprache ist ausschließlich eigene Liniengeometrie (Rosette, Spitzbogen, Zierlinie).
+Der Einwand der ersten Fassung gegen „sakral und ornamental“ bleibt richtig, wo es um Autorität geht: Die Oberfläche zeigt keine Symbole, die eine kirchliche Billigung nahelegen. Die eigene Bildsprache ist Liniengeometrie (Rosette, Spitzbogen, Zierlinie).
+
+**Nachtrag 2026-12-11, Fotos (ADR [0007](../decisions/0007-images.md)).** Jarod wünscht echte Fotos. Sie kommen nur aus freien Quellen (meist Wikimedia Commons), jedes mit Urheber, Lizenz und Quelle sichtbar unter dem Bild und gesammelt auf der Seite **Bildnachweise** (`/de/credits`). Ein Foto illustriert, es belegt nichts: der kirchliche Stand steht weiterhin nur in der Anerkennung mit Beleg. Darstellung: großes Titelbild in einem schmalen Passepartout mit goldener Haarlinie (`.image-frame`), Porträts in der Heiligenliste im Spitzbogen statt der Initiale, Vorschaubilder auf den Wunderkarten und in der Liste neben der Karte. Die Bilder liefert die eigene API aus, nicht Wikimedia, damit es bei „keine Anfrage an Dritte“ bleibt.
 
 ## Entscheidungen
 
@@ -29,6 +31,7 @@ Der Einwand der ersten Fassung gegen „sakral und ornamental“ bleibt richtig,
 | Bildsprache | Eigene SVG-Ornamente (`components/Ornament.tsx`), eigene Linien-Icons | Keine Lizenzfragen, keine erfundenen Darstellungen |
 | Heiligenverzeichnis | Initiale im Spitzbogen statt Porträt | Porträts wären entweder Lizenz- oder Erfindungsfragen |
 | Karte | Eigene Grundkarte aus Natural Earth 1:50m (gemeinfrei), eingefärbt passend zum Theme | Kein Kachelserver nötig, keine Anfrage an Dritte, sieht zur App passend aus |
+| Fotos | Von der eigenen API ausgeliefert (ADR 0007), Quelle meist Wikimedia Commons | Keine Anfrage an Dritte; die Lizenzangaben stehen in den Daten und unter jedem Bild |
 | Kartenkacheln | Nur noch optional über `VITE_MAP_TILE_URL` | Der bisherige OSM-Standard war laut Nutzungsrichtlinie nur für Entwicklung erlaubt; die offene Frage „welcher Kachelanbieter“ entfällt damit für den Start |
 | Startseite | **Die Karte im Vollbild** unter der Menüleiste, mit Suchleiste und Standfiltern oben und der Liste der Einträge im Ausschnitt links (mobil als Liste zum Aufklappen) | Jarods Vorgabe nach dem ersten Entwurf: die Karte ist das Hauptaugenmerk. Die frühere Startseite mit Hero und Erklärtexten entfällt |
 | Navigation mobil | Menüknopf unter `md`, große Einträge | Die Leiste brach vorher auf zwei Zeilen um |
@@ -48,4 +51,4 @@ Natural Earth 1:50m kennt Küsten und Staatsgrenzen, keine Straßen und Ortsname
 
 - Gefällt die Richtung (Elfenbein/Nachtblau/Gold, Antiqua-Titel)? Alternativen wären ein kühleres, helleres Schema oder ein kräftigerer Akzent (z. B. Weinrot).
 - Reicht die eingebaute Karte, oder soll für Straßenebene ein Kachelanbieter eingerichtet werden (meist kostenpflichtig ab einer gewissen Nutzung)?
-- Echte Bilder (z. B. gemeinfreie Fotos von Wallfahrtsorten) wären möglich, bräuchten aber pro Bild Quelle und Lizenz über den Vorschlagsweg. Bewusst nicht Teil dieser Fassung.
+- ~~Echte Bilder~~ — entschieden: ja, siehe Nachtrag Fotos und ADR 0007.

@@ -6,6 +6,7 @@ import {
   Banner,
   Citation,
   EmptyState,
+  ImageFigure,
   PageHeader,
   Prose,
   RecognitionHistory,
@@ -48,6 +49,7 @@ export function EntityDetailPage({ kind }: { kind: DetailKind }) {
     query.error instanceof ApiError && query.error.status === 404;
 
   const facts = query.data ? entityFacts(query.data) : [];
+  const [titleImage, ...moreImages] = query.data?.images ?? [];
 
   return (
     <article className="flex flex-col gap-10">
@@ -93,6 +95,15 @@ export function EntityDetailPage({ kind }: { kind: DetailKind }) {
 
           <div className="grid gap-10 lg:grid-cols-[minmax(0,1fr)_20rem] lg:gap-14">
             <div className="min-w-0">
+              {titleImage ? (
+                <ImageFigure
+                  image={titleImage}
+                  priority
+                  className="mb-10"
+                  imgClassName="max-h-[34rem] object-contain"
+                />
+              ) : null}
+
               {kind === 'miracle' && (
                 <>
                   <SectionRule label={t('standing.label')} />
@@ -127,6 +138,17 @@ export function EntityDetailPage({ kind }: { kind: DetailKind }) {
               ) : (
                 <EmptyState message={t('slots.bodyEmpty')} />
               )}
+
+              {moreImages.length > 0 ? (
+                <>
+                  <SectionRule label={t('images.section')} />
+                  <div className="grid gap-6 sm:grid-cols-2">
+                    {moreImages.map((image) => (
+                      <ImageFigure key={image.id} image={image} variant="thumb" />
+                    ))}
+                  </div>
+                </>
+              ) : null}
 
               <SectionRule label={t('slots.citations')} />
               {query.data.citations.length === 0 ? (
@@ -166,6 +188,7 @@ export function EntityDetailPage({ kind }: { kind: DetailKind }) {
                         longitude: query.data.location.longitude,
                         precision: query.data.location.precision,
                         standing: query.data.recognitions?.[0]?.standing ?? null,
+                        image: titleImage ?? null,
                       },
                     ]}
                   />

@@ -12,7 +12,7 @@ import {
   resetDomainTables,
   testDatabaseUrl,
 } from './db';
-import { seedEdge, seedMiracle, seedRecognition, seedSaint } from './fixtures';
+import { seedEdge, seedImage, seedMiracle, seedRecognition, seedSaint } from './fixtures';
 
 /**
  * The OpenAPI document is only useful if it describes what the API actually
@@ -156,6 +156,13 @@ describe.skipIf(!hasTestDatabase)('published schemas match real responses', () =
       translations: [{ locale: 'de', field: 'name', value: 'Stub Entity (dev) zzmap' }],
     });
     await seedEdge({ type: 'saint_miracle', fromId: saintId, toId: miracleId });
+    // ADR 0007: an image on each, so the image shapes are checked with values.
+    await seedImage({
+      subjectType: 'miracle',
+      subjectId: miracleId,
+      translations: [{ locale: 'de', field: 'alt', value: 'Stub alt (dev)' }],
+    });
+    await seedImage({ subjectType: 'saint', subjectId: saintId, license: 'PD', creator: null });
     return miracleId;
   }
 
@@ -168,6 +175,7 @@ describe.skipIf(!hasTestDatabase)('published schemas match real responses', () =
     expect(res.status).toBe(200);
     expect(body.location).not.toBeNull();
     expect(body.recognitions.length).toBe(1);
+    expect(body.images.length).toBe(1);
     check('EntityDetailResponse', body);
   });
 
@@ -180,6 +188,7 @@ describe.skipIf(!hasTestDatabase)('published schemas match real responses', () =
     expect(res.status).toBe(200);
     expect(body.items.length).toBeGreaterThan(0);
     expect(body.items[0].location).not.toBeNull();
+    expect(body.items[0].image).not.toBeNull();
     check('MiracleListResponse', body);
   });
 
@@ -191,6 +200,7 @@ describe.skipIf(!hasTestDatabase)('published schemas match real responses', () =
 
     expect(res.status).toBe(200);
     expect(body.items.length).toBeGreaterThan(0);
+    expect(body.items[0].image).not.toBeNull();
     check('MiraclePointsResponse', body);
   });
 
@@ -203,7 +213,19 @@ describe.skipIf(!hasTestDatabase)('published schemas match real responses', () =
     expect(res.status).toBe(200);
     expect(body.items.length).toBeGreaterThan(0);
     expect(body.items[0].miracleCount).toBeGreaterThan(0);
+    expect(body.items[0].image).not.toBeNull();
     check('SaintListResponse', body);
+  });
+
+  it('GET /v1/images', async () => {
+    await seedLocatedMiracle();
+
+    const res = await get('/v1/images');
+    const body = await res.json();
+
+    expect(res.status).toBe(200);
+    expect(body.items.length).toBeGreaterThan(0);
+    check('ImageListResponse', body);
   });
 
   it('GET /v1/sources/:id carries its entity payload', async () => {

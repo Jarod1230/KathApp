@@ -1,6 +1,7 @@
 import { afterAll, beforeAll, beforeEach, describe, expect, it } from 'vitest';
 import { EdgeType, EntityType, PublishStatus } from '@prisma/client';
 import { EntitiesService } from '../../src/v1/entities.service';
+import { ImagesService } from '../../src/v1/images.service';
 import type { PrismaService } from '../../src/prisma/prisma.service';
 import {
   countingClient,
@@ -23,7 +24,10 @@ describe.skipIf(!hasTestDatabase)('EntitiesService publish gate', () => {
 
   beforeAll(() => {
     migrateTestSchema();
-    service = new EntitiesService(prisma() as unknown as PrismaService);
+    service = new EntitiesService(
+      prisma() as unknown as PrismaService,
+      new ImagesService(prisma() as unknown as PrismaService),
+    );
   }, 60_000);
 
   beforeEach(async () => {
@@ -159,7 +163,10 @@ describe.skipIf(!hasTestDatabase)('EntitiesService query volume', () => {
 
   beforeAll(() => {
     migrateTestSchema();
-    service = new EntitiesService(counter.client as unknown as PrismaService);
+    service = new EntitiesService(
+      counter.client as unknown as PrismaService,
+      new ImagesService(counter.client as unknown as PrismaService),
+    );
   }, 60_000);
 
   beforeEach(async () => {

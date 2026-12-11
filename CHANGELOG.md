@@ -15,6 +15,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- **Fotos für Heilige und Wunder (ADR 0007).** Neue Entität `Image` mit Pflichtangaben zu Urheber, Lizenz (nur gemeinfrei, CC0, CC BY, CC BY-SA) und Quelle; Alt-Text und Bildunterschrift übersetzbar. Die API liefert die Bilder selbst aus (`GET /v1/images/:id/{thumb|large}`), nur wenn Bild und Heiliger bzw. Wunder veröffentlicht sind. Detailseiten zeigen Titelbild und Galerie mit Bildnachweis, Listen und Karte zeigen Vorschaubilder, die neue Seite **Bildnachweise** (`GET /v1/images`) führt alle Angaben auf. Bilder kommen über `npm run images:fetch` (Wikimedia Commons, Lizenzprüfung) und `npm run import:images` herein.
 - **Weitere Inhalte:** Heilung von Valeria in Florenz (Heiligsprechung Carlo Acutis), die vom Dikasterium bestätigte Ablehnung der angeblichen Erscheinungen in Trevignano Romano (erstes Beispiel für „nicht anerkannt“) und der hl. Carlo Acutis.
 - **Heiligsprechungswunder:** John Henry Newman (Heilung Melissa Villalobos, Chicago), Paul VI. (ungeborenes Kind, Provinz Verona), Óscar Romero (Heilung Cecilia, El Salvador) und Charles de Foucauld (Sturz in Saumur), jeweils mit Dekret-Bulletin des Presseamts des Heiligen Stuhls.
 - **Stand aus Sicht des Vatikans.** Der angezeigte kirchliche Stand jedes Wunders stützt sich jetzt auf eine Quelle des Heiligen Stuhls (vatican.va, press.vatican.va, Vatican News); bischöfliche Entscheidungen bleiben als Geschichte sichtbar. Knock und Guadalupe sind damit belegt eingeordnet.

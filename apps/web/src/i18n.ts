@@ -45,6 +45,7 @@ const de = {
       contribute: 'Mitwirken',
       license: 'Freie Software unter GPL-3.0',
       mapData: 'Kartengrundlage: Natural Earth',
+      credits: 'Bildnachweise',
     },
     menu: {
       open: 'Menü öffnen',
@@ -52,6 +53,20 @@ const de = {
     },
   },
   entity: {
+    images: {
+      section: 'Bilder',
+      photo: 'Bild',
+      unknownCreator: 'Urheber unbekannt',
+      publicDomain: 'Gemeinfrei',
+      source: 'Quelle',
+      creditsTitle: 'Bildnachweise',
+      creditsIntro:
+        'Alle Bilder stammen aus freien Quellen, meist Wikimedia Commons, und stehen unter freien Lizenzen oder sind gemeinfrei. Hier stehen Urheber, Lizenz und Quelle jedes Bildes.',
+      creditsEmpty: 'Noch keine Bilder veröffentlicht.',
+      creditsLoading: 'Lade Bildnachweise…',
+      creditsError: 'Bildnachweise konnten nicht geladen werden.',
+      shownOn: 'Gezeigt bei',
+    },
     search: {
       title: 'Suche',
       placeholder: 'Begriff…',
@@ -397,6 +412,7 @@ const en = {
       contribute: 'Contribute',
       license: 'Free software under GPL-3.0',
       mapData: 'Map data: Natural Earth',
+      credits: 'Image credits',
     },
     menu: {
       open: 'Open menu',
@@ -404,6 +420,20 @@ const en = {
     },
   },
   entity: {
+    images: {
+      section: 'Images',
+      photo: 'Image',
+      unknownCreator: 'Creator unknown',
+      publicDomain: 'Public domain',
+      source: 'Source',
+      creditsTitle: 'Image credits',
+      creditsIntro:
+        'All images come from free sources, mostly Wikimedia Commons, and are freely licensed or in the public domain. This page lists the creator, license and source of each.',
+      creditsEmpty: 'No images published yet.',
+      creditsLoading: 'Loading image credits…',
+      creditsError: 'Image credits could not be loaded.',
+      shownOn: 'Shown on',
+    },
     search: {
       title: 'Search',
       placeholder: 'Query…',

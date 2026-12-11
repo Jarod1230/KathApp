@@ -8,6 +8,7 @@ import {
   Button,
   EmptyState,
   IconArrowRight,
+  ImageThumb,
   PageHeader,
   TextField,
 } from '../components';
@@ -92,15 +93,26 @@ export function SaintsPage() {
                 search={{ contentLocale }}
                 className="card card-interactive group flex w-full gap-5 p-5 no-underline"
               >
-                <span className="relative flex h-[5.5rem] w-[4.4rem] shrink-0 items-center justify-center text-ornament">
-                  <ArchFrame className="absolute inset-0 h-full w-full" />
-                  <span
-                    aria-hidden="true"
-                    className="relative mt-3 font-display text-4xl font-semibold text-accent-text"
-                  >
-                    {initial(saint.label)}
+                {saint.image ? (
+                  // The portrait takes the place of the initial, cut to the
+                  // same pointed arch so the grid keeps its rhythm.
+                  <span className="relative h-[5.5rem] w-[4.4rem] shrink-0 overflow-hidden rounded-t-full border border-border-strong bg-surface-sunken p-[3px]">
+                    <ImageThumb
+                      image={saint.image}
+                      className="h-full w-full rounded-t-full object-[50%_20%]"
+                    />
                   </span>
-                </span>
+                ) : (
+                  <span className="relative flex h-[5.5rem] w-[4.4rem] shrink-0 items-center justify-center text-ornament">
+                    <ArchFrame className="absolute inset-0 h-full w-full" />
+                    <span
+                      aria-hidden="true"
+                      className="relative mt-3 font-display text-4xl font-semibold text-accent-text"
+                    >
+                      {initial(saint.label)}
+                    </span>
+                  </span>
+                )}
                 <span className="flex min-w-0 flex-1 flex-col gap-1.5">
                   <span className="font-display text-2xl font-semibold leading-tight text-text">
                     {saint.label}

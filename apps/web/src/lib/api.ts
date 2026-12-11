@@ -3,6 +3,7 @@ import type {
   AuthUser,
   DevLoginRequest,
   EntityDetailResponse,
+  ImageListResponse,
   MiracleListResponse,
   MiraclePointsResponse,
   PublicEntityKind,
@@ -262,6 +263,25 @@ export function listSaints(params: {
   if (params.offset) qs.set('offset', String(params.offset));
   const query = qs.toString();
   return apiFetch<SaintListResponse>(`/v1/saints${query ? `?${query}` : ''}`);
+}
+
+/** GET /v1/images: every published image with its credit (ADR 0007). */
+export function listImageCredits(params: {
+  locale?: string;
+  limit?: number;
+  offset?: number;
+}): Promise<ImageListResponse> {
+  const qs = new URLSearchParams();
+  if (params.locale) qs.set('locale', params.locale);
+  if (params.limit !== undefined) qs.set('limit', String(params.limit));
+  if (params.offset) qs.set('offset', String(params.offset));
+  const query = qs.toString();
+  return apiFetch<ImageListResponse>(`/v1/images${query ? `?${query}` : ''}`);
+}
+
+/** Image paths in API responses are relative to the API, not to the web app. */
+export function apiAssetUrl(path: string): string {
+  return `${getApiBaseUrl()}${path}`;
 }
 
 const KIND_TO_PATH: Record<PublicEntityKind, string> = {

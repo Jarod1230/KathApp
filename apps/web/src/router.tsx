@@ -20,6 +20,7 @@ import {
   SourceDetailPage,
 } from './pages/EntityDetailPage';
 import { SuggestPage } from './pages/SuggestPage';
+import { CreditsPage } from './pages/CreditsPage';
 import { SuggestionStatusPage } from './pages/SuggestionStatusPage';
 import {
   AdminDashboardPage,
@@ -188,6 +189,12 @@ const sourceDetailRoute = createRoute({
   }),
 });
 
+const creditsRoute = createRoute({
+  getParentRoute: () => publicLocaleRoute,
+  path: '/credits',
+  component: CreditsPage,
+});
+
 const suggestRoute = createRoute({
   getParentRoute: () => publicLocaleRoute,
   path: '/suggest',
@@ -284,6 +291,7 @@ const routeTree = rootRoute.addChildren([
     saintDetailRoute,
     miracleDetailRoute,
     sourceDetailRoute,
+    creditsRoute,
     suggestRoute,
     suggestionStatusRoute,
   ]),

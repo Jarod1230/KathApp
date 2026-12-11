@@ -7,7 +7,7 @@ import {
   type BoundingBox,
   type StandingFilter,
 } from '@kathapp/shared';
-import { IconClose, IconList, IconSearch, StandingDot } from '../components';
+import { IconClose, IconList, IconSearch, ImageThumb, StandingDot } from '../components';
 import { MiracleMap } from '../components/MiracleMap';
 import { miraclePoints } from '../lib/api';
 import { STANDING_FILTERS } from '../lib/recognition';
@@ -85,13 +85,19 @@ export function HomePage() {
                 <span className="mt-2">
                   <StandingDot standing={p.standing} />
                 </span>
-                <span className="flex min-w-0 flex-col">
+                <span className="flex min-w-0 flex-1 flex-col">
                   <span className="font-serif font-semibold leading-snug text-text">{p.label}</span>
                   <span className="text-[0.8125rem] text-muted">
                     {te(`standing.${p.standing ?? 'unknown'}`)}
                     {p.placeName ? ` · ${p.placeName}` : ''}
                   </span>
                 </span>
+                {p.image ? (
+                  <ImageThumb
+                    image={p.image}
+                    className="h-12 w-12 shrink-0 rounded-md border border-border"
+                  />
+                ) : null}
               </Link>
             </li>
           ))}

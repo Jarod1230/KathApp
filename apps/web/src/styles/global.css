@@ -83,6 +83,26 @@ a {
     transform: translateY(-1px);
   }
 
+  /* A picture in a thin gilt mount: paper margin, gold hairline inside.
+     Images are photographs, so the frame stays quiet and the same in both
+     themes apart from the paper tone. */
+  .image-frame {
+    position: relative;
+    overflow: hidden;
+    padding: 0.375rem;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border-strong);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--elev-1);
+  }
+
+  .image-frame > img {
+    border-radius: calc(var(--radius-lg) - 0.25rem);
+    outline: 1px solid color-mix(in srgb, var(--color-accent) 55%, transparent);
+    outline-offset: -1px;
+    background: var(--color-surface-sunken);
+  }
+
   /* Tinted pill for a church standing; the tint comes from --pill-color. */
   .standing-pill {
     background: color-mix(in srgb, var(--pill-color) 12%, transparent);
