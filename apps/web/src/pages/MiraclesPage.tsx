@@ -265,7 +265,7 @@ function MiracleList({
                 {item.image ? (
                   <ImageThumb
                     image={item.image}
-                    className="-mx-6 -mt-6 mb-1 aspect-[16/9] w-[calc(100%+3rem)] max-w-none border-b border-border"
+                    className="-mx-6 -mt-6 mb-1 aspect-[16/9] h-auto w-[calc(100%+3rem)] max-w-none border-b border-border object-[50%_30%]"
                   />
                 ) : null}
                 <StandingBadge
