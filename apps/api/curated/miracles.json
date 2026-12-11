@@ -1212,5 +1212,99 @@
         "note": "Fürsprecher / intercessor"
       }
     ]
+  },
+  {
+    "key": "lanciano",
+    "approxDate": "8. Jahrhundert",
+    "countryCode": "IT",
+    "location": {
+      "latitude": 42.22718,
+      "longitude": 14.39024,
+      "precision": "locality"
+    },
+    "locationNote": "GeoNames (cities.json 1.1.67): Lanciano",
+    "title": {
+      "de": "Eucharistisches Wunder von Lanciano",
+      "en": "Eucharistic miracle of Lanciano"
+    },
+    "summary": {
+      "de": "In der Kirche des hl. Franziskus in Lanciano (Abruzzen) werden die Reliquien eines eucharistischen Wunders aufbewahrt, das auf das 8. Jahrhundert zurückgeht. Papst Johannes Paul II. nannte Lanciano 2004 Hüterin zweier eucharistischer Wunder, die Pilger aus Italien und aller Welt anziehen. Eine förmliche Entscheidung des Heiligen Stuhls gibt es nicht; der Stand stützt sich auf den Wortlaut des Papstes.",
+      "en": "The Church of St Francis in Lanciano (Abruzzo) keeps the relics of a Eucharistic miracle dating back to the eighth century. In 2004 Pope John Paul II called Lanciano custodian of two Eucharistic miracles that draw pilgrims from Italy and around the world. There is no formal decision of the Holy See; the standing rests on the Pope's wording."
+    },
+    "placeName": {
+      "de": "Lanciano (Abruzzen, Italien)",
+      "en": "Lanciano (Abruzzo, Italy)"
+    },
+    "citations": [
+      {
+        "source": "holysee-jp2-2004-lanciano",
+        "locus": "Nr. 2 / no. 2",
+        "excerpt": "custodian of two Eucharistic miracles"
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "other",
+        "standing": "approved",
+        "determination": "custodian of two Eucharistic miracles",
+        "decidedOn": "2004-10-04",
+        "authority": {
+          "de": "Papst Johannes Paul II., Brief an den Erzbischof von Lanciano-Ortona (keine förmliche Entscheidung)",
+          "en": "Pope John Paul II, letter to the Archbishop of Lanciano-Ortona (no formal decision)"
+        },
+        "citation": {
+          "source": "holysee-jp2-2004-lanciano",
+          "locus": "Nr. 2 / no. 2",
+          "excerpt": "custodian of two Eucharistic miracles"
+        }
+      }
+    ]
+  },
+  {
+    "key": "bolsena-1263",
+    "approxDate": "1263",
+    "countryCode": "IT",
+    "location": {
+      "latitude": 42.64326,
+      "longitude": 11.98514,
+      "precision": "locality"
+    },
+    "locationNote": "GeoNames (cities.json 1.1.67): Bolsena; das Korporale wird im Dom von Orvieto aufbewahrt",
+    "title": {
+      "de": "Eucharistisches Wunder von Bolsena",
+      "en": "Eucharistic miracle of Bolsena"
+    },
+    "summary": {
+      "de": "1263 zweifelte in Bolsena ein Priester bei der Wandlung an der wirklichen Gegenwart Christi; daraufhin traten Blutstropfen aus der konsekrierten Hostie. Papst Urban IV. ließ das Korporale mit den Spuren des Wunders in den Dom von Orvieto bringen, wo es bis heute liegt, und führte 1264 mit der Bulle „Transiturus de hoc mundo“ das Fronleichnamsfest ein. Papst Benedikt XVI. sprach 2010 vom eucharistischen Wunder von Bolsena. Eine förmliche Entscheidung im heutigen Sinn gibt es nicht.",
+      "en": "In 1263 a priest in Bolsena was overcome by doubts about the Real Presence during the consecration; drops of blood then oozed from the consecrated Host. Pope Urban IV had the Corporal with the traces of the miracle brought to Orvieto Cathedral, where it still is, and instituted the Feast of Corpus Christi in 1264 with the Bull \"Transiturus de hoc mundo\". In 2010 Pope Benedict XVI spoke of the Eucharistic miracle of Bolsena. There is no formal decision in today's sense."
+    },
+    "placeName": {
+      "de": "Bolsena (Latium, Italien)",
+      "en": "Bolsena (Lazio, Italy)"
+    },
+    "citations": [
+      {
+        "source": "holysee-benedikt-2010-11-17",
+        "locus": "Generalaudienz / General Audience",
+        "excerpt": "A few drops of blood began miraculously to ooze from the consecrated Host, thereby confirming what our faith professes."
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "other",
+        "standing": "approved",
+        "determination": "the Eucharistic miracle which had occurred in Bolsena",
+        "decidedOn": "2010-11-17",
+        "authority": {
+          "de": "Papst Benedikt XVI., Generalaudienz (keine förmliche Entscheidung)",
+          "en": "Pope Benedict XVI, General Audience (no formal decision)"
+        },
+        "citation": {
+          "source": "holysee-benedikt-2010-11-17",
+          "locus": "Generalaudienz / General Audience",
+          "excerpt": "the famous Corporal with the traces of the Eucharistic miracle which had occurred in Bolsena"
+        }
+      }
+    ]
   }
 ]

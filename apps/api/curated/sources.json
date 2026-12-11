@@ -538,5 +538,27 @@
       "de": "Presseamt des Heiligen Stuhls, 15.05.2022: Heiligsprechung von zehn Seligen",
       "en": "Holy See Press Office, 15 May 2022: Papal Chapel for the Canonization of Ten Blesseds"
     }
+  },
+  {
+    "key": "holysee-jp2-2004-lanciano",
+    "language": "en",
+    "author": "Papst Johannes Paul II. / Pope John Paul II",
+    "year": 2004,
+    "url": "https://www.vatican.va/content/john-paul-ii/en/letters/2004/documents/hf_jp-ii_let_20041004_carlo-ghidelli.html",
+    "title": {
+      "de": "Brief an Erzbischof Carlo Ghidelli von Lanciano-Ortona, 04.10.2004",
+      "en": "Letter to Archbishop Carlo Ghidelli of Lanciano-Ortona, 4 October 2004"
+    }
+  },
+  {
+    "key": "holysee-benedikt-2010-11-17",
+    "language": "en",
+    "author": "Papst Benedikt XVI. / Pope Benedict XVI",
+    "year": 2010,
+    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2010/documents/hf_ben-xvi_aud_20101117.html",
+    "title": {
+      "de": "Generalaudienz vom 17.11.2010: Hl. Juliana von Cornillon",
+      "en": "General Audience of 17 November 2010: Saint Juliana of Cornillon"
+    }
   }
 ]
