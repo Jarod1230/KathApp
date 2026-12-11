@@ -1,3 +1,878 @@
 {
-  "images": []
+  "images": [
+    {
+      "subject": {
+        "type": "miracle",
+        "key": "lourdes-1858"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Grotte Massabielle.jpg",
+      "translations": {
+        "de": {
+          "alt": "Die Grotte von Massabielle in Lourdes: Felsen mit der Marienstatue in einer Nische, davor Kerzen und Pilger",
+          "caption": "Grotte von Massabielle, Lourdes"
+        },
+        "en": {
+          "alt": "The Grotto of Massabielle in Lourdes: rock with the statue of Mary in a niche, candles and pilgrims in front",
+          "caption": "Grotto of Massabielle, Lourdes"
+        }
+      },
+      "creator": "Emmanuel Brunner (Manu25)",
+      "license": "CC-BY-SA-3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grotte_Massabielle.jpg",
+      "files": {
+        "large": {
+          "file": "miracle-lourdes-1858-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 1280,
+          "height": 854,
+          "sha256": "a5eedc9d7b14f2b3fb656ab9c524252e3c65a7219b48ab98273a8057a5022d2a"
+        },
+        "thumb": {
+          "file": "miracle-lourdes-1858-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 480,
+          "height": 320,
+          "sha256": "fcabdc675ae798521e5c38e5b0ada3a7aad1245e9d9aa927646bb04c468b96cb"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "miracle",
+        "key": "fatima-1917"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Capelinha das Aparições - Santuário de Fátima - 01.jpg",
+      "translations": {
+        "de": {
+          "alt": "Die Erscheinungskapelle (Capelinha) im Heiligtum von Fátima mit Pilgern auf dem Platz",
+          "caption": "Erscheinungskapelle (Capelinha), Heiligtum von Fátima"
+        },
+        "en": {
+          "alt": "The Chapel of the Apparitions (Capelinha) in the Sanctuary of Fátima with pilgrims on the square",
+          "caption": "Chapel of the Apparitions (Capelinha), Sanctuary of Fátima"
+        }
+      },
+      "creator": "Reis Quarteu",
+      "license": "CC-BY-SA-4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Capelinha_das_Aparições_-_Santuário_de_Fátima_-_01.jpg",
+      "files": {
+        "large": {
+          "file": "miracle-fatima-1917-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 1280,
+          "height": 853,
+          "sha256": "58bd2695f417ea78bf7157c6afbfb7dd9774b3f83a45d9b5aec34fa32916f35f"
+        },
+        "thumb": {
+          "file": "miracle-fatima-1917-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 480,
+          "height": 320,
+          "sha256": "6cd4956e6dad50ac2765bda2bc0e44ec01171dc5d9416aa24b1cf39fea28bdeb"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "miracle",
+        "key": "fatima-1917"
+      },
+      "position": 1,
+      "status": "published",
+      "commonsFile": "File:Capelinha das Aparições de Fátima.jpg",
+      "translations": {
+        "de": {
+          "alt": "Historische Schwarzweißaufnahme der kleinen Erscheinungskapelle in Fátima",
+          "caption": "Die Erscheinungskapelle in Fátima, historische Aufnahme"
+        },
+        "en": {
+          "alt": "Historic black-and-white photograph of the small Chapel of the Apparitions in Fátima",
+          "caption": "The Chapel of the Apparitions in Fátima, historic photograph"
+        }
+      },
+      "creator": null,
+      "license": "PD",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Capelinha_das_Aparições_de_Fátima.jpg",
+      "files": {
+        "large": {
+          "file": "miracle-fatima-1917-1-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 1280,
+          "height": 839,
+          "sha256": "1da6b97362b71ee66ba106fc5d06628f1b30bdf1f87b90c523cb09987c19a2a7"
+        },
+        "thumb": {
+          "file": "miracle-fatima-1917-1-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 480,
+          "height": 315,
+          "sha256": "783a94196b64187cc7b30c076ea7073170d82586dd7abbb11bc6dcbe553ff1e7"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "miracle",
+        "key": "la-salette-1846"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Sanctuaire de Notre-Dame de la Salette 24072017 1.jpg",
+      "translations": {
+        "de": {
+          "alt": "Das Heiligtum Notre-Dame de La Salette auf einem Bergsattel in den französischen Alpen",
+          "caption": "Heiligtum Notre-Dame de La Salette"
+        },
+        "en": {
+          "alt": "The Sanctuary of Our Lady of La Salette on a mountain saddle in the French Alps",
+          "caption": "Sanctuary of Our Lady of La Salette"
+        }
+      },
+      "creator": "Vassil",
+      "license": "CC0-1.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sanctuaire_de_Notre-Dame_de_la_Salette_24072017_1.jpg",
+      "files": {
+        "large": {
+          "file": "miracle-la-salette-1846-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 848,
+          "height": 1280,
+          "sha256": "178a7cac1157ec9c7383bbce202760353807ca5fcce294437e9e42a81509f3c8"
+        },
+        "thumb": {
+          "file": "miracle-la-salette-1846-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 318,
+          "height": 480,
+          "sha256": "19f813d513c6b40c2046afdd8c2edeecd530a9bff260d153efeac14366368e24"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "miracle",
+        "key": "pontmain-1871"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Pontmain (53) Basilique 01.jpg",
+      "translations": {
+        "de": {
+          "alt": "Die neugotische Basilika von Pontmain mit zwei spitzen Türmen",
+          "caption": "Basilika Notre-Dame d’Espérance, Pontmain"
+        },
+        "en": {
+          "alt": "The Gothic Revival basilica of Pontmain with two pointed spires",
+          "caption": "Basilica of Our Lady of Hope, Pontmain"
+        }
+      },
+      "creator": "GO69",
+      "license": "CC0-1.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pontmain_(53)_Basilique_01.jpg",
+      "files": {
+        "large": {
+          "file": "miracle-pontmain-1871-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 961,
+          "height": 1280,
+          "sha256": "3051fa976f297613e3df10859999e5b119432d53c4eb8e04b5275e2b58596c67"
+        },
+        "thumb": {
+          "file": "miracle-pontmain-1871-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 360,
+          "height": 480,
+          "sha256": "b46a676a4b766ce5f2dbf41d24aed96d11fb1429057b6a5988704977b83a2765"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "miracle",
+        "key": "knock-1879"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Apparition Chapel with Stained Window.jpg",
+      "translations": {
+        "de": {
+          "alt": "Die Erscheinungskapelle in Knock mit weißen Figuren vor der Giebelwand",
+          "caption": "Erscheinungskapelle, Knock"
+        },
+        "en": {
+          "alt": "The Apparition Chapel at Knock with white figures in front of the gable wall",
+          "caption": "Apparition Chapel, Knock"
+        }
+      },
+      "creator": "KnockShrine",
+      "license": "CC-BY-SA-4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apparition_Chapel_with_Stained_Window.jpg",
+      "files": {
+        "large": {
+          "file": "miracle-knock-1879-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 1280,
+          "height": 1003,
+          "sha256": "f754af4ff24245254de2b8acd21d43c6ceae6b8bcaa5c5db3f49d16ebe2a4f76"
+        },
+        "thumb": {
+          "file": "miracle-knock-1879-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 480,
+          "height": 376,
+          "sha256": "45b2a1f8d3ec76d4e70ba45173fa20f169efb8c460904e5336c0283605b38e86"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "miracle",
+        "key": "banneux-1933"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Banneux Source00138.JPG",
+      "translations": {
+        "de": {
+          "alt": "Die Quelle in Banneux mit einer weißen Marienstatue, Blumen und einer kleinen Kapelle im Hintergrund",
+          "caption": "Die Quelle in Banneux"
+        },
+        "en": {
+          "alt": "The spring at Banneux with a white statue of Mary, flowers and a small chapel in the background",
+          "caption": "The spring at Banneux"
+        }
+      },
+      "creator": "CapitaineCook",
+      "license": "CC-BY-SA-3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banneux_Source00138.JPG",
+      "files": {
+        "large": {
+          "file": "miracle-banneux-1933-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 1280,
+          "height": 960,
+          "sha256": "5461aa648916c70acb518cfbd0225c3314bcfe297b67bad263bbaabd031524ea"
+        },
+        "thumb": {
+          "file": "miracle-banneux-1933-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 480,
+          "height": 360,
+          "sha256": "d39fe97dd40b35025fd4e3a9d99ce43c24d1f022092426632b060e69cd7de2a0"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "miracle",
+        "key": "kibeho-1981"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Kibeho Holy land, Rwanda, Southern Province, Nyaruguru District.jpg",
+      "translations": {
+        "de": {
+          "alt": "Die Kirche des Heiligtums von Kibeho in Ruanda",
+          "caption": "Heiligtum von Kibeho, Ruanda"
+        },
+        "en": {
+          "alt": "The church of the sanctuary of Kibeho in Rwanda",
+          "caption": "Sanctuary of Kibeho, Rwanda"
+        }
+      },
+      "creator": "Umuhozagentille1994",
+      "license": "CC-BY-SA-4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kibeho_Holy_land,_Rwanda,_Southern_Province,_Nyaruguru_District.jpg",
+      "files": {
+        "large": {
+          "file": "miracle-kibeho-1981-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 1280,
+          "height": 960,
+          "sha256": "e436b9fa0823a0b693808a382f3c4b6c74b12944af009ecaa6da1adcc40b5324"
+        },
+        "thumb": {
+          "file": "miracle-kibeho-1981-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 480,
+          "height": 360,
+          "sha256": "88fe9b9876af42550679c4f75f3a6b4261bf3949d9388c1fe0208fa035ea2209"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "miracle",
+        "key": "medjugorje-1981"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Međugorje St.James Church.jpg",
+      "translations": {
+        "de": {
+          "alt": "Die Pfarrkirche St. Jakobus in Medjugorje mit zwei Türmen",
+          "caption": "Pfarrkirche St. Jakobus, Medjugorje"
+        },
+        "en": {
+          "alt": "The parish church of St James in Medjugorje with two towers",
+          "caption": "Parish church of St James, Medjugorje"
+        }
+      },
+      "creator": "Mariusz Musiał",
+      "license": "PD",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Međugorje_St.James_Church.jpg",
+      "files": {
+        "large": {
+          "file": "miracle-medjugorje-1981-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 1280,
+          "height": 960,
+          "sha256": "85d2ecad72f74c3a2eec4b007c0a64f4d1f65fb199bd0ca0201bd1a9af46a863"
+        },
+        "thumb": {
+          "file": "miracle-medjugorje-1981-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 480,
+          "height": 360,
+          "sha256": "de3576d55c188bee60d8752df7c9ba8c6c8daab5b2a4ab7eaec9e91ddd1b1fcf"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "miracle",
+        "key": "guadalupe-1531"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Virgen de guadalupe1.jpg",
+      "translations": {
+        "de": {
+          "alt": "Das Gnadenbild Unserer Lieben Frau von Guadalupe: Maria mit gefalteten Händen im Strahlenkranz, in blauem Mantel mit Sternen",
+          "caption": "Gnadenbild Unserer Lieben Frau von Guadalupe"
+        },
+        "en": {
+          "alt": "The image of Our Lady of Guadalupe: Mary with folded hands in a halo of rays, wearing a blue star-covered mantle",
+          "caption": "Image of Our Lady of Guadalupe"
+        }
+      },
+      "creator": null,
+      "license": "PD",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Virgen_de_guadalupe1.jpg",
+      "files": {
+        "large": {
+          "file": "miracle-guadalupe-1531-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 823,
+          "height": 1280,
+          "sha256": "0a713944e89b1351be172b44f9966f53eb8da4d2246148d636be76d2a3899190"
+        },
+        "thumb": {
+          "file": "miracle-guadalupe-1531-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 309,
+          "height": 480,
+          "sha256": "2325b64f480822b630ed95103907dc0e88e7acfbbcb5ea907a399baef586edf7"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "miracle",
+        "key": "placanica-madonna-dello-scoglio"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Madonna scoglio santa domenica.JPG",
+      "translations": {
+        "de": {
+          "alt": "Das Gelände der Madonna dello Scoglio in Santa Domenica di Placanica am Hang",
+          "caption": "Madonna dello Scoglio, Santa Domenica di Placanica"
+        },
+        "en": {
+          "alt": "The grounds of the Madonna dello Scoglio in Santa Domenica di Placanica on a hillside",
+          "caption": "Madonna dello Scoglio, Santa Domenica di Placanica"
+        }
+      },
+      "creator": "Marcuscalabresus",
+      "license": "CC-BY-SA-3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Madonna_scoglio_santa_domenica.JPG",
+      "files": {
+        "large": {
+          "file": "miracle-placanica-madonna-dello-scoglio-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 1280,
+          "height": 960,
+          "sha256": "dde5d3cd11064ee3fb8a61cb210114b95310ada522d2bd4420c97cc25df95590"
+        },
+        "thumb": {
+          "file": "miracle-placanica-madonna-dello-scoglio-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 480,
+          "height": 360,
+          "sha256": "4d47e816317bd92b74bf8f464e819ff2674decb53a287a8156d7de6905d03ad7"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "miracle",
+        "key": "legnica-2013"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Kościół św Jacka w Legnicy - Emilia Ernst.jpg",
+      "translations": {
+        "de": {
+          "alt": "Die Backsteinkirche St. Hyazinth in Legnica mit hohem Turm",
+          "caption": "Kirche St. Hyazinth, Legnica"
+        },
+        "en": {
+          "alt": "The brick church of St Hyacinth in Legnica with its tall tower",
+          "caption": "Church of St Hyacinth, Legnica"
+        }
+      },
+      "creator": "Emilia Ernst",
+      "license": "CC-BY-SA-4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kościół_św_Jacka_w_Legnicy_-_Emilia_Ernst.jpg",
+      "files": {
+        "large": {
+          "file": "miracle-legnica-2013-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 1280,
+          "height": 848,
+          "sha256": "8c0c1dfa3d468ec6c6c98bc2c60754625f0aaec5c9d3fe8522f233967ac49ed3"
+        },
+        "thumb": {
+          "file": "miracle-legnica-2013-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 480,
+          "height": 318,
+          "sha256": "6e65aacdd5d312e68afb39a89a8dda205e628e15c2c0ae8ee2e19d54c7f28d80"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "bernadette-soubirous"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Bernadette Soubirous.jpg",
+      "translations": {
+        "de": {
+          "alt": "Fotografie der jungen Bernadette Soubirous",
+          "caption": "Bernadette Soubirous, Fotografie von Abbé P. Bernadou"
+        },
+        "en": {
+          "alt": "Photograph of the young Bernadette Soubirous",
+          "caption": "Bernadette Soubirous, photograph by Abbé P. Bernadou"
+        }
+      },
+      "creator": "abbé P. Bernadou",
+      "license": "PD",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bernadette_Soubirous.jpg",
+      "files": {
+        "large": {
+          "file": "saint-bernadette-soubirous-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 992,
+          "height": 1280,
+          "sha256": "778066b5756c088d87c9b7dafe996b96563afe9d6cb56bfdb6a27853839ebad7"
+        },
+        "thumb": {
+          "file": "saint-bernadette-soubirous-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 372,
+          "height": 480,
+          "sha256": "233012aeb9fff8a8e2eca0cfa275b203ce7371eaeb1920e1ea5259de2192a38d"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "francisco-marto"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Retrato de São Francisco Marto.jpg",
+      "translations": {
+        "de": {
+          "alt": "Historisches Porträt des jungen Francisco Marto",
+          "caption": "Francisco Marto"
+        },
+        "en": {
+          "alt": "Historic portrait of the young Francisco Marto",
+          "caption": "Francisco Marto"
+        }
+      },
+      "creator": null,
+      "license": "PD",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Retrato_de_São_Francisco_Marto.jpg",
+      "files": {
+        "large": {
+          "file": "saint-francisco-marto-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 805,
+          "height": 1280,
+          "sha256": "1a1f923caeda4aa86e8f4b40bc6931ae4769216979574f04a11b6451685e5e64"
+        },
+        "thumb": {
+          "file": "saint-francisco-marto-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 302,
+          "height": 480,
+          "sha256": "4eebd4e2c79aca5333c265af0b7a023b75e8eddb307659b9471f769f595a5330"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "jacinta-marto"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Jacinta Marto (cropped).jpg",
+      "translations": {
+        "de": {
+          "alt": "Schwarzweißfotografie von Jacinta Marto mit Kopftuch",
+          "caption": "Jacinta Marto"
+        },
+        "en": {
+          "alt": "Black-and-white photograph of Jacinta Marto wearing a headscarf",
+          "caption": "Jacinta Marto"
+        }
+      },
+      "creator": "Joshua Benoliel (zugeschrieben)",
+      "license": "PD",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jacinta_Marto_(cropped).jpg",
+      "files": {
+        "large": {
+          "file": "saint-jacinta-marto-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 936,
+          "height": 1280,
+          "sha256": "5b54c7c5dff5b0726141fd2a8a39425b25e4f80058827496b86d362bb019fc87"
+        },
+        "thumb": {
+          "file": "saint-jacinta-marto-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 351,
+          "height": 480,
+          "sha256": "cfd01f28b007b2fded0997dfd1c5c77d5f9c3d9d80b4e3ce945f56649e14e292"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "juan-diego"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:MIguel Cabrera - Fiel retrato do venerável Juan Diego.jpg",
+      "translations": {
+        "de": {
+          "alt": "Gemälde: Juan Diego im weißen Gewand mit Stab, oben ein kleines Bild der Jungfrau von Guadalupe",
+          "caption": "Juan Diego, Gemälde von Miguel Cabrera"
+        },
+        "en": {
+          "alt": "Painting: Juan Diego in a white robe with a staff, a small image of the Virgin of Guadalupe above",
+          "caption": "Juan Diego, painting by Miguel Cabrera"
+        }
+      },
+      "creator": "Miguel Cabrera",
+      "license": "PD",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:MIguel_Cabrera_-_Fiel_retrato_do_venerável_Juan_Diego.jpg",
+      "files": {
+        "large": {
+          "file": "saint-juan-diego-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 841,
+          "height": 1280,
+          "sha256": "1ea21e97fca36535f85d06922fa38a98b9ed2b6a4c06df542dd14e41bf3db5c1"
+        },
+        "thumb": {
+          "file": "saint-juan-diego-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 315,
+          "height": 480,
+          "sha256": "b5d72a87ca2bad231eb22dacd03b9b3b2099fa0a8582af96e2382c88e1acd0fd"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "johannes-paul-ii"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:John Paul II Medal of Freedom 2004.jpg",
+      "translations": {
+        "de": {
+          "alt": "Papst Johannes Paul II. in weißem Gewand vor einem Mikrofon",
+          "caption": "Johannes Paul II., 2004"
+        },
+        "en": {
+          "alt": "Pope John Paul II in white robes in front of a microphone",
+          "caption": "John Paul II, 2004"
+        }
+      },
+      "creator": "Eric Draper (White House)",
+      "license": "PD",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:John_Paul_II_Medal_of_Freedom_2004.jpg",
+      "files": {
+        "large": {
+          "file": "saint-johannes-paul-ii-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 854,
+          "height": 1280,
+          "sha256": "44e91ecbbcc95424e2e56da9688323c12ab20fd6b485460c25388a0d001ab254"
+        },
+        "thumb": {
+          "file": "saint-johannes-paul-ii-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 320,
+          "height": 480,
+          "sha256": "596be871da77c5d5f152b2418c134be174c6702d1e65df9b71324ff184e5d36f"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "teresa-von-kalkutta"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:MotherTeresa 090.jpg",
+      "translations": {
+        "de": {
+          "alt": "Mutter Teresa im weißen Sari mit blauen Streifen, lächelnd",
+          "caption": "Mutter Teresa 1986 in Bonn"
+        },
+        "en": {
+          "alt": "Mother Teresa in a white sari with blue stripes, smiling",
+          "caption": "Mother Teresa in Bonn, 1986"
+        }
+      },
+      "creator": "Túrelio (via Wikimedia Commons)",
+      "license": "CC-BY-SA-2.0-DE",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:MotherTeresa_090.jpg",
+      "files": {
+        "large": {
+          "file": "saint-teresa-von-kalkutta-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 960,
+          "height": 1280,
+          "sha256": "79dd0da8fe0843bfcb01f37eec7029089da117c83dc1f32d5603bbe5e5a1517f"
+        },
+        "thumb": {
+          "file": "saint-teresa-von-kalkutta-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 360,
+          "height": 480,
+          "sha256": "6a9033de0ce305eb7b4a58ef7a60bafa9ba7db274fd00e1b57f74bcf595cfee7"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "paul-vi"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Pope Paul VI 1969 Portrait (4x5 cropped).jpg",
+      "translations": {
+        "de": {
+          "alt": "Porträtfotografie von Papst Paul VI.",
+          "caption": "Paul VI., 1969"
+        },
+        "en": {
+          "alt": "Portrait photograph of Pope Paul VI",
+          "caption": "Paul VI, 1969"
+        }
+      },
+      "creator": "Fotografia Felici",
+      "license": "PD",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pope_Paul_VI_1969_Portrait_(4x5_cropped).jpg",
+      "files": {
+        "large": {
+          "file": "saint-paul-vi-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 1023,
+          "height": 1280,
+          "sha256": "1decd5d1985e66be8b406bac21ad8b4901dd610aba365ea90c2b11c743867aba"
+        },
+        "thumb": {
+          "file": "saint-paul-vi-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 384,
+          "height": 480,
+          "sha256": "a2a9138a2e5ac8b823960102bb67bcb06be9d4c9bd5abb7629b1b42f39ed89b9"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "john-henry-newman"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Photo of John Henry Newman.jpg",
+      "translations": {
+        "de": {
+          "alt": "Porträtfotografie von John Henry Newman im Alter",
+          "caption": "John Henry Newman, Fotografie von Herbert Rose Barraud"
+        },
+        "en": {
+          "alt": "Portrait photograph of John Henry Newman in old age",
+          "caption": "John Henry Newman, photograph by Herbert Rose Barraud"
+        }
+      },
+      "creator": "Herbert Rose Barraud",
+      "license": "PD",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Photo_of_John_Henry_Newman.jpg",
+      "files": {
+        "large": {
+          "file": "saint-john-henry-newman-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 500,
+          "height": 741,
+          "sha256": "36647267d881530345848da62653405e9eb421c0bac9534bd6b811146aa2a6c1"
+        },
+        "thumb": {
+          "file": "saint-john-henry-newman-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 324,
+          "height": 480,
+          "sha256": "4e44afbe238cb6504dfdba8ce263e85957d3d8468d1022631118cc434b257ef7"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "charles-de-foucauld"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Charles de Foucauld.jpg",
+      "translations": {
+        "de": {
+          "alt": "Fotografie von Charles de Foucauld im weißen Gewand mit aufgenähtem Herz und Kreuz",
+          "caption": "Charles de Foucauld"
+        },
+        "en": {
+          "alt": "Photograph of Charles de Foucauld in a white habit with a sewn-on heart and cross",
+          "caption": "Charles de Foucauld"
+        }
+      },
+      "creator": null,
+      "license": "PD",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Charles_de_Foucauld.jpg",
+      "files": {
+        "large": {
+          "file": "saint-charles-de-foucauld-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 500,
+          "height": 670,
+          "sha256": "634bfea44ce45b403fb7bc26b315ff35aeeec5b14bd20d72ee038c333c067df7"
+        },
+        "thumb": {
+          "file": "saint-charles-de-foucauld-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 358,
+          "height": 480,
+          "sha256": "05264053568706cc57ac6154ccbf4e6973c726f338b706d4b7f106d007fcb460"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "miracle",
+        "key": "lanciano"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Lanciano - Chiesa di San Francesco, altare del miracolo eucaristico 01.JPG",
+      "translations": {
+        "de": {
+          "alt": "Der Altar des eucharistischen Wunders in der Kirche San Francesco in Lanciano",
+          "caption": "Altar des eucharistischen Wunders, San Francesco, Lanciano"
+        },
+        "en": {
+          "alt": "The altar of the Eucharistic miracle in the church of San Francesco in Lanciano",
+          "caption": "Altar of the Eucharistic miracle, San Francesco, Lanciano"
+        }
+      },
+      "creator": "Luca Aless",
+      "license": "CC-BY-SA-4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lanciano_-_Chiesa_di_San_Francesco,_altare_del_miracolo_eucaristico_01.JPG",
+      "files": {
+        "large": {
+          "file": "miracle-lanciano-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 853,
+          "height": 1280,
+          "sha256": "663dee7e00b9e219dbc85c6fa2f4e4673335e13502f44358fcca95652555c73a"
+        },
+        "thumb": {
+          "file": "miracle-lanciano-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 320,
+          "height": 480,
+          "sha256": "b6f8d1e148152906cf7fbca7ddeff12ab646f6b3f4449914d839e9e8a7f155c1"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "miracle",
+        "key": "bolsena-1263"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Bolsena - Chiesa di Santa Cristina - Agosto 2015.jpg",
+      "translations": {
+        "de": {
+          "alt": "Die Kirche Santa Cristina in Bolsena",
+          "caption": "Kirche Santa Cristina, Bolsena"
+        },
+        "en": {
+          "alt": "The church of Santa Cristina in Bolsena",
+          "caption": "Church of Santa Cristina, Bolsena"
+        }
+      },
+      "creator": "Sidvics",
+      "license": "CC-BY-SA-3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolsena_-_Chiesa_di_Santa_Cristina_-_Agosto_2015.jpg",
+      "files": {
+        "large": {
+          "file": "miracle-bolsena-1263-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 960,
+          "height": 728,
+          "sha256": "e973e46500046a98740f2a1dbf0a7e9de9b3264edf689617e0bf7da960a782dd"
+        },
+        "thumb": {
+          "file": "miracle-bolsena-1263-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 480,
+          "height": 364,
+          "sha256": "07f0366d7931451b46fa212af6f2ea331a0f24e4dfe57b477023899ce7303981"
+        }
+      }
+    }
+  ]
 }
