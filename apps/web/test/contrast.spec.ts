@@ -52,6 +52,20 @@ const PAIRS: [string, string, number][] = [
   ['--color-accent-text', '--color-bg', 4.5],
   // Text sitting on a gold fill, as on a primary button.
   ['--color-on-accent', '--color-accent', 4.5],
+  ['--color-accent-text', '--color-surface', 4.5],
+  ['--color-text-muted', '--color-surface-sunken', 4.5],
+  // The midnight band: hero and footer.
+  ['--color-on-ink', '--color-ink', 4.5],
+  ['--color-on-ink-muted', '--color-ink', 4.5],
+  ['--color-ink-accent', '--color-ink', 4.5],
+  // Standing colours are marks, not text (WCAG 1.4.11: 3:1 for graphics).
+  ['--color-standing-approved', '--color-surface', 3],
+  ['--color-standing-under-examination', '--color-surface', 3],
+  ['--color-standing-cautioned', '--color-surface', 3],
+  ['--color-standing-not-approved', '--color-surface', 3],
+  ['--color-standing-unknown', '--color-surface', 3],
+  ['--color-danger', '--color-surface', 4.5],
+  ['--color-focus', '--color-bg', 3],
 ];
 
 describe.each([

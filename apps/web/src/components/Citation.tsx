@@ -19,12 +19,10 @@ export function Citation({
   children: ReactNode;
 }) {
   return (
-    <div className="mb-6 flex flex-col gap-2 border-l-2 border-border pb-5 pl-5 transition-colors hover:border-accent">
-      <span className="text-xs uppercase tracking-label text-muted">
-        {citation.locus}
-      </span>
+    <div className="relative mb-5 flex flex-col gap-2.5 rounded-r-md border-l-2 border-accent/50 bg-surface py-4 pl-5 pr-4 shadow-elev-1 transition-colors hover:border-accent">
+      <span className="eyebrow text-muted">{citation.locus}</span>
       {citation.excerptLatin ? (
-        <p lang="la" className="max-w-measure font-serif italic leading-prose">
+        <p lang="la" className="max-w-measure font-serif text-[1.0625rem] italic leading-prose">
           {citation.excerptLatin}
         </p>
       ) : null}
@@ -33,8 +31,9 @@ export function Citation({
           {citation.excerpt}
         </p>
       ) : null}
-      <p className="text-xs text-muted">
-        <Slot className="text-text underline-offset-4 hover:underline">
+      <p className="flex items-center gap-2 text-xs text-muted">
+        <span aria-hidden="true" className="h-px w-4 bg-border-strong" />
+        <Slot className="font-medium text-text underline-offset-4 hover:underline">
           {children}
         </Slot>
       </p>

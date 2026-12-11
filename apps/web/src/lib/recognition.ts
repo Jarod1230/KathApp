@@ -23,11 +23,11 @@ export function standingKey(standing: RecognitionStanding | null): StandingFilte
  * meaning, so colour is never the only signal.
  */
 export const STANDING_COLOR_VAR: Record<StandingFilter, string> = {
-  approved: '--color-success',
-  under_examination: '--color-focus',
-  cautioned: '--color-warning',
-  not_approved: '--color-danger',
-  unknown: '--color-text-muted',
+  approved: '--color-standing-approved',
+  under_examination: '--color-standing-under-examination',
+  cautioned: '--color-standing-cautioned',
+  not_approved: '--color-standing-not-approved',
+  unknown: '--color-standing-unknown',
 };
 
 /**

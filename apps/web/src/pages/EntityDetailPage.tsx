@@ -11,6 +11,7 @@ import {
   RecognitionHistory,
   RelationRail,
   SectionRule,
+  StandingBadge,
 } from '../components';
 import { MiracleMap } from '../components/MiracleMap';
 import {
@@ -49,7 +50,7 @@ export function EntityDetailPage({ kind }: { kind: DetailKind }) {
   const facts = query.data ? entityFacts(query.data) : [];
 
   return (
-    <article className="flex flex-col gap-6">
+    <article className="flex flex-col gap-10">
       {query.isLoading && <p className="text-muted">{t('detail.loading')}</p>}
 
       {notFound && (
@@ -69,22 +70,29 @@ export function EntityDetailPage({ kind }: { kind: DetailKind }) {
             kicker={t(`chips.${kind}`)}
             title={query.data.label}
             byline={
-              <>
-                {facts.map((fact) => (
-                  <span key={fact.labelKey}>
-                    <span className="text-text">{t(fact.labelKey)}:</span>{' '}
-                    {fact.value}
-                  </span>
-                ))}
-                <span>
-                  {t('detail.contentLocale')}: {query.data.locale}
-                </span>
-              </>
+              facts.length > 0 ? (
+                <>
+                  {facts.map((fact) => (
+                    <span key={fact.labelKey} className="inline-flex flex-col gap-0.5">
+                      <span className="eyebrow text-[0.65rem] text-muted">{t(fact.labelKey)}</span>
+                      <span className="text-[0.9375rem] font-medium text-text">{fact.value}</span>
+                    </span>
+                  ))}
+                </>
+              ) : undefined
+            }
+            aside={
+              kind === 'miracle' ? (
+                <StandingBadge
+                  variant="pill"
+                  standing={query.data.recognitions?.[0]?.standing ?? null}
+                />
+              ) : undefined
             }
           />
 
-          <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_210px] lg:gap-10">
-            <div>
+          <div className="grid gap-10 lg:grid-cols-[minmax(0,1fr)_20rem] lg:gap-14">
+            <div className="min-w-0">
               {kind === 'miracle' && (
                 <>
                   <SectionRule label={t('standing.label')} />
@@ -104,7 +112,7 @@ export function EntityDetailPage({ kind }: { kind: DetailKind }) {
                     to="/$locale/suggest"
                     params={{ locale }}
                     search={{ kind: 'recognition', miracleId: query.data.id }}
-                    className="mt-2 inline-block text-sm text-accent-text"
+                    className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-accent-text no-underline hover:underline"
                   >
                     {t('standing.suggest')}
                   </Link>
@@ -118,34 +126,6 @@ export function EntityDetailPage({ kind }: { kind: DetailKind }) {
                 </Prose>
               ) : (
                 <EmptyState message={t('slots.bodyEmpty')} />
-              )}
-
-              {kind === 'miracle' && query.data.location && (
-                <>
-                  <SectionRule label={t('slots.location')} />
-                  <MiracleMap
-                    className="h-64"
-                    label={t('slots.location')}
-                    openLabel={t('miracles.open')}
-                    fitToPoints
-                    points={[
-                      {
-                        id: query.data.id,
-                        label: query.data.label,
-                        placeName: query.data.placeName ?? null,
-                        latitude: query.data.location.latitude,
-                        longitude: query.data.location.longitude,
-                        precision: query.data.location.precision,
-                        standing: query.data.recognitions?.[0]?.standing ?? null,
-                      },
-                    ]}
-                  />
-                  <p className="mt-2 text-xs text-muted">
-                    {[query.data.placeName, t(`precision.${query.data.location.precision}`)]
-                      .filter(Boolean)
-                      .join(' · ')}
-                  </p>
-                </>
               )}
 
               <SectionRule label={t('slots.citations')} />
@@ -166,6 +146,37 @@ export function EntityDetailPage({ kind }: { kind: DetailKind }) {
               )}
             </div>
 
+            <div className="flex flex-col gap-8 lg:sticky lg:top-24 lg:self-start">
+              {kind === 'miracle' && query.data.location && (
+                <section className="flex flex-col gap-2.5">
+                  <h2 className="eyebrow text-muted">{t('slots.location')}</h2>
+                  <MiracleMap
+                    className="h-64 lg:h-72"
+                    quiet
+                    fitMaxZoom={5}
+                    label={t('slots.location')}
+                    openLabel={t('miracles.open')}
+                    fitToPoints
+                    points={[
+                      {
+                        id: query.data.id,
+                        label: query.data.label,
+                        placeName: query.data.placeName ?? null,
+                        latitude: query.data.location.latitude,
+                        longitude: query.data.location.longitude,
+                        precision: query.data.location.precision,
+                        standing: query.data.recognitions?.[0]?.standing ?? null,
+                      },
+                    ]}
+                  />
+                  <p className="text-sm text-muted">
+                    {[query.data.placeName, t(`precision.${query.data.location.precision}`)]
+                      .filter(Boolean)
+                      .join(' · ')}
+                  </p>
+                </section>
+              )}
+
             <RelationRail
               title={t('slots.relations')}
               emptyMessage={t('slots.relationsEmpty')}
@@ -180,16 +191,20 @@ export function EntityDetailPage({ kind }: { kind: DetailKind }) {
                     <span className="text-[0.65rem] uppercase tracking-label text-muted">
                       {t(`chips.${edge.relatedEntityType}`)}
                     </span>
-                    <span className="font-serif leading-tight text-text">
+                    <span className="font-display text-xl font-semibold leading-tight text-text">
                       {edge.label}
                     </span>
                   </Link>
                 ),
               }))}
             />
+            </div>
           </div>
 
-          <footer className="border-t border-border pt-3 text-xs text-muted">
+          <footer className="flex flex-wrap gap-x-6 gap-y-1 border-t border-border pt-4 text-xs text-muted">
+            <span>
+              {t('detail.contentLocale')}: {query.data.locale}
+            </span>
             <span className="font-mono">{query.data.id}</span>
           </footer>
         </>

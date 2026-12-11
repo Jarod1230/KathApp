@@ -134,10 +134,10 @@ export function SearchPage() {
   }
 
   return (
-    <section className="flex flex-col gap-5">
+    <section className="flex flex-col gap-8">
       <PageHeader title={t('search.title')} />
 
-      <form className="flex flex-wrap items-end gap-3" onSubmit={onSubmit}>
+      <form className="card flex flex-wrap items-end gap-3 p-5 md:p-6" onSubmit={onSubmit}>
         <div className="min-w-[14rem] flex-1">
           <TextField
             label={t('search.q')}
@@ -191,13 +191,13 @@ export function SearchPage() {
                 hit={hit}
                 locale={locale}
                 contentLocale={contentLocale}
-                className="grid grid-cols-[80px_minmax(0,1fr)] items-baseline gap-4 border-b border-border py-5 no-underline"
+                className="-mx-3 grid grid-cols-[88px_minmax(0,1fr)] items-baseline gap-4 rounded-md border-b border-border px-3 py-5 no-underline transition-colors hover:bg-surface"
               >
                 <span className="text-[0.65rem] uppercase tracking-label text-muted">
                   {t(`chips.${hit.entityType}`)}
                 </span>
                 <span>
-                  <span className="block font-serif text-xl leading-tight text-text">
+                  <span className="block font-display text-2xl font-semibold leading-tight text-text">
                     {hit.label}
                   </span>
                   {hit.snippet ? (
@@ -213,7 +213,7 @@ export function SearchPage() {
       )}
 
       {!query.isLoading && (paging.hasPrevious || paging.hasNext) && (
-        <nav aria-label={t('search.pager')} className="flex items-center gap-3">
+        <nav aria-label={t('search.pager')} className="flex items-center justify-center gap-4 pt-2">
           <Button
             variant="secondary"
             disabled={!paging.hasPrevious}

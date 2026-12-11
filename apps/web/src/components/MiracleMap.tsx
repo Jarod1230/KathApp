@@ -2,13 +2,18 @@ import { useEffect, useRef } from 'react';
 import L from 'leaflet';
 import 'leaflet/dist/leaflet.css';
 import type { BoundingBox, MiraclePoint } from '@kathapp/shared';
-import { tileConfig } from '../lib/mapConfig';
-import { STANDING_COLOR_VAR, markerShape, standingKey } from '../lib/recognition';
+import { BASEMAP_ATTRIBUTION, BASEMAP_MAX_ZOOM, tileConfig } from '../lib/mapConfig';
+import { markerShape, standingKey } from '../lib/recognition';
+import { loadBasemap } from '../lib/basemap';
 
 /**
  * Leaflet used directly. react-leaflet is under the Hippocratic License,
  * which is not GPL-3.0 compatible (ADR 0006), and the wrapper would save
  * little here.
+ *
+ * The basemap is drawn from bundled Natural Earth data and styled through
+ * CSS classes (global.css), so it follows the light and dark theme without
+ * redrawing. Marker colours come from the same stylesheet.
  */
 export interface MiracleMapProps {
   points: MiraclePoint[];
@@ -22,12 +27,11 @@ export interface MiracleMapProps {
   openLabel: string;
   /** Fit the view to the points once they first arrive. */
   fitToPoints?: boolean;
+  /** Upper zoom bound when fitting; a single point would otherwise zoom far in. */
+  fitMaxZoom?: number;
+  /** Disable scroll-wheel zoom, for small maps inside a scrolling page. */
+  quiet?: boolean;
   className?: string;
-}
-
-function cssVar(name: string): string {
-  const value = getComputedStyle(document.documentElement).getPropertyValue(name);
-  return value.trim() || '#888888';
 }
 
 function toBox(bounds: L.LatLngBounds): BoundingBox {
@@ -48,10 +52,12 @@ function popupContent(
 ): HTMLElement {
   const root = document.createElement('div');
   const title = document.createElement('strong');
+  title.className = 'kath-popup-title';
   title.textContent = point.label;
   root.appendChild(title);
   if (point.placeName) {
     const place = document.createElement('div');
+    place.className = 'kath-popup-place';
     place.textContent = point.placeName;
     root.appendChild(place);
   }
@@ -71,6 +77,8 @@ export function MiracleMap({
   onSelect,
   openLabel,
   fitToPoints = false,
+  fitMaxZoom = 6,
+  quiet = false,
   className,
 }: MiracleMapProps) {
   const containerRef = useRef<HTMLDivElement | null>(null);
@@ -84,21 +92,57 @@ export function MiracleMap({
     if (!containerRef.current) return;
     const tiles = tileConfig(import.meta.env);
     const map = L.map(containerRef.current, {
-      center: [30, 10],
+      center: [35, 10],
       zoom: 2,
-      worldCopyJump: true,
+      minZoom: 1,
+      maxZoom: tiles ? 18 : BASEMAP_MAX_ZOOM,
+      maxBounds: [
+        [-80, -220],
+        [86, 220],
+      ],
+      maxBoundsViscosity: 0.8,
+      scrollWheelZoom: !quiet,
+      zoomSnap: 0.5,
+      attributionControl: true,
     });
-    L.tileLayer(tiles.url, { attribution: tiles.attribution, maxZoom: 18 }).addTo(map);
+    map.attributionControl.setPrefix(false);
+    map.attributionControl.addAttribution(BASEMAP_ATTRIBUTION);
+
+    const basemapPane = map.createPane('kath-basemap');
+    basemapPane.style.zIndex = '150';
+    let cancelled = false;
+    void loadBasemap().then(({ land, borders, coast, graticule }) => {
+      if (cancelled) return;
+      const renderer = L.svg({ pane: 'kath-basemap', padding: 0.5 });
+      // `renderer` is a valid Path option that @types/leaflet omits from
+      // GeoJSONOptions; it puts the basemap into its own pane.
+      const add = (data: Parameters<typeof L.geoJSON>[0], className: string) =>
+        L.geoJSON(data, {
+          pane: 'kath-basemap',
+          interactive: false,
+          style: () => ({ className, interactive: false }),
+          renderer,
+        } as L.GeoJSONOptions).addTo(map);
+      add(graticule, 'kath-graticule');
+      add(land, 'kath-land');
+      add(borders, 'kath-borders');
+      add(coast, 'kath-coast');
+    });
+
+    if (tiles) {
+      L.tileLayer(tiles.url, { attribution: tiles.attribution, maxZoom: 18 }).addTo(map);
+    }
     layerRef.current = L.layerGroup().addTo(map);
     map.on('moveend', () => callbacks.current.onBoundsChange?.(toBox(map.getBounds())));
     mapRef.current = map;
     return () => {
+      cancelled = true;
       map.remove();
       mapRef.current = null;
       layerRef.current = null;
       fittedRef.current = false;
     };
-  }, []);
+  }, [quiet]);
 
   useEffect(() => {
     const map = mapRef.current;
@@ -107,28 +151,29 @@ export function MiracleMap({
     layer.clearLayers();
 
     for (const point of points) {
-      const color = cssVar(STANDING_COLOR_VAR[standingKey(point.standing)]);
+      const key = standingKey(point.standing);
       const shape = markerShape(point.precision);
       const latLng: L.LatLngTuple = [point.latitude, point.longitude];
       const marker =
         shape.kind === 'point'
           ? L.circleMarker(latLng, {
               radius: 7,
-              color: '#ffffff',
-              weight: 2,
-              fillColor: color,
-              fillOpacity: 0.95,
+              className: `kath-marker kath-marker--${key}`,
             })
-          : L.circle(latLng, {
-              radius: shape.radiusMeters,
-              color,
-              weight: 2,
-              dashArray: '4 4',
-              fillColor: color,
-              fillOpacity: 0.15,
-            });
+          : L.featureGroup([
+              L.circle(latLng, {
+                radius: shape.radiusMeters,
+                className: `kath-area kath-area--${key}`,
+              }),
+              // A dashed ring of fixed screen size, so an approximate place
+              // stays visible at world zoom where its area is a few pixels.
+              L.circleMarker(latLng, {
+                radius: 9,
+                className: `kath-area kath-area--${key} kath-area-ring`,
+              }),
+            ]);
       marker
-        .bindTooltip(point.label)
+        .bindTooltip(point.label, { direction: 'top', offset: [0, -8] })
         .bindPopup(() => popupContent(point, openLabel, callbacks.current.onSelect))
         .addTo(layer);
     }
@@ -136,9 +181,9 @@ export function MiracleMap({
     if (fitToPoints && !fittedRef.current && points.length > 0) {
       fittedRef.current = true;
       const bounds = L.latLngBounds(points.map((p) => [p.latitude, p.longitude]));
-      map.fitBounds(bounds, { padding: [32, 32], maxZoom: 9 });
+      map.fitBounds(bounds, { padding: [48, 48], maxZoom: fitMaxZoom });
     }
-  }, [points, openLabel, fitToPoints]);
+  }, [points, openLabel, fitToPoints, fitMaxZoom]);
 
   return (
     <div
@@ -146,7 +191,7 @@ export function MiracleMap({
       role="region"
       aria-label={label}
       data-testid="miracle-map"
-      className={`z-0 overflow-hidden rounded-md border border-border ${className ?? 'h-[28rem]'}`}
+      className={`kath-map z-0 overflow-hidden rounded-lg border border-border shadow-elev-1 ${className ?? 'h-[28rem]'}`}
     />
   );
 }

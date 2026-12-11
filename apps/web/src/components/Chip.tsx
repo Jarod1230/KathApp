@@ -2,7 +2,7 @@ import { useTranslation } from 'react-i18next';
 import type { PublicEntityKind, SuggestionStatus } from '@kathapp/shared';
 
 const BASE =
-  'inline-flex items-center rounded-sm px-2 py-0.5 text-xs uppercase tracking-label';
+  'inline-flex items-center rounded-full border border-border px-2.5 py-0.5 text-[0.6875rem] font-semibold uppercase tracking-label';
 
 export function EntityKindChip({ kind }: { kind: PublicEntityKind }) {
   const { t } = useTranslation('entity');

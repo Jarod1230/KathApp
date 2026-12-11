@@ -9,7 +9,7 @@ import {
   standingsFromParam,
   standingsToParam,
 } from '../src/lib/recognition';
-import { DEFAULT_TILE_URL, tileConfig } from '../src/lib/mapConfig';
+import { tileConfig } from '../src/lib/mapConfig';
 
 describe('standing helpers', () => {
   it('shows a missing standing as unknown, never as a decision', () => {
@@ -71,10 +71,10 @@ describe('markerShape', () => {
 });
 
 describe('tileConfig', () => {
-  it('falls back to OpenStreetMap with its attribution', () => {
-    const config = tileConfig({});
-    expect(config.url).toBe(DEFAULT_TILE_URL);
-    expect(config.attribution).toContain('OpenStreetMap');
+  it('uses no tile server unless one is configured', () => {
+    // The built-in basemap needs none; a default third-party server would
+    // send every visitor's address there without anyone deciding so.
+    expect(tileConfig({})).toBeNull();
   });
 
   it('uses a configured provider', () => {
@@ -88,10 +88,10 @@ describe('tileConfig', () => {
 
   it('never drops the attribution for a custom provider', () => {
     const config = tileConfig({ VITE_MAP_TILE_URL: 'https://tiles.example.org/{z}/{x}/{y}.png' });
-    expect(config.attribution.length).toBeGreaterThan(0);
+    expect(config?.attribution.length).toBeGreaterThan(0);
   });
 
   it('ignores a blank URL', () => {
-    expect(tileConfig({ VITE_MAP_TILE_URL: '  ' }).url).toBe(DEFAULT_TILE_URL);
+    expect(tileConfig({ VITE_MAP_TILE_URL: '  ' })).toBeNull();
   });
 });

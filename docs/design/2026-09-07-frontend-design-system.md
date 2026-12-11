@@ -1,6 +1,6 @@
 # Entwurf — Gestaltungsschicht für `apps/web`
 
-- **Status:** Zur Abstimmung
+- **Status:** Zur Abstimmung — Gestaltungsrichtung und Grundsätze am 2026-12-11 abgelöst durch [2026-12-11-gestaltung-neu.md](2026-12-11-gestaltung-neu.md)
 - **Datum:** 2026-09-07
 - **Betrifft:** nur `apps/web` und `docs/`
 - **Kein ADR nötig:** Contract-v1, Persistenz, Rollen und Extension Points bleiben unberührt. Es ändert sich, wie Daten dargestellt werden, nicht welche.

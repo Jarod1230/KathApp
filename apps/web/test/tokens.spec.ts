@@ -27,10 +27,12 @@ describe('design tokens', () => {
   it('keeps both dark blocks carrying the same tokens', () => {
     // The dark values are declared twice, once per selector. If one gains a
     // token the other lacks, one route into dark mode renders half-themed.
-    const blocks = [...css.matchAll(/\{([^{}]*--color-bg[^{}]*)\}/g)]
-      .map((m) => m[1])
-      .filter((body) => body.includes('#0f1419'));
-    expect(blocks.length).toBe(2);
+    // Three blocks declare --color-bg: the light default first, then the two
+    // dark ones (system preference, explicit choice).
+    const all = [...css.matchAll(/\{([^{}]*--color-bg[^{}]*)\}/g)].map((m) => m[1]);
+    expect(all.length).toBe(3);
+    const blocks = all.slice(1);
+    expect(blocks[0]).toContain('--color-bg');
     const names = blocks.map((body) =>
       [...body.matchAll(/(--[a-z0-9-]+)\s*:/g)]
         .map((m) => m[1])
