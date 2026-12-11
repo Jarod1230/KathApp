@@ -13,10 +13,15 @@ import type { CitationView } from '@kathapp/shared';
 export function Citation({
   citation,
   children,
+  externalUrl,
+  externalLabel,
 }: {
-  citation: CitationView;
+  citation: Pick<CitationView, 'locus' | 'excerpt' | 'excerptLatin'>;
   /** The source link, already built by the caller so routing survives. */
   children: ReactNode;
+  /** The original document on the web, opened in a new tab. */
+  externalUrl?: string | null;
+  externalLabel?: string;
 }) {
   return (
     <div className="relative mb-5 flex flex-col gap-2.5 rounded-r-md border-l-2 border-accent/50 bg-surface py-4 pl-5 pr-4 shadow-elev-1 transition-colors hover:border-accent">
@@ -36,6 +41,16 @@ export function Citation({
         <Slot className="font-medium text-text underline-offset-4 hover:underline">
           {children}
         </Slot>
+        {externalUrl ? (
+          <a
+            href={externalUrl}
+            rel="noopener noreferrer"
+            target="_blank"
+            className="ml-auto shrink-0 font-semibold text-accent-text underline-offset-4 hover:underline"
+          >
+            {externalLabel ?? 'Original'} ↗
+          </a>
+        ) : null}
       </p>
     </div>
   );

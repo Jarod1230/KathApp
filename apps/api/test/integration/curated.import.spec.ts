@@ -24,6 +24,7 @@ function stub(): CuratedDataset {
         language: 'en',
         url: 'https://www.vatican.va/stub-test-only',
         title: { de: 'Stub-Quelle (Test)', en: 'Stub source (test)' },
+        notes: { de: 'Stub-Beschreibung (Test)', en: 'Stub description (test)' },
       },
     ],
     saints: [

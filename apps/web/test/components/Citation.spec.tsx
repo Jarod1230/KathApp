@@ -76,4 +76,25 @@ describe('Citation', () => {
     );
     expect(container.querySelector('[lang="la"]')).toBeNull();
   });
+
+  it('links the original document in a new tab when the source has a URL', () => {
+    render(
+      <Citation
+        citation={citation()}
+        externalUrl="https://www.vatican.va/stub-test-only"
+        externalLabel="Original"
+      >
+        {link('s1')}
+      </Citation>,
+    );
+    const original = screen.getByRole('link', { name: /Original/ });
+    expect(original.getAttribute('href')).toBe('https://www.vatican.va/stub-test-only');
+    expect(original.getAttribute('target')).toBe('_blank');
+    expect(original.getAttribute('rel')).toContain('noopener');
+  });
+
+  it('offers no original link when the source has none', () => {
+    render(<Citation citation={citation()}>{link('s1')}</Citation>);
+    expect(screen.queryByRole('link', { name: /Original/ })).toBeNull();
+  });
 });

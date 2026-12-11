@@ -127,15 +127,20 @@ export async function seedRecognition(opts: {
   determination?: string;
   createdAt?: Date;
   authority?: TranslationInput[];
+  /** Cite this existing source instead of seeding a fresh one. */
+  sourceId?: string;
+  locus?: string;
 }): Promise<string> {
-  const sourceId = await seedSource({
-    status: opts.sourceStatus ?? PublishStatus.published,
-    deleted: opts.sourceDeleted,
-  });
+  const sourceId =
+    opts.sourceId ??
+    (await seedSource({
+      status: opts.sourceStatus ?? PublishStatus.published,
+      deleted: opts.sourceDeleted,
+    }));
   const citation = await prisma().citation.create({
     data: {
       sourceId,
-      locus: 'p. 1 (stub)',
+      locus: opts.locus ?? 'p. 1 (stub)',
       entityType: EntityType.recognition,
       deletedAt: opts.citationDeleted ? new Date() : null,
     },

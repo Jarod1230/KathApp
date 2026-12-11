@@ -165,6 +165,20 @@ const imageCreditItem = {
   },
 };
 
+const sourceUsage = {
+  type: 'object',
+  additionalProperties: false,
+  required: ['entityType', 'id', 'label', 'locus', 'excerpt', 'viaRecognition'],
+  properties: {
+    entityType: { type: 'string', enum: ['saint', 'miracle'] },
+    id: { type: 'string' },
+    label: { type: 'string' },
+    locus: { type: 'string' },
+    excerpt: nullableString,
+    viaRecognition: { type: 'boolean' },
+  },
+};
+
 const edgeChip = {
   type: 'object',
   required: ['id', 'type', 'relatedEntityType', 'relatedId', 'label'],
@@ -350,6 +364,8 @@ const schemas = {
       recognitions: { type: 'array', items: recognitionView },
       // Saints and miracles (ADR 0007).
       images: { type: 'array', items: imageView },
+      // Sources only (ADR 0009).
+      citedBy: { type: 'array', items: sourceUsage },
     },
   },
 

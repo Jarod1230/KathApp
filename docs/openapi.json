@@ -1833,6 +1833,48 @@
                           }
                         }
                       }
+                    },
+                    "citedBy": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "required": [
+                          "entityType",
+                          "id",
+                          "label",
+                          "locus",
+                          "excerpt",
+                          "viaRecognition"
+                        ],
+                        "properties": {
+                          "entityType": {
+                            "type": "string",
+                            "enum": [
+                              "saint",
+                              "miracle"
+                            ]
+                          },
+                          "id": {
+                            "type": "string"
+                          },
+                          "label": {
+                            "type": "string"
+                          },
+                          "locus": {
+                            "type": "string"
+                          },
+                          "excerpt": {
+                            "type": [
+                              "string",
+                              "null"
+                            ]
+                          },
+                          "viaRecognition": {
+                            "type": "boolean"
+                          }
+                        }
+                      }
                     }
                   }
                 }
@@ -3131,6 +3173,48 @@
                           }
                         }
                       }
+                    },
+                    "citedBy": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "required": [
+                          "entityType",
+                          "id",
+                          "label",
+                          "locus",
+                          "excerpt",
+                          "viaRecognition"
+                        ],
+                        "properties": {
+                          "entityType": {
+                            "type": "string",
+                            "enum": [
+                              "saint",
+                              "miracle"
+                            ]
+                          },
+                          "id": {
+                            "type": "string"
+                          },
+                          "label": {
+                            "type": "string"
+                          },
+                          "locus": {
+                            "type": "string"
+                          },
+                          "excerpt": {
+                            "type": [
+                              "string",
+                              "null"
+                            ]
+                          },
+                          "viaRecognition": {
+                            "type": "boolean"
+                          }
+                        }
+                      }
                     }
                   }
                 }
@@ -3865,6 +3949,48 @@
                           "thumbHeight": {
                             "type": "integer",
                             "minimum": 1
+                          }
+                        }
+                      }
+                    },
+                    "citedBy": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "required": [
+                          "entityType",
+                          "id",
+                          "label",
+                          "locus",
+                          "excerpt",
+                          "viaRecognition"
+                        ],
+                        "properties": {
+                          "entityType": {
+                            "type": "string",
+                            "enum": [
+                              "saint",
+                              "miracle"
+                            ]
+                          },
+                          "id": {
+                            "type": "string"
+                          },
+                          "label": {
+                            "type": "string"
+                          },
+                          "locus": {
+                            "type": "string"
+                          },
+                          "excerpt": {
+                            "type": [
+                              "string",
+                              "null"
+                            ]
+                          },
+                          "viaRecognition": {
+                            "type": "boolean"
                           }
                         }
                       }

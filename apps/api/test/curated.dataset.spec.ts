@@ -22,6 +22,7 @@ function valid(): CuratedDataset {
         language: 'en',
         url: 'https://www.vatican.va/stub-test-only',
         title: { de: 'Stub-Quelle (Test)', en: 'Stub source (test)' },
+        notes: { de: 'Stub-Beschreibung (Test)', en: 'Stub description (test)' },
       },
     ],
     saints: [
@@ -147,6 +148,14 @@ describe('validateDataset', () => {
     ]);
   });
 
+  it('rejects a source without a description', () => {
+    const d = valid();
+    delete (d.sources[0] as Partial<(typeof d.sources)[0]>).notes;
+    expect(validateDataset(d)).toEqual([
+      'sources.stub-source: notes is required with "de" and "en"',
+    ]);
+  });
+
   it('rejects coordinates out of range and requires their origin', () => {
     const d = valid();
     d.miracles[0].location = { latitude: 91, longitude: 2, precision: 'locality' };
@@ -187,6 +196,7 @@ describe('validateDataset', () => {
       language: 'en',
       url: 'https://example.org/stub-diocese',
       title: { de: 'Stub-Bistum (Test)', en: 'Stub diocese (test)' },
+      notes: { de: 'Stub (Test)', en: 'Stub (test)' },
     });
     d.miracles[0].recognitions!.push({
       track: 'other',
