@@ -23,7 +23,7 @@ Key vars:
 | `NODE_ENV` | `development` locally. Only ever relaxes a check, never enables one |
 | `AUTH_DEV_LOGIN` | `POST /v1/auth/dev-login` is enabled **only** when this is exactly `true`. Off by default |
 | `VITE_API_URL` | Web → API base URL (default `http://localhost:3000`) |
-| `VITE_MAP_TILE_URL` | Map tile URL template. Default: public OpenStreetMap servers, **development and light use only** per their usage policy. A public deployment must set its own provider |
+| `VITE_MAP_TILE_URL` | Optional map tile URL template. Default: none — the map draws its own basemap from bundled Natural Earth data (public domain), so no visitor request goes to a third party. Set a provider you are allowed to use for street-level detail |
 | `VITE_MAP_TILE_ATTRIBUTION` | Attribution HTML for that provider. Without it the URL itself is shown, so no notice is silently dropped |
 
 ## Copy-paste run (Slice A+B)

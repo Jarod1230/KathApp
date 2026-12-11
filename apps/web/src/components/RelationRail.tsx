@@ -16,15 +16,15 @@ export function RelationRail({
   items: { edge: EdgeChip; link: ReactNode }[];
 }) {
   return (
-    <aside className="flex flex-col gap-2">
-      <h2 className="text-xs uppercase tracking-label text-muted">{title}</h2>
+    <aside className="flex flex-col gap-2.5">
+      <h2 className="eyebrow text-muted">{title}</h2>
       {items.length === 0 ? (
         <p className="text-sm text-muted">{emptyMessage}</p>
       ) : (
         items.map(({ edge, link }) => (
           <Slot
             key={edge.id}
-            className="flex flex-col gap-0.5 border-l-2 border-accent bg-bg px-3 py-2 no-underline"
+            className="card card-interactive flex flex-col gap-1 border-l-2 !border-l-accent px-4 py-3 no-underline"
           >
             {link}
           </Slot>

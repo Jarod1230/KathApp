@@ -463,3 +463,26 @@ beschrieben ist.
 **Belege:** `apps/api/src/openapi/schemas.ts`,
 `apps/api/test/integration/openapi.contract.spec.ts`, PR
 [#22](https://github.com/Jarod1230/KathApp/pull/22).
+
+---
+
+## 2026-12-11 — Länder über der Datumsgrenze malen ein Band über die Karte
+
+**Kontext:** Eigene Grundkarte aus `world-atlas` (Natural Earth) als GeoJSON in
+Leaflet.
+
+**Problem:** Quer über die Weltkarte lagen zwei gerade, landfarbene Bänder.
+Russland und Fidschi haben Ringe, die von +180° auf −180° springen. d3-geo
+rechnet auf der Kugel und kommt damit zurecht; Leaflet zeichnet flach und
+verbindet die beiden Punkte quer über die ganze Welt. Dazu die Antarktis: ihr
+Ring läuft über den Pol, den Web-Mercator nicht abbilden kann.
+
+**Konsequenz:**
+
+- Daten, die für d3-geo gebaut sind, vor der Übergabe an Leaflet an der
+  Datumsgrenze „auswickeln“ (Ringe) bzw. teilen (Linien). Die Antarktis
+  weglassen.
+- Mit der eingebauten Karte immer einen Screenshot der ganzen Welt ansehen; der
+  Fehler fällt bei einem Ausschnitt über Europa nicht auf.
+
+**Belege:** `apps/web/src/lib/basemap.ts`, `apps/web/test/basemap.spec.ts`.

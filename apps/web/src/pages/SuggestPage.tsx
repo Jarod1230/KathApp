@@ -282,7 +282,7 @@ export function SuggestPage() {
         <PageHeader title={t('form.title')} />
         <p className="text-muted">{t('login.required')}</p>
         <form
-          className="flex max-w-lg flex-col gap-4 border border-border bg-surface p-4 md:p-6"
+          className="card flex max-w-lg flex-col gap-4 p-5 md:p-6"
           onSubmit={onDevLogin}
         >
           <TextField

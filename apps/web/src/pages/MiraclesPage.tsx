@@ -14,6 +14,10 @@ import {
   PageHeader,
   StandingBadge,
   StandingDot,
+  IconCalendar,
+  IconList,
+  IconMap,
+  IconPin,
   TextField,
 } from '../components';
 import { MiracleMap } from '../components/MiracleMap';
@@ -84,12 +88,17 @@ export function MiraclesPage() {
   const filters = { q: q || undefined, standing, country: country || undefined };
 
   return (
-    <section className="flex flex-col gap-5">
-      <PageHeader title={t('miracles.title')} byline={t('miracles.intro')} />
+    <section className="flex flex-col gap-8">
+      <PageHeader
+        kicker={t('chips.miracle')}
+        title={t('miracles.title')}
+        lead={t('miracles.intro')}
+        aside={<ViewSwitch view={view} onChange={(v) => go({ view: v === 'map' ? 'map' : undefined })} />}
+      />
 
       <form
         key={`${q}|${country}|${standing.join(',')}`}
-        className="flex flex-col gap-3"
+        className="card flex flex-col gap-5 p-5 md:p-6"
         onSubmit={onSubmit}
         aria-label={t('miracles.filters')}
       >
@@ -102,7 +111,7 @@ export function MiraclesPage() {
               placeholder={t('search.placeholder')}
             />
           </div>
-          <div className="w-56">
+          <div className="w-full sm:w-56">
             <TextField
               label={t('miracles.country')}
               name="country"
@@ -112,24 +121,28 @@ export function MiraclesPage() {
             />
           </div>
         </div>
-        <fieldset className="flex flex-wrap gap-x-4 gap-y-2">
-          <legend className="mb-1 text-xs uppercase tracking-label text-muted">
+        <fieldset className="flex flex-wrap gap-2">
+          <legend className="eyebrow mb-2.5 text-muted">
             {t('miracles.standingFilter')}
           </legend>
           {STANDING_FILTERS.map((value) => (
-            <label key={value} className="inline-flex items-center gap-2 text-sm">
+            <label
+              key={value}
+              className="chip-toggle inline-flex cursor-pointer select-none items-center gap-2 rounded-full px-3.5 py-1.5 text-sm font-medium"
+            >
               <input
                 type="checkbox"
                 name="standing"
                 value={value}
                 defaultChecked={standing.includes(value)}
+                className="sr-only"
               />
               <StandingDot standing={value === 'unknown' ? null : value} />
               {t(`standing.${value}`)}
             </label>
           ))}
         </fieldset>
-        <div className="flex flex-wrap gap-3">
+        <div className="flex flex-wrap gap-3 border-t border-border pt-5">
           <Button type="submit">{t('miracles.apply')}</Button>
           <Button
             type="button"
@@ -140,25 +153,6 @@ export function MiraclesPage() {
           </Button>
         </div>
       </form>
-
-      <div role="tablist" aria-label={t('miracles.view')} className="flex gap-2 border-b border-border">
-        {(['list', 'map'] as const).map((v) => (
-          <button
-            key={v}
-            type="button"
-            role="tab"
-            aria-selected={view === v}
-            onClick={() => go({ view: v === 'map' ? 'map' : undefined })}
-            className={`-mb-px border-b-2 px-3 py-2 text-sm ${
-              view === v
-                ? 'border-accent text-text'
-                : 'border-transparent text-muted hover:text-text'
-            }`}
-          >
-            {v === 'list' ? t('miracles.viewList') : t('miracles.viewMap')}
-          </button>
-        ))}
-      </div>
 
       {view === 'list' ? (
         <MiracleList
@@ -172,6 +166,42 @@ export function MiraclesPage() {
         <MiracleMapView filters={filters} locale={locale} contentLocale={contentLocale} />
       )}
     </section>
+  );
+}
+
+function ViewSwitch({
+  view,
+  onChange,
+}: {
+  view: MiraclesView;
+  onChange: (view: MiraclesView) => void;
+}) {
+  const { t } = useTranslation('entity');
+  return (
+    <div
+      role="tablist"
+      aria-label={t('miracles.view')}
+      className="inline-flex rounded-full border border-border-strong bg-surface p-1 shadow-elev-1"
+    >
+      {(['list', 'map'] as const).map((v) => {
+        const Icon = v === 'list' ? IconList : IconMap;
+        return (
+          <button
+            key={v}
+            type="button"
+            role="tab"
+            aria-selected={view === v}
+            onClick={() => onChange(v)}
+            className={`inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm font-semibold transition-colors ${
+              view === v ? 'bg-ink text-on-ink shadow-elev-1' : 'text-muted hover:text-text'
+            }`}
+          >
+            <Icon className="h-4 w-4" />
+            {v === 'list' ? t('miracles.viewList') : t('miracles.viewMap')}
+          </button>
+        );
+      })}
+    </div>
   );
 }
 
@@ -222,31 +252,41 @@ function MiracleList({
       )}
 
       {items.length > 0 && (
-        <ul className="flex flex-col">
+        <ul className="grid gap-4 md:grid-cols-2">
           {items.map((item) => (
-            <li key={item.id}>
+            <li key={item.id} className="flex">
               <Link
                 to="/$locale/miracles/$id"
                 params={{ locale, id: item.id }}
                 search={{ contentLocale }}
-                className="flex flex-col gap-1 border-b border-border py-5 no-underline"
+                className="card card-interactive flex w-full flex-col gap-3 p-6 no-underline"
               >
-                <span className="font-serif text-xl leading-tight text-text">
+                <StandingBadge
+                  variant="pill"
+                  standing={item.standing}
+                  determination={item.determination}
+                />
+                <span className="font-display text-[1.75rem] font-semibold leading-tight text-text">
                   {item.label}
                 </span>
-                <span className="flex flex-wrap gap-x-4 gap-y-1 text-sm text-muted">
-                  <StandingBadge standing={item.standing} determination={item.determination} />
-                  <span>
-                    {[item.placeName, item.countryCode].filter(Boolean).join(', ') ||
-                      t('miracles.noLocation')}
-                  </span>
-                  {item.approxDate ? <span>{item.approxDate}</span> : null}
-                </span>
                 {item.snippet ? (
-                  <span className="max-w-measure font-serif text-sm leading-prose text-muted">
+                  <span className="line-clamp-3 font-serif text-[0.9375rem] leading-relaxed text-muted">
                     {item.snippet}
                   </span>
                 ) : null}
+                <span className="mt-auto flex flex-wrap gap-x-5 gap-y-1 border-t border-border pt-3 text-[0.8125rem] text-muted">
+                  <span className="inline-flex items-center gap-1.5">
+                    <IconPin className="h-4 w-4" />
+                    {[item.placeName, item.countryCode].filter(Boolean).join(', ') ||
+                      t('miracles.noLocation')}
+                  </span>
+                  {item.approxDate ? (
+                    <span className="inline-flex items-center gap-1.5">
+                      <IconCalendar className="h-4 w-4" />
+                      {item.approxDate}
+                    </span>
+                  ) : null}
+                </span>
               </Link>
             </li>
           ))}
@@ -254,7 +294,7 @@ function MiracleList({
       )}
 
       {(paging.hasPrevious || paging.hasNext) && (
-        <nav aria-label={t('miracles.pager')} className="flex items-center gap-3">
+        <nav aria-label={t('miracles.pager')} className="flex items-center justify-center gap-4 pt-2">
           <Button
             variant="secondary"
             disabled={!paging.hasPrevious}
@@ -300,9 +340,10 @@ function MiracleMapView({
   const points = useMemo(() => query.data?.items ?? [], [query.data]);
 
   return (
-    <div className="flex flex-col gap-3">
+    <div className="flex flex-col gap-4">
       {query.isError && <Banner tone="error">{t('miracles.error')}</Banner>}
 
+      <div className="relative">
       <MiracleMap
         points={points}
         label={t('miracles.mapLabel')}
@@ -316,11 +357,23 @@ function MiracleMapView({
             search: { contentLocale },
           })
         }
-        className="h-[32rem]"
+        className="h-[34rem] md:h-[40rem]"
       />
+        <div className="card pointer-events-none absolute bottom-4 left-4 z-[500] hidden max-w-[15rem] flex-col gap-2 p-4 text-sm sm:flex">
+          <span className="eyebrow text-muted">{t('standing.legend')}</span>
+          {STANDING_FILTERS.map((value) => (
+            <span key={value} className="inline-flex items-center gap-2">
+              <StandingDot standing={value === 'unknown' ? null : value} />
+              {t(`standing.${value}`)}
+            </span>
+          ))}
+          <span className="mt-1 border-t border-border pt-2 text-xs leading-snug text-muted">
+            {t('miracles.precisionNote')}
+          </span>
+        </div>
+      </div>
 
-      <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-muted">
-        <span className="text-xs uppercase tracking-label">{t('standing.legend')}</span>
+      <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-muted sm:hidden">
         {STANDING_FILTERS.map((value) => (
           <span key={value} className="inline-flex items-center gap-1.5">
             <StandingDot standing={value === 'unknown' ? null : value} />
@@ -345,18 +398,19 @@ function MiracleMapView({
 
       {/* The same points as a list: markers are not reachable by keyboard. */}
       {points.length > 0 && (
-        <ul className="grid gap-x-6 gap-y-2 sm:grid-cols-2">
+        <ul className="card grid gap-px overflow-hidden !bg-border sm:grid-cols-2">
           {points.map((p) => (
-            <li key={p.id} className="flex items-baseline gap-2 text-sm">
-              <StandingDot standing={p.standing} />
+            <li key={p.id} className="bg-surface">
               <Link
                 to="/$locale/miracles/$id"
                 params={{ locale, id: p.id }}
                 search={{ contentLocale }}
+                className="flex items-baseline gap-3 px-5 py-3.5 no-underline transition-colors hover:bg-surface-sunken"
               >
-                {p.label}
+                <StandingDot standing={p.standing} />
+                <span className="font-serif font-semibold text-text">{p.label}</span>
+                {p.placeName ? <span className="text-sm text-muted">{p.placeName}</span> : null}
               </Link>
-              {p.placeName ? <span className="text-muted">· {p.placeName}</span> : null}
             </li>
           ))}
         </ul>

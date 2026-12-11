@@ -4,7 +4,7 @@ type Tone = 'error' | 'denied' | 'gates';
 
 const TONES: Record<Tone, string> = {
   error: 'border-danger/40 bg-danger/10 text-danger',
-  denied: 'border-warning/40 bg-warning/10 text-warning',
+  denied: 'border-warning/40 bg-warning/10 text-text',
   // Same palette as `error` on purpose: a failed publish gate is a refusal,
   // not a warning. The tone stays separate so styling can diverge later.
   gates: 'border-danger/40 bg-danger/10 text-danger',
@@ -29,7 +29,7 @@ export function Banner({ tone, title, items, children }: BannerProps) {
     <div
       role="alert"
       data-tone={tone}
-      className={`rounded-sm border p-3 text-sm ${TONES[tone]}`}
+      className={`rounded-md border px-4 py-3 text-sm leading-snug ${TONES[tone]}`}
     >
       {title ? <p className="font-medium">{title}</p> : null}
       {children ? (

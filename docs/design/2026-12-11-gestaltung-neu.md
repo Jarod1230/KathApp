@@ -1,0 +1,50 @@
+# Gestaltung, zweite Fassung — „Pergament und Tinte“
+
+- **Status:** Umgesetzt, Freigabe der Gestaltung durch Jarod steht aus
+- **Datum:** 2026-12-11
+- **Betrifft:** nur `apps/web` und `docs/`
+- **Kein ADR nötig:** Contract-v1, Persistenz, Rollen und Extension Points bleiben unberührt.
+- **Löst ab:** die Abschnitte „Gestaltungsrichtung“, „Grundsätze“ und „Was ausdrücklich nicht dazugehört“ in [2026-09-07-frontend-design-system.md](2026-09-07-frontend-design-system.md). Komponentenschicht, Barrierefreiheit und Prüfregeln von dort gelten weiter.
+
+## Anlass
+
+Jarod (Maintainer) fand die Oberfläche nach den ersten Vorschaubildern „sehr billig“ und hat das Gestaltungsthema ausdrücklich ganz neu aufgemacht. Die erste Fassung war bewusst zurückhaltend: Systemschriften, keine Bilder, kaum Fläche. Das Ergebnis war korrekt, aber gesichtslos — graue Karte ohne Kacheln, kleine Schrift, alles auf einer Ebene.
+
+## Richtung
+
+**Ein modernes Museum, kein Kirchenportal.** Großzügiger Weißraum, eine starke Titelschrift, ruhige Flächen, ein einziger Akzent in Blattgold. Ornament ja, aber geometrisch und sparsam: es schmückt, es behauptet nichts.
+
+Der Einwand der ersten Fassung gegen „sakral und ornamental“ bleibt richtig, wo es um Autorität geht: Die Oberfläche zeigt keine Heiligenbilder, keine Fotos von Orten, keine Symbole, die eine kirchliche Billigung nahelegen. Die Bildsprache ist ausschließlich eigene Liniengeometrie (Rosette, Spitzbogen, Zierlinie).
+
+## Entscheidungen
+
+| Thema | Entscheidung | Warum |
+| --- | --- | --- |
+| Schriften | **Cormorant Garamond** für Titel, **Source Serif 4** für Lesetext, **Inter** für Bedienung | Klassische Antiqua für Würde, eine gut lesbare Textschrift für lange Beschreibungen, eine neutrale Grotesk für Formulare |
+| Schriftquelle | Mit der App ausgeliefert (`@fontsource-variable/*`), kein Font-CDN | Kein Aufruf bei Google o. ä., also keine IP-Adresse an Dritte |
+| Farben hell | Elfenbein `#f6f1e7`, Tinte `#1f1a14`, Blattgold `#b48a2c` | Warm statt klinisch-weiß |
+| Farben dunkel | Nachtblau `#0e1118`, Elfenbeinschrift, helleres Gold | Kein reines Schwarz; Gold bleibt der einzige Akzent |
+| Nachtblau-Band | Startseite und Fußzeile in beiden Themes dunkel (`--color-ink`) | Gibt der Seite Tiefe und einen festen Rahmen |
+| Kirchlicher Stand | Eigene Farbtokens `--color-standing-*`, immer mit Wortlabel | Farbe ist nie das einzige Signal; die Werte sind gegen 3:1 geprüft |
+| Bildsprache | Eigene SVG-Ornamente (`components/Ornament.tsx`), eigene Linien-Icons | Keine Lizenzfragen, keine erfundenen Darstellungen |
+| Heiligenverzeichnis | Initiale im Spitzbogen statt Porträt | Porträts wären entweder Lizenz- oder Erfindungsfragen |
+| Karte | Eigene Grundkarte aus Natural Earth 1:50m (gemeinfrei), eingefärbt passend zum Theme | Kein Kachelserver nötig, keine Anfrage an Dritte, sieht zur App passend aus |
+| Kartenkacheln | Nur noch optional über `VITE_MAP_TILE_URL` | Der bisherige OSM-Standard war laut Nutzungsrichtlinie nur für Entwicklung erlaubt; die offene Frage „welcher Kachelanbieter“ entfällt damit für den Start |
+| Navigation mobil | Menüknopf unter `md`, große Einträge | Die Leiste brach vorher auf zwei Zeilen um |
+| Admin-Link | Aus der Hauptnavigation in die Fußzeile | Besucher brauchen ihn nicht |
+
+## Lizenzen
+
+- Schriften: SIL Open Font License 1.1. Sie werden als eigenständige Dateien neben dem GPL-3.0-Code ausgeliefert (Aggregat), nicht in den Code eingebaut. Die OFL erlaubt das ausdrücklich; sie verbietet nur den Einzelverkauf der Schriften.
+- `world-atlas`, `topojson-client`: ISC. Die Daten selbst (Natural Earth) sind gemeinfrei; die Nennung „Kartengrundlage: Natural Earth“ steht trotzdem in der Karte und in der Fußzeile.
+- Ornamente und Icons: für dieses Projekt gezeichnet, GPL-3.0 wie der Code.
+
+## Grenzen der eingebauten Karte
+
+Natural Earth 1:50m kennt Küsten und Staatsgrenzen, keine Straßen und Ortsnamen. Die Karte zoomt deshalb höchstens bis Stufe 8. Wer Straßenebene will, setzt einen Kachelanbieter; die Kacheln liegen dann über der Grundkarte.
+
+## Offene Punkte für Jarod
+
+- Gefällt die Richtung (Elfenbein/Nachtblau/Gold, Antiqua-Titel)? Alternativen wären ein kühleres, helleres Schema oder ein kräftigerer Akzent (z. B. Weinrot).
+- Reicht die eingebaute Karte, oder soll für Straßenebene ein Kachelanbieter eingerichtet werden (meist kostenpflichtig ab einer gewissen Nutzung)?
+- Echte Bilder (z. B. gemeinfreie Fotos von Wallfahrtsorten) wären möglich, bräuchten aber pro Bild Quelle und Lizenz über den Vorschlagsweg. Bewusst nicht Teil dieser Fassung.

@@ -8,11 +8,32 @@ body,
   min-height: 100%;
 }
 
+html {
+  -webkit-text-size-adjust: 100%;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  scroll-padding-top: 5rem;
+}
+
 body {
   margin: 0;
   font-family: var(--font-sans);
+  font-feature-settings: 'cv11', 'ss01';
   background: var(--color-bg);
   color: var(--color-text);
+}
+
+::selection {
+  background: color-mix(in srgb, var(--color-accent) 35%, transparent);
+  color: var(--color-text);
+}
+
+a {
+  color: inherit;
+  text-decoration-color: color-mix(in srgb, var(--color-accent) 70%, transparent);
+  text-underline-offset: 0.2em;
+  text-decoration-thickness: 1px;
 }
 
 :focus-visible {
@@ -31,15 +52,275 @@ body {
   }
 }
 
+@layer components {
+  /* Small caps-like label used above titles and as section names. */
+  .eyebrow {
+    font-family: var(--font-sans);
+    font-size: var(--text-xs);
+    font-weight: 600;
+    letter-spacing: var(--tracking-label);
+    text-transform: uppercase;
+  }
+
+  /* Card surface: one definition, so cards look alike everywhere. */
+  .card {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--elev-1);
+  }
+
+  .card-interactive {
+    transition:
+      border-color 160ms ease,
+      box-shadow 160ms ease,
+      transform 160ms ease;
+  }
+
+  .card-interactive:hover {
+    border-color: var(--color-border-strong);
+    box-shadow: var(--elev-2);
+    transform: translateY(-1px);
+  }
+
+  /* Tinted pill for a church standing; the tint comes from --pill-color. */
+  .standing-pill {
+    background: color-mix(in srgb, var(--pill-color) 12%, transparent);
+    border: 1px solid color-mix(in srgb, var(--pill-color) 35%, transparent);
+  }
+
+  /* A filter chip built on a real checkbox (kept for keyboard and screen
+     readers), styled through :has(). */
+  .chip-toggle {
+    border: 1px solid var(--color-border-strong);
+    background: var(--color-surface);
+    transition:
+      background-color 140ms ease,
+      border-color 140ms ease;
+  }
+
+  .chip-toggle:hover {
+    border-color: var(--color-text-muted);
+  }
+
+  .chip-toggle:has(input:checked) {
+    background: color-mix(in srgb, var(--color-accent) 16%, var(--color-surface));
+    border-color: var(--color-accent);
+  }
+
+  .chip-toggle:has(input:focus-visible) {
+    outline: 2px solid var(--color-focus);
+    outline-offset: 2px;
+  }
+
+  /* Hero and footer: the midnight band with a faint gold glow. */
+  .ink-band {
+    background:
+      radial-gradient(
+        ellipse 70% 90% at 85% 10%,
+        color-mix(in srgb, var(--color-ink-accent) 14%, transparent),
+        transparent 70%
+      ),
+      radial-gradient(
+        ellipse 60% 70% at 0% 100%,
+        color-mix(in srgb, #3a4a8a 22%, transparent),
+        transparent 70%
+      ),
+      var(--color-ink);
+    color: var(--color-on-ink);
+  }
+
+  /* Prose links inside reading text. */
+  .prose-link {
+    text-decoration: underline;
+    text-decoration-color: color-mix(in srgb, var(--color-accent) 60%, transparent);
+  }
+}
+
+/* ---------- Map (Leaflet) ---------- */
+
+.kath-map.leaflet-container {
+  background: var(--map-water);
+  font-family: var(--font-sans);
+}
+
+.kath-map .kath-land {
+  fill: var(--map-land);
+  fill-opacity: 1;
+  stroke: none;
+}
+
+.kath-map .kath-coast {
+  fill: none;
+  stroke: var(--map-coast);
+  stroke-width: 0.8;
+}
+
+.kath-map .kath-borders {
+  fill: none;
+  stroke: var(--map-border);
+  stroke-width: 0.7;
+  stroke-dasharray: 2 2;
+}
+
+.kath-map .kath-graticule {
+  fill: none;
+  stroke: var(--map-border);
+  stroke-opacity: 0.35;
+  stroke-width: 0.5;
+}
+
+.kath-marker {
+  stroke: var(--map-marker-ring);
+  stroke-width: 2.5;
+  fill-opacity: 1;
+  transition: stroke-width 120ms ease;
+}
+
+.kath-marker:hover {
+  stroke-width: 4;
+}
+
+.kath-area {
+  stroke-width: 1.5;
+  stroke-dasharray: 5 4;
+  fill-opacity: 0.16;
+}
+
+.kath-area-ring {
+  stroke-width: 2;
+  stroke-dasharray: 3 3;
+  fill-opacity: 0.3;
+}
+
+.kath-marker--approved,
+.kath-area--approved {
+  fill: var(--color-standing-approved);
+}
+.kath-area--approved {
+  stroke: var(--color-standing-approved);
+}
+.kath-marker--under_examination,
+.kath-area--under_examination {
+  fill: var(--color-standing-under-examination);
+}
+.kath-area--under_examination {
+  stroke: var(--color-standing-under-examination);
+}
+.kath-marker--cautioned,
+.kath-area--cautioned {
+  fill: var(--color-standing-cautioned);
+}
+.kath-area--cautioned {
+  stroke: var(--color-standing-cautioned);
+}
+.kath-marker--not_approved,
+.kath-area--not_approved {
+  fill: var(--color-standing-not-approved);
+}
+.kath-area--not_approved {
+  stroke: var(--color-standing-not-approved);
+}
+.kath-marker--unknown,
+.kath-area--unknown {
+  fill: var(--color-standing-unknown);
+}
+.kath-area--unknown {
+  stroke: var(--color-standing-unknown);
+}
+
+.kath-map .leaflet-control-zoom {
+  border: 1px solid var(--color-border) !important;
+  border-radius: var(--radius-md) !important;
+  overflow: hidden;
+  box-shadow: var(--elev-1) !important;
+}
+
+.kath-map .leaflet-control-zoom a {
+  background: var(--color-surface);
+  color: var(--color-text);
+  border-bottom-color: var(--color-border);
+  width: 34px;
+  height: 34px;
+  line-height: 32px;
+}
+
+.kath-map .leaflet-control-zoom a:hover {
+  background: var(--color-surface-sunken);
+}
+
+.kath-map .leaflet-control-attribution {
+  background: color-mix(in srgb, var(--color-surface) 85%, transparent);
+  color: var(--color-text-muted);
+  font-size: 10px;
+  border-top-left-radius: var(--radius-sm);
+}
+
+.kath-map .leaflet-control-attribution a {
+  color: var(--color-text);
+}
+
+.kath-map .leaflet-popup-content-wrapper,
+.kath-map .leaflet-popup-tip {
+  background: var(--color-surface);
+  color: var(--color-text);
+  box-shadow: var(--elev-2);
+}
+
+.kath-map .leaflet-popup-content-wrapper {
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+}
+
+.kath-map .leaflet-popup-content {
+  margin: 0.875rem 1rem;
+  font-size: var(--text-sm);
+  line-height: 1.45;
+}
+
+.kath-map .leaflet-popup-close-button {
+  color: var(--color-text-muted) !important;
+}
+
+.kath-map .leaflet-tooltip {
+  background: var(--color-ink);
+  color: var(--color-on-ink);
+  border: 0;
+  border-radius: var(--radius-sm);
+  box-shadow: var(--elev-2);
+  font-family: var(--font-sans);
+  font-size: var(--text-xs);
+  padding: 0.3rem 0.55rem;
+}
+
+.kath-map .leaflet-tooltip-top::before {
+  border-top-color: var(--color-ink);
+}
+
+.kath-popup-title {
+  display: block;
+  font-family: var(--font-serif);
+  font-size: var(--text-base);
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.kath-popup-place {
+  color: var(--color-text-muted);
+  margin-top: 0.125rem;
+}
+
 /* Leaflet popup action (MiracleMap). Built as a DOM button, styled here. */
 .kath-map-open {
-  margin-top: 0.5rem;
+  margin-top: 0.625rem;
   display: inline-block;
+  border: 0;
   border-radius: var(--radius-sm);
   background: var(--color-accent);
   color: var(--color-on-accent);
-  padding: 0.25rem 0.75rem;
+  padding: 0.35rem 0.8rem;
   font-size: var(--text-sm);
+  font-weight: 600;
   cursor: pointer;
 }
 
