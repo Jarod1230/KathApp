@@ -4,6 +4,8 @@ import { useTranslation } from 'react-i18next';
 import { useAuth } from '../lib/auth';
 import { ThemeToggle } from '../components/ThemeToggle';
 import { Emblem, IconClose, IconMenu } from '../components/Ornament';
+import { CONTRIBUTIONS_ENABLED } from '../lib/features';
+import { LegalLinks } from '../components/LegalLinks';
 
 const NAV_LINK =
   'relative rounded-md px-3 py-2 text-[0.9375rem] font-medium text-muted no-underline transition-colors hover:text-text';
@@ -12,7 +14,7 @@ const NAV_ACTIVE =
 
 function useNavItems(locale: string) {
   const { t } = useTranslation('common');
-  return [
+  const items = [
     {
       key: 'home',
       node: (cls: string, active: string, onClick?: () => void) => (
@@ -99,6 +101,7 @@ function useNavItems(locale: string) {
       ),
     },
   ];
+  return CONTRIBUTIONS_ENABLED ? items : items.filter((item) => item.key !== 'suggest');
 }
 
 function Wordmark({ locale, tone = 'default' }: { locale: string; tone?: 'default' | 'ink' }) {
@@ -154,7 +157,7 @@ export function PublicShell() {
               <span className="hidden max-w-[14rem] truncate lg:inline">
                 {user.email} · {user.role}
               </span>
-            ) : ready ? (
+            ) : ready && CONTRIBUTIONS_ENABLED ? (
               <Link
                 to="/$locale/suggest"
                 params={{ locale }}
@@ -192,7 +195,7 @@ export function PublicShell() {
               ))}
               <div className="mt-3 flex items-center gap-3 border-t border-border px-3 pt-4">
                 <ThemeToggle />
-                {ready && !user ? (
+                {ready && !user && CONTRIBUTIONS_ENABLED ? (
                   <Link
                     to="/$locale/suggest"
                     params={{ locale }}
@@ -203,6 +206,11 @@ export function PublicShell() {
                   </Link>
                 ) : null}
               </div>
+              <LegalLinks
+                locale={locale}
+                className="mt-3 flex gap-4 px-3 pb-1 text-sm text-muted [&_a]:text-muted [&_a]:no-underline"
+                onNavigate={() => setMenuOpen(false)}
+              />
             </nav>
           </div>
         ) : null}
@@ -275,18 +283,20 @@ function SiteFooter({ locale }: { locale: string }) {
             </Link>
           </li>
         </FooterLinks>
-        <FooterLinks title={t('footer.contribute')}>
-          <li>
-            <Link to="/$locale/suggest" params={{ locale }}>
-              {t('nav.suggest')}
-            </Link>
-          </li>
-          <li>
-            <Link to="/admin/$locale" params={{ locale }}>
-              {t('nav.admin')}
-            </Link>
-          </li>
-        </FooterLinks>
+        {CONTRIBUTIONS_ENABLED ? (
+          <FooterLinks title={t('footer.contribute')}>
+            <li>
+              <Link to="/$locale/suggest" params={{ locale }}>
+                {t('nav.suggest')}
+              </Link>
+            </li>
+            <li>
+              <Link to="/admin/$locale" params={{ locale }}>
+                {t('nav.admin')}
+              </Link>
+            </li>
+          </FooterLinks>
+        ) : null}
       </div>
       <div className="border-t border-ink-border">
         <div className="mx-auto flex max-w-6xl flex-wrap justify-between gap-2 px-5 py-5 text-xs text-on-ink-muted md:px-8">
@@ -299,6 +309,7 @@ function SiteFooter({ locale }: { locale: string }) {
             >
               {t('footer.credits')}
             </Link>
+            <LegalLinks locale={locale} className="contents [&_a]:text-on-ink-muted [&_a]:no-underline [&_a:hover]:text-on-ink" />
             <span>{t('footer.mapData')}</span>
           </span>
         </div>
@@ -306,3 +317,4 @@ function SiteFooter({ locale }: { locale: string }) {
     </footer>
   );
 }
+

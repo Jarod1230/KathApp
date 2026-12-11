@@ -22,9 +22,12 @@ Key vars:
 | `JWT_EXPIRES_IN` | Access token TTL (default `7d`) |
 | `NODE_ENV` | `development` locally. Only ever relaxes a check, never enables one |
 | `AUTH_DEV_LOGIN` | `POST /v1/auth/dev-login` is enabled **only** when this is exactly `true`. Off by default |
-| `VITE_API_URL` | Web → API base URL (default `http://localhost:3000`) |
+| `VITE_API_URL` | Web → API base URL (default `http://localhost:3000`; `/` = same origin, as in the production image) |
+| `VITE_CONTRIBUTIONS` | `on` shows suggest/login/review links. Anything else hides them (ADR 0010) |
 | `VITE_MAP_TILE_URL` | Optional map tile URL template. Default: none — the map draws its own basemap from bundled Natural Earth data (public domain), so no visitor request goes to a third party. Set a provider you are allowed to use for street-level detail |
 | `VITE_MAP_TILE_ATTRIBUTION` | Attribution HTML for that provider. Without it the URL itself is shown, so no notice is silently dropped |
+
+Production settings and the container image: [`deployment.md`](deployment.md).
 
 ## Copy-paste run (Slice A+B)
 

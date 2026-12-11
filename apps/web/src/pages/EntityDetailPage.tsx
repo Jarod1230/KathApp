@@ -1,4 +1,5 @@
 import { Link, useParams, useSearch } from '@tanstack/react-router';
+import { CONTRIBUTIONS_ENABLED } from '../lib/features';
 import { useQuery } from '@tanstack/react-query';
 import { useTranslation } from 'react-i18next';
 import type { PublicEntityKind } from '@kathapp/shared';
@@ -130,14 +131,16 @@ export function EntityDetailPage({ kind }: { kind: DetailKind }) {
                       </Link>
                     )}
                   />
-                  <Link
-                    to="/$locale/suggest"
-                    params={{ locale }}
-                    search={{ kind: 'recognition', miracleId: query.data.id }}
-                    className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-accent-text no-underline hover:underline"
-                  >
-                    {t('standing.suggest')}
-                  </Link>
+                  {CONTRIBUTIONS_ENABLED ? (
+                    <Link
+                      to="/$locale/suggest"
+                      params={{ locale }}
+                      search={{ kind: 'recognition', miracleId: query.data.id }}
+                      className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-accent-text no-underline hover:underline"
+                    >
+                      {t('standing.suggest')}
+                    </Link>
+                  ) : null}
                 </>
               )}
 

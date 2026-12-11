@@ -17,6 +17,7 @@ wenn du nicht weißt, wo etwas hingehört, ist die Antwort meistens hier.
 | --- | --- |
 | [`development.md`](development.md) | Umgebung einrichten, Skripte, Qualitätstore |
 | [`conventions.md`](conventions.md) | Benennung, i18n-Trennung, API-Form, PR-Regeln |
+| [`deployment.md`](deployment.md) | Livebetrieb: Image, Einstellungen, Server, Checkliste, Anbieter |
 | [`../CONTRIBUTING.md`](../CONTRIBUTING.md) | Ablauf von Branch bis Merge |
 
 ## Nachvollziehen

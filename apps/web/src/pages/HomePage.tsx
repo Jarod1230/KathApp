@@ -1,4 +1,5 @@
 import { useMemo, useState, type FormEvent } from 'react';
+import { LegalLinks } from '../components/LegalLinks';
 import { Link, useNavigate } from '@tanstack/react-router';
 import { keepPreviousData, useQuery } from '@tanstack/react-query';
 import { useTranslation } from 'react-i18next';
@@ -135,6 +136,13 @@ export function HomePage() {
         onBoundsChange={setBox}
         onSelect={open}
         className="absolute inset-0 h-full w-full"
+      />
+
+      {/* Impressum and Datenschutz: the map page has no footer. Phones get
+          them from the menu; the bottom edge there belongs to the list button. */}
+      <LegalLinks
+        locale={locale}
+        className="absolute bottom-1 left-1 z-[550] hidden gap-3 rounded bg-surface/85 px-2 py-0.5 text-xs backdrop-blur md:flex lg:left-[25.5rem] [&_a:hover]:text-text [&_a]:text-muted [&_a]:no-underline"
       />
 
       {/* Top bar: search and standing filter. */}

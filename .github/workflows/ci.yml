@@ -68,3 +68,46 @@ jobs:
       # im PR sichtbar wird. Laeuft nach dem Build, weil sie aus dist/ erzeugt wird.
       - name: OpenAPI in sync
         run: npm run check:openapi
+
+  # Das Produktions-Image (ADR 0010) wird gebaut und gestartet: Migrationen,
+  # kuratierter Import, Web und API unter einer Adresse. Nur dieser Job sieht
+  # das zusammengesetzte System; die Tests oben sehen die Teile.
+  image:
+    runs-on: ubuntu-latest
+
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: kathapp
+          POSTGRES_PASSWORD: kathapp
+          POSTGRES_DB: kathapp
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U kathapp"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build production image
+        run: docker build -t kathapp:ci .
+
+      - name: Start container
+        run: |
+          docker run -d --name kathapp --network host \
+            -e PORT=3000 \
+            -e DATABASE_URL="$DATABASE_URL" \
+            -e JWT_SECRET="$(openssl rand -hex 32)" \
+            -e CORS_ORIGINS=none \
+            kathapp:ci
+
+      - name: Smoke test
+        run: scripts/smoke-test.sh http://127.0.0.1:3000
+
+      - name: Container log
+        if: always()
+        run: docker logs kathapp || true
