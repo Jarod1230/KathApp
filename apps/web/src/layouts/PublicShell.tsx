@@ -129,15 +129,19 @@ export function PublicShell() {
   const { user, ready } = useAuth();
   const [menuOpen, setMenuOpen] = useState(false);
   const items = useNavItems(locale);
-  // The home page opens with a full-bleed hero; every other page gets the
-  // standard content column.
+  // The home page is the full-screen map without a footer; every other page
+  // gets the standard content column.
   const pathname = useRouterState({ select: (s) => s.location.pathname });
   const isHome = /^\/(de|en)\/?$/.test(pathname);
 
   return (
     <div className="flex min-h-screen flex-col bg-bg text-text">
       <header className="sticky top-0 z-40 border-b border-border bg-bg/85 backdrop-blur-md supports-[backdrop-filter]:bg-bg/75">
-        <div className="mx-auto flex h-16 max-w-6xl items-center gap-6 px-5 md:px-8">
+        <div
+          className={`mx-auto flex h-16 items-center gap-6 px-5 md:px-8 ${
+            isHome ? 'max-w-none' : 'max-w-6xl'
+          }`}
+        >
           <Wordmark locale={locale} />
           <nav className="hidden items-center gap-1 md:flex" aria-label={t('nav.main')}>
             {items.map((item) => (
@@ -208,7 +212,7 @@ export function PublicShell() {
         <Outlet />
       </main>
 
-      <SiteFooter locale={locale} />
+      {isHome ? null : <SiteFooter locale={locale} />}
     </div>
   );
 }

@@ -31,6 +31,8 @@ export interface MiracleMapProps {
   fitMaxZoom?: number;
   /** Disable scroll-wheel zoom, for small maps inside a scrolling page. */
   quiet?: boolean;
+  /** No border, radius or shadow: for a map that fills its container. */
+  frameless?: boolean;
   className?: string;
 }
 
@@ -79,6 +81,7 @@ export function MiracleMap({
   fitToPoints = false,
   fitMaxZoom = 6,
   quiet = false,
+  frameless = false,
   className,
 }: MiracleMapProps) {
   const containerRef = useRef<HTMLDivElement | null>(null);
@@ -104,7 +107,9 @@ export function MiracleMap({
       scrollWheelZoom: !quiet,
       zoomSnap: 0.5,
       attributionControl: true,
+      zoomControl: false,
     });
+    L.control.zoom({ position: frameless ? 'bottomright' : 'topleft' }).addTo(map);
     map.attributionControl.setPrefix(false);
     map.attributionControl.addAttribution(BASEMAP_ATTRIBUTION);
 
@@ -142,7 +147,7 @@ export function MiracleMap({
       layerRef.current = null;
       fittedRef.current = false;
     };
-  }, [quiet]);
+  }, [quiet, frameless]);
 
   useEffect(() => {
     const map = mapRef.current;
@@ -191,7 +196,9 @@ export function MiracleMap({
       role="region"
       aria-label={label}
       data-testid="miracle-map"
-      className={`kath-map z-0 overflow-hidden rounded-lg border border-border shadow-elev-1 ${className ?? 'h-[28rem]'}`}
+      className={`kath-map z-0 overflow-hidden ${
+        frameless ? '' : 'rounded-lg border border-border shadow-elev-1'
+      } ${className ?? 'h-[28rem]'}`}
     />
   );
 }
