@@ -307,5 +307,82 @@
       "de": "Znak Boga (Gość Legnicki, 29.03.2018)",
       "en": "Znak Boga (Gość Legnicki, 29 March 2018)"
     }
+  },
+  {
+    "key": "holysee-pius-xii-1957-lourdes",
+    "language": "en",
+    "author": "Papst Pius XII. / Pope Pius XII",
+    "year": 1957,
+    "url": "https://www.vatican.va/content/pius-xii/en/encyclicals/documents/hf_p-xii_enc_02071957_le-pelerinage-de-lourdes.html",
+    "title": {
+      "de": "Enzyklika „Le pèlerinage de Lourdes“ (02.07.1957)",
+      "en": "Encyclical “Le Pèlerinage de Lourdes” (2 July 1957)"
+    }
+  },
+  {
+    "key": "holysee-cdf-2000-message-fatima",
+    "language": "en",
+    "author": "Kongregation für die Glaubenslehre / Congregation for the Doctrine of the Faith",
+    "year": 2000,
+    "url": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_20000626_message-fatima_en.html",
+    "title": {
+      "de": "The Message of Fatima (26.06.2000)",
+      "en": "The Message of Fatima (26 June 2000)"
+    }
+  },
+  {
+    "key": "holysee-jp2-1996-la-salette",
+    "language": "fr",
+    "author": "Papst Johannes Paul II. / Pope John Paul II",
+    "year": 1996,
+    "url": "https://www.vatican.va/content/john-paul-ii/fr/letters/1996/documents/hf_jp-ii_let_19960506_monsignor-dufaux.html",
+    "title": {
+      "de": "Brief an Mgr Louis Dufaux, Bischof von Grenoble, zum 150. Jahrestag der Erscheinung von La Salette (06.05.1996)",
+      "en": "Letter to Mgr Louis Dufaux, Bishop of Grenoble, for the 150th anniversary of the apparition of La Salette (6 May 1996)"
+    }
+  },
+  {
+    "key": "vaticannews-2021-pontmain",
+    "language": "pl",
+    "author": "Vatican News",
+    "year": 2021,
+    "url": "https://www.vaticannews.va/pl/kosciol/news/2021-01/francja-rocznica-objawien-maryjnych-w-pontmain.html",
+    "title": {
+      "de": "Francja: 150-lecie objawień maryjnych w Pontmain (Vatican News, 19.01.2021)",
+      "en": "Francja: 150-lecie objawień maryjnych w Pontmain (Vatican News, 19 January 2021)"
+    }
+  },
+  {
+    "key": "holysee-francis-2021-knock",
+    "language": "en",
+    "author": "Papst Franziskus / Pope Francis",
+    "year": 2021,
+    "url": "https://www.vatican.va/content/francesco/en/messages/pont-messages/2021/documents/papa-francesco_20210319_videomessaggio-santuario-knock.pdf",
+    "title": {
+      "de": "Videobotschaft zur Erhebung des Heiligtums Unserer Lieben Frau von Knock zum internationalen Heiligtum (19.03.2021)",
+      "en": "Video message on the elevation of the Shrine of Our Lady of Knock to an International Shrine (19 March 2021)"
+    }
+  },
+  {
+    "key": "holysee-jp2-1999-banneux",
+    "language": "en",
+    "author": "Papst Johannes Paul II. / Pope John Paul II",
+    "year": 1999,
+    "url": "https://www.vatican.va/content/john-paul-ii/en/letters/1999/documents/hf_jp-ii_let_19990731_banneux.html",
+    "title": {
+      "de": "Brief an den Bischof von Lüttich zu Banneux (31.07.1999)",
+      "en": "Letter to the Bishop of Liège on Banneux (31 July 1999)"
+    }
+  },
+  {
+    "key": "vaticannews-2026-legnica",
+    "language": "pl",
+    "author": "Vatican News",
+    "year": 2026,
+    "url": "https://www.vaticannews.va/pl/kosciol/news/2026-07/legnica-relikwia-ciala-panskiego-przyciaga-caly-swiat.html",
+    "title": {
+      "de": "Legnica: Relikwia Ciała Pańskiego przyciąga cały świat (Vatican News, 03.07.2026)",
+      "en": "Legnica: Relikwia Ciała Pańskiego przyciąga cały świat (Vatican News, 3 July 2026)"
+    }
   }
 ]

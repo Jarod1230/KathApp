@@ -118,6 +118,20 @@ export function loadDataset(dir: string): CuratedDataset {
   };
 }
 
+/**
+ * Maintainer decision 2026-12-11: the standing is shown as the Holy See sees
+ * it. Every Holy See domain ends in `.va` (vatican.va, press.vatican.va,
+ * vaticannews.va, osservatoreromano.va).
+ */
+export function isHolySeeUrl(url: string): boolean {
+  try {
+    const host = new URL(url).hostname.toLowerCase();
+    return host === 'va' || host.endsWith('.va');
+  } catch {
+    return false;
+  }
+}
+
 function isNonEmpty(v: unknown): v is string {
   return typeof v === 'string' && v.trim().length > 0;
 }
@@ -311,6 +325,23 @@ export function validateDataset(data: CuratedDataset): string[] {
       checkLocalized(rw, 'authority', r.authority, true);
       checkCitation(`${rw}.citation`, r.citation, rPublished);
     });
+
+    // The current standing (the last published recognition, ADR 0006) must
+    // rest on a Holy See source. Earlier entries may cite a diocese or a
+    // shrine: they are history, not the standing shown on the map.
+    const recs = (m.recognitions ?? []).filter(
+      (r) => (r.status ?? 'published') === 'published',
+    );
+    const current = recs[recs.length - 1];
+    if (published && current?.citation) {
+      const src = data.sources.find((x) => x.key === current.citation.source);
+      if (src && !isHolySeeUrl(src.url)) {
+        err(
+          `${where}.recognitions[${(m.recognitions ?? []).indexOf(current)}]`,
+          `the current standing must cite a Holy See source (*.va), not "${src.key}"`,
+        );
+      }
+    }
 
     const linked = new Set<string>();
     (m.saints ?? []).forEach((link, j) => {

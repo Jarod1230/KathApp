@@ -22,7 +22,7 @@ function stub(): CuratedDataset {
       {
         key: 'stub-source',
         language: 'en',
-        url: 'https://example.org/stub',
+        url: 'https://www.vatican.va/stub-test-only',
         title: { de: 'Stub-Quelle (Test)', en: 'Stub source (test)' },
       },
     ],
