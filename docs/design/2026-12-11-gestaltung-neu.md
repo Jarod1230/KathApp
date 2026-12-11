@@ -30,6 +30,7 @@ Der Einwand der ersten Fassung gegen „sakral und ornamental“ bleibt richtig,
 | Heiligenverzeichnis | Initiale im Spitzbogen statt Porträt | Porträts wären entweder Lizenz- oder Erfindungsfragen |
 | Karte | Eigene Grundkarte aus Natural Earth 1:50m (gemeinfrei), eingefärbt passend zum Theme | Kein Kachelserver nötig, keine Anfrage an Dritte, sieht zur App passend aus |
 | Kartenkacheln | Nur noch optional über `VITE_MAP_TILE_URL` | Der bisherige OSM-Standard war laut Nutzungsrichtlinie nur für Entwicklung erlaubt; die offene Frage „welcher Kachelanbieter“ entfällt damit für den Start |
+| Startseite | **Die Karte im Vollbild** unter der Menüleiste, mit Suchleiste und Standfiltern oben und der Liste der Einträge im Ausschnitt links (mobil als Liste zum Aufklappen) | Jarods Vorgabe nach dem ersten Entwurf: die Karte ist das Hauptaugenmerk. Die frühere Startseite mit Hero und Erklärtexten entfällt |
 | Navigation mobil | Menüknopf unter `md`, große Einträge | Die Leiste brach vorher auf zwei Zeilen um |
 | Admin-Link | Aus der Hauptnavigation in die Fußzeile | Besucher brauchen ihn nicht |
 

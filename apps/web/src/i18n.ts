@@ -12,7 +12,7 @@ const de = {
     },
     nav: {
       main: 'Hauptnavigation',
-      home: 'Start',
+      home: 'Karte',
       search: 'Suche',
       miracles: 'Wunder',
       saints: 'Heilige',
@@ -24,57 +24,20 @@ const de = {
       login: 'Anmelden',
     },
     home: {
-      title: 'Wunder und Heilige, mit Quelle belegt',
-      blurb:
-        'Heilige, Wunder und die Quellen, die sie belegen. Jede Angabe führt auf die Stelle zurück, aus der sie stammt.',
-      localeNote:
-        'Inhalte kommen ausschließlich über geprüfte Vorschläge herein.',
+      title: 'Wunder auf der Karte',
+      intro: 'Veröffentlichte Wunder und ihr kirchlicher Stand. Ziehen und zoomen, um einen Ausschnitt zu wählen.',
+      searchLabel: 'Wunder oder Ort suchen',
+      searchPlaceholder: 'Wunder oder Ort suchen…',
+      filterLabel: 'Nach kirchlichem Stand filtern',
+      inView: 'Einträge',
+      showList: 'Liste',
+      hideList: 'Liste schließen',
+      allFilters: 'Alle Filter',
+      clear: 'Filter zurücksetzen',
+      loading: 'Lade Karte…',
       ctaSearch: 'Zur Suche',
       ctaMap: 'Wunder auf der Karte',
       ctaSaints: 'Heiligenverzeichnis',
-      eyebrow: 'Wunder · Heilige · Quellen',
-      pathsTitle: 'Drei Wege hinein',
-      paths: {
-        map: {
-          title: 'Wunderkarte',
-          text: 'Wo Wunder berichtet wurden, mit ihrem aktuellen kirchlichen Stand. Ungefähr bekannte Orte erscheinen als Fläche, nicht als Punkt.',
-        },
-        saints: {
-          title: 'Heiligenverzeichnis',
-          text: 'Die veröffentlichten Heiligen, jeweils mit den Wundern, die mit ihnen in Verbindung gebracht werden.',
-        },
-        search: {
-          title: 'Suche',
-          text: 'Über Heilige, Wunder und Quellen hinweg, mit Treffern direkt aus den Beschreibungen.',
-        },
-      },
-      mapTitle: 'Auf der Karte',
-      mapText: 'Jeder Punkt ist ein veröffentlichter Eintrag; die Farbe zeigt den kirchlichen Stand.',
-      mapOpen: 'Karte öffnen',
-      standingTitle: 'Was der kirchliche Stand anzeigt',
-      standingText: 'Eine vereinfachte Einordnung. Maßgeblich bleibt immer der Wortlaut der Entscheidung, der auf jeder Wunderseite mit Quelle steht.',
-      standingExplain: {
-        under_examination: 'Ein Verfahren läuft, eine Entscheidung steht aus.',
-        approved: 'Positive Entscheidung der zuständigen Instanz.',
-        cautioned: 'Zugelassen mit Vorbehalt oder unter Aufsicht.',
-        not_approved: 'Negativ entschieden.',
-        unknown: 'Keine belegte Entscheidung erfasst.',
-      },
-      principlesTitle: 'Grundsätze',
-      principles: {
-        sources: {
-          title: 'Jede Angabe mit Quelle',
-          text: 'Belegstellen führen auf die Stelle zurück, aus der eine Angabe stammt.',
-        },
-        review: {
-          title: 'Geprüft, bevor es erscheint',
-          text: 'Inhalte kommen nur über Vorschläge herein, die vor der Veröffentlichung geprüft werden.',
-        },
-        open: {
-          title: 'Offen und frei',
-          text: 'Freie Software unter GPL-3.0. Die Karte lädt nichts von fremden Servern.',
-        },
-      },
     },
     footer: {
       tagline: 'Ein offenes Verzeichnis katholischer Wunder und Heiliger, mit Quellen.',
@@ -401,7 +364,7 @@ const en = {
     },
     nav: {
       main: 'Main navigation',
-      home: 'Home',
+      home: 'Map',
       search: 'Search',
       miracles: 'Miracles',
       saints: 'Saints',
@@ -413,56 +376,20 @@ const en = {
       login: 'Log in',
     },
     home: {
-      title: 'Miracles and saints, backed by sources',
-      blurb:
-        'Saints, miracles and the sources that attest them. Every statement leads back to the passage it came from.',
-      localeNote: 'Content enters only through reviewed suggestions.',
+      title: 'Miracles on the map',
+      intro: 'Published miracles and their church standing. Drag and zoom to choose an area.',
+      searchLabel: 'Search miracles or places',
+      searchPlaceholder: 'Search miracles or places…',
+      filterLabel: 'Filter by church standing',
+      inView: 'Entries',
+      showList: 'List',
+      hideList: 'Close list',
+      allFilters: 'All filters',
+      clear: 'Reset filters',
+      loading: 'Loading map…',
       ctaSearch: 'Go to search',
       ctaMap: 'Miracles on the map',
       ctaSaints: 'Directory of saints',
-      eyebrow: 'Miracles · Saints · Sources',
-      pathsTitle: 'Three ways in',
-      paths: {
-        map: {
-          title: 'Miracle map',
-          text: 'Where miracles were reported, with their current church standing. Places known only roughly appear as an area, not a point.',
-        },
-        saints: {
-          title: 'Directory of saints',
-          text: 'The published saints, each with the miracles associated with them.',
-        },
-        search: {
-          title: 'Search',
-          text: 'Across saints, miracles and sources, with matches straight from the descriptions.',
-        },
-      },
-      mapTitle: 'On the map',
-      mapText: 'Every point is a published entry; its colour shows the church standing.',
-      mapOpen: 'Open the map',
-      standingTitle: 'What the church standing shows',
-      standingText: 'A simplified grouping. What counts is always the wording of the decision, shown with its source on every miracle page.',
-      standingExplain: {
-        under_examination: 'A procedure is open; no decision yet.',
-        approved: 'Positive decision by the competent authority.',
-        cautioned: 'Permitted with reservations or under supervision.',
-        not_approved: 'Decided negatively.',
-        unknown: 'No sourced decision recorded.',
-      },
-      principlesTitle: 'Principles',
-      principles: {
-        sources: {
-          title: 'Every statement has a source',
-          text: 'References lead back to the passage a statement comes from.',
-        },
-        review: {
-          title: 'Reviewed before it appears',
-          text: 'Content enters only through suggestions that are reviewed before publication.',
-        },
-        open: {
-          title: 'Open and free',
-          text: 'Free software under GPL-3.0. The map loads nothing from third-party servers.',
-        },
-      },
     },
     footer: {
       tagline: 'An open directory of Catholic miracles and saints, with sources.',
