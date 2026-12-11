@@ -22,7 +22,9 @@ npm run import:curated -w @kathapp/api   # in DATABASE_URL schreiben (idempotent
   Nachrichtenagenturen.
 - `determination` und `excerpt` sind **wörtliche Zitate** in der Sprache der
   Quelle. Kein Zitat zur Hand: Feld weglassen.
-- Anerkennungen chronologisch eintragen; die letzte ist der aktuelle Stand.
+- Anerkennungen chronologisch eintragen; die letzte ist der aktuelle Stand und
+  muss eine Quelle des Heiligen Stuhls (`*.va`) zitieren — der Stand wird aus
+  Sicht des Vatikans gezeigt (ADR 0008, Nachtrag).
 - Ohne belegte kirchliche Entscheidung: keine `recognitions` — die Seite
   zeigt dann „unbekannt“.
 - Koordinaten: derzeit aus GeoNames (über das npm-Paket `cities.json`,

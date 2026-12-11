@@ -1,6 +1,7 @@
 import { resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import {
+  isHolySeeUrl,
   loadDataset,
   validateDataset,
   type CuratedDataset,
@@ -19,7 +20,7 @@ function valid(): CuratedDataset {
       {
         key: 'stub-source',
         language: 'en',
-        url: 'https://example.org/stub',
+        url: 'https://www.vatican.va/stub-test-only',
         title: { de: 'Stub-Quelle (Test)', en: 'Stub source (test)' },
       },
     ],
@@ -59,15 +60,14 @@ describe('curated dataset in the repository (ADR 0008)', () => {
     expect(validateDataset(loadDataset(CURATED_DIR))).toEqual([]);
   });
 
-  it('gives every published miracle a source-backed recognition or says why not', () => {
-    // Guadalupe is the one deliberate exception: its summary states that no
-    // formal decision is recorded yet. Any other miracle without a
-    // recognition is most likely an oversight.
+  it('gives every miracle a recognition', () => {
+    // Not a rule of the format (a miracle without one shows as "unknown"),
+    // but in this dataset a missing one would be an oversight.
     const data = loadDataset(CURATED_DIR);
     const without = data.miracles
       .filter((m) => (m.recognitions ?? []).length === 0)
       .map((m) => m.key);
-    expect(without).toEqual(['guadalupe-1531']);
+    expect(without).toEqual([]);
   });
 });
 
@@ -180,9 +180,39 @@ describe('validateDataset', () => {
     expect(errors.some((e) => e.startsWith('saints[0]: key must match'))).toBe(true);
   });
 
+  it('requires the current standing to cite a Holy See source', () => {
+    const d = valid();
+    d.sources.push({
+      key: 'stub-diocese',
+      language: 'en',
+      url: 'https://example.org/stub-diocese',
+      title: { de: 'Stub-Bistum (Test)', en: 'Stub diocese (test)' },
+    });
+    d.miracles[0].recognitions!.push({
+      track: 'other',
+      standing: 'approved',
+      authority: { de: 'Test', en: 'Test' },
+      citation: { source: 'stub-diocese', locus: 'p. 5' },
+    });
+    expect(validateDataset(d)).toEqual([
+      'miracles.stub-miracle.recognitions[1]: the current standing must cite a Holy See source (*.va), not "stub-diocese"',
+    ]);
+
+    // An earlier entry may cite a diocese; only the last one counts.
+    d.miracles[0].recognitions!.reverse();
+    expect(validateDataset(d)).toEqual([]);
+  });
+
+  it('recognises Holy See hosts and nothing that merely contains them', () => {
+    expect(isHolySeeUrl('https://press.vatican.va/x')).toBe(true);
+    expect(isHolySeeUrl('https://www.vaticannews.va/x')).toBe(true);
+    expect(isHolySeeUrl('https://vatican.va.example.org/x')).toBe(false);
+    expect(isHolySeeUrl('https://example.org/vatican.va')).toBe(false);
+  });
+
   it('rejects a source without an https URL', () => {
     const d = valid();
-    d.sources[0].url = 'http://example.org/stub';
+    d.sources[0].url = 'http://www.vatican.va/stub-test-only';
     expect(validateDataset(d)).toEqual([
       'sources.stub-source: url must be an https URL',
     ]);

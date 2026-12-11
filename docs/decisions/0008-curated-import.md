@@ -87,3 +87,21 @@ als eine erfundene Zuordnung.
   Importlauf von der Seite. Kanten aus Vorschlägen, die darauf zeigen, werden
   vom Lesepfad dann übersprungen.
 - `docs/development.md` verweist für eine gefüllte Datenbank auf den Import.
+
+## Nachtrag 2026-12-11 — Stand aus Sicht des Heiligen Stuhls
+
+Entscheidung des Maintainers: **„Alles aus der Sicht des Vatikans.“**
+
+- Der angezeigte Stand eines Wunders ist die letzte veröffentlichte
+  Anerkennung (ADR 0006). Sie muss eine Quelle des Heiligen Stuhls zitieren,
+  also eine Adresse unter `.va` (vatican.va, press.vatican.va,
+  vaticannews.va). `validateDataset` erzwingt das.
+- Frühere Einträge dürfen Bistum oder Wallfahrtsort zitieren; sie bilden die
+  Geschichte auf der Detailseite.
+- `approved` heißt hier: eine Stelle des Heiligen Stuhls nennt die Erscheinung
+  oder das Wunder anerkannt, oder spricht in einem eigenen Dokument von ihr
+  als Tatsache (z. B. Papstbrief „die Erscheinung von …“). Was die Quelle
+  genau sagt, steht im Wortlaut in `determination`. Eine Wallfahrt, ein
+  Papstbesuch oder ein Heiligtumstitel allein genügt nicht.
+- Findet sich keine Stelle des Heiligen Stuhls, bekommt das Wunder keinen
+  aktuellen Stand und erscheint als „unbekannt“.
