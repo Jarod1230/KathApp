@@ -17,7 +17,9 @@
     "test:watch": "dotenv -e ../../.env -- vitest",
     "typecheck": "tsc -p tsconfig.json --noEmit",
     "openapi": "npm run build && node scripts/emit-openapi.mjs",
-    "openapi:check": "node scripts/emit-openapi.mjs --check"
+    "openapi:check": "node scripts/emit-openapi.mjs --check",
+    "import:curated": "npm run build && dotenv -e ../../.env -- node dist/curated/cli.js",
+    "check:curated": "npm run build && node dist/curated/cli.js --check"
   },
   "dependencies": {
     "@kathapp/shared": "*",

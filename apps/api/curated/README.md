@@ -1,0 +1,32 @@
+# Kuratierte Inhalte
+
+Echte, belegte Wunder und Heilige für KathApp. Regeln und Begründung:
+[ADR 0008](../../../docs/decisions/0008-curated-import.md).
+
+| Datei | Inhalt |
+| --- | --- |
+| `sources.json` | Quellen: URL, Sprache, Herausgeber, Titel (de/en) |
+| `saints.json` | Heilige mit Kurzbiographie und Belegen |
+| `miracles.json` | Wunder mit Ort, Belegen, kirchlichen Entscheidungen und verknüpften Heiligen |
+
+```bash
+npm run check:curated -w @kathapp/api    # nur prüfen, keine Datenbank
+npm run import:curated -w @kathapp/api   # in DATABASE_URL schreiben (idempotent)
+```
+
+## Beim Ergänzen
+
+- **Jede Aussage muss in einer der zitierten Quellen stehen.** Was du nicht
+  belegen kannst, lässt du weg. Bevorzugt: vatican.va und press.vatican.va,
+  Bistümer, die offiziellen Seiten der Wallfahrtsorte; danach katholische
+  Nachrichtenagenturen.
+- `determination` und `excerpt` sind **wörtliche Zitate** in der Sprache der
+  Quelle. Kein Zitat zur Hand: Feld weglassen.
+- Anerkennungen chronologisch eintragen; die letzte ist der aktuelle Stand.
+- Ohne belegte kirchliche Entscheidung: keine `recognitions` — die Seite
+  zeigt dann „unbekannt“.
+- Koordinaten: derzeit aus GeoNames (über das npm-Paket `cities.json`,
+  CC BY 4.0). Steht der Ort dort nicht, die Koordinaten des Nachbarorts mit
+  `precision: "region"` nehmen und das in `locationNote` sagen.
+- Schlüssel (`key`) nie ändern: daraus wird die Datenbank-ID
+  `cur_<art>_<key>`, auf die auch der Bilder-Import zeigt.
