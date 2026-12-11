@@ -1011,5 +1011,206 @@
         }
       }
     ]
+  },
+  {
+    "key": "heilung-villalobos-2013",
+    "approxDate": "2013-05-15",
+    "countryCode": "US",
+    "location": {
+      "latitude": 41.85003,
+      "longitude": -87.65005,
+      "precision": "region"
+    },
+    "locationNote": "GeoNames (cities.json 1.1.67): Chicago; die Familie lebt im Umland von Chicago, daher Genauigkeit 'region'",
+    "title": {
+      "de": "Heilung von Melissa Villalobos (Heiligsprechung von John Henry Newman)",
+      "en": "Healing of Melissa Villalobos (canonization of John Henry Newman)"
+    },
+    "summary": {
+      "de": "Melissa Villalobos aus dem Umland von Chicago litt in der Schwangerschaft an schweren Blutungen durch eine teilweise abgelöste Plazenta. Nach ihrem Gebet zu John Henry Newman hörten die Blutungen am 15. Mai 2013 auf; ihre Tochter Gemma kam am 27. Dezember 2013 gesund zur Welt. Am 12. Februar 2019 billigte Papst Franziskus das Dekret über das Wunder auf Newmans Fürsprache.",
+      "en": "Melissa Villalobos from the Chicago suburbs suffered severe bleeding during pregnancy from a partially detached placenta. After praying to John Henry Newman the bleeding stopped on 15 May 2013; her daughter Gemma was born healthy on 27 December 2013. On 12 February 2019 Pope Francis approved the decree on the miracle attributed to Newman's intercession."
+    },
+    "placeName": {
+      "de": "Umland von Chicago (Illinois, USA)",
+      "en": "Chicago suburbs (Illinois, USA)"
+    },
+    "citations": [
+      {
+        "source": "chicagocatholic-2019-villalobos",
+        "locus": "Article"
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "the miracle attributed to the intercession of Blessed John Henry Newman",
+        "decidedOn": "2019-02-12",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "citation": {
+          "source": "holysee-press-2019-02-13",
+          "locus": "Promulgation of Decrees",
+          "excerpt": "the miracle attributed to the intercession of Blessed John Henry Newman, Cardinal of the Holy Roman Church"
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "john-henry-newman",
+        "note": "Fürsprecher / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-paul-vi-2014",
+    "countryCode": "IT",
+    "location": {
+      "latitude": 45.43854,
+      "longitude": 10.9938,
+      "precision": "region"
+    },
+    "locationNote": "GeoNames (cities.json 1.1.67): Verona; die Quelle nennt nur die Provinz Verona, daher Genauigkeit 'region'",
+    "title": {
+      "de": "Heilung eines ungeborenen Kindes (Heiligsprechung von Paul VI.)",
+      "en": "Healing of an unborn child (canonization of Paul VI)"
+    },
+    "summary": {
+      "de": "Eine Mutter aus der Provinz Verona, deren Kind im fünften Schwangerschaftsmonat in Lebensgefahr war, betete wenige Tage nach der Seligsprechung Pauls VI. (19. Oktober 2014) im Heiligtum der Madonna delle Grazie in Brescia. Das Kind kam gesund zur Welt. Am 6. März 2018 billigte Papst Franziskus das Dekret über das Wunder.",
+      "en": "A mother from the province of Verona, whose child was in danger in the fifth month of pregnancy, prayed at the Shrine of Our Lady of Grace in Brescia a few days after the beatification of Paul VI (19 October 2014). The child was born healthy. On 6 March 2018 Pope Francis approved the decree on the miracle."
+    },
+    "placeName": {
+      "de": "Provinz Verona (Italien)",
+      "en": "Province of Verona (Italy)"
+    },
+    "citations": [
+      {
+        "source": "laityfamilylife-2018-paul-vi",
+        "locus": "Article"
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "il miracolo, attribuito all’intercessione del Beato Paolo VI",
+        "decidedOn": "2018-03-06",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "citation": {
+          "source": "holysee-press-2018-03-07",
+          "locus": "Promulgation of Decrees",
+          "excerpt": "il miracolo, attribuito all’intercessione del Beato Paolo VI (Giovanni Battista Montini), Sommo Pontefice"
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "paul-vi",
+        "note": "Fürsprecher / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-cecilia-2015",
+    "approxDate": "2015-08",
+    "countryCode": "SV",
+    "title": {
+      "de": "Heilung von Cecilia (Heiligsprechung von Óscar Romero)",
+      "en": "Healing of Cecilia (canonization of Óscar Romero)"
+    },
+    "summary": {
+      "de": "Die 35-jährige Cecilia aus El Salvador erkrankte im August 2015 in der Schwangerschaft lebensgefährlich (HELLP-Syndrom). Ihr Mann betete um Romeros Fürsprache; am 10. September wachte sie auf und genas vollständig. Am 6. März 2018 billigte Papst Franziskus das Dekret über das Wunder. Einen genauen Ort nennen die Quellen nicht, daher keine Kartenposition.",
+      "en": "In August 2015 Cecilia, 35, from El Salvador fell critically ill during pregnancy (HELLP syndrome). Her husband prayed for Romero's intercession; on 10 September she woke up and made a full recovery. On 6 March 2018 Pope Francis approved the decree on the miracle. The sources give no exact place, so there is no map position."
+    },
+    "placeName": {
+      "de": "El Salvador",
+      "en": "El Salvador"
+    },
+    "citations": [
+      {
+        "source": "america-2018-romero-miracle",
+        "locus": "Article"
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "il miracolo, attribuito all’intercessione del Beato Oscar Arnolfo Romero Galdámez",
+        "decidedOn": "2018-03-06",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "citation": {
+          "source": "holysee-press-2018-03-07",
+          "locus": "Promulgation of Decrees",
+          "excerpt": "il miracolo, attribuito all’intercessione del Beato Oscar Arnolfo Romero Galdámez, Arcivescovo di San Salvador"
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "oscar-romero",
+        "note": "Fürsprecher / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-charle-2016",
+    "approxDate": "2016-11",
+    "countryCode": "FR",
+    "location": {
+      "latitude": 47.25931,
+      "longitude": -0.07808,
+      "precision": "locality"
+    },
+    "locationNote": "GeoNames (cities.json 1.1.67): Saumur",
+    "title": {
+      "de": "Rettung des Zimmermanns Charle (Heiligsprechung von Charles de Foucauld)",
+      "en": "Rescue of the carpenter Charle (canonization of Charles de Foucauld)"
+    },
+    "summary": {
+      "de": "Der 21-jährige Zimmermann Charle stürzte um den 30. November 2016 in der Kapelle des Lycée Saint-Louis in Saumur aus rund 15 Metern Höhe; ein Holzstück durchbohrte seinen Bauch, ohne lebenswichtige Organe zu verletzen. Er genas und kehrte an seine Arbeit zurück. Am 26. Mai 2020 billigte Papst Franziskus das Dekret über das Wunder auf die Fürsprache von Charles de Foucauld.",
+      "en": "Around 30 November 2016 Charle, a 21-year-old carpenter, fell about 50 feet in the chapel of the Saint-Louis high school in Saumur; a piece of wood pierced his abdomen without touching any vital organ. He recovered and went back to work. On 26 May 2020 Pope Francis approved the decree on the miracle attributed to the intercession of Charles de Foucauld."
+    },
+    "placeName": {
+      "de": "Saumur (Frankreich)",
+      "en": "Saumur (France)"
+    },
+    "citations": [
+      {
+        "source": "ewtn-2022-foucauld-miracle",
+        "locus": "Article"
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "the miracle attributed to the intercession of Blessed Charles de Foucauld",
+        "decidedOn": "2020-05-26",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "citation": {
+          "source": "holysee-press-2020-05-27",
+          "locus": "Promulgation of Decrees",
+          "excerpt": "the miracle attributed to the intercession of Blessed Charles de Foucauld (known as Charles of Jesus), diocesan priest;"
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "charles-de-foucauld",
+        "note": "Fürsprecher / intercessor"
+      }
+    ]
   }
 ]

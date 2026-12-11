@@ -161,5 +161,101 @@
         "excerpt": "Holy Mass with Canonizations (7 September 2025)"
       }
     ]
+  },
+  {
+    "key": "john-henry-newman",
+    "deathYear": 1890,
+    "name": {
+      "de": "Hl. John Henry Newman",
+      "en": "St John Henry Newman"
+    },
+    "shortBio": {
+      "de": "Kardinal der Heiligen Römischen Kirche, geboren am 21. Februar 1801 in London, gestorben am 11. August 1890 in Edgbaston. Am 13. Oktober 2019 von Papst Franziskus heiliggesprochen.",
+      "en": "Cardinal of the Holy Roman Church, born in London on 21 February 1801, died in Edgbaston on 11 August 1890. Canonized by Pope Francis on 13 October 2019."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-2019-02-13",
+        "locus": "Promulgation of Decrees",
+        "excerpt": "the miracle attributed to the intercession of Blessed John Henry Newman, Cardinal of the Holy Roman Church"
+      },
+      {
+        "source": "holysee-press-2019-10-13",
+        "locus": "Titel / title",
+        "excerpt": "Holy Mass presided at by Pope Francis with the rite of canonization of five Blesseds"
+      }
+    ]
+  },
+  {
+    "key": "paul-vi",
+    "deathYear": 1978,
+    "name": {
+      "de": "Hl. Paul VI.",
+      "en": "St Paul VI"
+    },
+    "shortBio": {
+      "de": "Papst (Giovanni Battista Montini), geboren am 26. September 1897 in Concesio, gestorben am 6. August 1978 in Castel Gandolfo. Am 14. Oktober 2018 von Papst Franziskus heiliggesprochen.",
+      "en": "Pope (Giovanni Battista Montini), born in Concesio on 26 September 1897, died in Castel Gandolfo on 6 August 1978. Canonized by Pope Francis on 14 October 2018."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-2018-03-07",
+        "locus": "Promulgazione di Decreti",
+        "excerpt": "il miracolo, attribuito all’intercessione del Beato Paolo VI (Giovanni Battista Montini), Sommo Pontefice"
+      },
+      {
+        "source": "holysee-press-2018-10-14",
+        "locus": "Titel / title",
+        "excerpt": "Paul VI (Giovanni Battista Montini)"
+      }
+    ]
+  },
+  {
+    "key": "oscar-romero",
+    "deathYear": 1980,
+    "name": {
+      "de": "Hl. Óscar Romero",
+      "en": "St Óscar Romero"
+    },
+    "shortBio": {
+      "de": "Erzbischof von San Salvador, geboren am 15. August 1917 in Ciudad Barrios, am 24. März 1980 in San Salvador ermordet. Am 14. Oktober 2018 von Papst Franziskus heiliggesprochen.",
+      "en": "Archbishop of San Salvador, born in Ciudad Barrios on 15 August 1917, killed in San Salvador on 24 March 1980. Canonized by Pope Francis on 14 October 2018."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-2018-03-07",
+        "locus": "Promulgazione di Decreti",
+        "excerpt": "il miracolo, attribuito all’intercessione del Beato Oscar Arnolfo Romero Galdámez, Arcivescovo di San Salvador"
+      },
+      {
+        "source": "holysee-press-2018-10-14",
+        "locus": "Titel / title",
+        "excerpt": "Óscar Arnulfo Romero Galdámez"
+      }
+    ]
+  },
+  {
+    "key": "charles-de-foucauld",
+    "deathYear": 1916,
+    "name": {
+      "de": "Hl. Charles de Foucauld",
+      "en": "St Charles de Foucauld"
+    },
+    "shortBio": {
+      "de": "Diözesanpriester (genannt Charles von Jesus), geboren am 15. September 1858 in Straßburg, gestorben am 1. Dezember 1916 in Tamanrasset. Am 15. Mai 2022 von Papst Franziskus heiliggesprochen.",
+      "en": "Diocesan priest (known as Charles of Jesus), born in Strasbourg on 15 September 1858, died in Tamanrasset on 1 December 1916. Canonized by Pope Francis on 15 May 2022."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-2020-05-27",
+        "locus": "Promulgation of Decrees",
+        "excerpt": "the miracle attributed to the intercession of Blessed Charles de Foucauld (known as Charles of Jesus), diocesan priest;"
+      },
+      {
+        "source": "holysee-press-2022-05-15",
+        "locus": "Titel / title",
+        "excerpt": "Papal Chapel for the Canonization of Ten Blesseds"
+      }
+    ]
   }
 ]
