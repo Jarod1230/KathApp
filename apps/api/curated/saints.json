@@ -137,5 +137,29 @@
         "excerpt": "Holy Mass and Canonization of Blessed Mother Teresa of Calcutta (4 September 2016)"
       }
     ]
+  },
+  {
+    "key": "carlo-acutis",
+    "deathYear": 2006,
+    "name": {
+      "de": "Hl. Carlo Acutis",
+      "en": "St Carlo Acutis"
+    },
+    "shortBio": {
+      "de": "Laie, geboren am 3. Mai 1991 in London, gestorben am 12. Oktober 2006 in Monza. Am 7. September 2025 von Papst Leo XIV. zusammen mit Pier Giorgio Frassati heiliggesprochen.",
+      "en": "Lay faithful, born in London on 3 May 1991, died in Monza on 12 October 2006. Canonized by Pope Leo XIV together with Pier Giorgio Frassati on 7 September 2025."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-2024-05-23",
+        "locus": "Promulgation of Decrees",
+        "excerpt": "Blessed Carlo Acutis, lay faithful; born on 3 May 1991 in London, England"
+      },
+      {
+        "source": "holysee-homily-2025-acutis",
+        "locus": "Titel / title",
+        "excerpt": "Holy Mass with Canonizations (7 September 2025)"
+      }
+    ]
   }
 ]

@@ -15,6 +15,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- **Weitere Inhalte:** Heilung von Valeria in Florenz (Heiligsprechung Carlo Acutis), die vom Dikasterium bestätigte Ablehnung der angeblichen Erscheinungen in Trevignano Romano (erstes Beispiel für „nicht anerkannt“) und der hl. Carlo Acutis.
 - **Stand aus Sicht des Vatikans.** Der angezeigte kirchliche Stand jedes Wunders stützt sich jetzt auf eine Quelle des Heiligen Stuhls (vatican.va, press.vatican.va, Vatican News); bischöfliche Entscheidungen bleiben als Geschichte sichtbar. Knock und Guadalupe sind damit belegt eingeordnet.
 - **Echte Inhalte über einen kuratierten Import (ADR 0008).** 16 Wunder (u. a. Lourdes, Fátima, La Salette, Knock, Banneux, Kibeho, Medjugorje, Guadalupe, das eucharistische Wunder von Legnica und vier Heilungen aus Heiligsprechungsverfahren), 6 Heilige und 29 Quellen, überwiegend vatican.va und offizielle Seiten der Wallfahrtsorte. Jede Aussage hat einen Beleg, kirchliche Entscheidungen stehen im Wortlaut. `npm run import:curated -w @kathapp/api` schreibt sie idempotent in die Datenbank; Einträge, die aus dem Datensatz verschwinden, werden soft-gelöscht.
 - **Startseite ist die Karte.** Vollbildkarte unter der Menüleiste mit Suche und Standfiltern oben und der Liste der Einträge im sichtbaren Ausschnitt; auf dem Handy als aufklappbare Liste.
