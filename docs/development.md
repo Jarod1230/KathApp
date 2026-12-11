@@ -147,7 +147,7 @@ curl -s "http://localhost:3000/v1/suggestions?status=submitted" \
 #   -d '{"reviewNote":"needs citation"}'
 ```
 
-Publish-gate failures on accept return **400** with `{ "gates": ["MISSING_TRANSLATION_DE_EN"|"MISSING_CITATION"|"MISSING_SAINT_MIRACLE_EDGE"], "message": "Publish gates failed" }`.
+Publish-gate failures on accept return **400** with `{ "gates": ["translation_required"|"citation_required"], "message": "Publish gates failed" }`. A miracle no longer needs a linked saint to be published (ADR 0006).
 
 Public `GET` search/detail stay open (no Bearer required).
 

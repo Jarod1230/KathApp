@@ -390,6 +390,7 @@ export interface SuggestionRejectRequest {
 export type PublishGateCode =
   | 'translation_required'
   | 'citation_required'
+  /** No longer emitted since ADR 0006 (Nachtrag); kept so old clients still type-check. */
   | 'saint_miracle_edge_required';
 
 export const PUBLISH_GATE_CODES: readonly PublishGateCode[] = [

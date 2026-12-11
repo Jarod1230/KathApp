@@ -224,7 +224,19 @@ und es ist weiterhin keine Relevanzsortierung.
 - Die Weboberfläche zeigt den Stand immer mit dem Hinweis, dass die Gruppe eine
   Vereinfachung ist, und verlinkt den Beleg.
 
-## Offene Fragen an den Maintainer
+## Nachtrag 2026-12-11 — Entscheidungen des Maintainers
+
+1. **Kachel-Anbieter:** vorerst die OpenStreetMap-Server; der Anbieter für den
+   Betrieb wird später geklärt.
+2. **Anzeigegruppe:** Die Vierteilung bleibt, *Nihil obstat* zählt zu
+   `approved`, immer mit Wortlaut und Hinweistext.
+3. **Kein Pflicht-Heiliger mehr.** Das Publish-Gate
+   `saint_miracle_edge_required` aus ADR 0003 entfällt: ein Wunder darf ohne
+   verknüpften Heiligen veröffentlicht werden. Der Code bleibt im Typ
+   `PublishGateCode` stehen, damit bestehende Clients weiter kompilieren, wird
+   aber nicht mehr ausgegeben. Übersetzung und Beleg bleiben Pflicht.
+
+## Offene Fragen an den Maintainer (beantwortet, siehe Nachtrag)
 
 1. Ist die Vierteilung `under_examination` / `approved` / `cautioned` /
    `not_approved` als Anzeigegruppe tragfähig? Insbesondere: Gehört *Nihil

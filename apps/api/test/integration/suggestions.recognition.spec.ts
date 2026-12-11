@@ -281,4 +281,33 @@ describe.skipIf(!hasTestDatabase)('SuggestionsService location and recognition',
       });
     }
   });
+
+  describe('publishing a miracle (ADR 0006, Nachtrag)', () => {
+    it('publishes a miracle that has no linked saint', async () => {
+      const sourceId = await seedSource();
+      const id = await suggest('miracle', {
+        kind: 'entity',
+        entityType: 'miracle',
+        fields: { status: 'published' },
+        translations: [{ locale: 'de', field: 'title', value: 'Stub (dev)' }],
+        citations: [{ sourceId, locus: 'p. 1 (stub)' }],
+      });
+
+      await service.accept(reviewer, id);
+
+      expect((await prisma().miracle.findFirstOrThrow()).status).toBe(PublishStatus.published);
+    });
+
+    it('still refuses to publish a miracle without a citation', async () => {
+      const id = await suggest('miracle', {
+        kind: 'entity',
+        entityType: 'miracle',
+        fields: { status: 'published' },
+        translations: [{ locale: 'de', field: 'title', value: 'Stub (dev)' }],
+      });
+
+      await expect(service.accept(reviewer, id)).rejects.toThrow();
+      expect(await prisma().miracle.count()).toBe(0);
+    });
+  });
 });
