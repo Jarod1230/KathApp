@@ -551,6 +551,29 @@ nichts mehr geht. Ein Name wie `KathApp-fetch/0.1` allein reicht nicht.
 
 ---
 
+## 2026-12-11 — Commons liefert Vorschaubilder jetzt von `thumb.wikimedia.org`
+
+**Kontext:** Neue Fotos mit `npm run images:fetch -w @kathapp/api` holen.
+
+**Problem:** Einige Einträge schlugen mit `fetch failed` fehl, ohne weiteren
+Hinweis. Ursache: Die Commons-API gibt als `thumburl` inzwischen teils
+`https://thumb.wikimedia.org/wikipedia/commons/thumb/…` zurück. In einer
+Umgebung mit Host-Allowlist ist nur `upload.wikimedia.org` freigegeben; der
+neue Host wird gar nicht erst aufgelöst. Node meldet das nur in `err.cause`
+(`ENOTFOUND`), nicht in der Fehlermeldung selbst.
+
+**Konsequenz:**
+
+- Bei `fetch failed` immer `err.cause` ansehen, bevor man an Drosselung (429)
+  oder Lizenzen denkt.
+- Derselbe Pfad ist unter `https://upload.wikimedia.org/wikipedia/commons/thumb/…`
+  erreichbar. Für einen einmaligen Lauf genügt eine lokale Kopie des Skripts,
+  die den Host in `download()` umschreibt.
+
+**Belege:** `apps/api/scripts/fetch-commons-images.mjs` (`download`).
+
+---
+
 ## 2026-12-11 — Docker-Build im Agenten-Container
 
 **Kontext:** Das Produktions-Image (ADR 0010) lokal bauen und testen.
