@@ -1,0 +1,71 @@
+import {
+  RECOGNITION_STANDINGS,
+  STANDING_UNKNOWN,
+  type LocationPrecision,
+  type RecognitionStanding,
+  type StandingFilter,
+} from '@kathapp/shared';
+
+/** Every value the standing filter offers, in display order. */
+export const STANDING_FILTERS: readonly StandingFilter[] = [
+  ...RECOGNITION_STANDINGS,
+  STANDING_UNKNOWN,
+];
+
+/** A null standing means "no published, sourced decision": shown as unknown. */
+export function standingKey(standing: RecognitionStanding | null): StandingFilter {
+  return standing ?? STANDING_UNKNOWN;
+}
+
+/**
+ * Colour of a standing as a CSS variable from tokens.css. Only used for
+ * non-text marks (dots, map markers); the label next to it carries the
+ * meaning, so colour is never the only signal.
+ */
+export const STANDING_COLOR_VAR: Record<StandingFilter, string> = {
+  approved: '--color-success',
+  under_examination: '--color-focus',
+  cautioned: '--color-warning',
+  not_approved: '--color-danger',
+  unknown: '--color-text-muted',
+};
+
+/**
+ * How a location is drawn. Exact and locality are points; region and
+ * country are areas, so the map does not claim a precision that the record
+ * does not have (ADR 0006). Radii are drawing conventions, not data.
+ */
+export type MarkerShape =
+  | { kind: 'point' }
+  | { kind: 'area'; radiusMeters: number };
+
+export function markerShape(precision: LocationPrecision): MarkerShape {
+  switch (precision) {
+    case 'exact':
+    case 'locality':
+      return { kind: 'point' };
+    case 'region':
+      return { kind: 'area', radiusMeters: 25_000 };
+    case 'country':
+      return { kind: 'area', radiusMeters: 150_000 };
+  }
+}
+
+/** Parse the `standing` URL parameter (comma list) into known values only. */
+export function standingsFromParam(raw: unknown): StandingFilter[] {
+  if (typeof raw !== 'string') return [];
+  const allowed = new Set<string>(STANDING_FILTERS);
+  return [
+    ...new Set(
+      raw
+        .split(',')
+        .map((v) => v.trim())
+        .filter((v) => allowed.has(v)),
+    ),
+  ] as StandingFilter[];
+}
+
+export function standingsToParam(values: readonly StandingFilter[]): string | undefined {
+  const ordered = STANDING_FILTERS.filter((v) => values.includes(v));
+  return ordered.length ? ordered.join(',') : undefined;
+}

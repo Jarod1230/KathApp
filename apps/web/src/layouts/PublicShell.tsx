@@ -23,6 +23,20 @@ export function PublicShell() {
             <Link to="/$locale" params={{ locale }}>
               {t('nav.home')}
             </Link>
+            <Link
+              to="/$locale/miracles"
+              params={{ locale }}
+              search={{ q: undefined, standing: undefined, country: undefined, offset: undefined, view: undefined, contentLocale: undefined }}
+            >
+              {t('nav.miracles')}
+            </Link>
+            <Link
+              to="/$locale/saints"
+              params={{ locale }}
+              search={{ q: undefined, offset: undefined, contentLocale: undefined }}
+            >
+              {t('nav.saints')}
+            </Link>
             <Link to="/$locale/search" params={{ locale }} search={{ q: undefined, type: undefined, offset: undefined, contentLocale: undefined }}>
               {t('nav.search')}
             </Link>

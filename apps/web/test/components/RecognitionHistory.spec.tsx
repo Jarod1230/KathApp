@@ -1,0 +1,90 @@
+import { afterEach, describe, expect, it } from 'vitest';
+import { cleanup, render, screen } from '@testing-library/react';
+import type { RecognitionView } from '@kathapp/shared';
+import { RecognitionHistory } from '../../src/components/RecognitionHistory';
+import { StandingBadge } from '../../src/components/StandingBadge';
+import '../../src/i18n';
+
+/** Synthetic values only; nothing here is a real decision or source. */
+function recognition(over: Partial<RecognitionView>): RecognitionView {
+  return {
+    id: 'r1',
+    track: 'other',
+    standing: 'approved',
+    determination: null,
+    decidedOn: null,
+    authority: null,
+    citation: {
+      id: 'c1',
+      sourceId: 's1',
+      locus: 'p. 1 (stub)',
+      createdAt: '2026-01-01T00:00:00.000Z',
+      updatedAt: '2026-01-01T00:00:00.000Z',
+      sourceTitle: 'Stub source',
+    },
+    ...over,
+  };
+}
+
+describe('StandingBadge', () => {
+  afterEach(cleanup);
+
+  it('shows unknown for a missing standing', () => {
+    render(<StandingBadge standing={null} />);
+    expect(screen.getByTestId('standing').getAttribute('data-standing')).toBe('unknown');
+  });
+
+  it('shows the verbatim determination beside the simplified label', () => {
+    render(<StandingBadge standing="cautioned" determination="stub formula" />);
+    const badge = screen.getByTestId('standing');
+    expect(badge.textContent).toContain('Mit Vorbehalt');
+    expect(badge.textContent).toContain('stub formula');
+  });
+});
+
+describe('RecognitionHistory', () => {
+  afterEach(cleanup);
+
+  it('says there is no sourced decision when the list is empty', () => {
+    render(<RecognitionHistory recognitions={[]} sourceLink={() => <a href="#x">x</a>} />);
+    expect(screen.getByTestId('standing').getAttribute('data-standing')).toBe('unknown');
+    expect(screen.getByText('Keine belegte kirchliche Entscheidung erfasst.')).toBeTruthy();
+  });
+
+  it('takes the first entry as the current standing and keeps the rest as history', () => {
+    render(
+      <RecognitionHistory
+        recognitions={[
+          recognition({ id: 'new', standing: 'not_approved' }),
+          recognition({ id: 'old', standing: 'under_examination' }),
+        ]}
+        sourceLink={(r) => <a href={`#${r.id}`}>{r.citation.sourceTitle}</a>}
+      />,
+    );
+
+    const badges = screen.getAllByTestId('standing');
+    expect(badges[0].getAttribute('data-standing')).toBe('not_approved');
+    expect(badges.map((b) => b.getAttribute('data-standing'))).toContain('under_examination');
+    const items = screen.getAllByRole('listitem');
+    expect(items[0].getAttribute('data-current')).toBe('true');
+    expect(items[1].getAttribute('data-current')).toBe('false');
+  });
+
+  it('always shows the source of every entry', () => {
+    render(
+      <RecognitionHistory
+        recognitions={[recognition({ id: 'a' }), recognition({ id: 'b' })]}
+        sourceLink={(r) => <a href={`#${r.id}`}>source-{r.id}</a>}
+      />,
+    );
+    expect(screen.getByText('source-a')).toBeTruthy();
+    expect(screen.getByText('source-b')).toBeTruthy();
+  });
+
+  it('always carries the simplification note', () => {
+    render(
+      <RecognitionHistory recognitions={[recognition({})]} sourceLink={() => <a href="#x">x</a>} />,
+    );
+    expect(screen.getByText(/Vereinfachte Einordnung/)).toBeTruthy();
+  });
+});

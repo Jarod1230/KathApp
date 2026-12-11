@@ -23,6 +23,8 @@ Key vars:
 | `NODE_ENV` | `development` locally. Only ever relaxes a check, never enables one |
 | `AUTH_DEV_LOGIN` | `POST /v1/auth/dev-login` is enabled **only** when this is exactly `true`. Off by default |
 | `VITE_API_URL` | Web → API base URL (default `http://localhost:3000`) |
+| `VITE_MAP_TILE_URL` | Map tile URL template. Default: public OpenStreetMap servers, **development and light use only** per their usage policy. A public deployment must set its own provider |
+| `VITE_MAP_TILE_ATTRIBUTION` | Attribution HTML for that provider. Without it the URL itself is shown, so no notice is silently dropped |
 
 ## Copy-paste run (Slice A+B)
 
@@ -77,7 +79,10 @@ Empty database: search returns `{ items: [] }`; detail routes return **404** for
 - `GET /v1` — contract root
 - `GET /v1/search?q=&locale=&type=&limit=&offset=` — published entities matching a translation in **any** content locale; empty `q` → empty list. `total` counts every match, `limit` (default 20, max 100) and `offset` are clamped and echoed back (ADR 0004)
 - `GET /v1/saints/:id?locale=` — published saint + translations, citations, edge chips
-- `GET /v1/miracles/:id?locale=` — same for miracles
+- `GET /v1/miracles?q=&locale=&standing=&country=&bbox=&hasLocation=&limit=&offset=` — published miracles without a query term, with location and current church standing, sorted by title. `standing` is repeatable or comma-separated and accepts `unknown`; malformed filters are ignored, paging is clamped (ADR 0006)
+- `GET /v1/miracles/points?q=&locale=&standing=&country=&bbox=` — located miracles for the map, at most 1000, `truncated` when more exist
+- `GET /v1/saints?q=&locale=&limit=&offset=` — published saints sorted by name, with their published miracle count
+- `GET /v1/miracles/:id?locale=` — same for miracles, plus `location`, `placeName` and `recognitions` (newest first)
 - `GET /v1/sources/:id?locale=` — same for sources
 - `POST /v1/auth/dev-login` — upsert user + JWT (dev only; see Auth section)
 - `GET /v1/auth/me` — Bearer → current user

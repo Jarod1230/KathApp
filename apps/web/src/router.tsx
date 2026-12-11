@@ -12,6 +12,8 @@ import { PublicShell } from './layouts/PublicShell';
 import { AdminShell } from './layouts/AdminShell';
 import { HomePage } from './pages/HomePage';
 import { SearchPage } from './pages/SearchPage';
+import { MiraclesPage } from './pages/MiraclesPage';
+import { SaintsPage } from './pages/SaintsPage';
 import {
   MiracleDetailPage,
   SaintDetailPage,
@@ -115,6 +117,41 @@ const searchRoute = createRoute({
   }),
 });
 
+function optionalString(value: unknown): string | undefined {
+  return typeof value === 'string' && value.trim() !== '' ? value : undefined;
+}
+
+function optionalOffset(value: unknown): number | undefined {
+  return Number.isFinite(Number(value))
+    ? Math.max(0, Math.trunc(Number(value))) || undefined
+    : undefined;
+}
+
+const miraclesRoute = createRoute({
+  getParentRoute: () => publicLocaleRoute,
+  path: '/miracles',
+  component: MiraclesPage,
+  validateSearch: (search: Record<string, unknown>) => ({
+    q: optionalString(search.q),
+    standing: optionalString(search.standing),
+    country: optionalString(search.country),
+    offset: optionalOffset(search.offset),
+    view: search.view === 'map' ? ('map' as const) : undefined,
+    contentLocale: optionalString(search.contentLocale),
+  }),
+});
+
+const saintsRoute = createRoute({
+  getParentRoute: () => publicLocaleRoute,
+  path: '/saints',
+  component: SaintsPage,
+  validateSearch: (search: Record<string, unknown>) => ({
+    q: optionalString(search.q),
+    offset: optionalOffset(search.offset),
+    contentLocale: optionalString(search.contentLocale),
+  }),
+});
+
 const saintDetailRoute = createRoute({
   getParentRoute: () => publicLocaleRoute,
   path: '/saints/$id',
@@ -155,6 +192,13 @@ const suggestRoute = createRoute({
   getParentRoute: () => publicLocaleRoute,
   path: '/suggest',
   component: SuggestPage,
+  // Optional on purpose: most links to the form carry no preset.
+  validateSearch: (
+    search: Record<string, unknown>,
+  ): { kind?: string; miracleId?: string } => ({
+    kind: optionalString(search.kind),
+    miracleId: optionalString(search.miracleId),
+  }),
 });
 
 const suggestionStatusRoute = createRoute({
@@ -235,6 +279,8 @@ const routeTree = rootRoute.addChildren([
   publicLocaleRoute.addChildren([
     publicIndexRoute,
     searchRoute,
+    miraclesRoute,
+    saintsRoute,
     saintDetailRoute,
     miracleDetailRoute,
     sourceDetailRoute,

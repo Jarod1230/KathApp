@@ -15,6 +15,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- **Ort und kirchlicher Stand eines Wunders (ADR 0006).** Wunder tragen optional Koordinaten, Genauigkeit, Land und einen übersetzbaren Ortsnamen; die Datenbank erzwingt die Regeln zusätzlich als CHECK-Constraints. Neue Entität `Recognition` hält jede kirchliche Entscheidung mit Verfahren, Einordnung, Wortlaut, Instanz und Pflicht-Beleg. Neue öffentliche Endpunkte `GET /v1/miracles` (Filter nach Stand, Land, Ausschnitt), `GET /v1/miracles/points` (Karte) und `GET /v1/saints` (Verzeichnis). Vorschläge können Ort und Anerkennung einreichen.
+- **Web: Wunderseite mit Liste und Karte, Heiligenverzeichnis, Stand auf der Detailseite.** Leaflet (BSD-2) direkt, ohne `react-leaflet` (Hippocratic License). Ungefähre Orte erscheinen als gestrichelte Fläche, nicht als Punkt. Unter der Karte stehen dieselben Einträge als Liste, weil Marker per Tastatur nicht erreichbar sind.
+
 - **Auth + Suggestions vertical slice (ADR 0003):** Dev JWT login (`POST /v1/auth/dev-login`, `GET /v1/auth/me`); Nest `AuthModule` (JwtModule, Passport JWT strategy, guards, roles hierarchy admin≥reviewer≥contributor); `SuggestionsModule` + `PublishGateService` gates (`translation_required`, `citation_required`, `saint_miracle_edge_required`); shared DTOs (`AuthUser`, `AuthSession`, `SuggestionPayloadV1`, …); OpenAPI Bearer + `/v1` endpoint map; `.env.example` `AUTH_DEV_LOGIN`
 - ESLint 9 flat config (`eslint.config.mjs`) covering all workspaces, plus root `lint` / `lint:fix` scripts
 - Vitest in `apps/api` and `apps/web` with unit tests for the content-locale fallback chain (API `pickLocaleValue`, `normalizeContentLocale`; web `resolveContentLocale`, `contentLocaleFromSearch`)
