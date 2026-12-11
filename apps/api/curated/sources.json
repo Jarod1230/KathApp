@@ -384,5 +384,49 @@
       "de": "Legnica: Relikwia Ciała Pańskiego przyciąga cały świat (Vatican News, 03.07.2026)",
       "en": "Legnica: Relikwia Ciała Pańskiego przyciąga cały świat (Vatican News, 3 July 2026)"
     }
+  },
+  {
+    "key": "holysee-press-2024-05-23",
+    "language": "en",
+    "author": "Holy See Press Office",
+    "year": 2024,
+    "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2024/05/23/240523b.html",
+    "title": {
+      "de": "Bulletin des Presseamts vom 23.05.2024: Promulgation von Dekreten des Dikasteriums für die Heiligsprechungsprozesse",
+      "en": "Holy See Press Office bulletin, 23 May 2024: promulgation of decrees of the Dicastery for the Causes of Saints"
+    }
+  },
+  {
+    "key": "vaticannews-2024-acutis-miracle",
+    "language": "en",
+    "author": "Vatican News",
+    "year": 2024,
+    "url": "https://vaticannews.va/en/pope/news/2024-05/pope-francis-saints-decrees-miracle-acutis-allamano.html",
+    "title": {
+      "de": "Vatican News, 23.05.2024: Papst erkennt Wunder für Carlo Acutis an",
+      "en": "Vatican News, 23 May 2024: Pope recognises miracle for Carlo Acutis"
+    }
+  },
+  {
+    "key": "holysee-homily-2025-acutis",
+    "language": "en",
+    "author": "Papst Leo XIV. / Pope Leo XIV",
+    "year": 2025,
+    "url": "https://www.vatican.va/content/leo-xiv/en/homilies/2025/documents/20250907-omelia-frassati-acutis.html",
+    "title": {
+      "de": "Messe mit Heiligsprechungen, 07.09.2025",
+      "en": "Holy Mass with Canonizations (7 September 2025)"
+    }
+  },
+  {
+    "key": "vaticannews-2024-trevignano",
+    "language": "en",
+    "author": "Vatican News",
+    "year": 2024,
+    "url": "https://www.vaticannews.va/en/vatican-city/news/2024-06/doctrine-of-the-faith-confirms-ruling-on-alleged-apparitions.html",
+    "title": {
+      "de": "Dicastery for Doctrine of the Faith confirms ruling on alleged apparitions in Trevignano (Vatican News, 28.06.2024)",
+      "en": "Dicastery for Doctrine of the Faith confirms ruling on alleged apparitions in Trevignano (Vatican News, 28 June 2024)"
+    }
   }
 ]

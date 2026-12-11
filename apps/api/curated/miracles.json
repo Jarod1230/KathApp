@@ -913,5 +913,103 @@
         "note": "Fürsprecherin / intercessor"
       }
     ]
+  },
+  {
+    "key": "heilung-valeria-2022",
+    "approxDate": "2022-07",
+    "countryCode": "IT",
+    "location": {
+      "latitude": 43.77925,
+      "longitude": 11.24626,
+      "precision": "locality"
+    },
+    "locationNote": "GeoNames (cities.json 1.1.67): Stadt Florenz",
+    "title": {
+      "de": "Heilung von Valeria in Florenz (Heiligsprechung Carlo Acutis)",
+      "en": "Healing of Valeria in Florence (canonization of Carlo Acutis)"
+    },
+    "summary": {
+      "de": "Valeria, Tochter einer Frau aus Costa Rica, stürzte am 2. Juli 2022 in Florenz, wo sie studierte, mit dem Fahrrad und erlitt ein schweres Schädeltrauma; die Ärzte gaben ihr kaum Überlebenschancen. Am 8. Juli betete ihre Mutter am Grab von Carlo Acutis in Assisi; am selben Tag begann Valeria wieder selbst zu atmen, und am 18. Juli zeigte die Computertomographie keine Blutung mehr. Am 23. Mai 2024 erkannte Papst Franziskus das Wunder an.",
+      "en": "Valeria, daughter of a woman from Costa Rica, fell from her bicycle in Florence, where she was studying, on 2 July 2022 and suffered severe head trauma; doctors gave her very little chance of survival. On 8 July her mother prayed at the tomb of Carlo Acutis in Assisi; that day Valeria began breathing spontaneously, and a CT scan on 18 July showed the haemorrhage had disappeared. Pope Francis recognised the miracle on 23 May 2024."
+    },
+    "placeName": {
+      "de": "Florenz (Toskana)",
+      "en": "Florence (Tuscany)"
+    },
+    "citations": [
+      {
+        "source": "vaticannews-2024-acutis-miracle",
+        "locus": "Article"
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "the miracle attributed to the intercession of Blessed Carlo Acutis, lay faithful",
+        "decidedOn": "2024-05-23",
+        "authority": {
+          "de": "Papst Franziskus, Dekret des Dikasteriums für die Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Dicastery for the Causes of Saints"
+        },
+        "citation": {
+          "source": "holysee-press-2024-05-23",
+          "locus": "Promulgation of Decrees",
+          "excerpt": "the miracle attributed to the intercession of Blessed Carlo Acutis, lay faithful"
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "carlo-acutis",
+        "note": "Fürsprecher / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "trevignano-romano",
+    "countryCode": "IT",
+    "location": {
+      "latitude": 42.1602,
+      "longitude": 12.23775,
+      "precision": "locality"
+    },
+    "locationNote": "GeoNames (cities.json 1.1.67): Gemeinde Trevignano Romano",
+    "title": {
+      "de": "Angebliche Erscheinungen in Trevignano Romano",
+      "en": "Alleged apparitions in Trevignano Romano"
+    },
+    "summary": {
+      "de": "Gisella Cardia und ihr Mann Gianni gaben an, in Trevignano Romano Erscheinungen und Botschaften zu empfangen. Der Bischof von Civita Castellana, Marco Salvi, verneinte per Dekret den übernatürlichen Charakter; das Dikasterium für die Glaubenslehre bestätigte 2024 die rechtliche Gültigkeit dieses Urteils.",
+      "en": "Gisella Cardia and her husband Gianni claimed to receive apparitions and messages in Trevignano Romano. The Bishop of Civita Castellana, Marco Salvi, denied their supernatural character by decree; in 2024 the Dicastery for the Doctrine of the Faith confirmed the juridical validity of that judgement."
+    },
+    "placeName": {
+      "de": "Trevignano Romano (Latium)",
+      "en": "Trevignano Romano (Lazio)"
+    },
+    "citations": [
+      {
+        "source": "vaticannews-2024-trevignano",
+        "locus": "Article",
+        "excerpt": "denies the supernatural character of apparitions and revelations"
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "alleged_phenomenon",
+        "standing": "not_approved",
+        "determination": "constat de non supernaturalite",
+        "decidedOn": "2024",
+        "authority": {
+          "de": "Bischof von Civita Castellana, bestätigt durch das Dikasterium für die Glaubenslehre",
+          "en": "Bishop of Civita Castellana, confirmed by the Dicastery for the Doctrine of the Faith"
+        },
+        "citation": {
+          "source": "vaticannews-2024-trevignano",
+          "locus": "Article",
+          "excerpt": "the judgement of non-supernaturality ('constat de non supernaturalite')"
+        }
+      }
+    ]
   }
 ]
