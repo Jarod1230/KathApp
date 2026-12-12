@@ -1,6 +1,9 @@
 # Glossary — KathApp (Contract-v1)
 
-Placeholders only — **no invented hagiographic content**.
+Felder und Begriffe des Datenmodells, dazu die Wörter, die die Oberfläche
+dafür benutzt. Das Glossar beschreibt **Formen, keine Inhalte**: Beispiele sind
+Platzhalter, keine Heiligen oder Wunder. Die echten Inhalte stehen in
+[`apps/api/curated/`](../apps/api/curated/README.md).
 
 ## Saint
 
@@ -40,6 +43,7 @@ backed by a **Citation**. The deciding authority is translatable (`authority`).
 | `miracleId` | The miracle it concerns |
 | `track` | `alleged_phenomenon` \| `cause_of_saints` \| `other` |
 | `standing` | Display group: `under_examination` \| `approved` \| `cautioned` \| `not_approved` |
+| `authorityLevel?` | `holy_see` (pope or dicastery decided or confirmed) \| `diocesan` (only the local bishop). Required in the curated dataset (ADR 0011) |
 | `determination?` | The decision formula verbatim from the source |
 | `decidedOn?` | Free-form date |
 | `citationId` | Required provenance |
@@ -47,7 +51,29 @@ backed by a **Citation**. The deciding authority is translatable (`authority`).
 
 **Kirchlicher Stand** (UI: „Kirchlicher Stand“): the newest published
 Recognition whose citation and source are public. Without one, the standing is
-*unknown* — the app never stores or shows "not examined" as a fact.
+*unknown* — the app never stores or shows "not examined" as a fact. In the
+curated dataset the current standing must cite a source of the Holy See
+(`*.va`, ADR 0008); earlier diocesan decisions stay visible as history.
+
+**Wörter in der Oberfläche** (Schlüssel in `apps/web/src/i18n.ts`):
+
+| Wert | Deutsch | English |
+| --- | --- | --- |
+| `approved` | Anerkannt | Approved |
+| `under_examination` | In Prüfung | Under examination |
+| `cautioned` | Mit Vorbehalt | With reservations |
+| `not_approved` | Nicht anerkannt | Not approved |
+| *(keine Recognition)* | Stand unbekannt | Standing unknown |
+
+**Anerkennungsstufe** (`ApprovalLevel`, nur bei `approved`): derived by
+`approvalLevelOf` in `packages/shared` — `cause_of_saints` whenever the track is
+a cause of saints, otherwise the `authorityLevel`.
+
+| Stufe | Deutsch | Bedeutung |
+| --- | --- | --- |
+| `cause_of_saints` | Selig-/Heiligsprechung | Vom Papst als Wunder für eine Selig- oder Heiligsprechung bestätigt |
+| `holy_see` | Papst / Vatikan | Vom Papst oder vom Heiligen Stuhl anerkannt oder bestätigt |
+| `diocesan` | Nur Bischof | Vom Ortsbischof anerkannt, ohne eigene Bestätigung durch den Vatikan |
 
 ## Source
 
@@ -99,9 +125,26 @@ Localized field for a target entity and content locale (independent of UI locale
 | --- | --- |
 | `entityType`, `entityId` | Target entity |
 | `locale` | Content locale |
-| `field` | e.g. `name`, `shortBio`, `title`, `summary`, `notes` |
+| `field` | e.g. `name`, `shortBio`, `title`, `summary`, `placeName`, `notes`, `authority`, `alt`, `caption` |
 | `value` | Localized string |
 | Unique | `(entityType, entityId, locale, field)` |
+
+## Image
+
+Photo of a Saint or Miracle (ADR 0007). Alt text and caption via
+**Translation** (`alt`, `caption`). The API serves the bytes itself
+(`ImageFile`, sizes `thumb` and `large`), only while the image and its subject
+are published.
+
+| Field | Notes |
+| --- | --- |
+| `subjectType`, `subjectId` | `saint` \| `miracle` and its id |
+| `position` | `0` is the title image |
+| `sourceUrl` | File page at the source (usually Wikimedia Commons) |
+| `commonsFile?` | `File:…` name on Commons |
+| `creator?` | Required for licenses that demand attribution |
+| `license` | Public domain, CC0, CC BY or CC BY-SA only |
+| `status`, `deletedAt`, timestamps | As on every entity |
 
 ## Suggestion
 
@@ -130,4 +173,19 @@ Before setting `status` to `published`:
    - Miracle: `title` (and `summary` when used)
    - Source: `title` (and `notes` when used)
 2. **Citation** where a claim requires sourcing (Miracle claims; Source-backed assertions)
-3. **Miracle** must have ≥1 `saint_miracle` **Edge**
+3. **Edge endpoints** must exist, not be soft-deleted and be of the kind the edge type
+   expects (`EDGE_ENDPOINT_KINDS`, ADR 0005)
+
+A miracle no longer needs a linked saint (ADR 0006). The gate code
+`saint_miracle_edge_required` still exists in `packages/shared` for
+compatibility with Contract-v1 but is no longer raised for that reason.
+
+## Weitere Begriffe
+
+| Begriff | Bedeutung |
+| --- | --- |
+| Kuratierter Import | Von Hand geprüfter, eingecheckter Datensatz in `apps/api/curated/`, den `import:curated` in die Datenbank schreibt (ADR 0008) |
+| Kuratierte Kennung | `cur_<art>_<key>`, stabile ID aus dem Schlüssel im Datensatz; Bilder hängen an denselben Schlüsseln |
+| Bildnachweise | Seite `/credits`: Urheber, Lizenz und Quelle jedes Fotos |
+| Content-Locale | Sprache der Inhalte, getrennt von der Sprache der Oberfläche in der Adresse |
+| Maintainer | Jarod; entscheidet über Inhalte, Gestaltung und Prioritäten |

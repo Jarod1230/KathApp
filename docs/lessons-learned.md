@@ -622,3 +622,34 @@ ausführt, fiel es dort nie auf.
 **Belege:** `apps/api/src/curated/apply.ts`,
 `apps/api/test/integration/curated.import.spec.ts` („leaves the image import's
 translations alone").
+
+---
+
+## 2026-12-12 — Dokumentation altert, ohne dass etwas rot wird
+
+**Kontext:** Durchsicht von `README.md` und `docs/` drei Monate nach dem
+Gerüst, nach elf ADRs und rund vierzig gemergten PRs.
+
+**Problem:** Nichts davon war falsch geschrieben, aber vieles war überholt:
+`CONTRIBUTING.md` und die PR-Vorlage verlangten „alle vier Tore“, die CI fuhr
+längst sechs. Das Glossar nannte als Publish-Gate „Wunder braucht einen
+Heiligen“, das ADR 0006 abgeschafft hatte. Die README führte zu `/de/search`
+statt zur Karte, die Roadmap nannte den OSM-Kachelanbieter als offen, obwohl
+die Karte seit der Neugestaltung keine Kacheln mehr braucht. ADR 0004 stand auf
+*Proposed*, obwohl umgesetzt. `CONTRIBUTING.md` verwies auf ein
+Branch-Namensschema in `conventions.md`, das es nie gab. `check:docs` prüft
+nur, ob Links ein Ziel haben, nicht, ob der Text stimmt.
+
+**Konsequenz:**
+
+- Wer eine Regel, ein Tor, ein Gate oder eine Startadresse ändert, sucht im
+  selben PR nach der alten Formulierung (`grep -rn "vier Tore" .`) und zieht
+  alle Stellen nach.
+- Eine Liste von Befehlen steht einmal (README „Vor jedem Merge“,
+  `development.md`) und wird sonst verlinkt oder wörtlich gleich gehalten.
+- Ein ADR, dessen Umsetzung gemergt ist, bekommt im selben PR den Status
+  *Accepted*.
+- Zahlen zum Inhalt („40 Wunder“) nur mit Datum hinschreiben.
+
+**Belege:** Dieser PR; `docs/glossary.md` (Publish-Gates),
+`.github/pull_request_template.md`, `docs/decisions/0004-search-pagination.md`.

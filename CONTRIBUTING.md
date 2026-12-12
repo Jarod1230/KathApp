@@ -29,15 +29,16 @@ Die Trennung steht in [`docs/conventions.md`](docs/conventions.md) und in
 
 1. Branch von `main`. Namensschema in
    [`docs/conventions.md`](docs/conventions.md).
-2. Änderungen committen. Conventional Commits.
+2. Änderungen committen: englisch, im Imperativ, eine Zeile Zusammenfassung
+   (Details in [`docs/conventions.md`](docs/conventions.md)).
 3. Pull Request gegen `main`. Die PR-Vorlage bitte ausfüllen, nicht löschen.
    **Das gilt ausnahmslos**, auch für Doku-Änderungen und Einzeiler: Die PRs
    sind die Übersicht darüber, was im Projekt passiert ist.
-4. Was in `main` landet, besteht alle vier Tore. Die CI fährt genau das, was du
-   lokal fahren kannst:
+4. Was in `main` landet, besteht alle sechs Tore. Die CI fährt genau das, was du
+   lokal fahren kannst, und baut zusätzlich das Produktions-Image:
 
 ```bash
-npm run lint && npm run typecheck && npm test && npm run build
+npm run lint && npm run check:docs && npm run typecheck && npm test && npm run build && npm run check:openapi
 ```
 
 **Den Rückgabewert prüfen, nicht die Textausgabe.** Ein Testlauf kann
@@ -71,8 +72,10 @@ Konkret:
 
 - Testdaten sind **entweder** erkennbar Platzhalter (`Stub Entity (dev)`)
   **oder** nachweislich gemeinfrei und korrekt, mit Quelle.
-- Es gibt keinen Seed, der wie kuratiertes Wissen aussieht. Eine leere Datenbank
-  ist der richtige Zustand.
+- Es gibt keinen Seed, der wie kuratiertes Wissen aussieht. Echte Inhalte
+  stehen nur im kuratierten Datensatz
+  ([`apps/api/curated/`](apps/api/curated/README.md)), jede Aussage mit Beleg,
+  der kirchliche Stand mit einer Quelle des Heiligen Stuhls.
 - Wissen betritt das System ausschließlich über den Suggestion-Workflow oder
   einen ausdrücklich autorisierten Import.
 

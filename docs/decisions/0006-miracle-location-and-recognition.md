@@ -236,6 +236,12 @@ und es ist weiterhin keine Relevanzsortierung.
    `PublishGateCode` stehen, damit bestehende Clients weiter kompilieren, wird
    aber nicht mehr ausgegeben. Übersetzung und Beleg bleiben Pflicht.
 
+**Vermerk 2026-12-11 zu Punkt 1:** Mit der Neugestaltung
+([`design/2026-12-11-gestaltung-neu.md`](../design/2026-12-11-gestaltung-neu.md))
+zeichnet die Karte ihre Grundkarte selbst aus Natural Earth; die
+OpenStreetMap-Server werden nicht mehr benutzt. Kacheln sind nur noch optional
+(`VITE_MAP_TILE_URL`), die Anbieterfrage ist für den Start damit erledigt.
+
 ## Offene Fragen an den Maintainer (beantwortet, siehe Nachtrag)
 
 1. Ist die Vierteilung `under_examination` / `approved` / `cautioned` /

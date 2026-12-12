@@ -1,114 +1,131 @@
 # KathApp
 
-Mehrsprachiger, skalierbarer Wissenshub für katholisches Wissen weltweit.
+Eine öffentliche Web-App über die **Wunder der katholischen Kirche**: wo sie
+geschehen sind, was die Kirche über sie entschieden hat, und welche Heiligen
+mit ihnen verbunden sind. Jede Aussage ist belegt, jede kirchliche Entscheidung
+steht im Wortlaut neben ihrer Quelle.
 
-## Vision
+Geplante Adresse: **kath.club** (noch nicht online, siehe
+[`docs/deployment.md`](docs/deployment.md)).
 
-Katholiken weltweit sollen einfach an Wissen und Informationen gelangen, die sonst schwer erreichbar sind — z. B. lateinische Texte oder Quellen in Universitätsarchiven. Inhalte sind interaktiv und intelligent nutzbar (Heilige, Wunder, Quellen und ihre Verknüpfungen).
+## Was die App heute kann
 
-Siehe ausführlich: [`docs/vision.md`](docs/vision.md).
+- **Karte als Startseite.** Die Weltkarte füllt den Bildschirm. Oben stehen
+  Suche und Filter, links die Einträge im sichtbaren Ausschnitt (auf dem Handy
+  als aufklappbare Liste). Ungefähre Orte erscheinen als Fläche, nicht als
+  falsch genauer Punkt.
+- **Kirchlicher Stand aus Sicht des Vatikans.** Jedes Wunder ist eingeordnet
+  als *Anerkannt*, *In Prüfung*, *Mit Vorbehalt*, *Nicht anerkannt* oder
+  *Stand unbekannt*. Der aktuelle Stand stützt sich auf eine Quelle des
+  Heiligen Stuhls; bischöfliche Entscheidungen bleiben als Verlauf sichtbar.
+- **„Anerkannt“ in drei Stufen.** Selig-/Heiligsprechung, Papst / Vatikan,
+  nur Bischof — filterbar und auf der Karte unterscheidbar
+  ([ADR 0011](docs/decisions/0011-approval-level.md)).
+- **Wunderliste und Heiligenverzeichnis**, gegenseitig verlinkt.
+- **Quellenseiten** mit Beschreibung, Link zum Original und allen Einträgen,
+  die die Quelle belegt.
+- **Fotos** aus freien Quellen (meist Wikimedia Commons), mit Urheber und
+  Lizenz unter jedem Bild und auf der Seite *Bildnachweise*.
+- **Deutsch und Englisch**, helles und dunkles Erscheinungsbild,
+  Tastaturbedienung und geprüfte Kontraste.
 
-## Structure
+Inhaltlicher Stand Dezember 2026: rund 40 Wunder, 25 Heilige, 90 Quellen und
+30 Fotos. Die Daten liegen in [`apps/api/curated/`](apps/api/curated/README.md)
+und werden dort geprüft und gepflegt.
+
+## Grundsätze
+
+1. **Nichts wird erfunden.** Kein Heiliger, kein Wunder, kein Zitat ohne Beleg.
+   Was sich nicht belegen lässt, fehlt — die App zeigt dann „unbekannt“.
+2. **Die App urteilt nicht selbst.** Sie gibt wieder, was die Kirche
+   entschieden hat, im Wortlaut und mit Quelle. Auch eine Anerkennung erklärt
+   in der Regel nicht die Übernatürlichkeit eines Ereignisses, und die Seite
+   sagt das.
+3. **Nichts kommt von fremden Servern.** Schriften, Karte, Fotos und Skripte
+   liefert die App selbst aus. Kein Aufruf verrät die IP-Adresse eines
+   Besuchers an Dritte.
+4. **Freie Software.** GPL-3.0; jede Abhängigkeit und jedes Bild muss dazu
+   passen.
+
+Ausführlich: [`docs/vision.md`](docs/vision.md).
+
+## Aufbau
 
 ```
 KathApp/
 ├── apps/
-│   ├── api/                 # NestJS + Prisma + Postgres (Contract-v1)
-│   └── web/                 # React + Vite + TanStack + Tailwind + i18n
+│   ├── api/                 # NestJS + Prisma + Postgres; liefert im Betrieb auch die Web-App aus
+│   │   └── curated/         # Die echten Inhalte: Wunder, Heilige, Quellen, Fotos
+│   └── web/                 # React + Vite + TanStack + Tailwind + Leaflet, DE/EN
 ├── packages/
-│   └── shared/              # Shared Contract-v1 TypeScript DTOs
-├── docs/
-│   ├── vision.md
-│   ├── architecture.md
-│   ├── conventions.md
-│   ├── development.md
-│   ├── roadmap.md
-│   ├── glossary.md
-│   ├── design/              # Gestaltungsentwürfe
-│   └── decisions/           # ADRs (0001 tech stack, 0002 Contract-v1)
-├── .github/
-│   ├── workflows/ci.yml
-│   ├── pull_request_template.md
-│   └── ISSUE_TEMPLATE/
-├── CLAUDE.md                # Hard rules for agents
-├── AGENTS.md                # Bot role notes
-├── CHANGELOG.md
-├── docker-compose.yml       # Postgres 16 (+ optional Redis profile)
-├── .env.example
-└── package.json             # npm/pnpm workspaces
+│   └── shared/              # Gemeinsame Typen und Regeln für api und web (Contract-v1)
+├── deploy/                  # Server-Vorlage: Postgres, Caddy (HTTPS), tägliche Sicherung
+├── docs/                    # Vision, Architektur, Entscheidungen (ADRs), Gestaltung
+├── scripts/                 # Doku-Linkprüfung, Smoke-Test des Images
+├── Dockerfile               # Produktions-Image (API + Web in einem Container)
+├── docker-compose.yml       # Postgres 16 für die Entwicklung
+├── CLAUDE.md                # Harte Regeln für alle, die hier arbeiten
+└── AGENTS.md                # Hinweise für KI-Agenten
 ```
 
-## How to run
+## Lokal starten
 
-### 1. Infrastructure
+Voraussetzungen: Node.js 20+, Docker.
 
 ```bash
 cp .env.example .env
-docker compose up -d
-# optional Redis:
-# docker compose --profile redis up -d
-```
+docker compose up -d                       # Postgres
 
-### 2. Install + shared
-
-```bash
 npm install
 npm run build -w @kathapp/shared
-```
-
-### 3. Database (committed migration)
-
-```bash
 npm run prisma:generate -w @kathapp/api
 npm run prisma:migrate:deploy -w @kathapp/api
+
+npm run import:curated -w @kathapp/api     # die echten Inhalte
+npm run import:images -w @kathapp/api      # die Fotos (nach dem Inhalte-Import)
+
+npm run dev:api                            # http://localhost:3000 (API, /docs = OpenAPI)
+npm run dev:web                            # http://localhost:5173/de (die Karte)
 ```
 
-### 4. API
+Ohne den Import ist die Datenbank leer, und die App zeigt leere Listen. Das ist
+Absicht: es gibt keine Beispieldaten, die wie echtes Wissen aussehen.
+
+Alle Skripte, Einstellungen und Tests: [`docs/development.md`](docs/development.md).
+Livebetrieb: [`docs/deployment.md`](docs/deployment.md).
+
+## Vor jedem Merge
 
 ```bash
-npm run dev:api
-# health:  http://localhost:3000/health
-# search:  http://localhost:3000/v1/search?q=&locale=de
-# saint:   http://localhost:3000/v1/saints/:id?locale=de
-# openapi: http://localhost:3000/docs
+npm run lint && npm run check:docs && npm run typecheck && npm test && npm run build && npm run check:openapi
 ```
 
-Empty DB → empty search results; unknown/draft ids → 404. No invented domain seed.
+Die CI fährt dieselben sechs Prüfungen und baut zusätzlich das
+Produktions-Image samt Smoke-Test. Maßgeblich ist der Rückgabewert, nicht die
+Textausgabe.
 
-### 5. Web
+## Dokumentation
 
-```bash
-npm run dev:web
-# http://localhost:5173/de/search
-# uses VITE_API_URL from .env (see .env.example)
-```
+Einstieg: **[`docs/README.md`](docs/README.md)** — dort steht auch, wohin man
+was schreibt.
 
-UI locale lives in the URL; content locale is separate (`docs/conventions.md`).
-
-Full copy-paste steps: [`docs/development.md`](docs/development.md).
-
-## Docs
-
-Einstieg: **[`docs/README.md`](docs/README.md)** — dort steht auch, wohin man was
-schreibt.
-
-- [Vision & Nicht-Ziele](docs/vision.md)
-- [Architecture](docs/architecture.md)
-- [Conventions](docs/conventions.md)
-- [Development](docs/development.md)
-- [Roadmap](docs/roadmap.md)
-- [Glossary](docs/glossary.md)
-- [Gestaltungsschicht `apps/web`](docs/design/2026-09-07-frontend-design-system.md)
-- [ADR 0001 — Tech stack](docs/decisions/0001-tech-stack.md)
-- [ADR 0002 — Contract-v1](docs/decisions/0002-contract-v1.md)
+- [Vision und Nicht-Ziele](docs/vision.md) · [Roadmap](docs/roadmap.md)
+- [Architektur](docs/architecture.md) · [Glossar](docs/glossary.md) · [Konventionen](docs/conventions.md)
+- [Entwicklung](docs/development.md) · [Livebetrieb](docs/deployment.md)
+- [Entscheidungen (ADRs)](docs/decisions/) · [Gestaltung](docs/design/2026-12-11-gestaltung-neu.md)
 - [Lessons Learned](docs/lessons-learned.md)
-- [CONTRIBUTING.md](CONTRIBUTING.md) · [SECURITY.md](SECURITY.md)
-- [CLAUDE.md](CLAUDE.md) · [AGENTS.md](AGENTS.md)
+- [CONTRIBUTING.md](CONTRIBUTING.md) · [SECURITY.md](SECURITY.md) · [CHANGELOG.md](CHANGELOG.md)
 
-## License
+## Lizenz
 
 GNU General Public License v3.0 (**GPL-3.0**) — siehe [`LICENSE`](LICENSE).
+Schriften stehen unter der SIL Open Font License, die Kartengrundlage (Natural
+Earth) ist gemeinfrei, die Fotos tragen ihre eigene freie Lizenz (siehe
+*Bildnachweise* in der App).
 
-## Team
+## Wer dahintersteht
 
-Koordination über den KathApp-Stabschef und Fachbots (Frontend, Backend, Knowledge, Design).
+Maintainer ist **Jarod** ([@Jarod1230](https://github.com/Jarod1230)). Er
+entscheidet über Inhalte, Gestaltung und Prioritäten. Ein großer Teil der
+Umsetzung entsteht mit KI-Agenten (Claude) nach den Regeln in
+[`CLAUDE.md`](CLAUDE.md); jede Änderung läuft als Pull Request durch die CI.

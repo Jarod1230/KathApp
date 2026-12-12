@@ -1,5 +1,11 @@
 # Gestaltungsschicht — Umsetzungsplan, Schritt 3 bis 5
 
+> **Abgeschlossen.** Dieser Plan ist umgesetzt und bleibt als Nachweis stehen.
+> Seine Vorgaben zu Schriften, Palette und Gold (z. B. „keine nachgeladene
+> Schrift, Systemschriften“, „keine neue Palette“) sind seit dem 2026-12-11
+> durch [2026-12-11-gestaltung-neu.md](2026-12-11-gestaltung-neu.md) abgelöst.
+> Für neue Arbeit nicht als Anleitung verwenden.
+
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
 **Goal:** Die Seiten benutzen die Komponentenschicht. Die Detailseite wird ein Artikel statt eines Datenbanksatzes, die Suche eine lesbare Trefferliste, und `AdminPages.tsx` zerfällt in Dateien, die je eine Aufgabe haben.

@@ -1,34 +1,76 @@
 # Roadmap — KathApp
 
-Priorities are set by Stabschef / maintainer. This list is directional, not a commitment calendar.
+Prioritäten setzt der Maintainer (Jarod). Die Liste zeigt die Richtung, keinen
+Terminplan. Stand: 12.12.2026.
 
-## MVP Queue (now)
+## Fertig
 
-1. ~~Monorepo scaffold + CI baseline~~ **done** (npm workspaces, package-lock, Actions green)
-2. ~~Contract-v1 persistence (Prisma) + `/v1/` read paths for core entities~~ **done** (Slice A+B: search + saint/miracle/source detail)
-3. ~~Auth: JWT + roles~~ **done** (Dev-JWT nach ADR 0003; produktiver Identitätsanbieter offen)
-4. ~~Suggestions workflow (submit → review → accept/reject)~~ **done** (inklusive Publish-Gates und Endpunktprüfung für Kanten)
-5. ~~Web: locale routes, public browse stubs, admin route tree stubs~~ **done** (Priority-3 + Slice A+B wiring)
-6. ~~i18n plumbing (UI DE/EN) with content-locale separation~~ **done** (namespaces + URL locale)
-7. ~~OpenAPI published and kept in sync~~ **done** (`docs/openapi.json` eingecheckt, Antwortschemata deklariert, Drift-Tor in der CI, Schemata gegen echte HTTP-Antworten validiert)
-8. Minimal curation UI for reviewers/admins — **teilweise**: Review-Queue mit Annehmen/Ablehnen steht; Listen- und Bearbeitungsseiten sind bewusst Platzhalter, solange nicht entschieden ist, was sie tun sollen
-9. ~~Gestaltungsschicht für `apps/web`~~ **done** (Typografie, Dunkelschema, Komponentenschicht, Leseflächen — siehe `docs/design/`)
-10. ~~Ort und kirchlicher Stand eines Wunders, Kartenansicht, Wunderliste, Heiligenverzeichnis~~ **done** (ADR 0006)
-11. ~~Echte Startinhalte~~ **done** (kuratierter Import, ADR 0008)
-12. **Kachel-Anbieter für den Betrieb** wählen — die Karte nutzt bis dahin die OSM-Server, die nur für Entwicklung gedacht sind
+| Was | Wo festgehalten |
+| --- | --- |
+| Monorepo, CI mit sechs Prüfungen und Image-Smoke-Test | [`development.md`](development.md) |
+| Datenmodell Contract-v1 und öffentliche Lesepfade unter `/v1/` | [ADR 0002](decisions/0002-contract-v1.md) |
+| Dev-Login, Rollen, Vorschlagsweg mit Publish-Gates | [ADR 0003](decisions/0003-dev-jwt-login.md) |
+| Suche über alle Sprachen mit Blättern | [ADR 0004](decisions/0004-search-pagination.md) |
+| OpenAPI als eingecheckte, geprüfte Datei | [`openapi.json`](openapi.json) |
+| Ort und kirchlicher Stand, Karte, Wunderliste, Heiligenverzeichnis | [ADR 0006](decisions/0006-miracle-location-and-recognition.md) |
+| Gestaltung „Pergament und Tinte“, Karte als Startseite | [`design/2026-12-11-gestaltung-neu.md`](design/2026-12-11-gestaltung-neu.md) |
+| Fotos mit Bildnachweis | [ADR 0007](decisions/0007-images.md) |
+| Echte Inhalte über den kuratierten Import, Stand aus Sicht des Vatikans | [ADR 0008](decisions/0008-curated-import.md) |
+| Quellenseiten mit Rückverweisen | [ADR 0009](decisions/0009-source-usage.md) |
+| Produktions-Image, Server-Vorlage, Impressum und Datenschutz | [ADR 0010](decisions/0010-production-deployment.md), [`deployment.md`](deployment.md) |
+| „Anerkannt“ in drei Stufen | [ADR 0011](decisions/0011-approval-level.md) |
 
-## Later
+## Als Nächstes
 
-- **Graph canvas** — interactive exploration / editing of Edges
-- **Bulk import** — controlled ingest from archival datasets (with provenance)
-- **Search cluster** — dedicated full-text / faceted search infra
-- **Feasts** — liturgical calendar integration as a product slice
-- Redis-backed jobs/cache if load requires it
-- Richer Translation workflows and Latin source helpers
-- **Produktiver Identitätsanbieter** (OAuth/OIDC) — ersetzt den Dev-Login aus ADR 0003
-- **Referenzielle Integrität im Graphen auf Datenbankebene** — Entscheidung offen, siehe ADR 0005
-- **Lizenzierte Textschrift** — Lizenzfragen bei GPL-3.0 nicht trivial
+1. **Livegang unter kath.club.** Technisch vorbereitet; es fehlen Angaben und
+   Schritte, die nur der Maintainer erledigen kann: Hoster endgültig wählen und
+   bestellen, Domain registrieren, echte Angaben für das Impressum,
+   Auftragsverarbeitungsvertrag. Checkliste: [`deployment.md`](deployment.md).
+2. **Kirchlichen Stand verständlicher erklären.** Besucher sollen ohne
+   Vorwissen verstehen, was „anerkannt“, „mit Vorbehalt“ und die drei Stufen
+   bedeuten (in Arbeit).
+3. **Inhalte weiter ausbauen.** Nur mit Beleg des Heiligen Stuhls. Bekannte
+   Lücken: Akita und Rue du Bac (keine Vatikan-Quelle gefunden), einige
+   Heilungen und Orte ohne freies Foto.
+4. **Auffindbarkeit in Suchmaschinen.** Die App ist eine Single-Page-App; jede
+   Wunder- und Heiligenseite braucht einen eigenen Titel, eine Beschreibung und
+   einen Eintrag in einer Sitemap, damit sie über Suchmaschinen gefunden wird.
+   Ohne Dienste Dritter lösbar.
 
-## Explicitly deferred
+## Danach
 
-See Nicht-Ziele in `docs/vision.md`. Do not pull deferred items into MVP without ADR + priority call.
+- **Echte Anmeldung** (OAuth/OIDC) statt des Dev-Logins — Voraussetzung, damit
+  Mitwirken öffentlich eingeschaltet werden kann ([ADR 0003](decisions/0003-dev-jwt-login.md))
+- **Kurationsoberfläche fertigstellen.** Die Prüfliste für Vorschläge steht;
+  Listen- und Bearbeitungsseiten im Adminbereich sind Platzhalter, bis
+  entschieden ist, was sie tun sollen
+- **Verweise im Graphen in der Datenbank absichern** — Entscheidung offen,
+  [ADR 0005](decisions/0005-graph-referential-integrity.md)
+- **Englische Inhalte vervollständigen**, wo Quellen es hergeben
+
+## Ideen
+
+Gesammelt aus den Entwürfen und ADRs. Nichts davon ist beschlossen; vor der
+Umsetzung entscheidet der Maintainer, bei Bedarf mit ADR.
+
+- **Zeitleiste:** Wunder nach Jahrhundert filtern oder als Zeitstrahl neben der
+  Karte zeigen
+- **Gedenktage der Heiligen** im Heiligenverzeichnis; das Feld `feastNote`
+  existiert bereits (ein ganzer liturgischer Kalender ist ein eigenes Thema)
+- **Teilbare Kartenansicht:** Ausschnitt und Filter in der Adresse, damit ein
+  Link genau diese Ansicht öffnet
+- **Kartenkacheln für die Straßenebene** über einen Anbieter
+  (`VITE_MAP_TILE_URL`); kostet in der Regel Geld und braucht eine Zeile in der
+  Datenschutzerklärung
+- **Lateinische Texte und Archivquellen** als eigene Lesefläche (das
+  ursprüngliche Fernziel des Projekts)
+- **Grafische Ansicht der Verknüpfungen** zwischen Heiligen, Wundern und Quellen
+- **Bilder in einem Objektspeicher**, sobald es so viele werden, dass sie nicht
+  mehr ins Repository gehören ([ADR 0007](decisions/0007-images.md))
+- **Zwischenspeicher (Redis)**, falls die Last es verlangt; die
+  Compose-Datei hat dafür schon ein Profil
+
+## Bewusst nicht
+
+Siehe Nicht-Ziele in [`vision.md`](vision.md). Nichts davon rückt ohne ADR und
+Entscheidung des Maintainers nach vorn.

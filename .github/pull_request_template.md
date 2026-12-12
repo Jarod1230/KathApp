@@ -37,8 +37,12 @@ Behebt #
 ## Checkliste
 
 - [ ] Konventionen aus `docs/conventions.md` eingehalten
-- [ ] Alle vier Tore lokal grün, **mit Rückgabewert 0** geprüft:
-      `npm run lint && npm run typecheck && npm test && npm run build`
+- [ ] Alle sechs Tore lokal grün, **mit Rückgabewert 0** geprüft:
+      `npm run lint && npm run check:docs && npm run typecheck && npm test && npm run build && npm run check:openapi`
+- [ ] Bei geändertem Controller: `npm run openapi` ausgeführt und `docs/openapi.json` mitcommittet
+- [ ] Bei neuen Inhalten: jede Aussage belegt, aktueller Stand mit Quelle des
+      Heiligen Stuhls, `authorityLevel` gesetzt (`npm run check:curated -w @kathapp/api`)
+- [ ] Nichts wird von fremden Servern geladen (Schriften, Skripte, Bilder)
 - [ ] Tests für neue Logik ergänzt; jede neue Zusicherung einmal durch Rücknahme
       der Implementierung geprüft (`docs/lessons-learned.md`, Eintrag vom 06.09.)
 - [ ] Bei nutzersichtbarer Änderung: `CHANGELOG.md` unter `[Unreleased]` ergänzt
