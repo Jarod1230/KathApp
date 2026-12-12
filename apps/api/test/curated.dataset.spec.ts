@@ -223,6 +223,14 @@ describe('validateDataset', () => {
     expect(validateDataset(d)).toEqual([]);
   });
 
+  it('requires the translation on every quoted citation, not only on recognitions', () => {
+    const d = valid();
+    d.miracles[0].citations[0] = { ...d.miracles[0].citations[0], excerpt: 'stub excerpt' };
+    expect(validateDataset(d)).toEqual([
+      'miracles.stub-miracle.citations[0]: excerptTranslation.de is required (the quote is in "en")',
+    ]);
+  });
+
   it('asks for a determination translation only when the page prints the determination', () => {
     const d = valid();
     const r = d.miracles[0].recognitions![0];

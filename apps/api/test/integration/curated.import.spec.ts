@@ -44,7 +44,14 @@ function stub(): CuratedDataset {
         title: { de: 'Stub-Wunder (Test)', en: 'Stub miracle (test)' },
         summary: { de: 'Nur Test.', en: 'Test only.' },
         placeName: { de: 'Stub-Ort', en: 'Stub place' },
-        citations: [{ source: 'stub-source', locus: 'p. 2' }],
+        citations: [
+          {
+            source: 'stub-source',
+            locus: 'p. 2',
+            excerpt: 'stub miracle excerpt',
+            excerptTranslation: { de: 'Stub-Wunderzitat übersetzt (Test)' },
+          },
+        ],
         recognitions: [
           {
             track: 'other',
@@ -135,6 +142,13 @@ describe.skipIf(!hasTestDatabase)('curated import (ADR 0008)', () => {
     const detailEn = await getJson(`/v1/miracles/${list.items[0].id}?locale=en`);
     expect(detailEn.recognitions[0].determinationTranslation).toBeNull();
     expect(detailEn.recognitions[0].citation.excerptTranslation).toBeNull();
+    // The other quotes on the page and on the source page follow the same rule.
+    expect(detail.citations[0].excerptTranslation).toBe('Stub-Wunderzitat übersetzt (Test)');
+    expect(detailEn.citations[0].excerptTranslation).toBeNull();
+    const source = await getJson(`/v1/sources/${curatedId('source', 'stub-source')}?locale=de`);
+    expect(
+      source.citedBy.map((u: { excerptTranslation: string | null }) => u.excerptTranslation),
+    ).toContain('Stub-Wunderzitat übersetzt (Test)');
 
     const saints = await getJson('/v1/saints?locale=de');
     expect(saints.items[0]).toMatchObject({ label: 'Stub-Heiliger (Test)', miracleCount: 1 });

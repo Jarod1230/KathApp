@@ -93,6 +93,7 @@ Entscheidung hat er dem Agenten überlassen):
      druckt, also wenn sie nicht im Zitat steht (`determinationInExcerpt`,
      jetzt in `packages/shared`, damit Import und Oberfläche dieselbe Regel
      nutzen).
-   - Vorerst nur für die Belege des kirchlichen Stands. Die übrigen
-     Belegstellen (Wunder, Heilige) können das Feld später bekommen; die
-     Oberfläche zeigt es dann ohne weitere Änderung.
+   - Gilt für **alle** Belegzitate: kirchlicher Stand, Belegstellen von
+     Wundern und Heiligen und die Liste „Belegt in diesen Einträgen“ auf der
+     Quellenseite (`SourceUsage.excerptTranslation`, optional). Im Import ist
+     die Übersetzung für jedes Zitat Pflicht.

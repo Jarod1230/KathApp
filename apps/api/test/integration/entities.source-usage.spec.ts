@@ -72,6 +72,7 @@ describe.skipIf(!hasTestDatabase)(
           locus: 'p. 3',
           excerpt: null,
           viaRecognition: true,
+          excerptTranslation: null,
         },
         {
           entityType: 'saint',
@@ -80,6 +81,7 @@ describe.skipIf(!hasTestDatabase)(
           locus: 'p. 2',
           excerpt: null,
           viaRecognition: false,
+          excerptTranslation: null,
         },
       ]);
     });
