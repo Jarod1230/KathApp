@@ -19,8 +19,8 @@ export class V1Controller {
         saintList: 'GET /v1/saints?q=&locale=&limit=&offset=',
         saints: 'GET /v1/saints/:id?locale=',
         miracleList:
-          'GET /v1/miracles?q=&locale=&standing=&country=&bbox=&hasLocation=&limit=&offset=',
-        miraclePoints: 'GET /v1/miracles/points?q=&locale=&standing=&country=&bbox=',
+          'GET /v1/miracles?q=&locale=&standing=&level=&country=&bbox=&hasLocation=&limit=&offset=',
+        miraclePoints: 'GET /v1/miracles/points?q=&locale=&standing=&level=&country=&bbox=',
         miracles: 'GET /v1/miracles/:id?locale=',
         sources: 'GET /v1/sources/:id?locale=',
         authDevLogin: 'POST /v1/auth/dev-login',

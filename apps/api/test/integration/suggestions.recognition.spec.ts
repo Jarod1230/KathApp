@@ -197,6 +197,34 @@ describe.skipIf(!hasTestDatabase)('SuggestionsService location and recognition',
       expect((await prisma().recognition.findFirstOrThrow()).citationId).toBe(citationId);
     });
 
+    it('stores the authority level, and null when the suggestion leaves it out', async () => {
+      const { miracleId, sourceId } = await base();
+      const withLevel = await suggest('recognition', {
+        kind: 'recognition',
+        miracleId,
+        track: 'other',
+        standing: 'approved',
+        authorityLevel: 'diocesan',
+        citation: { sourceId, locus: 'p. 1 (stub)' },
+      });
+      const without = await suggest('recognition', {
+        kind: 'recognition',
+        miracleId,
+        track: 'other',
+        standing: 'approved',
+        citation: { sourceId, locus: 'p. 2 (stub)' },
+      });
+
+      const a = await service.accept(reviewer, withLevel);
+      const b = await service.accept(reviewer, without);
+
+      const level = async (rid: string | null | undefined) =>
+        (await prisma().recognition.findUniqueOrThrow({ where: { id: rid ?? '' } }))
+          .authorityLevel;
+      expect(await level(a.entityId)).toBe('diocesan');
+      expect(await level(b.entityId)).toBeNull();
+    });
+
     const refusals: Array<[string, (b: { miracleId: string; sourceId: string }) => Promise<Record<string, unknown>>]> = [
       ['no citation at all', async ({ miracleId }) => ({ miracleId })],
       [
@@ -248,6 +276,23 @@ describe.skipIf(!hasTestDatabase)('SuggestionsService location and recognition',
         async ({ miracleId, sourceId }) => ({
           miracleId,
           standing: 'verified',
+          citation: { sourceId, locus: 'x' },
+        }),
+      ],
+      [
+        'an unknown authority level',
+        async ({ miracleId, sourceId }) => ({
+          miracleId,
+          authorityLevel: 'parish',
+          citation: { sourceId, locus: 'x' },
+        }),
+      ],
+      [
+        'a cause of saints decided by a bishop alone',
+        async ({ miracleId, sourceId }) => ({
+          miracleId,
+          track: 'cause_of_saints',
+          authorityLevel: 'diocesan',
           citation: { sourceId, locus: 'x' },
         }),
       ],

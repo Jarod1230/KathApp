@@ -1,6 +1,8 @@
 import {
+  APPROVAL_LEVELS,
   RECOGNITION_STANDINGS,
   STANDING_UNKNOWN,
+  type ApprovalLevel,
   type LocationPrecision,
   type RecognitionStanding,
   type StandingFilter,
@@ -67,5 +69,17 @@ export function standingsFromParam(raw: unknown): StandingFilter[] {
 
 export function standingsToParam(values: readonly StandingFilter[]): string | undefined {
   const ordered = STANDING_FILTERS.filter((v) => values.includes(v));
+  return ordered.length ? ordered.join(',') : undefined;
+}
+
+/** Parse the `level` URL parameter (comma list) into known values only (ADR 0011). */
+export function levelsFromParam(raw: unknown): ApprovalLevel[] {
+  if (typeof raw !== 'string') return [];
+  const values = raw.split(',').map((v) => v.trim());
+  return APPROVAL_LEVELS.filter((v) => values.includes(v));
+}
+
+export function levelsToParam(values: readonly ApprovalLevel[]): string | undefined {
+  const ordered = APPROVAL_LEVELS.filter((v) => values.includes(v));
   return ordered.length ? ordered.join(',') : undefined;
 }

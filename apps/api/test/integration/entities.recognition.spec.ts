@@ -75,6 +75,7 @@ describe.skipIf(!hasTestDatabase)('EntitiesService miracle location and recognit
       miracleId: id,
       standing: RecognitionStanding.approved,
       determination: 'stub formula',
+      authorityLevel: 'holy_see',
       createdAt: new Date('2002-01-01'),
       authority: [{ locale: 'de', field: 'authority', value: 'Stub authority' }],
     });
@@ -86,7 +87,9 @@ describe.skipIf(!hasTestDatabase)('EntitiesService miracle location and recognit
       standing: 'approved',
       determination: 'stub formula',
       authority: 'Stub authority',
+      authorityLevel: 'holy_see',
     });
+    expect(detail.recognitions?.[1].authorityLevel).toBeNull();
     expect(detail.recognitions?.[0].citation.locus).toBe('p. 1 (stub)');
   });
 

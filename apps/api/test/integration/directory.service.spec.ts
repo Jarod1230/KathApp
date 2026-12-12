@@ -1,5 +1,11 @@
 import { afterAll, beforeAll, beforeEach, describe, expect, it } from 'vitest';
-import { EdgeType, PublishStatus, RecognitionStanding } from '@prisma/client';
+import {
+  EdgeType,
+  PublishStatus,
+  RecognitionAuthority,
+  RecognitionStanding,
+  RecognitionTrack,
+} from '@prisma/client';
 import { DirectoryService } from '../../src/v1/directory.service';
 import { ImagesService } from '../../src/v1/images.service';
 import type { PrismaService } from '../../src/prisma/prisma.service';
@@ -237,6 +243,96 @@ describe.skipIf(!hasTestDatabase)('DirectoryService (integration)', () => {
       expect(result.standing).toEqual([]);
     });
 
+    describe('approval level (ADR 0011)', () => {
+      // Seeded in the reverse of the level order and with the cause of saints
+      // carrying a diocesan authority, so neither insertion order nor the
+      // stored authority alone gives the expected answer.
+      async function seedLevels() {
+        const diocesan = await seedMiracle({ translations: title('Stub 1') });
+        await seedRecognition({
+          miracleId: diocesan,
+          standing: RecognitionStanding.approved,
+          authorityLevel: RecognitionAuthority.diocesan,
+        });
+        const holySee = await seedMiracle({ translations: title('Stub 2') });
+        await seedRecognition({
+          miracleId: holySee,
+          standing: RecognitionStanding.approved,
+          authorityLevel: RecognitionAuthority.holy_see,
+        });
+        const saints = await seedMiracle({ translations: title('Stub 3') });
+        await seedRecognition({
+          miracleId: saints,
+          standing: RecognitionStanding.approved,
+          track: RecognitionTrack.cause_of_saints,
+          authorityLevel: RecognitionAuthority.diocesan,
+        });
+        const unrecorded = await seedMiracle({ translations: title('Stub 4') });
+        await seedRecognition({ miracleId: unrecorded, standing: RecognitionStanding.approved });
+        const examined = await seedMiracle({ translations: title('Stub 5') });
+        await seedRecognition({
+          miracleId: examined,
+          standing: RecognitionStanding.under_examination,
+          authorityLevel: RecognitionAuthority.holy_see,
+        });
+        return { diocesan, holySee, saints, unrecorded, examined };
+      }
+
+      it('reports the level of an approval only', async () => {
+        const ids = await seedLevels();
+
+        const byId = new Map(
+          (await service.listMiracles({})).items.map((i) => [i.id, i.approvalLevel]),
+        );
+
+        expect(byId.get(ids.diocesan)).toBe('diocesan');
+        expect(byId.get(ids.holySee)).toBe('holy_see');
+        expect(byId.get(ids.saints)).toBe('cause_of_saints');
+        expect(byId.get(ids.unrecorded)).toBeNull();
+        expect(byId.get(ids.examined)).toBeNull();
+      });
+
+      it('narrows approved to the given levels', async () => {
+        const ids = await seedLevels();
+
+        const result = await service.listMiracles({
+          standing: 'approved',
+          level: 'holy_see,cause_of_saints',
+        });
+
+        expect(result.items.map((i) => i.id)).toEqual([ids.holySee, ids.saints]);
+        expect(result.level).toEqual(['holy_see', 'cause_of_saints']);
+      });
+
+      it('leaves the other standings alone', async () => {
+        const ids = await seedLevels();
+
+        const result = await service.listMiracles({
+          standing: ['approved', 'under_examination'],
+          level: 'diocesan',
+        });
+
+        expect(result.items.map((i) => i.id)).toEqual([ids.diocesan, ids.examined]);
+      });
+
+      it('selects approved miracles of those levels when no standing is given', async () => {
+        const ids = await seedLevels();
+
+        const list = await service.listMiracles({ level: 'diocesan' });
+
+        expect(list.items.map((i) => i.id)).toEqual([ids.diocesan]);
+      });
+
+      it('ignores unknown level values', async () => {
+        await seedLevels();
+
+        const result = await service.listMiracles({ standing: 'approved', level: 'bogus' });
+
+        expect(result.total).toBe(4);
+        expect(result.level).toEqual([]);
+      });
+    });
+
     it('filters by country and ignores a malformed one', async () => {
       const x = await seedMiracle({ countryCode: 'XA', translations: title('Stub 1') });
       await seedMiracle({ countryCode: 'XB', translations: title('Stub 2') });
@@ -305,6 +401,7 @@ describe.skipIf(!hasTestDatabase)('DirectoryService (integration)', () => {
           longitude: 2.5,
           precision: 'locality',
           standing: 'cautioned',
+          approvalLevel: null,
           image: null,
         },
       ]);

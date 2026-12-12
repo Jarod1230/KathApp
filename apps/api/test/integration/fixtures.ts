@@ -3,6 +3,7 @@ import {
   EntityType,
   LocationPrecision,
   PublishStatus,
+  RecognitionAuthority,
   RecognitionStanding,
   RecognitionTrack,
 } from '@prisma/client';
@@ -119,6 +120,8 @@ export async function seedEdge(opts: {
 export async function seedRecognition(opts: {
   miracleId: string;
   standing: RecognitionStanding;
+  track?: RecognitionTrack;
+  authorityLevel?: RecognitionAuthority | null;
   status?: PublishStatus;
   deleted?: boolean;
   sourceStatus?: PublishStatus;
@@ -150,8 +153,9 @@ export async function seedRecognition(opts: {
       miracleId: opts.miracleId,
       status: opts.status ?? PublishStatus.published,
       deletedAt: opts.deleted ? new Date() : null,
-      track: RecognitionTrack.other,
+      track: opts.track ?? RecognitionTrack.other,
       standing: opts.standing,
+      authorityLevel: opts.authorityLevel ?? null,
       determination: opts.determination ?? null,
       citationId: citation.id,
       ...(opts.createdAt ? { createdAt: opts.createdAt } : {}),

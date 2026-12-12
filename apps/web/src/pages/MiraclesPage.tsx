@@ -1,13 +1,15 @@
-import { useMemo, useState, type FormEvent } from 'react';
+import { useEffect, useMemo, useState, type FormEvent } from 'react';
 import { Link, useNavigate, useSearch } from '@tanstack/react-router';
 import { keepPreviousData, useQuery } from '@tanstack/react-query';
 import { useTranslation } from 'react-i18next';
 import {
   formatBoundingBox,
+  type ApprovalLevel,
   type BoundingBox,
   type StandingFilter,
 } from '@kathapp/shared';
 import {
+  ApprovalLevelChips,
   Banner,
   Button,
   EmptyState,
@@ -30,6 +32,8 @@ import { pageState } from '../lib/pagination';
 import { listMiracles, miraclePoints } from '../lib/api';
 import {
   STANDING_FILTERS,
+  levelsFromParam,
+  levelsToParam,
   standingsFromParam,
   standingsToParam,
 } from '../lib/recognition';
@@ -39,6 +43,8 @@ export type MiraclesView = 'list' | 'map';
 export interface MiraclesSearch {
   q: string | undefined;
   standing: string | undefined;
+  /** Narrows `approved` (ADR 0011). */
+  level: string | undefined;
   country: string | undefined;
   offset: number | undefined;
   /** Absent means the list; the list is the default view. */
@@ -55,6 +61,11 @@ export function MiraclesPage() {
   const q = typeof search.q === 'string' ? search.q : '';
   const country = typeof search.country === 'string' ? search.country : '';
   const standing = standingsFromParam(search.standing);
+  const level = levelsFromParam(search.level);
+  // Shows the level chips as soon as "approved" is ticked, before Apply.
+  const [approvedChecked, setApprovedChecked] = useState(standing.includes('approved'));
+  const approvedInUrl = standing.includes('approved');
+  useEffect(() => setApprovedChecked(approvedInUrl), [approvedInUrl]);
   const offset = typeof search.offset === 'number' ? search.offset : 0;
   const view: MiraclesView = search.view === 'map' ? 'map' : 'list';
   const contentLocale = resolveContentLocale(
@@ -66,6 +77,7 @@ export function MiraclesPage() {
     const merged: MiraclesSearch = {
       q: q || undefined,
       standing: standingsToParam(standing),
+      level: levelsToParam(level),
       country: country || undefined,
       offset: undefined,
       view: view === 'map' ? 'map' : undefined,
@@ -79,14 +91,24 @@ export function MiraclesPage() {
     e.preventDefault();
     const fd = new FormData(e.currentTarget);
     const nextStanding = fd.getAll('standing').map(String) as StandingFilter[];
+    // Levels only mean something under "approved" (ADR 0011).
+    const nextLevel = nextStanding.includes('approved')
+      ? (fd.getAll('level').map(String) as ApprovalLevel[])
+      : [];
     go({
       q: String(fd.get('q') ?? '').trim() || undefined,
       country: String(fd.get('country') ?? '').trim().toUpperCase() || undefined,
       standing: standingsToParam(nextStanding),
+      level: levelsToParam(nextLevel),
     });
   }
 
-  const filters = { q: q || undefined, standing, country: country || undefined };
+  const filters = {
+    q: q || undefined,
+    standing,
+    level: standing.includes('approved') ? level : [],
+    country: country || undefined,
+  };
 
   return (
     <section className="flex flex-col gap-8">
@@ -98,7 +120,7 @@ export function MiraclesPage() {
       />
 
       <form
-        key={`${q}|${country}|${standing.join(',')}`}
+        key={`${q}|${country}|${standing.join(',')}|${level.join(',')}`}
         className="card flex flex-col gap-5 p-5 md:p-6"
         onSubmit={onSubmit}
         aria-label={t('miracles.filters')}
@@ -136,6 +158,9 @@ export function MiraclesPage() {
                 name="standing"
                 value={value}
                 defaultChecked={standing.includes(value)}
+                onChange={
+                  value === 'approved' ? (e) => setApprovedChecked(e.currentTarget.checked) : undefined
+                }
                 className="sr-only"
               />
               <StandingDot standing={value === 'unknown' ? null : value} />
@@ -143,12 +168,15 @@ export function MiraclesPage() {
             </label>
           ))}
         </fieldset>
+        {approvedChecked ? <ApprovalLevelChips defaultSelected={level} /> : null}
         <div className="flex flex-wrap gap-3 border-t border-border pt-5">
           <Button type="submit">{t('miracles.apply')}</Button>
           <Button
             type="button"
             variant="secondary"
-            onClick={() => go({ q: undefined, country: undefined, standing: undefined })}
+            onClick={() =>
+              go({ q: undefined, country: undefined, standing: undefined, level: undefined })
+            }
           >
             {t('miracles.reset')}
           </Button>
@@ -206,7 +234,12 @@ function ViewSwitch({
   );
 }
 
-type Filters = { q?: string; standing: StandingFilter[]; country?: string };
+type Filters = {
+  q?: string;
+  standing: StandingFilter[];
+  level: ApprovalLevel[];
+  country?: string;
+};
 
 function MiracleList({
   filters,
@@ -271,6 +304,7 @@ function MiracleList({
                 <StandingBadge
                   variant="pill"
                   standing={item.standing}
+                  level={item.approvalLevel}
                   determination={item.determination}
                 />
                 <span className="font-display text-[1.75rem] font-semibold leading-tight text-text">

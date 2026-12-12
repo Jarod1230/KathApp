@@ -48,6 +48,7 @@ const base: RecognitionInputs = {
   determination: '',
   decidedOn: '',
   authority: '',
+  authorityLevel: '',
   contentLocale: 'de',
   status: 'draft',
   sourceId: 's1',
@@ -87,5 +88,9 @@ describe('buildRecognitionPayload', () => {
 
   it('sends no empty authority translation', () => {
     expect(buildRecognitionPayload(base).payload?.translations).toEqual([]);
+    expect(buildRecognitionPayload(base).payload?.authorityLevel).toBeNull();
+    expect(
+      buildRecognitionPayload({ ...base, authorityLevel: 'diocesan' }).payload?.authorityLevel,
+    ).toBe('diocesan');
   });
 });

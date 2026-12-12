@@ -3,6 +3,7 @@ import {
   type LocationFieldError,
   type LocationPrecision,
   type PublishStatus,
+  type RecognitionAuthority,
   type RecognitionStanding,
   type RecognitionTrack,
   type SuggestionRecognitionPayloadV1,
@@ -65,6 +66,8 @@ export interface RecognitionInputs {
   determination: string;
   decidedOn: string;
   authority: string;
+  /** '' = not recorded (ADR 0011). */
+  authorityLevel: RecognitionAuthority | '';
   contentLocale: string;
   status: PublishStatus;
   sourceId: string;
@@ -97,6 +100,7 @@ export function buildRecognitionPayload(
       standing: inputs.standing,
       determination: inputs.determination.trim() || null,
       decidedOn: inputs.decidedOn.trim() || null,
+      authorityLevel: inputs.authorityLevel || null,
       status: inputs.status,
       citation: {
         sourceId: inputs.sourceId.trim(),

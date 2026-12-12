@@ -39,6 +39,7 @@ function useNavItems(locale: string) {
           search={{
             q: undefined,
             standing: undefined,
+            level: undefined,
             country: undefined,
             offset: undefined,
             view: undefined,
@@ -255,6 +256,7 @@ function SiteFooter({ locale }: { locale: string }) {
               search={{
                 q: undefined,
                 standing: undefined,
+                level: undefined,
                 country: undefined,
                 offset: undefined,
                 view: 'map',

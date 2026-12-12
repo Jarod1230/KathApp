@@ -1,11 +1,13 @@
 import type { ApiResponseOptions } from '@nestjs/swagger';
 import {
+  APPROVAL_LEVELS,
   EDGE_TYPES,
   IMAGE_SUBJECT_TYPES,
   LOCATION_PRECISIONS,
   MIRACLE_POINTS_MAX,
   PUBLIC_ENTITY_KINDS,
   PUBLISH_STATUSES,
+  RECOGNITION_AUTHORITIES,
   RECOGNITION_STANDINGS,
   RECOGNITION_TRACKS,
   ROLES,
@@ -104,6 +106,12 @@ const nullableStanding = {
   enum: [...RECOGNITION_STANDINGS, null],
 };
 
+/** ADR 0011: set only for an approval whose level is known. */
+const nullableApprovalLevel = {
+  type: ['string', 'null'],
+  enum: [...APPROVAL_LEVELS, null],
+};
+
 const recognitionView = {
   type: 'object',
   additionalProperties: false,
@@ -114,6 +122,7 @@ const recognitionView = {
     'determination',
     'decidedOn',
     'authority',
+    'authorityLevel',
     'citation',
   ],
   properties: {
@@ -123,6 +132,7 @@ const recognitionView = {
     determination: nullableString,
     decidedOn: nullableString,
     authority: nullableString,
+    authorityLevel: { type: ['string', 'null'], enum: [...RECOGNITION_AUTHORITIES, null] },
     citation: citationView,
   },
 };
@@ -372,7 +382,17 @@ const schemas = {
   MiracleListResponse: {
     type: 'object',
     additionalProperties: false,
-    required: ['locale', 'q', 'standing', 'country', 'items', 'total', 'limit', 'offset'],
+    required: [
+      'locale',
+      'q',
+      'standing',
+      'level',
+      'country',
+      'items',
+      'total',
+      'limit',
+      'offset',
+    ],
     properties: {
       locale: { type: 'string' },
       q: { type: 'string' },
@@ -380,6 +400,7 @@ const schemas = {
         type: 'array',
         items: { type: 'string', enum: [...RECOGNITION_STANDINGS, STANDING_UNKNOWN] },
       },
+      level: { type: 'array', items: { type: 'string', enum: [...APPROVAL_LEVELS] } },
       country: nullableString,
       items: {
         type: 'array',
@@ -395,6 +416,7 @@ const schemas = {
             'countryCode',
             'location',
             'standing',
+            'approvalLevel',
             'determination',
             'image',
           ],
@@ -407,6 +429,7 @@ const schemas = {
             countryCode: nullableString,
             location: { oneOf: [miracleLocation, { type: 'null' }] },
             standing: nullableStanding,
+            approvalLevel: nullableApprovalLevel,
             determination: nullableString,
             image: nullableImageView,
           },
@@ -438,6 +461,7 @@ const schemas = {
             'longitude',
             'precision',
             'standing',
+            'approvalLevel',
             'image',
           ],
           properties: {
@@ -448,6 +472,7 @@ const schemas = {
             longitude: { type: 'number', minimum: -180, maximum: 180 },
             precision: { type: 'string', enum: [...LOCATION_PRECISIONS] },
             standing: nullableStanding,
+            approvalLevel: nullableApprovalLevel,
             image: nullableImageView,
           },
         },

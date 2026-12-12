@@ -7,6 +7,7 @@ import {
   type EntityDetailResponse,
   type LocationPrecision,
   type PublicEntityKind,
+  type RecognitionAuthority,
   type RecognitionStanding,
   type RecognitionTrack,
   type RecognitionView,
@@ -308,6 +309,7 @@ export class EntitiesService {
         authority:
           pickLocaleValue(authorityRows.get(row.id) ?? [], 'authority', locale)
             ?.value ?? null,
+        authorityLevel: (row.authorityLevel as RecognitionAuthority | null) ?? null,
         citation: {
           id: c.id,
           sourceId: c.sourceId,

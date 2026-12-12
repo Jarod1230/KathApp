@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react';
 import { useTranslation } from 'react-i18next';
-import type { RecognitionView } from '@kathapp/shared';
+import { approvalLevelOf, type RecognitionView } from '@kathapp/shared';
 import { Citation } from './Citation';
 import { StandingBadge } from './StandingBadge';
 
@@ -31,6 +31,7 @@ export function RecognitionHistory({
             variant="pill"
             standing={current?.standing ?? null}
             determination={current?.determination}
+            level={current ? approvalLevelOf(current) : null}
           />
         </div>
         {!current ? <p className="text-sm text-muted">{t('standing.none')}</p> : null}
@@ -57,6 +58,12 @@ export function RecognitionHistory({
                 {r.authority ? (
                   <span>
                     {t('standing.authority')}: <span className="text-text">{r.authority}</span>
+                  </span>
+                ) : null}
+                {r.authorityLevel ? (
+                  <span>
+                    {t('authorityLevel.label')}:{' '}
+                    <span className="text-text">{t(`authorityLevel.${r.authorityLevel}`)}</span>
                   </span>
                 ) : null}
                 {r.decidedOn ? (

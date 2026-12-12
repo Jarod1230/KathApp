@@ -2,7 +2,7 @@ import { Link, useParams, useSearch } from '@tanstack/react-router';
 import { CONTRIBUTIONS_ENABLED } from '../lib/features';
 import { useQuery } from '@tanstack/react-query';
 import { useTranslation } from 'react-i18next';
-import type { PublicEntityKind } from '@kathapp/shared';
+import { approvalLevelOf, type PublicEntityKind } from '@kathapp/shared';
 import {
   Banner,
   Citation,
@@ -90,6 +90,11 @@ export function EntityDetailPage({ kind }: { kind: DetailKind }) {
                 <StandingBadge
                   variant="pill"
                   standing={query.data.recognitions?.[0]?.standing ?? null}
+                  level={
+                    query.data.recognitions?.[0]
+                      ? approvalLevelOf(query.data.recognitions[0])
+                      : null
+                  }
                 />
               ) : sourceUrl ? (
                 <a
@@ -234,6 +239,9 @@ export function EntityDetailPage({ kind }: { kind: DetailKind }) {
                         longitude: query.data.location.longitude,
                         precision: query.data.location.precision,
                         standing: query.data.recognitions?.[0]?.standing ?? null,
+                        approvalLevel: query.data.recognitions?.[0]
+                          ? approvalLevelOf(query.data.recognitions[0])
+                          : null,
                         image: titleImage ?? null,
                       },
                     ]}

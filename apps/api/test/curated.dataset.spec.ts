@@ -5,6 +5,7 @@ import {
   loadDataset,
   validateDataset,
   type CuratedDataset,
+  type CuratedRecognition,
 } from '../src/curated/dataset';
 import { curatedId } from '../src/curated/ids';
 
@@ -47,6 +48,7 @@ function valid(): CuratedDataset {
             track: 'other',
             standing: 'under_examination',
             authority: { de: 'Test', en: 'Test' },
+            authorityLevel: 'diocesan',
             citation: { source: 'stub-source', locus: 'p. 3' },
           },
         ],
@@ -189,6 +191,24 @@ describe('validateDataset', () => {
     expect(errors.some((e) => e.startsWith('saints[0]: key must match'))).toBe(true);
   });
 
+  it('requires an authority level on every recognition (ADR 0011)', () => {
+    const d = valid();
+    delete (d.miracles[0].recognitions![0] as Partial<CuratedRecognition>).authorityLevel;
+    expect(validateDataset(d)).toEqual([
+      'miracles.stub-miracle.recognitions[0]: authorityLevel must be one of holy_see|diocesan',
+    ]);
+  });
+
+  it('refuses a cause of saints decided by a bishop alone', () => {
+    const d = valid();
+    d.miracles[0].recognitions![0].track = 'cause_of_saints';
+    expect(validateDataset(d)).toEqual([
+      'miracles.stub-miracle.recognitions[0]: a cause of saints is decided by the Holy See: authorityLevel must be holy_see',
+    ]);
+    d.miracles[0].recognitions![0].authorityLevel = 'holy_see';
+    expect(validateDataset(d)).toEqual([]);
+  });
+
   it('requires the current standing to cite a Holy See source', () => {
     const d = valid();
     d.sources.push({
@@ -202,6 +222,7 @@ describe('validateDataset', () => {
       track: 'other',
       standing: 'approved',
       authority: { de: 'Test', en: 'Test' },
+      authorityLevel: 'diocesan',
       citation: { source: 'stub-diocese', locus: 'p. 5' },
     });
     expect(validateDataset(d)).toEqual([

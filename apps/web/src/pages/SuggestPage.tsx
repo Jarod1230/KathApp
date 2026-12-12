@@ -3,10 +3,12 @@ import { useNavigate, useSearch } from '@tanstack/react-router';
 import { useTranslation } from 'react-i18next';
 import {
   LOCATION_PRECISIONS,
+  RECOGNITION_AUTHORITIES,
   RECOGNITION_STANDINGS,
   RECOGNITION_TRACKS,
   type PublicEntityKind,
   type PublishStatus,
+  type RecognitionAuthority,
   type RecognitionStanding,
   type RecognitionTrack,
   type Role,
@@ -77,6 +79,7 @@ export function SuggestPage() {
   );
   const [track, setTrack] = useState<RecognitionTrack>('alleged_phenomenon');
   const [standing, setStanding] = useState<RecognitionStanding>('under_examination');
+  const [authorityLevel, setAuthorityLevel] = useState<RecognitionAuthority | ''>('');
   const [determination, setDetermination] = useState('');
   const [decidedOn, setDecidedOn] = useState('');
   const [authority, setAuthority] = useState('');
@@ -129,6 +132,7 @@ export function SuggestPage() {
         determination,
         decidedOn,
         authority,
+        authorityLevel,
         contentLocale,
         status: publishStatus,
         sourceId,
@@ -390,6 +394,14 @@ export function SuggestPage() {
                 onChange={(e) => setStanding(e.target.value as RecognitionStanding)}>
               {RECOGNITION_STANDINGS.map((v) => (
                 <option key={v} value={v}>{t(`entity:standing.${v}`)}</option>
+              ))}
+            </SelectField>
+            <SelectField label={t('form.recognition.authorityLevel')}
+                value={authorityLevel}
+                onChange={(e) => setAuthorityLevel(e.target.value as RecognitionAuthority | '')}>
+              <option value="">{t('form.recognition.authorityLevelNone')}</option>
+              {RECOGNITION_AUTHORITIES.map((v) => (
+                <option key={v} value={v}>{t(`entity:authorityLevel.${v}`)}</option>
               ))}
             </SelectField>
             <TextField label={t('form.recognition.determination')}

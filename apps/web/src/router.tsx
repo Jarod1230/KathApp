@@ -136,6 +136,7 @@ const miraclesRoute = createRoute({
   validateSearch: (search: Record<string, unknown>) => ({
     q: optionalString(search.q),
     standing: optionalString(search.standing),
+    level: optionalString(search.level),
     country: optionalString(search.country),
     offset: optionalOffset(search.offset),
     view: search.view === 'map' ? ('map' as const) : undefined,

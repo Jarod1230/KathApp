@@ -10,3 +10,4 @@ export { StandingBadge, StandingDot } from './StandingBadge';
 export { RecognitionHistory } from './RecognitionHistory';
 export * from './Ornament';
 export { ImageCredit, ImageFigure, ImageThumb, useImageCreditText } from './ImageFigure';
+export { ApprovalLevelChips } from './ApprovalLevelChips';

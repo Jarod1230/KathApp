@@ -1,10 +1,12 @@
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import {
+  RECOGNITION_AUTHORITIES,
   RECOGNITION_STANDINGS,
   RECOGNITION_TRACKS,
   validateLocationFields,
   type LocationPrecision,
+  type RecognitionAuthority,
   type RecognitionStanding,
   type RecognitionTrack,
 } from '@kathapp/shared';
@@ -70,6 +72,12 @@ export interface CuratedRecognition {
   determination?: string;
   decidedOn?: string;
   authority: Localized;
+  /**
+   * ADR 0011: the highest instance whose decision or confirmation this entry
+   * documents. Required here; a report by Holy See media of a bishop's
+   * decision is `diocesan`.
+   */
+  authorityLevel: RecognitionAuthority;
   citation: CuratedCitation;
 }
 
@@ -323,6 +331,11 @@ export function validateDataset(data: CuratedDataset): string[] {
       }
       if (!(RECOGNITION_STANDINGS as readonly string[]).includes(r.standing)) {
         err(rw, `standing must be one of ${RECOGNITION_STANDINGS.join('|')}`);
+      }
+      if (!(RECOGNITION_AUTHORITIES as readonly string[]).includes(r.authorityLevel)) {
+        err(rw, `authorityLevel must be one of ${RECOGNITION_AUTHORITIES.join('|')}`);
+      } else if (r.track === 'cause_of_saints' && r.authorityLevel !== 'holy_see') {
+        err(rw, 'a cause of saints is decided by the Holy See: authorityLevel must be holy_see');
       }
       checkLocalized(rw, 'authority', r.authority, true);
       checkCitation(`${rw}.citation`, r.citation, rPublished);

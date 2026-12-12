@@ -5,6 +5,7 @@ import {
   Prisma,
   PrismaClient,
   PublishStatus,
+  RecognitionAuthority,
   RecognitionStanding,
   RecognitionTrack,
 } from '@prisma/client';
@@ -237,6 +238,7 @@ export async function applyDataset(
             standing: r.standing as RecognitionStanding,
             determination: r.determination ?? null,
             decidedOn: r.decidedOn ?? null,
+            authorityLevel: r.authorityLevel as RecognitionAuthority,
             citationId,
             createdAt: new Date(now.getTime() + j),
             deletedAt: null,
