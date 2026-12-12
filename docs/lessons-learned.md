@@ -594,3 +594,29 @@ endet mit „Exit handler never called!“, danach fehlt `tsc`.
 - Der Daemon läuft nicht von selbst: `sudo dockerd &`.
 
 **Belege:** `Dockerfile`, CI-Job `image`, `~/.ccr/README.md`.
+
+---
+
+## 2026-12-12 — Ein Präfix ist keine Eigentumsangabe
+
+**Kontext:** Testimport neuer Inhalte: `import:curated`, dann `import:images`.
+
+**Problem:** Der kuratierte Import meldete `softDeleted: 108`, obwohl kein
+Eintrag aus dem Datensatz verschwunden war. Er zog alle Übersetzungen zurück,
+deren `entityId` mit `cur_` beginnt und die er nicht selbst geschrieben hatte.
+Die Bilder (ADR 0007) tragen aber dieselbe Vorsilbe, ihre Alt-Texte schreibt
+der Bildimport. Bis zu dessen nächstem Lauf standen alle Fotos ohne
+Beschreibung da. Weil der Produktivstart beide Importe direkt nacheinander
+ausführt, fiel es dort nie auf.
+
+**Konsequenz:**
+
+- Wer aufräumt, grenzt nach dem ab, was er selbst schreibt, nicht nach einem
+  gemeinsamen Namensmuster. `TRANSLATED_TYPES` in `apply.ts` ist jetzt die
+  Liste, und `translate` nimmt nur diese Typen an.
+- Eine Zahl wie `softDeleted` nach einem Lauf ohne Löschungen ansehen. Sie
+  sollte 0 sein.
+
+**Belege:** `apps/api/src/curated/apply.ts`,
+`apps/api/test/integration/curated.import.spec.ts` („leaves the image import's
+translations alone").
