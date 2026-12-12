@@ -25,9 +25,19 @@ export function configureApp(app: INestApplication, env: Env = process.env): voi
   app.use(
     helmet({
       contentSecurityPolicy: {
+        // Everything the site needs is served from its own origin: scripts,
+        // styles, fonts, pictures, map data. The policy makes the browser
+        // enforce that, so a stray CDN link fails visibly instead of quietly
+        // sending visitors' IP addresses to a third party (Datenschutz).
+        // Helmet's defaults allow any https: host for styles and fonts.
         directives: {
-          // The web app's own files, pictures served by this API, and the
-          // inline SVG/data URLs Leaflet uses. Map tiles need CSP_IMG_SRC.
+          'default-src': ["'self'"],
+          'script-src': ["'self'"],
+          'style-src': ["'self'", "'unsafe-inline'"],
+          'font-src': ["'self'", 'data:'],
+          'connect-src': ["'self'"],
+          // Pictures served by this API and the inline SVG/data URLs Leaflet
+          // uses. Map tiles from a provider need CSP_IMG_SRC.
           'img-src': ["'self'", 'data:', 'blob:', ...extraImageSources(env)],
         },
       },
