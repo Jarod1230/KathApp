@@ -29,7 +29,7 @@ Key vars:
 
 Production settings and the container image: [`deployment.md`](deployment.md).
 
-## Copy-paste run (Slice A+B)
+## Copy-paste run
 
 ```bash
 # 1) Infra
@@ -45,6 +45,10 @@ npm run prisma:generate -w @kathapp/api
 npm run prisma:migrate:deploy -w @kathapp/api
 # (dev alternative creating new migrations: npm run prisma:migrate -w @kathapp/api)
 
+# 3b) Real content, then photos (optional; without it every list is empty)
+npm run import:curated -w @kathapp/api
+npm run import:images -w @kathapp/api
+
 # 4) API (terminal A)
 npm run dev:api
 # health:  http://localhost:3000/health
@@ -53,7 +57,7 @@ npm run dev:api
 
 # 5) Web (terminal B)
 npm run dev:web
-# http://localhost:5173/de/search
+# http://localhost:5173/de  (start page = the map)
 ```
 
 Empty database: search returns `{ items: [] }`; detail routes return **404** for unknown/draft/soft-deleted ids. **No invented saints/miracles seed** — prefer empty; optional stub rows only if clearly labeled `Stub Entity (dev)` + `draft`.
@@ -75,6 +79,11 @@ To fill the database with the reviewed, source-backed starter content, run `npm 
 | `npm run prisma:generate -w @kathapp/api` | Generate Prisma client |
 | `npm run import:curated -w @kathapp/api` | Write the curated dataset (`apps/api/curated/`) into `DATABASE_URL` (ADR 0008) |
 | `npm run check:curated -w @kathapp/api` | Validate the curated dataset without a database |
+| `npm run images:fetch -w @kathapp/api` | Fetch creator, license and files for `curated/images.json` from Wikimedia Commons (needs `WIKIMEDIA_CONTACT`, network) |
+| `npm run import:images -w @kathapp/api` | Write the curated photos into the database (after `import:curated`, no network) |
+| `npm run check:docs` | Every relative link in the Markdown files points at something that exists |
+| `npm run openapi` | Regenerate `docs/openapi.json` from the controllers |
+| `npm run check:openapi` | Fail when `docs/openapi.json` differs from the code |
 | `npm run prisma:migrate:deploy -w @kathapp/api` | Apply committed migrations |
 | `npm run prisma:migrate -w @kathapp/api` | Dev migrate (may prompt) |
 | `npm run prisma:studio -w @kathapp/api` | Prisma Studio |
@@ -86,11 +95,13 @@ To fill the database with the reviewed, source-backed starter content, run `npm 
 - `GET /v1` — contract root
 - `GET /v1/search?q=&locale=&type=&limit=&offset=` — published entities matching a translation in **any** content locale; empty `q` → empty list. `total` counts every match, `limit` (default 20, max 100) and `offset` are clamped and echoed back (ADR 0004)
 - `GET /v1/saints/:id?locale=` — published saint + translations, citations, edge chips
-- `GET /v1/miracles?q=&locale=&standing=&country=&bbox=&hasLocation=&limit=&offset=` — published miracles without a query term, with location and current church standing, sorted by title. `standing` is repeatable or comma-separated and accepts `unknown`; malformed filters are ignored, paging is clamped (ADR 0006)
-- `GET /v1/miracles/points?q=&locale=&standing=&country=&bbox=` — located miracles for the map, at most 1000, `truncated` when more exist
+- `GET /v1/miracles?q=&locale=&standing=&level=&country=&bbox=&hasLocation=&limit=&offset=` — published miracles, with location, current church standing and `approvalLevel`, sorted by title. `standing` is repeatable or comma-separated and accepts `unknown`; `level` narrows "approved" to `cause_of_saints`, `holy_see` or `diocesan` (ADR 0011); malformed filters are ignored, paging is clamped (ADR 0006)
+- `GET /v1/miracles/points?q=&locale=&standing=&level=&country=&bbox=` — located miracles for the map, at most 1000, `truncated` when more exist
 - `GET /v1/saints?q=&locale=&limit=&offset=` — published saints sorted by name, with their published miracle count
 - `GET /v1/miracles/:id?locale=` — same for miracles, plus `location`, `placeName` and `recognitions` (newest first)
-- `GET /v1/sources/:id?locale=` — same for sources
+- `GET /v1/sources/:id?locale=` — same for sources, plus `citedBy`: every published entry the source backs (ADR 0009)
+- `GET /v1/images?locale=` — every published photo with creator, license and source, for the credits page (ADR 0007)
+- `GET /v1/images/:id/{thumb|large}` — the image bytes, served by the API itself
 - `POST /v1/auth/dev-login` — upsert user + JWT (dev only; see Auth section)
 - `GET /v1/auth/me` — Bearer → current user
 - `POST /v1/suggestions` — Bearer contributor+ submit
@@ -188,19 +199,24 @@ Public `GET` search/detail stay open (no Bearer required).
 
 ## Web
 
-- Dev: `http://localhost:5173` — locale entry `/de`, `/en`
-- Search + entity detail call the API via TanStack Query (`VITE_API_URL`)
-- Suggest + admin routes remain stubs
+- Dev: `http://localhost:5173` — locale entry `/de`, `/en`; the start page is the full-screen map
+- All pages call the API via TanStack Query (`VITE_API_URL`); routes in `apps/web/src/router.tsx`, overview in [`architecture.md`](architecture.md)
+- Every user-facing text lives in `apps/web/src/i18n.ts`, in German **and** English; a test fails when one side is missing
+- Suggest and the review queue work; admin list and edit pages are still placeholders. With `VITE_CONTRIBUTIONS` not `on` all of it is hidden
 
 ## Database
 
 Prisma schema: `apps/api/prisma/schema.prisma`  
-Committed migration: `apps/api/prisma/migrations/20260906120000_init/`
+Committed migrations: `apps/api/prisma/migrations/` (init, miracle location and
+recognition, images, recognition authority). A schema change always comes with a
+new migration in the same PR.
 
 ## Quality Gates
 
-CI runs lint, typecheck, test and build, and **every one of them blocks the merge**.
-Run the same sequence locally before pushing:
+CI runs six gates — lint, doc links, typecheck, test, build, OpenAPI drift — and
+**every one of them blocks the merge**. A second job builds the production image
+and runs `scripts/smoke-test.sh` against it. Run the same sequence locally
+before pushing, and read the exit code, not the output:
 
 ```bash
 npm run lint && npm run check:docs && npm run typecheck && npm test && npm run build && npm run check:openapi
@@ -226,7 +242,7 @@ lint scripts. `@typescript-eslint/consistent-type-imports` is disabled for
 `design:paramtypes` metadata TypeScript emits, and an `import type` is erased
 before that metadata is written, which breaks DI at runtime.
 
-## Environment
+## Where `.env` is read
 
 There is exactly **one** `.env`, at the repository root. npm runs workspace
 scripts with the working directory set to the workspace, so neither Prisma nor

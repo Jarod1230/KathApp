@@ -14,6 +14,8 @@ steht auch, wohin man was schreibt:
 - Architektur: `docs/architecture.md`
 - Konventionen: `docs/conventions.md`
 - Entwicklung: `docs/development.md`
+- Livebetrieb: `docs/deployment.md`
+- Inhalte ergänzen: `apps/api/curated/README.md`
 - Gestaltung: `docs/design/`
 - Roadmap: `docs/roadmap.md`
 - Glossar: `docs/glossary.md`
@@ -22,7 +24,12 @@ steht auch, wohin man was schreibt:
 
 ## Rolle dieses Repos
 
-Dieses Repo gehört zum Projekt **KathApp**. Facharbeit läuft über die KathApp-Bots; Architektur- und Prioritätsentscheidungen über den **Stabschef** / Jarod.
+Dieses Repo gehört zum Projekt **KathApp**: eine öffentliche Web-App über
+katholische Wunder mit Karte, kirchlichem Stand aus Sicht des Vatikans und
+Heiligenverzeichnis (`docs/vision.md`). Architektur-, Inhalts-, Gestaltungs- und
+Prioritätsentscheidungen trifft der Maintainer **Jarod**. Er ist technisch nicht
+tief drin: Rückfragen gebündelt, verständlich und auf Deutsch stellen; offene
+Designfragen am Ende einer Arbeit vorlegen, nicht unterwegs.
 
 ## Stack (accepted — ADR 0001)
 
@@ -33,13 +40,13 @@ Dieses Repo gehört zum Projekt **KathApp**. Facharbeit läuft über die KathApp
 
 ## Domäne (Contract-v1)
 
-Entitäten: **Saint**, **Miracle**, **Source**, **Citation**, **Edge**, **Translation**, **Suggestion**.
+Entitäten: **Saint**, **Miracle**, **Source**, **Citation**, **Edge**, **Translation**, **Suggestion**, dazu **Recognition** (ADR 0006, 0011) und **Image** (ADR 0007).
 
 Suggestion-Status: `submitted` → `in_review` → `accepted` | `rejected`.
 
 Rollen: `viewer` (public), `contributor`, `reviewer`, `admin`.
 
-## Rollen der Fachbots
+## Fachrollen
 
 | Rolle | Fokus |
 | --- | --- |
@@ -47,7 +54,7 @@ Rollen: `viewer` (public), `contributor`, `reviewer`, `admin`.
 | **Backend** | `apps/api` — NestJS Module, Prisma, AuthZ nach Rollen, `/v1/` APIs, Soft-Delete, OpenAPI |
 | **Knowledge** | Domänenmodell, Quellen/Zitationen, Suggestions-Workflow, **keine erfundenen Heiligen/Wunder**; Glossar & Contract-Treue |
 | **Design** | Tokens in `styles/tokens.css`, Komponentenschicht, Barrierefreiheit und Kontrast (zwei Tests erzwingen WCAG AA), Entwürfe unter `docs/design/` |
-| **Stabschef** | Priorisierung, ADR-Gate, Cross-Bot-Koordination, Merge-Politik, Scope gegen Vision/Nicht-Ziele |
+| **Koordination** | Priorisierung, ADR-Gate, Abstimmung zwischen parallelen Arbeiten (z. B. ADR-Nummern), Scope gegen Vision/Nicht-Ziele; Entscheidungen beim Maintainer |
 
 ## Beiträge
 

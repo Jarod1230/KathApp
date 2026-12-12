@@ -29,7 +29,7 @@ Der Einwand der ersten Fassung gegen „sakral und ornamental“ bleibt richtig,
 | Nachtblau-Band | Startseite und Fußzeile in beiden Themes dunkel (`--color-ink`) | Gibt der Seite Tiefe und einen festen Rahmen |
 | Kirchlicher Stand | Eigene Farbtokens `--color-standing-*`, immer mit Wortlabel | Farbe ist nie das einzige Signal; die Werte sind gegen 3:1 geprüft |
 | Bildsprache | Eigene SVG-Ornamente (`components/Ornament.tsx`), eigene Linien-Icons | Keine Lizenzfragen, keine erfundenen Darstellungen |
-| Heiligenverzeichnis | Initiale im Spitzbogen statt Porträt | Porträts wären entweder Lizenz- oder Erfindungsfragen |
+| Heiligenverzeichnis | Porträt im Spitzbogen, wo ein freies Bild vorliegt, sonst die Initiale | Ursprünglich nur Initialen, weil Porträts Lizenz- oder Erfindungsfragen wären; seit ADR 0007 kommen freie Porträts mit Bildnachweis dazu |
 | Karte | Eigene Grundkarte aus Natural Earth 1:50m (gemeinfrei), eingefärbt passend zum Theme | Kein Kachelserver nötig, keine Anfrage an Dritte, sieht zur App passend aus |
 | Fotos | Von der eigenen API ausgeliefert (ADR 0007), Quelle meist Wikimedia Commons | Keine Anfrage an Dritte; die Lizenzangaben stehen in den Daten und unter jedem Bild |
 | Kartenkacheln | Nur noch optional über `VITE_MAP_TILE_URL` | Der bisherige OSM-Standard war laut Nutzungsrichtlinie nur für Entwicklung erlaubt; die offene Frage „welcher Kachelanbieter“ entfällt damit für den Start |
@@ -47,8 +47,19 @@ Der Einwand der ersten Fassung gegen „sakral und ornamental“ bleibt richtig,
 
 Natural Earth 1:50m kennt Küsten und Staatsgrenzen, keine Straßen und Ortsnamen. Die Karte zoomt deshalb höchstens bis Stufe 8. Wer Straßenebene will, setzt einen Kachelanbieter; die Kacheln liegen dann über der Grundkarte.
 
-## Offene Punkte für Jarod
+## Nachtrag 2026-12-12 — Stufen von „Anerkannt“ (ADR 0011)
 
-- Gefällt die Richtung (Elfenbein/Nachtblau/Gold, Antiqua-Titel)? Alternativen wären ein kühleres, helleres Schema oder ein kräftigerer Akzent (z. B. Weinrot).
-- Reicht die eingebaute Karte, oder soll für Straßenebene ein Kachelanbieter eingerichtet werden (meist kostenpflichtig ab einer gewissen Nutzung)?
-- ~~Echte Bilder~~ — entschieden: ja, siehe Nachtrag Fotos und ADR 0007.
+Der Filter „Anerkannt“ öffnet sich zu einer Kapsel mit den drei Stufen, jede
+mit eigenem Linienzeichen (`components/ApprovalLevelIcon.tsx`): Strahlenstern
+für Selig-/Heiligsprechung, gekreuzte Schlüssel für Papst / Vatikan, Mitra für
+„nur Bischof“. Auf der Karte tragen Heiligsprechungswunder einen Goldrand, nur
+bischöflich anerkannte erscheinen als hohler Ring; eine Legende erklärt das.
+Wie beim Stand gilt: das Zeichen steht nie allein, immer mit Wort.
+
+## Entschiedene Punkte
+
+- **Richtung** (Elfenbein/Nachtblau/Gold, Antiqua-Titel): von Jarod am
+  2026-12-11 freigegeben.
+- **Karte ohne Straßenebene:** reicht für den Start. Ein Kachelanbieter bleibt
+  eine Idee in der [Roadmap](../roadmap.md).
+- **Echte Bilder:** ja, siehe Nachtrag Fotos und ADR 0007.

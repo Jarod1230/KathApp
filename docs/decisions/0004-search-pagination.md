@@ -1,7 +1,11 @@
 # ADR 0004 — Search Result Semantics and Pagination
 
-- **Status:** Proposed
+- **Status:** Accepted
 - **Date:** 2026-09-06
+- **Statusvermerk 2026-12-12:** Umgesetzt und seit September 2026 in `main`
+  (`GET /v1/search` mit `limit`/`offset`, Suche in jeder Sprache). Der Status
+  stand noch auf *Proposed*; nachgetragen im Zuge der Doku-Überarbeitung, der
+  Inhalt ist unverändert.
 - **Supersedes:** nothing. Extends Contract-v1 (`docs/decisions/0002-contract-v1.md`) additively.
 
 ## Context

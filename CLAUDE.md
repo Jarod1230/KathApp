@@ -61,5 +61,5 @@ These rules are binding for every agent and contributor working in this reposito
 
 ## When Unsure
 
-- Stop. Open/consult an ADR. Ask Stabschef / maintainer. Do not invent domain content or break Contract-v1.
+- Stop. Open/consult an ADR. Ask the maintainer (Jarod). Do not invent domain content or break Contract-v1.
 - Say what you could not verify. An unverified claim reported as done costs more than an open question.

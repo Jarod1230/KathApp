@@ -25,8 +25,8 @@ ist Absicht: ein eingebauter Standardwert wäre im Repository nachlesbar.
 
 ## Was hier keine Lücke ist
 
-- Dass die öffentliche Suche eine leere Liste liefert. Die Datenbank ist
-  absichtlich ohne Seed.
+- Dass eine frische Installation leere Listen zeigt. Ohne
+  `npm run import:curated` gibt es absichtlich keine Daten.
 - Dass unveröffentlichte Einträge nicht erscheinen. Das ist das Publish-Gate,
   und es soll so sein.
 
@@ -34,3 +34,8 @@ Umgekehrt gilt: **wenn unveröffentlichte Daten irgendwo doch auftauchen — auc
 nur ein Feld an einem Citation-Chip oder einer Verknüpfung — ist das ein
 meldenswerter Fehler.** Genau diese Klasse ist hier schon einmal aufgetreten,
 siehe `docs/lessons-learned.md`.
+
+Ebenso meldenswert: **wenn eine Seite der App etwas von einem fremden Server
+lädt** (Schrift, Skript, Bild, Kartenkachel), obwohl `VITE_MAP_TILE_URL` nicht
+gesetzt ist. Die App verspricht in ihrer Datenschutzerklärung, dass das nicht
+passiert.
