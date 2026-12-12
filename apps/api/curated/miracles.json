@@ -2050,5 +2050,103 @@
         "note": "Fürsprecherin / intercessor"
       }
     ]
+  },
+  {
+    "key": "heilung-moreira",
+    "countryCode": "BR",
+    "location": {
+      "latitude": -12.97563,
+      "longitude": -38.49096,
+      "precision": "locality"
+    },
+    "locationNote": "GeoNames (cities.json 1.1.67): Salvador (Bahia)",
+    "title": {
+      "de": "José Maurício Moreira sieht wieder (Heiligsprechung von Irmã Dulce)",
+      "en": "José Maurício Moreira regains his sight (canonization of Sister Dulce)"
+    },
+    "summary": {
+      "de": "Der Musiker und Dirigent José Maurício Moreira aus Salvador (Bahia) war auf beiden Augen blind. Während einer schmerzhaften Entzündung legte er ein Bild von Irmã Dulce auf die Augen und bat um Linderung; wenige Stunden später begann er wieder zu sehen. Am 14. Mai 2019 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "Musician and conductor José Maurício Moreira of Salvador (Bahia) was blind in both eyes. During a painful inflammation he held a picture of Sister Dulce to his eyes and asked for relief; a few hours later he began to see again. On 14 May 2019 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Salvador (Bahia, Brasilien)",
+      "en": "Salvador (Bahia, Brazil)"
+    },
+    "citations": [
+      {
+        "source": "vaticannews-2019-jose-mauricio",
+        "locus": "Artigo",
+        "excerpt": "Eu era cego dos dois olhos"
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "the miracle, attributed to the intercession of Blessed Dulce Lopes Pontes",
+        "decidedOn": "2019-05-14",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "citation": {
+          "source": "holysee-press-2019-05-14",
+          "locus": "Promulgation of Decrees",
+          "excerpt": "the miracle, attributed to the intercession of Blessed Dulce Lopes Pontes (née Maria Rita), of the Congregation of the"
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "dulce-lopes-pontes",
+        "note": "Fürsprecherin / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "bewahrung-kind-traktor-bays",
+    "countryCode": "CH",
+    "title": {
+      "de": "Kind überlebt unter einem Traktor (Heiligsprechung von Marguerite Bays)",
+      "en": "Child survives under a tractor (canonization of Marguerite Bays)"
+    },
+    "summary": {
+      "de": "Ein zweijähriges Mädchen wurde von einem Traktor überrollt und blieb unverletzt; ihr Großvater sah den Unfall und rief Marguerite Bays um Hilfe an. Den Ort nennen die Quellen nicht. Am 15. Januar 2019 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "A two-year-old girl was run over by a tractor and escaped unharmed; her grandfather witnessed the accident and called on Marguerite Bays for help. The sources do not name the place. On 15 January 2019 the decree on the miracle was promulgated."
+    },
+    "citations": [
+      {
+        "source": "swissinfo-2019-bays",
+        "locus": "Article"
+      },
+      {
+        "source": "ewtn-2019-newman-four-women",
+        "locus": "Marguerite Bays",
+        "excerpt": "a 2 year old child was completely healed after being run over by a 1,800 lb tractor wheel"
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "the miracle attributed to the intercession of Blessed Marguerite Bays",
+        "decidedOn": "2019-01-15",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "citation": {
+          "source": "holysee-press-2019-01-15",
+          "locus": "Promulgation of Decrees",
+          "excerpt": "the miracle attributed to the intercession of Blessed Marguerite Bays, virgin, of the Third Order of Saint Francis of Assisi"
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "marguerite-bays",
+        "note": "Fürsprecherin / intercessor"
+      }
+    ]
   }
 ]

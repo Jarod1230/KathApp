@@ -16,6 +16,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- **Heiligsprechungen vom 13.10.2019:** Irmã Dulce (der blinde Dirigent José Maurício Moreira sieht wieder, Salvador) und Marguerite Bays (Kind überlebt unter einem Traktor, Schweiz), jeweils mit Dekret-Bulletin des Presseamts.
 - **Impressum und Datenschutz ausformuliert:** Hoster Hetzner Online GmbH mit AV-Vertrag, Platzhalter in eckigen Klammern für die Betreiberangaben (Seiten zeigen „Angaben fehlen noch“, bis sie ersetzt sind). Domain `kath.club` in `deploy/.env.example`.
 - **Heiligsprechungen vom 16.10.2016:** José Gabriel Brochero (Heilung Camila Brusotti, San Juan), José Sánchez del Río (Heilung Ximena Magallón, Sahuayo) und Elisabeth von der Dreifaltigkeit (Heilung Marie-Paul Stevens), jeweils mit Dekret-Bulletin des Presseamts.
 - **Drei weitere Heiligsprechungswunder:** Damian de Veuster (Heilung Audrey Toguchi, Honolulu), Pater Pio (Heilung Matteo Pio Colella, San Giovanni Rotondo) und Gianna Beretta Molla (Geburt in Franca, Brasilien), jeweils mit Dekret bzw. Dekretalbrief des Heiligen Stuhls, dazu die drei Heiligen mit gemeinfreien Porträts.

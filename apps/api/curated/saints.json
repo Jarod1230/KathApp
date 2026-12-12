@@ -538,5 +538,57 @@
         "excerpt": "Elisabeth of the Trinity (1880-1906), born Elisabeth Catez, French professed religious of the Order of Discalced Carmelites."
       }
     ]
+  },
+  {
+    "key": "dulce-lopes-pontes",
+    "deathYear": 1992,
+    "name": {
+      "de": "Hl. Dulce Lopes Pontes (Irmã Dulce)",
+      "en": "St Dulce Lopes Pontes (Sister Dulce)"
+    },
+    "shortBio": {
+      "de": "Ordensfrau, geboren als Maria Rita Lopes Pontes am 26. Mai 1914 in São Salvador da Bahia (Brasilien), dort gestorben am 22. Mai 1992. Am 13. Oktober 2019 von Papst Franziskus heiliggesprochen.",
+      "en": "Religious sister, born Maria Rita Lopes Pontes in São Salvador da Bahia (Brazil) on 26 May 1914, died there on 22 May 1992. Canonized by Pope Francis on 13 October 2019."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-2019-05-14",
+        "locus": "Promulgation of Decrees",
+        "excerpt": "born in São Salvador da Bahia, Brazil, on 26 May 1914 and died there on 22 May 1992"
+      },
+      {
+        "source": "holysee-press-2019-10-13",
+        "locus": "Bulletin",
+        "excerpt": "Dulce Lopes Pontes (1914-1992), virgin"
+      }
+    ]
+  },
+  {
+    "key": "marguerite-bays",
+    "deathYear": 1879,
+    "name": {
+      "de": "Hl. Marguerite Bays",
+      "en": "St Marguerite Bays"
+    },
+    "shortBio": {
+      "de": "Laiin im Dritten Orden des hl. Franz von Assisi, geboren am 8. September 1815 in Pierraz (Schweiz), gestorben am 27. Juni 1879 in Siviriez. Sie arbeitete als Näherin und half Armen und Waisen. Am 13. Oktober 2019 von Papst Franziskus heiliggesprochen.",
+      "en": "Laywoman of the Third Order of St Francis of Assisi, born at Pierraz (Switzerland) on 8 September 1815, died at Siviriez on 27 June 1879. She worked as a seamstress and helped the poor and orphans. Canonized by Pope Francis on 13 October 2019."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-2019-01-15",
+        "locus": "Promulgation of Decrees",
+        "excerpt": "born in Pierraz, Switzerland on 8 September 1815 and died in Siviriez, Switzerland, on 27 June 1879"
+      },
+      {
+        "source": "holysee-press-2019-10-13",
+        "locus": "Bulletin",
+        "excerpt": "Marguerite Bays (1815-1879), virgin"
+      },
+      {
+        "source": "swissinfo-2019-bays",
+        "locus": "Article"
+      }
+    ]
   }
 ]
