@@ -109,6 +109,80 @@ a {
     border: 1px solid color-mix(in srgb, var(--pill-color) 35%, transparent);
   }
 
+  /* Approval levels (ADR 0011): one colour per level, for the emblem and
+     the tint of a selected level. */
+  .approval-icon--cause_of_saints,
+  [data-level='cause_of_saints'] {
+    --level-color: var(--color-level-cause-of-saints);
+  }
+  .approval-icon--holy_see,
+  [data-level='holy_see'] {
+    --level-color: var(--color-level-holy-see);
+  }
+  .approval-icon--diocesan,
+  [data-level='diocesan'] {
+    --level-color: var(--color-level-diocesan);
+  }
+  .approval-icon {
+    color: var(--level-color);
+  }
+
+  /* "Anerkannt" opens into one capsule with its levels. */
+  .approved-filter {
+    border: 1px solid var(--color-border-strong);
+    background: var(--color-surface);
+    overflow: hidden;
+    transition:
+      background-color 140ms ease,
+      border-color 140ms ease;
+  }
+  .approved-filter:hover {
+    border-color: var(--color-text-muted);
+  }
+  .approved-filter[data-open='true'] {
+    border-color: var(--color-accent);
+    background: color-mix(in srgb, var(--color-accent) 6%, var(--color-surface));
+  }
+  .approved-filter__main:has(input:checked) {
+    background: color-mix(in srgb, var(--color-accent) 16%, var(--color-surface));
+  }
+  .approved-filter__main:has(input:focus-visible),
+  .approved-filter__level:has(input:focus-visible) {
+    outline: 2px solid var(--color-focus);
+    outline-offset: -3px;
+  }
+  .approved-filter__levels {
+    animation: approved-levels-in 180ms ease-out;
+  }
+  .approved-filter__level {
+    border-left: 1px solid color-mix(in srgb, var(--color-accent) 40%, transparent);
+    color: var(--color-text-muted);
+    transition:
+      background-color 140ms ease,
+      color 140ms ease;
+  }
+  .approved-filter__level:hover {
+    color: var(--color-text);
+    background: color-mix(in srgb, var(--level-color) 8%, transparent);
+  }
+  .approved-filter__level:has(input:checked) {
+    color: var(--color-text);
+    font-weight: 600;
+    background: color-mix(in srgb, var(--level-color) 20%, var(--color-surface));
+    box-shadow: inset 0 -2px 0 var(--level-color);
+  }
+  @keyframes approved-levels-in {
+    from {
+      opacity: 0;
+      transform: translateX(-0.4rem);
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .approved-filter__levels {
+      animation: none;
+    }
+  }
+
   /* A filter chip built on a real checkbox (kept for keyboard and screen
      readers), styled through :has(). */
   .chip-toggle {
@@ -247,6 +321,45 @@ a {
 }
 .kath-area--unknown {
   stroke: var(--color-standing-unknown);
+}
+
+/* Approval levels on the map (ADR 0011): a gold rim for a saint's miracle,
+   the plain green dot for the Holy See, a hollow green ring for a bishop. */
+.kath-marker--level-cause_of_saints {
+  stroke: var(--color-level-cause-of-saints);
+  stroke-width: 3;
+}
+.kath-marker--level-diocesan {
+  fill: var(--map-marker-ring);
+  stroke: var(--color-level-diocesan);
+  stroke-width: 3;
+}
+.kath-area--level-cause_of_saints.kath-area-ring {
+  stroke: var(--color-level-cause-of-saints);
+  stroke-width: 2;
+}
+.kath-area--level-diocesan.kath-area-ring {
+  stroke: var(--color-level-diocesan);
+}
+
+/* Map legend swatches, drawn like the markers. */
+.marker-swatch {
+  display: inline-block;
+  width: 0.75rem;
+  height: 0.75rem;
+  border-radius: 9999px;
+  flex-shrink: 0;
+  background: var(--color-standing-approved);
+  box-shadow: 0 0 0 2px var(--map-marker-ring);
+}
+.marker-swatch--cause_of_saints {
+  box-shadow:
+    0 0 0 2px var(--color-level-cause-of-saints),
+    0 0 0 3px var(--map-marker-ring);
+}
+.marker-swatch--diocesan {
+  background: var(--map-marker-ring);
+  box-shadow: inset 0 0 0 2.5px var(--color-level-diocesan);
 }
 
 .kath-map .leaflet-control-zoom {

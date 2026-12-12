@@ -45,6 +45,11 @@
   --color-standing-cautioned: #a65a12;
   --color-standing-not-approved: #a8322f;
   --color-standing-unknown: #8a8072;
+  /* Approval levels (ADR 0011): gold leaf for a saint's miracle, the
+     approved green for the Holy See, a quieter green for the bishop. */
+  --color-level-cause-of-saints: #8f6a17;
+  --color-level-holy-see: #2e7550;
+  --color-level-diocesan: #5e7a69;
 
   /* Built-in basemap (Natural Earth, public domain). */
   --map-water: #dde3e2;
@@ -139,6 +144,9 @@
     --color-standing-cautioned: #e8a25a;
     --color-standing-not-approved: #e07272;
     --color-standing-unknown: #8f877a;
+    --color-level-cause-of-saints: #e0bd62;
+    --color-level-holy-see: #5cc28a;
+    --color-level-diocesan: #93b5a0;
 
     --map-water: #0b0f17;
     --map-land: #1f2637;
@@ -181,6 +189,9 @@
   --color-standing-cautioned: #e8a25a;
   --color-standing-not-approved: #e07272;
   --color-standing-unknown: #8f877a;
+  --color-level-cause-of-saints: #e0bd62;
+  --color-level-holy-see: #5cc28a;
+  --color-level-diocesan: #93b5a0;
 
   --map-water: #0b0f17;
   --map-land: #1f2637;

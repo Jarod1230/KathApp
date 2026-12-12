@@ -64,6 +64,9 @@ const PAIRS: [string, string, number][] = [
   ['--color-standing-cautioned', '--color-surface', 3],
   ['--color-standing-not-approved', '--color-surface', 3],
   ['--color-standing-unknown', '--color-surface', 3],
+  ['--color-level-cause-of-saints', '--color-surface', 3],
+  ['--color-level-holy-see', '--color-surface', 3],
+  ['--color-level-diocesan', '--color-surface', 3],
   ['--color-danger', '--color-surface', 4.5],
   ['--color-focus', '--color-bg', 3],
 ];

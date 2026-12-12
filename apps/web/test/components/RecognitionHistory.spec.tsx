@@ -50,7 +50,9 @@ describe('StandingBadge approval level (ADR 0011)', () => {
   it('names who approved it', () => {
     render(<StandingBadge standing="approved" level="diocesan" />);
     const badge = screen.getByTestId('standing');
-    expect(badge.textContent).toContain('Anerkannt · Nur Bischof');
+    expect(badge.textContent).toContain('Anerkannt');
+    expect(badge.textContent).toContain('Nur Bischof');
+    expect(badge.querySelector('.approval-icon--diocesan')).not.toBeNull();
     expect(badge.getAttribute('data-level')).toBe('diocesan');
   });
 

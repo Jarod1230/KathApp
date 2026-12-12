@@ -3,13 +3,15 @@ import { Link, useNavigate, useSearch } from '@tanstack/react-router';
 import { keepPreviousData, useQuery } from '@tanstack/react-query';
 import { useTranslation } from 'react-i18next';
 import {
+  APPROVAL_LEVELS,
   formatBoundingBox,
   type ApprovalLevel,
   type BoundingBox,
   type StandingFilter,
 } from '@kathapp/shared';
 import {
-  ApprovalLevelChips,
+  ApprovalLevelIcon,
+  ApprovedFilter,
   Banner,
   Button,
   EmptyState,
@@ -148,27 +150,33 @@ export function MiraclesPage() {
           <legend className="eyebrow mb-2.5 text-muted">
             {t('miracles.standingFilter')}
           </legend>
-          {STANDING_FILTERS.map((value) => (
-            <label
-              key={value}
-              className="chip-toggle inline-flex cursor-pointer select-none items-center gap-2 rounded-full px-3.5 py-1.5 text-sm font-medium"
-            >
-              <input
-                type="checkbox"
-                name="standing"
-                value={value}
-                defaultChecked={standing.includes(value)}
-                onChange={
-                  value === 'approved' ? (e) => setApprovedChecked(e.currentTarget.checked) : undefined
-                }
-                className="sr-only"
+          {STANDING_FILTERS.map((value) =>
+            value === 'approved' ? (
+              <ApprovedFilter
+                key={value}
+                open={approvedChecked}
+                defaultChecked={standing.includes('approved')}
+                onCheckedChange={setApprovedChecked}
+                defaultLevels={level}
               />
-              <StandingDot standing={value === 'unknown' ? null : value} />
-              {t(`standing.${value}`)}
-            </label>
-          ))}
+            ) : (
+              <label
+                key={value}
+                className="chip-toggle inline-flex cursor-pointer select-none items-center gap-2 rounded-full px-3.5 py-1.5 text-sm font-medium"
+              >
+                <input
+                  type="checkbox"
+                  name="standing"
+                  value={value}
+                  defaultChecked={standing.includes(value)}
+                  className="sr-only"
+                />
+                <StandingDot standing={value === 'unknown' ? null : value} />
+                {t(`standing.${value}`)}
+              </label>
+            ),
+          )}
         </fieldset>
-        {approvedChecked ? <ApprovalLevelChips defaultSelected={level} /> : null}
         <div className="flex flex-wrap gap-3 border-t border-border pt-5">
           <Button type="submit">{t('miracles.apply')}</Button>
           <Button
@@ -408,6 +416,15 @@ function MiracleMapView({
               {t(`standing.${value}`)}
             </span>
           ))}
+          <span className="mt-1 flex flex-col gap-1.5 border-t border-border pt-2 text-xs">
+            {APPROVAL_LEVELS.map((value) => (
+              <span key={value} className="inline-flex items-center gap-2">
+                <span aria-hidden="true" className={`marker-swatch marker-swatch--${value}`} />
+                <ApprovalLevelIcon level={value} className="h-3.5 w-3.5" />
+                {t(`level.${value}`)}
+              </span>
+            ))}
+          </span>
           <span className="mt-1 border-t border-border pt-2 text-xs leading-snug text-muted">
             {t('miracles.precisionNote')}
           </span>

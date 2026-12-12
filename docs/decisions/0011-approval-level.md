@@ -69,8 +69,13 @@ bischöflich anerkannten und alle in Prüfung befindlichen Wunder. Ohne
 `standing` wählt `level` die anerkannten Wunder dieser Stufen. Unbekannte
 Werte werden wie bei `standing` verworfen, nie 400.
 
-Die Oberfläche zeigt die Stufen als Unterfilter unter „Anerkannt“, sobald
-dieser gewählt ist, und schreibt die Stufe an den Stand („Anerkannt · Papst /
+Die Oberfläche öffnet den Filterchip „Anerkannt“, sobald er gewählt ist, zu
+einer zusammenhängenden Kapsel mit den drei Stufen (höchste zuerst), jede mit
+eigenem Zeichen: Strahlenstern (Selig-/Heiligsprechung, Blattgold), gekreuzte
+Schlüssel (Papst / Vatikan, Grün), Mitra (Bischof, gedämpftes Grün). Auf der
+Karte hat ein Heiligsprechungswunder einen Goldrand, ein nur bischöflich
+anerkanntes einen hohlen Ring; eine Legende erklärt das, solange „Anerkannt“
+gewählt ist. Am Stand steht die Stufe mit Zeichen („Anerkannt · Papst /
 Vatikan“).
 
 ## Einordnung des Bestands (2026-12-12)
