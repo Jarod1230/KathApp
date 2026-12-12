@@ -1025,6 +1025,120 @@
           "sha256": "a0841e5b542ac4d40d5ec2bdb238d764df431a64ff0eb4fd10068164c36ced54"
         }
       }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "damian-de-veuster"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Father Damien in 1878.jpg",
+      "translations": {
+        "de": {
+          "alt": "Schwarzweißfoto von Pater Damian de Veuster im Priestergewand, aufgenommen 1878 von Henry L. Chase",
+          "caption": "Pater Damian, 1878"
+        },
+        "en": {
+          "alt": "Black-and-white photograph of Father Damien de Veuster in clerical dress, taken in 1878 by Henry L. Chase",
+          "caption": "Father Damien, 1878"
+        }
+      },
+      "creator": "Henry Lyman Chase",
+      "license": "PD",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Father_Damien_in_1878.jpg",
+      "files": {
+        "large": {
+          "file": "saint-damian-de-veuster-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 899,
+          "height": 1280,
+          "sha256": "809698dca90be16b4659638bf02a08fa25ffde86ecbbc530d2643bbe58661ace"
+        },
+        "thumb": {
+          "file": "saint-damian-de-veuster-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 337,
+          "height": 480,
+          "sha256": "a0b1e3c530a297790fb877bd0dfe5eb4047c8ac336819465c86bb83d56a43c60"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "padre-pio"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Padre Pio da Pietrelcina.jpg",
+      "translations": {
+        "de": {
+          "alt": "Schwarzweißfoto von Pater Pio im Kapuzinerhabit mit erhobener Hand (Aufnahme von 1947)",
+          "caption": "Pater Pio, 1947"
+        },
+        "en": {
+          "alt": "Black-and-white photograph of Padre Pio in the Capuchin habit with raised hand (taken in 1947)",
+          "caption": "Padre Pio, 1947"
+        }
+      },
+      "creator": "Federico Abresch (presumed photographer)",
+      "license": "PD",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Padre_Pio_da_Pietrelcina.jpg",
+      "files": {
+        "large": {
+          "file": "saint-padre-pio-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 836,
+          "height": 1280,
+          "sha256": "f42a6953c16f12adce5b6215ec15b508e421c66470e2451c5dba0850932cf90b"
+        },
+        "thumb": {
+          "file": "saint-padre-pio-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 313,
+          "height": 480,
+          "sha256": "fd488dd240ed8a001a64d2c7e792e1afb3f9627d168c134979e9b570db5e0b9a"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "gianna-beretta-molla"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Gianna Beretta Molla.jpg",
+      "translations": {
+        "de": {
+          "alt": "Schwarzweißfoto von Gianna Beretta Molla im Freien, mit einem Kleinkind auf dem Arm",
+          "caption": "Gianna Beretta Molla"
+        },
+        "en": {
+          "alt": "Black-and-white photograph of Gianna Beretta Molla outdoors, holding a small child",
+          "caption": "Gianna Beretta Molla"
+        }
+      },
+      "creator": null,
+      "license": "PD",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gianna_Beretta_Molla.jpg",
+      "files": {
+        "large": {
+          "file": "saint-gianna-beretta-molla-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 390,
+          "height": 451,
+          "sha256": "e3e23f1c691e02fad3930b428af9fb20956f893d1af7517eea4efc334affac1d"
+        },
+        "thumb": {
+          "file": "saint-gianna-beretta-molla-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 390,
+          "height": 451,
+          "sha256": "e3e23f1c691e02fad3930b428af9fb20956f893d1af7517eea4efc334affac1d"
+        }
+      }
     }
   ]
 }

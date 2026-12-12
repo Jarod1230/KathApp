@@ -1731,5 +1731,168 @@
         }
       }
     ]
+  },
+  {
+    "key": "heilung-toguchi-1997",
+    "approxDate": "1997",
+    "countryCode": "US",
+    "location": {
+      "latitude": 21.30694,
+      "longitude": -157.85833,
+      "precision": "locality"
+    },
+    "locationNote": "GeoNames (cities.json 1.1.67): Honolulu, Wohnort von Audrey Toguchi",
+    "title": {
+      "de": "Heilung von Audrey Toguchi (Heiligsprechung von Damian de Veuster)",
+      "en": "Healing of Audrey Toguchi (canonization of Damien de Veuster)"
+    },
+    "summary": {
+      "de": "Die pensionierte Lehrerin Audrey Toguchi aus Honolulu hatte 1997 einen bösartigen Tumor am Oberschenkel; nach der Operation hatte der Krebs auf die Lunge gestreut und galt als unheilbar. Sie betete zu Pater Damian, und der Krebs bildete sich vollständig zurück. Papst Benedikt XVI. nennt die Heilung in seinem Dekretalbrief vom 11. Oktober 2009 als Wunder zur Heiligsprechung.",
+      "en": "Audrey Toguchi, a retired teacher from Honolulu, had a malignant tumour on her thigh in 1997; after surgery the cancer had spread to her lungs and was considered incurable. She prayed to Father Damien, and the cancer regressed completely. In his decretal letter of 11 October 2009 Pope Benedict XVI names the healing as the miracle for canonization."
+    },
+    "placeName": {
+      "de": "Honolulu (Hawaii, USA)",
+      "en": "Honolulu (Hawaii, USA)"
+    },
+    "citations": [
+      {
+        "source": "starbulletin-2008-toguchi",
+        "locus": "Article",
+        "excerpt": "complete spontaneous regression"
+      },
+      {
+        "source": "ewtn-2008-damien-martin",
+        "locus": "Article"
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "Pro canonizatione sanatio demonstrata est dominae Audrey Toguchi",
+        "decidedOn": "2009-10-11",
+        "authority": {
+          "de": "Papst Benedikt XVI., Dekretalbrief zur Heiligsprechung",
+          "en": "Pope Benedict XVI, decretal letter of canonization"
+        },
+        "citation": {
+          "source": "holysee-decretal-2009-damien",
+          "locus": "Litterae decretales",
+          "excerpt": "Pro canonizatione sanatio demonstrata est dominae Audrey Toguchi, quae anno MCMXCVII evenit"
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "damian-de-veuster",
+        "note": "Fürsprecher / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-colella-2000",
+    "approxDate": "2000-01",
+    "countryCode": "IT",
+    "location": {
+      "latitude": 41.70643,
+      "longitude": 15.7277,
+      "precision": "locality"
+    },
+    "locationNote": "GeoNames (cities.json 1.1.67): San Giovanni Rotondo",
+    "title": {
+      "de": "Heilung von Matteo Pio Colella (Heiligsprechung von Pater Pio)",
+      "en": "Cure of Matteo Pio Colella (canonization of Padre Pio)"
+    },
+    "summary": {
+      "de": "Der siebenjährige Matteo Pio Colella aus San Giovanni Rotondo erkrankte im Januar 2000 an einer fulminanten bakteriellen Hirnhautentzündung und fiel ins Koma; die Ärzte der Casa Sollievo della Sofferenza gaben ihn auf. Seine Mutter betete am Grab von Pater Pio, und der Junge genas vollständig. Am 20. Dezember 2001 wurde das Dekret über das Wunder verkündet.",
+      "en": "In January 2000 seven-year-old Matteo Pio Colella of San Giovanni Rotondo fell ill with fulminant bacterial meningitis and went into a coma; the doctors at the Casa Sollievo della Sofferenza gave up hope. His mother prayed at Padre Pio's tomb, and the boy made a full recovery. On 20 December 2001 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "San Giovanni Rotondo (Apulien, Italien)",
+      "en": "San Giovanni Rotondo (Apulia, Italy)"
+    },
+    "citations": [
+      {
+        "source": "cwr-2018-colella",
+        "locus": "Article",
+        "excerpt": "Doctors believed there was no hope for the boy, but he made a full recovery."
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "the Decree on the miracle was promulgated",
+        "decidedOn": "2001-12-20",
+        "authority": {
+          "de": "Papst Johannes Paul II., Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope John Paul II, decree of the Congregation for the Causes of Saints"
+        },
+        "citation": {
+          "source": "holysee-biography-padre-pio",
+          "locus": "Biographie / biography",
+          "excerpt": "On 20 December, in the presence of John Paul II, the Decree on the miracle was promulgated."
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "padre-pio",
+        "note": "Fürsprecher / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-comparini-2000",
+    "approxDate": "2000",
+    "countryCode": "BR",
+    "location": {
+      "latitude": -20.53861,
+      "longitude": -47.40083,
+      "precision": "region"
+    },
+    "locationNote": "GeoNames (cities.json 1.1.67): Franca; die Quelle nennt das Bistum Franca, aber nicht den Ort des Krankenhauses",
+    "title": {
+      "de": "Geburt von Gianna Maria Arcolino (Heiligsprechung von Gianna Beretta Molla)",
+      "en": "Birth of Gianna Maria Arcolino (canonization of Gianna Beretta Molla)"
+    },
+    "summary": {
+      "de": "Elisabeth Comparini Arcolino aus dem Bistum Franca (Brasilien) verlor in der 16. Schwangerschaftswoche durch einen Riss der Plazenta das Fruchtwasser; dem Kind wurden keine Überlebenschancen gegeben. Auf Anregung von Bischof Diogenes Silva Matthes betete sie zu Gianna Beretta Molla und brachte am 31. Mai 2000 per Kaiserschnitt eine gesunde Tochter zur Welt. Am 20. Dezember 2003 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "In the 16th week of pregnancy Elisabeth Comparini Arcolino of the Diocese of Franca (Brazil) lost her amniotic fluid through a tear in the placenta; the baby was given no chance of survival. Encouraged by Bishop Diogenes Silva Matthes she prayed to Gianna Beretta Molla and on 31 May 2000 delivered a healthy daughter by Caesarean section. On 20 December 2003 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Bistum Franca (São Paulo, Brasilien)",
+      "en": "Diocese of Franca (São Paulo, Brazil)"
+    },
+    "citations": [
+      {
+        "source": "ncregister-2004-beretta-molla",
+        "locus": "Article",
+        "excerpt": "You don't kill life inside the mother."
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "un miracolo, attribuito all'intercessione della Beata GIANNA BERETTA MOLLA",
+        "decidedOn": "2003-12-20",
+        "authority": {
+          "de": "Papst Johannes Paul II., Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope John Paul II, decree of the Congregation for the Causes of Saints"
+        },
+        "citation": {
+          "source": "holysee-press-2003-12-20",
+          "locus": "Promulgazione di decreti",
+          "excerpt": "un miracolo, attribuito all'intercessione della Beata GIANNA BERETTA MOLLA, Madre di famiglia,"
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "gianna-beretta-molla",
+        "note": "Fürsprecherin / intercessor"
+      }
+    ]
   }
 ]

@@ -152,6 +152,28 @@ describe.skipIf(!hasTestDatabase)('curated import (ADR 0008)', () => {
     expect((await getJson('/v1/saints')).items[0].miracleCount).toBe(0);
   });
 
+  it('leaves the image import\'s translations alone (ADR 0007)', async () => {
+    // Images carry curated ids too, but their alt texts and captions come from
+    // `import:images`, not from this dataset. Retiring them here would strip
+    // every photo of its alt text until the image import runs again.
+    await applyDataset(prisma(), stub());
+    const alt = await prisma().translation.create({
+      data: {
+        entityType: 'image',
+        entityId: 'cur_image_saint_stub-saint_0',
+        locale: 'de',
+        field: 'alt',
+        value: 'Stub Alt (test)',
+      },
+    });
+
+    const report = await applyDataset(prisma(), stub());
+
+    expect(report.softDeleted).toBe(0);
+    const row = await prisma().translation.findUnique({ where: { id: alt.id } });
+    expect(row?.deletedAt).toBeNull();
+  });
+
   it('never touches rows it did not create', async () => {
     const foreign = await seedSaint({
       translations: [{ locale: 'de', field: 'name', value: 'Fremd (Test)' }],
