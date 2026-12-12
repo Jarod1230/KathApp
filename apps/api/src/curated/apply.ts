@@ -249,6 +249,7 @@ export async function applyDataset(
             update: recognition,
           });
           await translate(EntityType.recognition, rid, 'authority', r.authority);
+          await translate(EntityType.recognition, rid, 'explanation', r.explanation);
           written.recognition.add(rid);
           report.recognitions += 1;
         }

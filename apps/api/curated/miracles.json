@@ -38,6 +38,10 @@
           "de": "Bischof von Tarbes (Mgr Laurence)",
           "en": "Bishop of Tarbes (Mgr Laurence)"
         },
+        "explanation": {
+          "de": "Der Bischof von Tarbes erklärte am 18. Januar 1862 in einem Hirtenbrief, dass die Gottesmutter Maria der Bernadette Soubirous wirklich erschienen ist. Damit waren die Erscheinungen kirchlich anerkannt.",
+          "en": "In a pastoral letter of 18 January 1862 the Bishop of Tarbes declared that Mary, Mother of God, really appeared to Bernadette Soubirous. With this the apparitions were recognised by the Church."
+        },
         "authorityLevel": "diocesan",
         "citation": {
           "source": "lourdes-recognition",
@@ -53,6 +57,10 @@
         "authority": {
           "de": "Papst Pius XII., Enzyklika „Le pèlerinage de Lourdes“",
           "en": "Pope Pius XII, encyclical “Le Pèlerinage de Lourdes”"
+        },
+        "explanation": {
+          "de": "Papst Pius XII. würdigte 1957 in einem Rundschreiben das Zeugnis Bernadettes, das der Bischof geprüft und schon 1862 anerkannt hatte. Damit steht auch der Papst hinter dieser Anerkennung.",
+          "en": "In a 1957 encyclical Pope Pius XII praised Bernadette’s testimony, which the bishop had examined and approved as early as 1862. The Pope thereby stands behind this recognition."
         },
         "authorityLevel": "holy_see",
         "citation": {
@@ -111,6 +119,10 @@
           "de": "Bischof von Leiria (D. José Alves Correia da Silva)",
           "en": "Bishop of Leiria (D. José Alves Correia da Silva)"
         },
+        "explanation": {
+          "de": "Der Bischof von Leiria erklärte am 13. Oktober 1930 die Erscheinungen, die die Kinder in der Cova da Iria gesehen hatten, für glaubwürdig.",
+          "en": "On 13 October 1930 the Bishop of Leiria declared the visions the children had seen at the Cova da Iria worthy of belief."
+        },
         "authorityLevel": "diocesan",
         "citation": {
           "source": "fatima-first-bishop",
@@ -126,6 +138,10 @@
         "authority": {
           "de": "Kongregation für die Glaubenslehre",
           "en": "Congregation for the Doctrine of the Faith"
+        },
+        "explanation": {
+          "de": "Die Glaubenskongregation im Vatikan zählte Fátima im Jahr 2000 ausdrücklich zu den von der Kirche anerkannten Privatoffenbarungen.",
+          "en": "In 2000 the Vatican’s Congregation for the Doctrine of the Faith expressly counted Fátima among the private revelations approved by the Church."
         },
         "authorityLevel": "holy_see",
         "citation": {
@@ -193,6 +209,10 @@
           "de": "Bischof von Grenoble (Mgr Philibert de Bruillard)",
           "en": "Bishop of Grenoble (Mgr Philibert de Bruillard)"
         },
+        "explanation": {
+          "de": "Der Bischof von Grenoble erklärte am 19. September 1851, die Erscheinung trage alle Merkmale der Wahrheit, und die Gläubigen hätten gute Gründe, an sie zu glauben.",
+          "en": "On 19 September 1851 the Bishop of Grenoble declared that the apparition bore all the marks of truth and that the faithful had good grounds to believe in it."
+        },
         "authorityLevel": "diocesan",
         "citation": {
           "source": "lasalette-history",
@@ -208,6 +228,10 @@
         "authority": {
           "de": "Papst Johannes Paul II., Brief an den Bischof von Grenoble",
           "en": "Pope John Paul II, letter to the Bishop of Grenoble"
+        },
+        "explanation": {
+          "de": "Papst Johannes Paul II. schrieb 1996 zum 150. Jahrestag der Erscheinung an den Bischof von Grenoble und sprach darin von der Erscheinung der Jungfrau Maria an diesem Ort in den Alpen.",
+          "en": "For the 150th anniversary in 1996, Pope John Paul II wrote to the Bishop of Grenoble and spoke of the apparition of the Virgin Mary at this site in the Alps."
         },
         "authorityLevel": "holy_see",
         "citation": {
@@ -257,6 +281,10 @@
           "de": "Bischof von Laval (Mgr Casimir Wicart)",
           "en": "Bishop of Laval (Mgr Casimir Wicart)"
         },
+        "explanation": {
+          "de": "Der Bischof von Laval erkannte am 2. Februar 1872 die Erscheinung als echt an und erlaubte die Verehrung „Unserer Lieben Frau der Hoffnung von Pontmain“.",
+          "en": "On 2 February 1872 the Bishop of Laval recognised the apparition as authentic and approved the veneration of “Our Lady of Hope of Pontmain”."
+        },
         "authorityLevel": "diocesan",
         "citation": {
           "source": "etoilenotredame-pontmain",
@@ -272,6 +300,10 @@
         "authority": {
           "de": "Vatican News (Medien des Heiligen Stuhls)",
           "en": "Vatican News (Holy See media)"
+        },
+        "explanation": {
+          "de": "Vatican News, das Nachrichtenportal des Vatikans, zählte Pontmain 2021 zu den fünf von der Kirche offiziell anerkannten Marienerscheinungen in Frankreich. Das ist ein Bericht über die Anerkennung durch den Bischof, keine eigene Entscheidung des Vatikans.",
+          "en": "In 2021 Vatican News, the Vatican’s news portal, listed Pontmain among the five Marian apparitions in France officially recognised by the Church. This reports the bishop’s recognition; it is not a decision of the Vatican itself."
         },
         "authorityLevel": "diocesan",
         "citation": {
@@ -320,6 +352,10 @@
           "de": "Untersuchungskommission des Erzbischofs von Tuam (John MacHale), eingesetzt am 8. Oktober 1879",
           "en": "Commission of inquiry of the Archbishop of Tuam (John MacHale), set up on 8 October 1879"
         },
+        "explanation": {
+          "de": "Eine Untersuchungskommission, die der Erzbischof von Tuam 1879 eingesetzt hatte, kam zu dem Ergebnis: Die Aussagen aller Zeugen sind insgesamt glaubwürdig und überzeugend.",
+          "en": "A commission of inquiry set up by the Archbishop of Tuam in 1879 concluded that the testimony of all witnesses, taken as a whole, was trustworthy and satisfactory."
+        },
         "authorityLevel": "diocesan",
         "citation": {
           "source": "knock-shrine-about",
@@ -335,6 +371,10 @@
         "authority": {
           "de": "Papst Franziskus, Videobotschaft zur Erhebung zum internationalen Heiligtum",
           "en": "Pope Francis, video message on the elevation to an International Shrine"
+        },
+        "explanation": {
+          "de": "Papst Franziskus sprach 2021 in einer Videobotschaft von der Erscheinung vom 21. August 1879, als die Jungfrau Maria Dorfbewohnern in Knock erschien. Anlass war die Erhebung Knocks zum internationalen Heiligtum.",
+          "en": "In a 2021 video message Pope Francis spoke of the apparition of 21 August 1879, when the Virgin Mary appeared to villagers in Knock. The occasion was Knock becoming an international shrine."
         },
         "authorityLevel": "holy_see",
         "citation": {
@@ -384,6 +424,10 @@
           "de": "Bischof von Lüttich (Mgr Louis-Joseph Kerkhofs)",
           "en": "Bishop of Liège (Mgr Louis-Joseph Kerkhofs)"
         },
+        "explanation": {
+          "de": "Der Bischof von Lüttich erklärte am 22. August 1949, man könne und müsse die Erscheinungen ohne Vorbehalt als wirklich anerkennen.",
+          "en": "On 22 August 1949 the Bishop of Liège declared that the reality of the apparitions can and must be recognised without reserve."
+        },
         "authorityLevel": "diocesan",
         "citation": {
           "source": "banneux-recognition",
@@ -399,6 +443,10 @@
         "authority": {
           "de": "Papst Johannes Paul II., Brief an den Bischof von Lüttich",
           "en": "Pope John Paul II, letter to the Bishop of Liège"
+        },
+        "explanation": {
+          "de": "Papst Johannes Paul II. hielt 1999 in einem Brief an den Bischof von Lüttich fest, dass dessen Vorgänger die Erscheinungen endgültig anerkannt hat.",
+          "en": "In a 1999 letter to the Bishop of Liège, Pope John Paul II stated that his predecessor had definitively recognised the apparitions."
         },
         "authorityLevel": "holy_see",
         "citation": {
@@ -447,6 +495,10 @@
         "authority": {
           "de": "Bischof von Gikongoro (Mgr Augustin Misago)",
           "en": "Bishop of Gikongoro (Mgr Augustin Misago)"
+        },
+        "explanation": {
+          "de": "Der Bischof von Gikongoro erklärte am 29. Juni 2001: Ja, die Jungfrau Maria ist am 28. November 1981 und in den Monaten danach in Kibeho erschienen.",
+          "en": "On 29 June 2001 the Bishop of Gikongoro declared: yes, the Virgin Mary appeared at Kibeho on 28 November 1981 and in the months that followed."
         },
         "authorityLevel": "diocesan",
         "citation": {
@@ -500,6 +552,10 @@
         "authority": {
           "de": "Dikasterium für die Glaubenslehre, gebilligt von Papst Franziskus",
           "en": "Dicastery for the Doctrine of the Faith, approved by Pope Francis"
+        },
+        "explanation": {
+          "de": "Das Dikasterium für die Glaubenslehre im Vatikan erteilte 2024 mit Billigung von Papst Franziskus ein „Nihil obstat“ für die geistliche Erfahrung in Medjugorje. Das heißt „es steht nichts entgegen“: Gläubige dürfen sich dieser Verehrung anschließen. Übernatürlichkeit wird damit nicht erklärt.",
+          "en": "In 2024, with the approval of Pope Francis, the Vatican’s Dicastery for the Doctrine of the Faith granted a “Nihil obstat” for the spiritual experience at Medjugorje. It means “nothing stands in the way”: the faithful may take part in this devotion. This does not declare the events supernatural."
         },
         "authorityLevel": "holy_see",
         "citation": {
@@ -559,6 +615,10 @@
           "de": "Heiliger Stuhl, Biographie zur Heiligsprechung Juan Diegos",
           "en": "Holy See, biography for the canonization of Juan Diego"
         },
+        "explanation": {
+          "de": "In der Lebensbeschreibung zur Heiligsprechung des Juan Diego (2002) hält der Vatikan fest, dass ihm die Gottesmutter auf dem Hügel Tepeyac erschienen ist.",
+          "en": "In the biography published for the canonisation of Juan Diego (2002), the Vatican states that the Blessed Mother appeared to him on Tepeyac Hill."
+        },
         "authorityLevel": "holy_see",
         "citation": {
           "source": "holysee-juan-diego-biography",
@@ -606,6 +666,10 @@
           "de": "Bischof von Como, bestätigt durch das Dikasterium für die Glaubenslehre",
           "en": "Bishop of Como, confirmed by the Dicastery for the Doctrine of the Faith"
         },
+        "explanation": {
+          "de": "Das Dikasterium für die Glaubenslehre im Vatikan bestätigte 2024 das „Nihil obstat“ des Bischofs von Como für das Heiligtum in Maccio. Das heißt „es steht nichts entgegen“: Gläubige dürfen sich dieser Verehrung anschließen. Übernatürlichkeit wird damit nicht erklärt.",
+          "en": "The Dicastery for the Doctrine of the Faith in the Vatican confirmed in 2024 the “Nihil obstat” proposed by the Bishop of Como for the shrine at Maccio. It means “nothing stands in the way”: the faithful may take part in this devotion. This does not declare the events supernatural."
+        },
         "authorityLevel": "holy_see",
         "citation": {
           "source": "ddf-2024-maccio-letter",
@@ -651,6 +715,10 @@
         "authority": {
           "de": "Bischof von Locri-Gerace, bestätigt durch das Dikasterium für die Glaubenslehre",
           "en": "Bishop of Locri-Gerace, confirmed by the Dicastery for the Doctrine of the Faith"
+        },
+        "explanation": {
+          "de": "Das Dikasterium für die Glaubenslehre im Vatikan bestätigte 2024 das „Nihil obstat“ des Bischofs von Locri-Gerace für die Madonna dello Scoglio. Das heißt „es steht nichts entgegen“: Gläubige dürfen sich dieser Verehrung anschließen. Übernatürlichkeit wird damit nicht erklärt.",
+          "en": "The Dicastery for the Doctrine of the Faith in the Vatican confirmed in 2024 the “Nihil obstat” proposed by the Bishop of Locri-Gerace for the Madonna dello Scoglio. It means “nothing stands in the way”: the faithful may take part in this devotion. This does not declare the events supernatural."
         },
         "authorityLevel": "holy_see",
         "citation": {
@@ -705,6 +773,10 @@
           "de": "Bischof von Legnica (Zbigniew Kiernikowski)",
           "en": "Bishop of Legnica (Zbigniew Kiernikowski)"
         },
+        "explanation": {
+          "de": "Der Bischof von Legnica erklärte im April 2016, das Geschehen trage die Merkmale eines eucharistischen Wunders.",
+          "en": "In April 2016 the Bishop of Legnica declared that the event has the hallmarks of a Eucharistic miracle."
+        },
         "authorityLevel": "diocesan",
         "citation": {
           "source": "ewtn-2016-legnica",
@@ -720,6 +792,10 @@
         "authority": {
           "de": "Bischof von Legnica nach Empfehlungen des Heiligen Stuhls",
           "en": "Bishop of Legnica following recommendations of the Holy See"
+        },
+        "explanation": {
+          "de": "Nach Empfehlungen des Heiligen Stuhls ließ der Bischof von Legnica 2016 einen Ort vorbereiten, an dem die Reliquie zur Verehrung ausgestellt wird.",
+          "en": "Following recommendations of the Holy See, the Bishop of Legnica had a place prepared in 2016 where the relic is displayed for veneration."
         },
         "authorityLevel": "holy_see",
         "citation": {
@@ -768,6 +844,10 @@
           "de": "Bistum Beauvais, gemeldet von Vatican News",
           "en": "Diocese of Beauvais, reported by Vatican News"
         },
+        "explanation": {
+          "de": "Das Bistum Beauvais erkannte 2018 die Heilung als 70. Wunder des Wallfahrtsorts Lourdes an. Vatican News, das Nachrichtenportal des Vatikans, berichtete darüber.",
+          "en": "In 2018 the Diocese of Beauvais recognised the healing as the 70th miracle of the Lourdes shrine. Vatican News, the Vatican’s news portal, reported on it."
+        },
         "authorityLevel": "diocesan",
         "citation": {
           "source": "vaticannews-2018-moriau",
@@ -815,6 +895,10 @@
         "authority": {
           "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
           "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte am 23. März 2017 ein Dekret des Vatikans: Die Heilung des Jungen Lucas gilt als Wunder auf die Fürsprache der seligen Francisco und Jacinta Marto. Dieses Wunder war der Weg zur Heiligsprechung der beiden.",
+          "en": "Pope Francis approved a Vatican decree on 23 March 2017: The healing of the boy Lucas is recognised as a miracle through the intercession of Blessed Francisco and Jacinta Marto. This miracle opened the way to the canonisation of the two."
         },
         "authorityLevel": "holy_see",
         "citation": {
@@ -867,6 +951,10 @@
         "authority": {
           "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
           "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte am 5. Juli 2013 ein Dekret des Vatikans: Die Heilung von Floribeth Mora Díaz gilt als Wunder auf die Fürsprache des seligen Johannes Paul II.. Dieses Wunder war der Weg zur Heiligsprechung Johannes Pauls II..",
+          "en": "Pope Francis approved a Vatican decree on 5 July 2013: The healing of Floribeth Mora Díaz is recognised as a miracle through the intercession of Blessed John Paul II. This miracle opened the way to the canonisation of John Paul II."
         },
         "authorityLevel": "holy_see",
         "citation": {
@@ -922,6 +1010,10 @@
           "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
           "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
         },
+        "explanation": {
+          "de": "Papst Franziskus billigte am 17. Dezember 2015 ein Dekret des Vatikans: Die Heilung in Santos gilt als Wunder auf die Fürsprache der seligen Mutter Teresa von Kalkutta. Dieses Wunder war der Weg zur Heiligsprechung Mutter Teresas.",
+          "en": "Pope Francis approved a Vatican decree on 17 December 2015: The healing in Santos is recognised as a miracle through the intercession of Blessed Teresa of Calcutta. This miracle opened the way to the canonisation of Mother Teresa."
+        },
         "authorityLevel": "holy_see",
         "citation": {
           "source": "holysee-press-2015-12-17",
@@ -974,6 +1066,10 @@
         "authority": {
           "de": "Papst Franziskus, Dekret des Dikasteriums für die Heiligsprechungsprozesse",
           "en": "Pope Francis, decree of the Dicastery for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte am 23. Mai 2024 ein Dekret des Vatikans: Die Heilung von Valeria gilt als Wunder auf die Fürsprache des seligen Carlo Acutis. Dieses Wunder war der Weg zur Heiligsprechung von Carlo Acutis.",
+          "en": "Pope Francis approved a Vatican decree on 23 May 2024: The healing of Valeria is recognised as a miracle through the intercession of Blessed Carlo Acutis. This miracle opened the way to the canonisation of Carlo Acutis."
         },
         "authorityLevel": "holy_see",
         "citation": {
@@ -1028,6 +1124,10 @@
           "de": "Bischof von Civita Castellana, bestätigt durch das Dikasterium für die Glaubenslehre",
           "en": "Bishop of Civita Castellana, confirmed by the Dicastery for the Doctrine of the Faith"
         },
+        "explanation": {
+          "de": "Der Bischof von Civita Castellana stellte 2024 mit Bestätigung des Dikasteriums für die Glaubenslehre fest, dass die Ereignisse nicht übernatürlich sind („constat de non supernaturalitate“). Die Erscheinungen sind damit nicht anerkannt.",
+          "en": "In 2024 the Bishop of Civita Castellana, confirmed by the Dicastery for the Doctrine of the Faith, judged that the events are not supernatural (“constat de non supernaturalitate”). The apparitions are therefore not recognised."
+        },
         "authorityLevel": "holy_see",
         "citation": {
           "source": "vaticannews-2024-trevignano",
@@ -1074,6 +1174,10 @@
         "authority": {
           "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
           "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte am 12. Februar 2019 ein Dekret des Vatikans: Die Heilung von Melissa Villalobos gilt als Wunder auf die Fürsprache des seligen John Henry Newman. Dieses Wunder war der Weg zur Heiligsprechung Newmans.",
+          "en": "Pope Francis approved a Vatican decree on 12 February 2019: The healing of Melissa Villalobos is recognised as a miracle through the intercession of Blessed John Henry Newman. This miracle opened the way to the canonisation of Newman."
         },
         "authorityLevel": "holy_see",
         "citation": {
@@ -1127,6 +1231,10 @@
           "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
           "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
         },
+        "explanation": {
+          "de": "Papst Franziskus billigte am 6. März 2018 ein Dekret des Vatikans: Die Heilung des ungeborenen Kindes gilt als Wunder auf die Fürsprache des seligen Papstes Paul VI.. Dieses Wunder war der Weg zur Heiligsprechung Pauls VI..",
+          "en": "Pope Francis approved a Vatican decree on 6 March 2018: The healing of the unborn child is recognised as a miracle through the intercession of Blessed Pope Paul VI. This miracle opened the way to the canonisation of Paul VI."
+        },
         "authorityLevel": "holy_see",
         "citation": {
           "source": "holysee-press-2018-03-07",
@@ -1173,6 +1281,10 @@
         "authority": {
           "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
           "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte am 6. März 2018 ein Dekret des Vatikans: Die Heilung von Cecilia gilt als Wunder auf die Fürsprache des seligen Óscar Romero. Dieses Wunder war der Weg zur Heiligsprechung Romeros.",
+          "en": "Pope Francis approved a Vatican decree on 6 March 2018: The healing of Cecilia is recognised as a miracle through the intercession of Blessed Óscar Romero. This miracle opened the way to the canonisation of Romero."
         },
         "authorityLevel": "holy_see",
         "citation": {
@@ -1226,6 +1338,10 @@
         "authority": {
           "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
           "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte am 26. Mai 2020 ein Dekret des Vatikans: Die Rettung des Zimmermanns Charle gilt als Wunder auf die Fürsprache des seligen Charles de Foucauld. Dieses Wunder war der Weg zur Heiligsprechung von Charles de Foucauld.",
+          "en": "Pope Francis approved a Vatican decree on 26 May 2020: The rescue of the carpenter Charle is recognised as a miracle through the intercession of Blessed Charles de Foucauld. This miracle opened the way to the canonisation of Charles de Foucauld."
         },
         "authorityLevel": "holy_see",
         "citation": {
@@ -1281,6 +1397,10 @@
           "de": "Papst Johannes Paul II., Brief an den Erzbischof von Lanciano-Ortona (keine förmliche Entscheidung)",
           "en": "Pope John Paul II, letter to the Archbishop of Lanciano-Ortona (no formal decision)"
         },
+        "explanation": {
+          "de": "Papst Johannes Paul II. erwähnte 2004 in einem Brief an den Erzbischof von Lanciano-Ortona, dass dort zwei eucharistische Wunder bewahrt werden. Eine förmliche Entscheidung über das Wunder ist das nicht.",
+          "en": "In a 2004 letter to the Archbishop of Lanciano-Ortona, Pope John Paul II mentioned that two Eucharistic miracles are kept there. This is not a formal decision on the miracle."
+        },
         "authorityLevel": "holy_see",
         "citation": {
           "source": "holysee-jp2-2004-lanciano",
@@ -1328,6 +1448,10 @@
         "authority": {
           "de": "Papst Benedikt XVI., Generalaudienz (keine förmliche Entscheidung)",
           "en": "Pope Benedict XVI, General Audience (no formal decision)"
+        },
+        "explanation": {
+          "de": "Papst Benedikt XVI. sprach 2010 in einer Generalaudienz von dem eucharistischen Wunder, das sich in Bolsena ereignet hatte. Eine förmliche Entscheidung über das Wunder ist das nicht.",
+          "en": "In a 2010 general audience Pope Benedict XVI spoke of the Eucharistic miracle that had occurred in Bolsena. This is not a formal decision on the miracle."
         },
         "authorityLevel": "holy_see",
         "citation": {
@@ -1380,6 +1504,10 @@
         "authority": {
           "de": "Papst Benedikt XVI., Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
           "en": "Pope Benedict XVI, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Benedikt XVI. billigte am 19. Dezember 2011 ein Dekret des Vatikans: Die Genesung von Jake Finkbonner gilt als Wunder auf die Fürsprache der seligen Kateri Tekakwitha. Dieses Wunder war der Weg zur Heiligsprechung Kateri Tekakwithas.",
+          "en": "Pope Benedict XVI approved a Vatican decree on 19 December 2011: The recovery of Jake Finkbonner is recognised as a miracle through the intercession of Blessed Kateri Tekakwitha. This miracle opened the way to the canonisation of Kateri Tekakwitha."
         },
         "authorityLevel": "holy_see",
         "citation": {
@@ -1434,6 +1562,10 @@
         "authority": {
           "de": "Papst Benedikt XVI., Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
           "en": "Pope Benedict XVI, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Benedikt XVI. billigte am 19. Dezember 2011 ein Dekret des Vatikans: Die Heilung von Sharon Smith gilt als Wunder auf die Fürsprache der seligen Marianne Cope. Dieses Wunder war der Weg zur Heiligsprechung Marianne Copes.",
+          "en": "Pope Benedict XVI approved a Vatican decree on 19 December 2011: The healing of Sharon Smith is recognised as a miracle through the intercession of Blessed Marianne Cope. This miracle opened the way to the canonisation of Marianne Cope."
         },
         "authorityLevel": "holy_see",
         "citation": {
@@ -1492,6 +1624,10 @@
           "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
           "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
         },
+        "explanation": {
+          "de": "Papst Franziskus billigte am 18. März 2015 ein Dekret des Vatikans: Die Heilung des frühgeborenen Mädchens Carmen gilt als Wunder auf die Fürsprache des seligen Louis Martin und seiner Frau Zélie. Dieses Wunder war der Weg zur Heiligsprechung des Ehepaars Martin.",
+          "en": "Pope Francis approved a Vatican decree on 18 March 2015: The healing of the premature baby Carmen is recognised as a miracle through the intercession of Blessed Louis Martin and his wife Zélie. This miracle opened the way to the canonisation of the Martin couple."
+        },
         "authorityLevel": "holy_see",
         "citation": {
           "source": "radiovaticana-2015-03-18",
@@ -1549,6 +1685,10 @@
         "authority": {
           "de": "Papst Franziskus, Dekret des Dikasteriums für die Selig- und Heiligsprechungsprozesse",
           "en": "Pope Francis, decree of the Dicastery for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte am 25. November 2024 ein Dekret des Vatikans: Die Heilung des Seminaristen Juan Gutierrez gilt als Wunder auf die Fürsprache des seligen Pier Giorgio Frassati. Dieses Wunder war der Weg zur Heiligsprechung Frassatis.",
+          "en": "Pope Francis approved a Vatican decree on 25 November 2024: The healing of the seminarian Juan Gutierrez is recognised as a miracle through the intercession of Blessed Pier Giorgio Frassati. This miracle opened the way to the canonisation of Frassati."
         },
         "authorityLevel": "holy_see",
         "citation": {
@@ -1609,6 +1749,10 @@
           "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
           "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
         },
+        "explanation": {
+          "de": "Papst Franziskus billigte am 19. Juni 2020 ein Dekret des Vatikans: Die Heilung von Yaxury Solórzano gilt als Wunder auf die Fürsprache des ehrwürdigen José Gregorio Hernández. Dieses Wunder war der Weg zur Seligsprechung.",
+          "en": "Pope Francis approved a Vatican decree on 19 June 2020: The healing of Yaxury Solórzano is recognised as a miracle through the intercession of the Venerable José Gregorio Hernández. This miracle opened the way to the beatification."
+        },
         "authorityLevel": "holy_see",
         "citation": {
           "source": "holysee-press-2020-06-19",
@@ -1663,6 +1807,10 @@
           "de": "Erzbischof von Prešov (byzantinischer Ritus), bestätigt durch das Dikasterium für die Glaubenslehre",
           "en": "Archbishop of Prešov (Byzantine rite), confirmed by the Dicastery for the Doctrine of the Faith"
         },
+        "explanation": {
+          "de": "Das Dikasterium für die Glaubenslehre im Vatikan bestätigte 2025 das „Nihil obstat“ des Erzbischofs von Prešov für die Marienverehrung auf dem Berg Zvir. Das heißt „es steht nichts entgegen“: Gläubige dürfen sich dieser Verehrung anschließen. Übernatürlichkeit wird damit nicht erklärt.",
+          "en": "The Dicastery for the Doctrine of the Faith in the Vatican confirmed in 2025 the “Nihil obstat” proposed by the Archbishop of Prešov for the Marian devotion on Mount Zvir. It means “nothing stands in the way”: the faithful may take part in this devotion. This does not declare the events supernatural."
+        },
         "authorityLevel": "holy_see",
         "citation": {
           "source": "ddf-2025-litmanova-letter",
@@ -1710,6 +1858,10 @@
         "authority": {
           "de": "Bischof von Isernia-Venafro und Trivento, bestätigt durch das Dikasterium für die Glaubenslehre",
           "en": "Bishop of Isernia-Venafro and Trivento, confirmed by the Dicastery for the Doctrine of the Faith"
+        },
+        "explanation": {
+          "de": "Das Dikasterium für die Glaubenslehre im Vatikan bestätigte 2025 die Einstufung „prae oculis habeatur“ („im Blick behalten“), die der Bischof vorgeschlagen hatte. Nach den Regeln des Vatikans von 2024 heißt das: Es gibt wichtige positive Zeichen, aber auch Unklarheiten oder Risiken, die der Bischof sorgfältig begleiten muss.",
+          "en": "In 2025 the Vatican’s Dicastery for the Doctrine of the Faith confirmed the determination “prae oculis habeatur” (“keep in view”) proposed by the bishop. Under the Vatican’s 2024 norms this means: important positive signs are recognised, but also aspects of confusion or risk that the bishop must carefully discern."
         },
         "authorityLevel": "holy_see",
         "citation": {
@@ -1762,6 +1914,10 @@
           "de": "Dikasterium für die Glaubenslehre, vom Papst gebilligt; Dekret des Bischofs von Bayeux-Lisieux",
           "en": "Dicastery for the Doctrine of the Faith, approved by the Pope; decree of the Bishop of Bayeux-Lisieux"
         },
+        "explanation": {
+          "de": "Das Dikasterium für die Glaubenslehre im Vatikan erklärte 2025 mit Billigung des Papstes, die Ereignisse seien endgültig als nicht übernatürlich anzusehen. Der Bischof von Bayeux-Lisieux veröffentlichte dazu ein Dekret. Die Erscheinungen sind damit nicht anerkannt.",
+          "en": "In 2025, with the Pope’s approval, the Vatican’s Dicastery for the Doctrine of the Faith declared that the events are definitively to be regarded as not supernatural. The Bishop of Bayeux-Lisieux issued a decree to that effect. The apparitions are therefore not recognised."
+        },
         "authorityLevel": "holy_see",
         "citation": {
           "source": "ddf-2025-dozule-letter",
@@ -1813,6 +1969,10 @@
         "authority": {
           "de": "Papst Benedikt XVI., Dekretalbrief zur Heiligsprechung",
           "en": "Pope Benedict XVI, decretal letter of canonization"
+        },
+        "explanation": {
+          "de": "Im Schreiben zur Heiligsprechung Damians de Veuster hielt Papst Benedikt XVI. am 11. Oktober 2009 fest: Die Heilung von Audrey Toguchi im Jahr 1997 ist als Wunder nachgewiesen. Dieses Wunder war der Weg zur Heiligsprechung.",
+          "en": "In the letter for the canonisation of Damien de Veuster, Pope Benedict XVI stated on 11 October 2009 that the healing of Audrey Toguchi in 1997 was proven as a miracle. This miracle opened the way to the canonisation."
         },
         "authorityLevel": "holy_see",
         "citation": {
@@ -1868,6 +2028,10 @@
           "de": "Papst Johannes Paul II., Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
           "en": "Pope John Paul II, decree of the Congregation for the Causes of Saints"
         },
+        "explanation": {
+          "de": "Papst Johannes Paul II. billigte am 20. Dezember 2001 ein Dekret des Vatikans: Die Heilung von Matteo Pio Colella gilt als Wunder auf die Fürsprache des seligen Pater Pio. Dieses Wunder war der Weg zur Heiligsprechung Pater Pios.",
+          "en": "Pope John Paul II approved a Vatican decree on 20 December 2001: The healing of Matteo Pio Colella is recognised as a miracle through the intercession of Blessed Padre Pio. This miracle opened the way to the canonisation of Padre Pio."
+        },
         "authorityLevel": "holy_see",
         "citation": {
           "source": "holysee-biography-padre-pio",
@@ -1922,6 +2086,10 @@
           "de": "Papst Johannes Paul II., Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
           "en": "Pope John Paul II, decree of the Congregation for the Causes of Saints"
         },
+        "explanation": {
+          "de": "Papst Johannes Paul II. billigte am 20. Dezember 2003 ein Dekret des Vatikans: Die Geburt von Gianna Maria Arcolino gilt als Wunder auf die Fürsprache der seligen Gianna Beretta Molla. Dieses Wunder war der Weg zur Heiligsprechung Gianna Beretta Mollas.",
+          "en": "Pope John Paul II approved a Vatican decree on 20 December 2003: The birth of Gianna Maria Arcolino is recognised as a miracle through the intercession of Blessed Gianna Beretta Molla. This miracle opened the way to the canonisation of Gianna Beretta Molla."
+        },
         "authorityLevel": "holy_see",
         "citation": {
           "source": "holysee-press-2003-12-20",
@@ -1974,6 +2142,10 @@
         "authority": {
           "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
           "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im Januar 2016 ein Dekret des Vatikans: Die Heilung von Camila Brusotti gilt als Wunder auf die Fürsprache des seligen José Gabriel Brochero. Dieses Wunder war der Weg zur Heiligsprechung Brocheros.",
+          "en": "Pope Francis approved a Vatican decree in January 2016: The healing of Camila Brusotti is recognised as a miracle through the intercession of Blessed José Gabriel Brochero. This miracle opened the way to the canonisation of Brochero."
         },
         "authorityLevel": "holy_see",
         "citation": {
@@ -2028,6 +2200,10 @@
           "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
           "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
         },
+        "explanation": {
+          "de": "Papst Franziskus billigte im Januar 2016 ein Dekret des Vatikans: Die Heilung von Ximena Magallón gilt als Wunder auf die Fürsprache des seligen José Sánchez del Río. Dieses Wunder war der Weg zur Heiligsprechung von José Sánchez del Río.",
+          "en": "Pope Francis approved a Vatican decree in January 2016: The healing of Ximena Magallón is recognised as a miracle through the intercession of Blessed José Sánchez del Río. This miracle opened the way to the canonisation of José Sánchez del Río."
+        },
         "authorityLevel": "holy_see",
         "citation": {
           "source": "holysee-press-2016-01-22",
@@ -2080,6 +2256,10 @@
         "authority": {
           "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
           "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im März 2016 ein Dekret des Vatikans: Die Heilung von Marie-Paul Stevens gilt als Wunder auf die Fürsprache der seligen Elisabeth von der Dreifaltigkeit. Dieses Wunder war der Weg zur Heiligsprechung Elisabeths von der Dreifaltigkeit.",
+          "en": "Pope Francis approved a Vatican decree in March 2016: The healing of Marie-Paul Stevens is recognised as a miracle through the intercession of Blessed Elizabeth of the Trinity. This miracle opened the way to the canonisation of Elizabeth of the Trinity."
         },
         "authorityLevel": "holy_see",
         "citation": {
@@ -2134,6 +2314,10 @@
           "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
           "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
         },
+        "explanation": {
+          "de": "Papst Franziskus billigte am 14. Mai 2019 ein Dekret des Vatikans: Dass José Maurício Moreira wieder sehen kann, gilt als Wunder auf die Fürsprache der seligen Irmã Dulce. Dieses Wunder war der Weg zur Heiligsprechung von Irmã Dulce.",
+          "en": "Pope Francis approved a Vatican decree on 14 May 2019: That José Maurício Moreira can see again is recognised as a miracle through the intercession of Blessed Sister Dulce. This miracle opened the way to the canonisation of Sister Dulce."
+        },
         "authorityLevel": "holy_see",
         "citation": {
           "source": "holysee-press-2019-05-14",
@@ -2180,6 +2364,10 @@
         "authority": {
           "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
           "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte am 15. Januar 2019 ein Dekret des Vatikans: Die Bewahrung eines Kindes unter einem Traktor gilt als Wunder auf die Fürsprache der seligen Marguerite Bays. Dieses Wunder war der Weg zur Heiligsprechung von Marguerite Bays.",
+          "en": "Pope Francis approved a Vatican decree on 15 January 2019: The survival of a child under a tractor is recognised as a miracle through the intercession of Blessed Marguerite Bays. This miracle opened the way to the canonisation of Marguerite Bays."
         },
         "authorityLevel": "holy_see",
         "citation": {

@@ -531,6 +531,11 @@ export interface RecognitionView {
   decidedOn: string | null;
   /** Deciding authority, resolved through the content-locale fallback. */
   authority: string | null;
+  /**
+   * What this entry means, in one or two plain sentences (ADR 0012).
+   * Resolved through the content-locale fallback; null when not written.
+   */
+  explanation: string | null;
   /** Level of that authority, or null when not recorded (ADR 0011). */
   authorityLevel: RecognitionAuthority | null;
   citation: CitationView;

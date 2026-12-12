@@ -1601,6 +1601,7 @@
                           "determination",
                           "decidedOn",
                           "authority",
+                          "explanation",
                           "authorityLevel",
                           "citation"
                         ],
@@ -1638,6 +1639,12 @@
                             ]
                           },
                           "authority": {
+                            "type": [
+                              "string",
+                              "null"
+                            ]
+                          },
+                          "explanation": {
                             "type": [
                               "string",
                               "null"
@@ -3005,6 +3012,7 @@
                           "determination",
                           "decidedOn",
                           "authority",
+                          "explanation",
                           "authorityLevel",
                           "citation"
                         ],
@@ -3042,6 +3050,12 @@
                             ]
                           },
                           "authority": {
+                            "type": [
+                              "string",
+                              "null"
+                            ]
+                          },
+                          "explanation": {
                             "type": [
                               "string",
                               "null"
@@ -3796,6 +3810,7 @@
                           "determination",
                           "decidedOn",
                           "authority",
+                          "explanation",
                           "authorityLevel",
                           "citation"
                         ],
@@ -3833,6 +3848,12 @@
                             ]
                           },
                           "authority": {
+                            "type": [
+                              "string",
+                              "null"
+                            ]
+                          },
+                          "explanation": {
                             "type": [
                               "string",
                               "null"

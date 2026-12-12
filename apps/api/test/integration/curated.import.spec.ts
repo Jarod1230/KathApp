@@ -50,6 +50,7 @@ function stub(): CuratedDataset {
             track: 'other',
             standing: 'under_examination',
             authority: { de: 'Test-Instanz', en: 'Test authority' },
+            explanation: { de: 'Stub-Erklärung (Test)', en: 'Stub explanation (test)' },
             authorityLevel: 'diocesan',
             citation: { source: 'stub-source', locus: 'p. 3' },
           },
@@ -58,6 +59,7 @@ function stub(): CuratedDataset {
             standing: 'approved',
             determination: 'stub determination',
             authority: { de: 'Test-Instanz', en: 'Test authority' },
+            explanation: { de: 'Stub-Erklärung (Test)', en: 'Stub explanation (test)' },
             authorityLevel: 'diocesan',
             citation: { source: 'stub-source', locus: 'p. 4' },
           },
@@ -114,6 +116,13 @@ describe.skipIf(!hasTestDatabase)('curated import (ADR 0008)', () => {
       standing: 'approved',
       determination: 'stub determination',
     });
+
+    // ADR 0012: the plain-language explanation reaches the detail page.
+    const detail = await getJson(`/v1/miracles/${list.items[0].id}?locale=de`);
+    expect(detail.recognitions.map((r: { explanation: string }) => r.explanation)).toEqual([
+      'Stub-Erklärung (Test)',
+      'Stub-Erklärung (Test)',
+    ]);
 
     const saints = await getJson('/v1/saints?locale=de');
     expect(saints.items[0]).toMatchObject({ label: 'Stub-Heiliger (Test)', miracleCount: 1 });

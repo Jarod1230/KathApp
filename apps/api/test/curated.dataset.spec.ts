@@ -48,6 +48,7 @@ function valid(): CuratedDataset {
             track: 'other',
             standing: 'under_examination',
             authority: { de: 'Test', en: 'Test' },
+            explanation: { de: 'Stub-Erklärung (Test)', en: 'Stub explanation (test)' },
             authorityLevel: 'diocesan',
             citation: { source: 'stub-source', locus: 'p. 3' },
           },
@@ -199,6 +200,14 @@ describe('validateDataset', () => {
     ]);
   });
 
+  it('requires a plain-language explanation on every recognition (ADR 0012)', () => {
+    const d = valid();
+    delete (d.miracles[0].recognitions![0] as Partial<CuratedRecognition>).explanation;
+    expect(validateDataset(d)).toEqual([
+      'miracles.stub-miracle.recognitions[0]: explanation is required with "de" and "en"',
+    ]);
+  });
+
   it('refuses a cause of saints decided by a bishop alone', () => {
     const d = valid();
     d.miracles[0].recognitions![0].track = 'cause_of_saints';
@@ -222,6 +231,7 @@ describe('validateDataset', () => {
       track: 'other',
       standing: 'approved',
       authority: { de: 'Test', en: 'Test' },
+      explanation: { de: 'Stub-Erklärung (Test)', en: 'Stub explanation (test)' },
       authorityLevel: 'diocesan',
       citation: { source: 'stub-diocese', locus: 'p. 5' },
     });
