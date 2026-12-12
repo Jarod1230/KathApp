@@ -309,6 +309,9 @@ export class EntitiesService {
         authority:
           pickLocaleValue(authorityRows.get(row.id) ?? [], 'authority', locale)
             ?.value ?? null,
+        explanation:
+          pickLocaleValue(authorityRows.get(row.id) ?? [], 'explanation', locale)
+            ?.value ?? null,
         authorityLevel: (row.authorityLevel as RecognitionAuthority | null) ?? null,
         citation: {
           id: c.id,

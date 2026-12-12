@@ -85,3 +85,54 @@ export function levelsToParam(values: readonly ApprovalLevel[]): string | undefi
   const ordered = APPROVAL_LEVELS.filter((v) => values.includes(v));
   return ordered.length ? ordered.join(',') : undefined;
 }
+
+/**
+ * `decidedOn` is free text because historical dates are often partial
+ * (ADR 0006). Write the common shapes as a reader would say them —
+ * `1862-01-18` as "18. Januar 1862", `2016-04` as "April 2016" — and leave
+ * anything else exactly as recorded rather than guess at it.
+ */
+export function formatDecidedOn(value: string, uiLocale: string): string {
+  const full = /^(\d{4})-(\d{2})-(\d{2})$/.exec(value);
+  const month = /^(\d{4})-(\d{2})$/.exec(value);
+  const parts = full ?? month;
+  if (!parts) return value;
+  const [y, m, d] = [Number(parts[1]), Number(parts[2]), full ? Number(parts[3]) : 1];
+  const date = new Date(Date.UTC(y, m - 1, d));
+  // Reject 2016-13 or 2016-02-31 instead of letting Date roll them over.
+  if (date.getUTCFullYear() !== y || date.getUTCMonth() !== m - 1 || date.getUTCDate() !== d) {
+    return value;
+  }
+  // Years before 100 would need setUTCFullYear; none are recorded, so keep them raw.
+  if (y < 100) return value;
+  return new Intl.DateTimeFormat(uiLocale, {
+    timeZone: 'UTC',
+    year: 'numeric',
+    month: 'long',
+    ...(full ? { day: 'numeric' } : {}),
+  }).format(date);
+}
+
+/** "en" -> "Englisch" in the UI language; null when unknown or unnamed. */
+export function languageName(code: string | null | undefined, uiLocale: string): string | null {
+  if (!code) return null;
+  try {
+    const name = new Intl.DisplayNames([uiLocale], { type: 'language' }).of(code);
+    return name && name !== code ? name : null;
+  } catch {
+    return null;
+  }
+}
+
+/**
+ * True when the recorded decision is already part of the quoted excerpt, so
+ * the page need not print the same words twice.
+ */
+export function determinationInExcerpt(
+  determination: string | null,
+  excerpt: string | null | undefined,
+): boolean {
+  if (!determination || !excerpt) return false;
+  const norm = (s: string) => s.toLowerCase().replace(/\s+/g, ' ').trim();
+  return norm(excerpt).includes(norm(determination));
+}

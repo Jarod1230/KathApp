@@ -29,6 +29,11 @@ npm run import:curated -w @kathapp/api   # in DATABASE_URL schreiben (idempotent
   oder Dikasterium entschieden oder bestätigt haben, sonst `diocesan`.
   Gemeint ist, wer entschieden hat, nicht wer berichtet. Ein
   Heiligsprechungsverfahren ist immer `holy_see`.
+- `explanation` (Pflicht, ADR 0012): ein bis zwei Sätze in einfacher Sprache,
+  was bei diesem Schritt passiert ist, auf Deutsch und Englisch. Wer, wann,
+  was entschieden — ohne Fachwörter, oder mit Erklärung („Nihil obstat“ heißt
+  „es steht nichts entgegen“). Nur sagen, was Wortlaut, Zitat und die übrigen
+  Felder schon belegen; nichts dazuerfinden.
 - Ohne belegte kirchliche Entscheidung: keine `recognitions` — die Seite
   zeigt dann „unbekannt“.
 - Koordinaten: derzeit aus GeoNames (über das npm-Paket `cities.json`,

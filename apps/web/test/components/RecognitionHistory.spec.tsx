@@ -14,6 +14,7 @@ function recognition(over: Partial<RecognitionView>): RecognitionView {
     determination: null,
     decidedOn: null,
     authority: null,
+    explanation: null,
     authorityLevel: null,
     citation: {
       id: 'c1',
@@ -86,9 +87,10 @@ describe('RecognitionHistory', () => {
     const badges = screen.getAllByTestId('standing');
     expect(badges[0].getAttribute('data-standing')).toBe('not_approved');
     expect(badges.map((b) => b.getAttribute('data-standing'))).toContain('under_examination');
+    // ADR 0012: the steps read in the order they happened, the current last.
     const items = screen.getAllByRole('listitem');
-    expect(items[0].getAttribute('data-current')).toBe('true');
-    expect(items[1].getAttribute('data-current')).toBe('false');
+    expect(items[0].getAttribute('data-current')).toBe('false');
+    expect(items[1].getAttribute('data-current')).toBe('true');
   });
 
   it('always shows the source of every entry', () => {
@@ -115,7 +117,7 @@ describe('RecognitionHistory', () => {
     expect(screen.getAllByTestId('standing')[0].getAttribute('data-level')).toBe(
       'cause_of_saints',
     );
-    expect(screen.getByText('Bistum (Ortsbischof)')).toBeTruthy();
+    expect(screen.getByText('Ortsbischof')).toBeTruthy();
   });
 
   it('always carries the simplification note', () => {
@@ -123,5 +125,74 @@ describe('RecognitionHistory', () => {
       <RecognitionHistory recognitions={[recognition({})]} sourceLink={() => <a href="#x">x</a>} />,
     );
     expect(screen.getByText(/Vereinfachte Einordnung/)).toBeTruthy();
+  });
+
+  it('explains the current standing and every step in plain words (ADR 0012)', () => {
+    render(
+      <RecognitionHistory
+        recognitions={[
+          recognition({ id: 'new', explanation: 'Stub-Erklärung neu', authorityLevel: 'diocesan' }),
+          recognition({ id: 'old', explanation: 'Stub-Erklärung alt' }),
+        ]}
+        sourceLink={() => <a href="#x">x</a>}
+      />,
+    );
+    // The summary says who approved it in general words; the step says what happened.
+    expect(screen.getByTestId('standing-summary').textContent).toContain(
+      'Vom Ortsbischof anerkannt',
+    );
+    expect(screen.getAllByText('Stub-Erklärung neu')).toHaveLength(1);
+    const items = screen.getAllByRole('listitem');
+    expect(items[0].textContent).toContain('Stub-Erklärung alt');
+    expect(items[1].textContent).toContain('Stub-Erklärung neu');
+  });
+
+  it('writes dates out and names the language of the quote', () => {
+    render(
+      <RecognitionHistory
+        recognitions={[
+          recognition({
+            decidedOn: '1999-03-07',
+            citation: {
+              ...recognition({}).citation,
+              excerpt: 'stub excerpt',
+              source: { id: 's1', language: 'fr', author: null, year: null, shelfmark: null, url: null, status: 'published' },
+            },
+          }),
+        ]}
+        sourceLink={() => <a href="#x">x</a>}
+      />,
+    );
+    expect(screen.getByText('7. März 1999')).toBeTruthy();
+    expect(screen.getByText(/Zitat aus der Quelle \(Französisch\)/)).toBeTruthy();
+    expect(screen.getByText('stub excerpt').getAttribute('lang')).toBe('fr');
+  });
+
+  it('prints a decision formula only when the quote does not already contain it', () => {
+    const base = recognition({}).citation;
+    const { unmount } = render(
+      <RecognitionHistory
+        recognitions={[
+          recognition({
+            determination: 'Stub formula',
+            citation: { ...base, excerpt: 'the stub   formula was granted' },
+          }),
+        ]}
+        sourceLink={() => <a href="#x">x</a>}
+      />,
+    );
+    expect(screen.queryByText('Formel der Entscheidung:')).toBeNull();
+    unmount();
+
+    render(
+      <RecognitionHistory
+        recognitions={[
+          recognition({ determination: 'Stub formula', citation: { ...base, excerpt: 'other words' } }),
+        ]}
+        sourceLink={() => <a href="#x">x</a>}
+      />,
+    );
+    expect(screen.getByText('Formel der Entscheidung:')).toBeTruthy();
+    expect(screen.getByText('„Stub formula“')).toBeTruthy();
   });
 });

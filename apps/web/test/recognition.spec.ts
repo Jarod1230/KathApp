@@ -10,6 +10,8 @@ import {
   levelsToParam,
   standingsFromParam,
   standingsToParam,
+  formatDecidedOn,
+  determinationInExcerpt,
 } from '../src/lib/recognition';
 import { tileConfig } from '../src/lib/mapConfig';
 
@@ -111,5 +113,29 @@ describe('approval level helpers (ADR 0011)', () => {
   it('writes nothing for no level', () => {
     expect(levelsToParam([])).toBeUndefined();
     expect(levelsToParam(['diocesan', 'holy_see'])).toBe('holy_see,diocesan');
+  });
+});
+
+describe('formatDecidedOn (ADR 0012)', () => {
+  it('writes full and month dates out in the UI language', () => {
+    expect(formatDecidedOn('1862-01-18', 'de')).toBe('18. Januar 1862');
+    expect(formatDecidedOn('1862-01-18', 'en')).toBe('January 18, 1862');
+    expect(formatDecidedOn('2016-04', 'de')).toBe('April 2016');
+  });
+
+  it('leaves anything else exactly as recorded', () => {
+    expect(formatDecidedOn('2016', 'de')).toBe('2016');
+    expect(formatDecidedOn('um 1263', 'de')).toBe('um 1263');
+    expect(formatDecidedOn('2016-02-31', 'de')).toBe('2016-02-31');
+    expect(formatDecidedOn('2016-13', 'de')).toBe('2016-13');
+  });
+});
+
+describe('determinationInExcerpt', () => {
+  it('ignores case and spacing, and is false without either text', () => {
+    expect(determinationInExcerpt('Nihil  Obstat', 'the nihil obstat proposed')).toBe(true);
+    expect(determinationInExcerpt('Nihil obstat', 'something else')).toBe(false);
+    expect(determinationInExcerpt(null, 'x')).toBe(false);
+    expect(determinationInExcerpt('x', null)).toBe(false);
   });
 });

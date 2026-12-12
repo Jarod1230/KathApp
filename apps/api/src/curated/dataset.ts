@@ -73,6 +73,12 @@ export interface CuratedRecognition {
   decidedOn?: string;
   authority: Localized;
   /**
+   * ADR 0012: what this entry means, in one or two plain sentences for
+   * readers without church vocabulary. Required. It restates only what the
+   * determination, the excerpt and the fields above already say.
+   */
+  explanation: Localized;
+  /**
    * ADR 0011: the highest instance whose decision or confirmation this entry
    * documents. Required here; a report by Holy See media of a bishop's
    * decision is `diocesan`.
@@ -338,6 +344,7 @@ export function validateDataset(data: CuratedDataset): string[] {
         err(rw, 'a cause of saints is decided by the Holy See: authorityLevel must be holy_see');
       }
       checkLocalized(rw, 'authority', r.authority, true);
+      checkLocalized(rw, 'explanation', r.explanation, true);
       checkCitation(`${rw}.citation`, r.citation, rPublished);
     });
 
