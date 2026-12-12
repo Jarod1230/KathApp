@@ -14,7 +14,10 @@
       {
         "source": "lourdes-bernadette",
         "locus": "Lebensdaten / key dates",
-        "excerpt": "The Church proclaimed her a saint on 8th December, 1933."
+        "excerpt": "The Church proclaimed her a saint on 8th December, 1933.",
+        "excerptTranslation": {
+          "de": "Die Kirche sprach sie am 8. Dezember 1933 heilig."
+        }
       }
     ]
   },
@@ -33,12 +36,19 @@
       {
         "source": "fatima-marto-biography",
         "locus": "Francisco Marto",
-        "excerpt": "Francisco Marto nasceu em 11 de junho de 1908"
+        "excerpt": "Francisco Marto nasceu em 11 de junho de 1908",
+        "excerptTranslation": {
+          "de": "Francisco Marto wurde am 11. Juni 1908 geboren",
+          "en": "Francisco Marto was born on 11 June 1908"
+        }
       },
       {
         "source": "holysee-homily-2017-fatima",
         "locus": "Überschrift / heading",
-        "excerpt": "HOLY MASS AND RITE OF CANONIZATION OF BLESSEDS FRANCISCO MARTO AND JACINTA MARTO"
+        "excerpt": "HOLY MASS AND RITE OF CANONIZATION OF BLESSEDS FRANCISCO MARTO AND JACINTA MARTO",
+        "excerptTranslation": {
+          "de": "HEILIGE MESSE UND RITUS DER HEILIGSPRECHUNG DER SELIGEN FRANCISCO MARTO UND JACINTA MARTO"
+        }
       }
     ]
   },
@@ -57,12 +67,19 @@
       {
         "source": "fatima-marto-biography",
         "locus": "Jacinta Marto",
-        "excerpt": "nasceu em 05 de Março de 1910"
+        "excerpt": "nasceu em 05 de Março de 1910",
+        "excerptTranslation": {
+          "de": "wurde am 5. März 1910 geboren",
+          "en": "was born on 5 March 1910"
+        }
       },
       {
         "source": "holysee-homily-2017-fatima",
         "locus": "Überschrift / heading",
-        "excerpt": "HOLY MASS AND RITE OF CANONIZATION OF BLESSEDS FRANCISCO MARTO AND JACINTA MARTO"
+        "excerpt": "HOLY MASS AND RITE OF CANONIZATION OF BLESSEDS FRANCISCO MARTO AND JACINTA MARTO",
+        "excerptTranslation": {
+          "de": "HEILIGE MESSE UND RITUS DER HEILIGSPRECHUNG DER SELIGEN FRANCISCO MARTO UND JACINTA MARTO"
+        }
       }
     ]
   },
@@ -81,12 +98,18 @@
       {
         "source": "holysee-juan-diego-biography",
         "locus": "Biographie / biography",
-        "excerpt": "He was beatified on 6 May 1990 by Pope John Paul II."
+        "excerpt": "He was beatified on 6 May 1990 by Pope John Paul II.",
+        "excerptTranslation": {
+          "de": "Er wurde am 6. Mai 1990 von Papst Johannes Paul II. seliggesprochen."
+        }
       },
       {
         "source": "holysee-homily-2002-juan-diego",
         "locus": "Predigt / homily",
-        "excerpt": "the first indigenous Saint of the American Continent"
+        "excerpt": "the first indigenous Saint of the American Continent",
+        "excerptTranslation": {
+          "de": "der erste indigene Heilige des amerikanischen Kontinents"
+        }
       }
     ]
   },
@@ -105,12 +128,19 @@
       {
         "source": "holysee-press-2013-07-05",
         "locus": "Promulgazione di Decreti",
-        "excerpt": "nato a Wadowice (Polonia) il 18 maggio 1920 e morto a Roma il 2 aprile 2005"
+        "excerpt": "nato a Wadowice (Polonia) il 18 maggio 1920 e morto a Roma il 2 aprile 2005",
+        "excerptTranslation": {
+          "de": "geboren in Wadowice (Polen) am 18. Mai 1920 und gestorben in Rom am 2. April 2005",
+          "en": "born in Wadowice (Poland) on 18 May 1920 and died in Rome on 2 April 2005"
+        }
       },
       {
         "source": "holysee-homily-2014-canonizations",
         "locus": "Titel / title",
-        "excerpt": "27 April 2014: Holy Mass and the Canonization of Blesseds John XXIII and John Paul II"
+        "excerpt": "27 April 2014: Holy Mass and the Canonization of Blesseds John XXIII and John Paul II",
+        "excerptTranslation": {
+          "de": "27. April 2014: Heilige Messe und Heiligsprechung der Seligen Johannes XXIII. und Johannes Paul II."
+        }
       }
     ]
   },
@@ -129,12 +159,19 @@
       {
         "source": "holysee-press-2015-12-17",
         "locus": "Promulgazione di Decreti",
-        "excerpt": "nata il 26 agosto 1910 e morta il 5 settembre 1997"
+        "excerpt": "nata il 26 agosto 1910 e morta il 5 settembre 1997",
+        "excerptTranslation": {
+          "de": "geboren am 26. August 1910 und gestorben am 5. September 1997",
+          "en": "born on 26 August 1910 and died on 5 September 1997"
+        }
       },
       {
         "source": "holysee-homily-2016-teresa",
         "locus": "Titel / title",
-        "excerpt": "Holy Mass and Canonization of Blessed Mother Teresa of Calcutta (4 September 2016)"
+        "excerpt": "Holy Mass and Canonization of Blessed Mother Teresa of Calcutta (4 September 2016)",
+        "excerptTranslation": {
+          "de": "Heilige Messe und Heiligsprechung der seligen Mutter Teresa von Kalkutta (4. September 2016)"
+        }
       }
     ]
   },
@@ -153,12 +190,18 @@
       {
         "source": "holysee-press-2024-05-23",
         "locus": "Promulgation of Decrees",
-        "excerpt": "Blessed Carlo Acutis, lay faithful; born on 3 May 1991 in London, England"
+        "excerpt": "Blessed Carlo Acutis, lay faithful; born on 3 May 1991 in London, England",
+        "excerptTranslation": {
+          "de": "Seliger Carlo Acutis, Laie; geboren am 3. Mai 1991 in London, England"
+        }
       },
       {
         "source": "holysee-homily-2025-acutis",
         "locus": "Titel / title",
-        "excerpt": "Holy Mass with Canonizations (7 September 2025)"
+        "excerpt": "Holy Mass with Canonizations (7 September 2025)",
+        "excerptTranslation": {
+          "de": "Heilige Messe mit Heiligsprechungen (7. September 2025)"
+        }
       }
     ]
   },
@@ -177,12 +220,18 @@
       {
         "source": "holysee-press-2019-02-13",
         "locus": "Promulgation of Decrees",
-        "excerpt": "the miracle attributed to the intercession of Blessed John Henry Newman, Cardinal of the Holy Roman Church"
+        "excerpt": "the miracle attributed to the intercession of Blessed John Henry Newman, Cardinal of the Holy Roman Church",
+        "excerptTranslation": {
+          "de": "das Wunder, das der Fürsprache des seligen John Henry Newman, Kardinal der Heiligen Römischen Kirche, zugeschrieben wird"
+        }
       },
       {
         "source": "holysee-press-2019-10-13",
         "locus": "Titel / title",
-        "excerpt": "Holy Mass presided at by Pope Francis with the rite of canonization of five Blesseds"
+        "excerpt": "Holy Mass presided at by Pope Francis with the rite of canonization of five Blesseds",
+        "excerptTranslation": {
+          "de": "Heilige Messe unter dem Vorsitz von Papst Franziskus mit dem Ritus der Heiligsprechung von fünf Seligen"
+        }
       }
     ]
   },
@@ -201,12 +250,19 @@
       {
         "source": "holysee-press-2018-03-07",
         "locus": "Promulgazione di Decreti",
-        "excerpt": "il miracolo, attribuito all’intercessione del Beato Paolo VI (Giovanni Battista Montini), Sommo Pontefice"
+        "excerpt": "il miracolo, attribuito all’intercessione del Beato Paolo VI (Giovanni Battista Montini), Sommo Pontefice",
+        "excerptTranslation": {
+          "de": "das Wunder, das der Fürsprache des seligen Paul VI. (Giovanni Battista Montini), Papst, zugeschrieben wird",
+          "en": "the miracle attributed to the intercession of Blessed Paul VI (Giovanni Battista Montini), Supreme Pontiff"
+        }
       },
       {
         "source": "holysee-press-2018-10-14",
         "locus": "Titel / title",
-        "excerpt": "Paul VI (Giovanni Battista Montini)"
+        "excerpt": "Paul VI (Giovanni Battista Montini)",
+        "excerptTranslation": {
+          "de": "Paul VI. (Giovanni Battista Montini)"
+        }
       }
     ]
   },
@@ -225,12 +281,19 @@
       {
         "source": "holysee-press-2018-03-07",
         "locus": "Promulgazione di Decreti",
-        "excerpt": "il miracolo, attribuito all’intercessione del Beato Oscar Arnolfo Romero Galdámez, Arcivescovo di San Salvador"
+        "excerpt": "il miracolo, attribuito all’intercessione del Beato Oscar Arnolfo Romero Galdámez, Arcivescovo di San Salvador",
+        "excerptTranslation": {
+          "de": "das Wunder, das der Fürsprache des seligen Óscar Arnulfo Romero Galdámez, Erzbischof von San Salvador, zugeschrieben wird",
+          "en": "the miracle attributed to the intercession of Blessed Óscar Arnulfo Romero Galdámez, Archbishop of San Salvador"
+        }
       },
       {
         "source": "holysee-press-2018-10-14",
         "locus": "Titel / title",
-        "excerpt": "Óscar Arnulfo Romero Galdámez"
+        "excerpt": "Óscar Arnulfo Romero Galdámez",
+        "excerptTranslation": {
+          "de": "Óscar Arnulfo Romero Galdámez"
+        }
       }
     ]
   },
@@ -249,12 +312,18 @@
       {
         "source": "holysee-press-2020-05-27",
         "locus": "Promulgation of Decrees",
-        "excerpt": "the miracle attributed to the intercession of Blessed Charles de Foucauld (known as Charles of Jesus), diocesan priest;"
+        "excerpt": "the miracle attributed to the intercession of Blessed Charles de Foucauld (known as Charles of Jesus), diocesan priest;",
+        "excerptTranslation": {
+          "de": "das Wunder, das der Fürsprache des seligen Charles de Foucauld (genannt Karl von Jesus), Diözesanpriester, zugeschrieben wird"
+        }
       },
       {
         "source": "holysee-press-2022-05-15",
         "locus": "Titel / title",
-        "excerpt": "Papal Chapel for the Canonization of Ten Blesseds"
+        "excerpt": "Papal Chapel for the Canonization of Ten Blesseds",
+        "excerptTranslation": {
+          "de": "Päpstliche Kapelle zur Heiligsprechung von zehn Seligen"
+        }
       }
     ]
   },
@@ -273,12 +342,19 @@
       {
         "source": "holysee-press-2011-12-19",
         "locus": "Promulgazione di decreti",
-        "excerpt": "nata nel 1656 ad Ossernenon (oggi Auriesville, Stati Uniti d'America) e morta a Sault (Canada) il 17 aprile 1680"
+        "excerpt": "nata nel 1656 ad Ossernenon (oggi Auriesville, Stati Uniti d'America) e morta a Sault (Canada) il 17 aprile 1680",
+        "excerptTranslation": {
+          "de": "geboren 1656 in Ossernenon (heute Auriesville, Vereinigte Staaten) und gestorben in Sault (Kanada) am 17. April 1680",
+          "en": "born in 1656 at Ossernenon (today Auriesville, United States) and died at Sault (Canada) on 17 April 1680"
+        }
       },
       {
         "source": "holysee-homily-2012-canonizations",
         "locus": "Predigt / homily",
-        "excerpt": "Leading a simple life, Kateri remained faithful to her love for Jesus, to prayer and to daily Mass."
+        "excerpt": "Leading a simple life, Kateri remained faithful to her love for Jesus, to prayer and to daily Mass.",
+        "excerptTranslation": {
+          "de": "Kateri führte ein einfaches Leben und blieb ihrer Liebe zu Jesus, dem Gebet und der täglichen Messe treu."
+        }
       }
     ]
   },
@@ -297,17 +373,27 @@
       {
         "source": "holysee-biography-marianne-cope",
         "locus": "Biographie / biography",
-        "excerpt": "She died in Hawaii on 9 August 1918 of natural causes and was buried on the grounds of Bishop Home."
+        "excerpt": "She died in Hawaii on 9 August 1918 of natural causes and was buried on the grounds of Bishop Home.",
+        "excerptTranslation": {
+          "de": "Sie starb am 9. August 1918 auf Hawaii eines natürlichen Todes und wurde auf dem Gelände des Bishop Home begraben."
+        }
       },
       {
         "source": "holysee-press-2011-12-19",
         "locus": "Promulgazione di decreti",
-        "excerpt": "nata a Heppenheim (Germania) il 23 gennaio 1838 e morta a Molokai (Stati Uniti d'America) il 9 agosto 1918"
+        "excerpt": "nata a Heppenheim (Germania) il 23 gennaio 1838 e morta a Molokai (Stati Uniti d'America) il 9 agosto 1918",
+        "excerptTranslation": {
+          "de": "geboren in Heppenheim (Deutschland) am 23. Januar 1838 und gestorben auf Molokai (Vereinigte Staaten) am 9. August 1918",
+          "en": "born in Heppenheim (Germany) on 23 January 1838 and died on Molokai (United States) on 9 August 1918"
+        }
       },
       {
         "source": "holysee-homily-2012-canonizations",
         "locus": "Predigt / homily",
-        "excerpt": "Marianne Cope showed the highest love, courage and enthusiasm."
+        "excerpt": "Marianne Cope showed the highest love, courage and enthusiasm.",
+        "excerptTranslation": {
+          "de": "Marianne Cope zeigte höchste Liebe, Mut und Begeisterung."
+        }
       }
     ]
   },
@@ -330,7 +416,10 @@
       {
         "source": "holysee-homily-2015-canonizations",
         "locus": "Predigt / homily",
-        "excerpt": "The holy spouses Louis Martin and Marie-Azélie Guérin practised Christian service in the family,"
+        "excerpt": "The holy spouses Louis Martin and Marie-Azélie Guérin practised Christian service in the family,",
+        "excerptTranslation": {
+          "de": "Die heiligen Eheleute Louis Martin und Marie-Azélie Guérin lebten den christlichen Dienst in der Familie,"
+        }
       }
     ]
   },
@@ -349,12 +438,19 @@
       {
         "source": "holysee-biography-martin-guerin",
         "locus": "Biografia",
-        "excerpt": "Vive la malattia con ferma speranza cristiana fino alla morte avvenuta nell'agosto 1877."
+        "excerpt": "Vive la malattia con ferma speranza cristiana fino alla morte avvenuta nell'agosto 1877.",
+        "excerptTranslation": {
+          "de": "Sie trägt die Krankheit in fester christlicher Hoffnung bis zu ihrem Tod im August 1877.",
+          "en": "She bore her illness with firm Christian hope until her death in August 1877."
+        }
       },
       {
         "source": "holysee-homily-2015-canonizations",
         "locus": "Predigt / homily",
-        "excerpt": "The holy spouses Louis Martin and Marie-Azélie Guérin practised Christian service in the family,"
+        "excerpt": "The holy spouses Louis Martin and Marie-Azélie Guérin practised Christian service in the family,",
+        "excerptTranslation": {
+          "de": "Die heiligen Eheleute Louis Martin und Marie-Azélie Guérin lebten den christlichen Dienst in der Familie,"
+        }
       }
     ]
   },
@@ -373,12 +469,18 @@
       {
         "source": "holysee-press-2024-11-25",
         "locus": "Promulgation of Decrees",
-        "excerpt": "born on 6 April 1901 in Turin, Italy, and died there on 4 July 1925"
+        "excerpt": "born on 6 April 1901 in Turin, Italy, and died there on 4 July 1925",
+        "excerptTranslation": {
+          "de": "geboren am 6. April 1901 in Turin, Italien, und dort gestorben am 4. Juli 1925"
+        }
       },
       {
         "source": "holysee-homily-2025-acutis",
         "locus": "Titel / title",
-        "excerpt": "Holy Mass with Canonizations (7 September 2025)"
+        "excerpt": "Holy Mass with Canonizations (7 September 2025)",
+        "excerptTranslation": {
+          "de": "Heilige Messe mit Heiligsprechungen (7. September 2025)"
+        }
       }
     ]
   },
@@ -401,7 +503,10 @@
       {
         "source": "holysee-homily-2025-10-19",
         "locus": "Predigt / homily",
-        "excerpt": "they are benefactors of humanity, like Bartolo Longo and José Gregorio Hernández Cisneros."
+        "excerpt": "they are benefactors of humanity, like Bartolo Longo and José Gregorio Hernández Cisneros.",
+        "excerptTranslation": {
+          "de": "sie sind Wohltäter der Menschheit, wie Bartolo Longo und José Gregorio Hernández Cisneros."
+        }
       }
     ]
   },
@@ -420,12 +525,19 @@
       {
         "source": "holysee-biography-damien",
         "locus": "Biographie / biography",
-        "excerpt": "Of the four brothers who volunteered, Damien was the first to leave on 10 May 1873 for Kalaupapa."
+        "excerpt": "Of the four brothers who volunteered, Damien was the first to leave on 10 May 1873 for Kalaupapa.",
+        "excerptTranslation": {
+          "de": "Von den vier Brüdern, die sich freiwillig meldeten, brach Damian als Erster am 10. Mai 1873 nach Kalaupapa auf."
+        }
       },
       {
         "source": "holysee-decretal-2009-damien",
         "locus": "Litterae decretales",
-        "excerpt": "Die XV mensis Aprilis anno MDCCCLXXXIX e vita cessit, die lunae Hebdomadae Sanctae, XLIX annos natus"
+        "excerpt": "Die XV mensis Aprilis anno MDCCCLXXXIX e vita cessit, die lunae Hebdomadae Sanctae, XLIX annos natus",
+        "excerptTranslation": {
+          "de": "Am 15. April 1889 schied er aus dem Leben, am Montag der Karwoche, im Alter von 49 Jahren",
+          "en": "He departed this life on 15 April 1889, the Monday of Holy Week, aged 49"
+        }
       }
     ]
   },
@@ -444,7 +556,10 @@
       {
         "source": "holysee-biography-padre-pio",
         "locus": "Biographie / biography",
-        "excerpt": "was born on 25 May 1887 at Pietrelcina"
+        "excerpt": "was born on 25 May 1887 at Pietrelcina",
+        "excerptTranslation": {
+          "de": "wurde am 25. Mai 1887 in Pietrelcina geboren"
+        }
       }
     ]
   },
@@ -463,12 +578,19 @@
       {
         "source": "holysee-press-2003-12-20",
         "locus": "Promulgazione di decreti",
-        "excerpt": "nata il 4 ottobre 1922 a Magenta (Italia) e morta il 28 aprile 1962 a Magenta (Italia);"
+        "excerpt": "nata il 4 ottobre 1922 a Magenta (Italia) e morta il 28 aprile 1962 a Magenta (Italia);",
+        "excerptTranslation": {
+          "de": "geboren am 4. Oktober 1922 in Magenta (Italien) und gestorben am 28. April 1962 in Magenta (Italien);",
+          "en": "born on 4 October 1922 in Magenta (Italy) and died on 28 April 1962 in Magenta (Italy);"
+        }
       },
       {
         "source": "holysee-biography-beretta-molla",
         "locus": "Biographie / biography",
-        "excerpt": "pleaded with the surgeon to save the life of the child she was carrying"
+        "excerpt": "pleaded with the surgeon to save the life of the child she was carrying",
+        "excerptTranslation": {
+          "de": "flehte den Chirurgen an, das Leben des Kindes zu retten, das sie in sich trug"
+        }
       }
     ]
   },
@@ -487,12 +609,19 @@
       {
         "source": "holysee-press-2016-01-22",
         "locus": "Promulgazione di decreti",
-        "excerpt": "nato il 16 marzo 1840 e morto il 26 gennaio 1914;"
+        "excerpt": "nato il 16 marzo 1840 e morto il 26 gennaio 1914;",
+        "excerptTranslation": {
+          "de": "geboren am 16. März 1840 und gestorben am 26. Januar 1914;",
+          "en": "born on 16 March 1840 and died on 26 January 1914;"
+        }
       },
       {
         "source": "holysee-press-2016-10-16",
         "locus": "Bulletin",
-        "excerpt": "José Gabriel del Rosario Brochero (1840-1914), Argentine diocesan priest"
+        "excerpt": "José Gabriel del Rosario Brochero (1840-1914), Argentine diocesan priest",
+        "excerptTranslation": {
+          "de": "José Gabriel del Rosario Brochero (1840–1914), argentinischer Diözesanpriester"
+        }
       }
     ]
   },
@@ -511,12 +640,19 @@
       {
         "source": "holysee-press-2016-01-22",
         "locus": "Promulgazione di decreti",
-        "excerpt": "nato il 28 marzo 1913 e ucciso il 10 febbraio 1928;"
+        "excerpt": "nato il 28 marzo 1913 e ucciso il 10 febbraio 1928;",
+        "excerptTranslation": {
+          "de": "geboren am 28. März 1913 und getötet am 10. Februar 1928;",
+          "en": "born on 28 March 1913 and killed on 10 February 1928;"
+        }
       },
       {
         "source": "holysee-press-2016-10-16",
         "locus": "Bulletin",
-        "excerpt": "José Sanchez del Rio (1913-1928), Mexican layperson and martyr"
+        "excerpt": "José Sanchez del Rio (1913-1928), Mexican layperson and martyr",
+        "excerptTranslation": {
+          "de": "José Sánchez del Río (1913–1928), mexikanischer Laie und Märtyrer"
+        }
       }
     ]
   },
@@ -535,7 +671,10 @@
       {
         "source": "holysee-press-2016-10-16",
         "locus": "Bulletin",
-        "excerpt": "Elisabeth of the Trinity (1880-1906), born Elisabeth Catez, French professed religious of the Order of Discalced Carmelites."
+        "excerpt": "Elisabeth of the Trinity (1880-1906), born Elisabeth Catez, French professed religious of the Order of Discalced Carmelites.",
+        "excerptTranslation": {
+          "de": "Elisabeth von der Dreifaltigkeit (1880–1906), geborene Elisabeth Catez, französische Ordensfrau des Ordens der Unbeschuhten Karmelitinnen."
+        }
       }
     ]
   },
@@ -554,12 +693,18 @@
       {
         "source": "holysee-press-2019-05-14",
         "locus": "Promulgation of Decrees",
-        "excerpt": "born in São Salvador da Bahia, Brazil, on 26 May 1914 and died there on 22 May 1992"
+        "excerpt": "born in São Salvador da Bahia, Brazil, on 26 May 1914 and died there on 22 May 1992",
+        "excerptTranslation": {
+          "de": "geboren in São Salvador da Bahia, Brasilien, am 26. Mai 1914 und dort gestorben am 22. Mai 1992"
+        }
       },
       {
         "source": "holysee-press-2019-10-13",
         "locus": "Bulletin",
-        "excerpt": "Dulce Lopes Pontes (1914-1992), virgin"
+        "excerpt": "Dulce Lopes Pontes (1914-1992), virgin",
+        "excerptTranslation": {
+          "de": "Dulce Lopes Pontes (1914–1992), Jungfrau"
+        }
       }
     ]
   },
@@ -578,12 +723,18 @@
       {
         "source": "holysee-press-2019-01-15",
         "locus": "Promulgation of Decrees",
-        "excerpt": "born in Pierraz, Switzerland on 8 September 1815 and died in Siviriez, Switzerland, on 27 June 1879"
+        "excerpt": "born in Pierraz, Switzerland on 8 September 1815 and died in Siviriez, Switzerland, on 27 June 1879",
+        "excerptTranslation": {
+          "de": "geboren in Pierraz, Schweiz, am 8. September 1815 und gestorben in Siviriez, Schweiz, am 27. Juni 1879"
+        }
       },
       {
         "source": "holysee-press-2019-10-13",
         "locus": "Bulletin",
-        "excerpt": "Marguerite Bays (1815-1879), virgin"
+        "excerpt": "Marguerite Bays (1815-1879), virgin",
+        "excerptTranslation": {
+          "de": "Marguerite Bays (1815–1879), Jungfrau"
+        }
       },
       {
         "source": "swissinfo-2019-bays",

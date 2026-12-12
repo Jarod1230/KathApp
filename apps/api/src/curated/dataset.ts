@@ -39,8 +39,8 @@ export interface CuratedCitation {
   excerptLatin?: string;
   /**
    * ADR 0012 (Nachtrag): the excerpt translated by meaning, keyed by locale.
-   * Required on a recognition's citation for every locale other than the
-   * source's language; never in the source's own language.
+   * Required on every citation with an excerpt, for every locale other than
+   * the source's language; never in the source's own language.
    */
   excerptTranslation?: PartialLocalized;
 }
@@ -308,6 +308,15 @@ export function validateDataset(data: CuratedDataset): string[] {
       err(where, `citation source "${c.source}" is not published`);
     }
     if (!isNonEmpty(c.locus)) err(where, 'citation locus is required');
+    if (isNonEmpty(c.source) && sourceKeys.has(c.source)) {
+      checkTranslation(
+        where,
+        'excerptTranslation',
+        c.source,
+        c.excerptTranslation,
+        isNonEmpty(c.excerpt),
+      );
+    }
   };
 
   data.sources.forEach((s, i) => {
@@ -397,13 +406,6 @@ export function validateDataset(data: CuratedDataset): string[] {
       checkLocalized(rw, 'explanation', r.explanation, true);
       checkCitation(`${rw}.citation`, r.citation, rPublished);
       if (r.citation && isNonEmpty(r.citation.source)) {
-        checkTranslation(
-          `${rw}.citation`,
-          'excerptTranslation',
-          r.citation.source,
-          r.citation.excerptTranslation,
-          isNonEmpty(r.citation.excerpt),
-        );
         checkTranslation(
           rw,
           'determinationTranslation',

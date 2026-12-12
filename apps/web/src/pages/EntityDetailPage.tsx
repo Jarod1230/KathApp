@@ -178,7 +178,14 @@ export function EntityDetailPage({ kind }: { kind: DetailKind }) {
                     (query.data.citedBy ?? []).map((u, i) => (
                       <Citation
                         key={`${u.entityType}-${u.id}-${i}`}
-                        citation={{ locus: u.locus, excerpt: u.excerpt, excerptLatin: null }}
+                        citation={{
+                          locus: u.locus,
+                          excerpt: u.excerpt,
+                          excerptLatin: null,
+                          excerptTranslation: u.excerptTranslation,
+                        }}
+                        lang={query.data.source?.language}
+                        translationLabel={t('standing.translation')}
                       >
                         <Link
                           to={detailRoute(u.entityType)}
@@ -204,6 +211,8 @@ export function EntityDetailPage({ kind }: { kind: DetailKind }) {
                         citation={c}
                         externalUrl={c.source?.url}
                         externalLabel={t('slots.original')}
+                        lang={c.source?.language}
+                        translationLabel={t('standing.translation')}
                       >
                         <Link
                           to="/$locale/sources/$id"

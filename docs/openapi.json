@@ -1908,6 +1908,12 @@
                               "null"
                             ]
                           },
+                          "excerptTranslation": {
+                            "type": [
+                              "string",
+                              "null"
+                            ]
+                          },
                           "viaRecognition": {
                             "type": "boolean"
                           }
@@ -3338,6 +3344,12 @@
                               "null"
                             ]
                           },
+                          "excerptTranslation": {
+                            "type": [
+                              "string",
+                              "null"
+                            ]
+                          },
                           "viaRecognition": {
                             "type": "boolean"
                           }
@@ -4150,6 +4162,12 @@
                             "type": "string"
                           },
                           "excerpt": {
+                            "type": [
+                              "string",
+                              "null"
+                            ]
+                          },
+                          "excerptTranslation": {
                             "type": [
                               "string",
                               "null"
