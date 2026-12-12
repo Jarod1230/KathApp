@@ -16,6 +16,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- **Stufen von „Anerkannt“ neu gestaltet.** Der Filterchip öffnet sich zu einer Kapsel mit den drei Stufen und eigenen Zeichen (Strahlenstern, gekreuzte Schlüssel, Mitra); die Karte zeigt Heiligsprechungswunder mit Goldrand und nur bischöflich anerkannte als hohlen Ring, mit Legende. „Anerkannt“ steht jetzt als erster Stand.
 - **Filter „Anerkannt“ nach Stufe (ADR 0011).** Unter „Anerkannt“ lässt sich jetzt wählen, wer anerkannt hat: Selig-/Heiligsprechung (Dekret, vom Papst bestätigt), Papst / Vatikan oder nur der Bischof. Listen, Karte und Detailseiten schreiben die Stufe an den Stand („Anerkannt · Papst / Vatikan“). Neues Feld `authorityLevel` an jeder Anerkennung, im kuratierten Datensatz Pflicht; alle 40 Wunder sind eingeordnet. API: Filter `level`, Feld `approvalLevel`.
 - **Heiligsprechungen vom 13.10.2019:** Irmã Dulce (der blinde Dirigent José Maurício Moreira sieht wieder, Salvador) und Marguerite Bays (Kind überlebt unter einem Traktor, Schweiz), jeweils mit Dekret-Bulletin des Presseamts.
 - **Impressum und Datenschutz ausformuliert:** Hoster Hetzner Online GmbH mit AV-Vertrag, Platzhalter in eckigen Klammern für die Betreiberangaben (Seiten zeigen „Angaben fehlen noch“, bis sie ersetzt sind). Domain `kath.club` in `deploy/.env.example`.

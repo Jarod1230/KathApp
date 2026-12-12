@@ -10,7 +10,9 @@ import {
 
 /** Every value the standing filter offers, in display order. */
 export const STANDING_FILTERS: readonly StandingFilter[] = [
-  ...RECOGNITION_STANDINGS,
+  // "Anerkannt" first: it opens into its approval levels (ADR 0011).
+  'approved',
+  ...RECOGNITION_STANDINGS.filter((s) => s !== 'approved'),
   STANDING_UNKNOWN,
 ];
 
