@@ -16,6 +16,12 @@ npm run import:curated -w @kathapp/api   # in DATABASE_URL schreiben (idempotent
 
 ## Beim Ergänzen
 
+- **Heilige nur zusammen mit einem Wunder.** Im Mittelpunkt stehen Wunder und
+  die Heiligen, die mit ihnen verbunden sind (Jarod, 12.12.2026). Ein Heiliger
+  kommt nur in `saints.json`, wenn ein veröffentlichtes Wunder in
+  `miracles.json` ihn unter `saints` verknüpft; die Prüfung lehnt ihn sonst
+  ab. Märtyrer ohne Wunder und Heilige ohne Wunder-Dekret bleiben vorerst
+  draußen.
 - **Jede Aussage muss in einer der zitierten Quellen stehen.** Was du nicht
   belegen kannst, lässt du weg. Bevorzugt: vatican.va und press.vatican.va,
   Bistümer, die offiziellen Seiten der Wallfahrtsorte; danach katholische

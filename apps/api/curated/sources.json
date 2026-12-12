@@ -1385,126 +1385,6 @@
     }
   },
   {
-    "key": "vatican-angelus-2011-06-26",
-    "language": "de",
-    "author": "Papst Benedikt XVI.",
-    "year": 2011,
-    "url": "https://www.vatican.va/content/benedict-xvi/de/angelus/2011/documents/hf_ben-xvi_ang_20110626.html",
-    "title": {
-      "de": "Benedikt XVI., Angelus vom 26.06.2011",
-      "en": "Benedict XVI, Angelus of 26 June 2011"
-    },
-    "notes": {
-      "de": "Ansprache des Papstes zum Angelusgebet am Tag nach der Seligsprechung der drei Lübecker Kapläne Johannes Prassek, Eduard Müller und Hermann Lange; erwähnt auch den evangelischen Pastor Karl Friedrich Stellbrink.",
-      "en": "The Pope's Angelus address on the day after the beatification of the three Lübeck chaplains Johannes Prassek, Eduard Müller and Hermann Lange; it also mentions the Lutheran pastor Karl Friedrich Stellbrink."
-    }
-  },
-  {
-    "key": "luebecker-maertyrer-chronik",
-    "language": "en",
-    "author": "Erzbistum Hamburg (luebeckermaertyrer.de)",
-    "year": 2011,
-    "url": "https://www.luebeckermaertyrer.de/en/geschichte/kurzchronik/index.html",
-    "title": {
-      "de": "Lübecker Märtyrer: Kurzchronik",
-      "en": "Lübeck Martyrs: history compact"
-    },
-    "notes": {
-      "de": "Zeittafel auf der Gedenkseite des Erzbistums Hamburg: Verhaftungen 1942, Prozess vor dem Volksgerichtshof in Lübeck im Juni 1943 und Hinrichtung am 10. November 1943 im Hamburger Gefängnis am Holstenglacis.",
-      "en": "Timeline on the Archdiocese of Hamburg's memorial site: arrests in 1942, trial before the People's Court in Lübeck in June 1943 and execution on 10 November 1943 in Hamburg's Holstenglacis prison."
-    }
-  },
-  {
-    "key": "luebecker-maertyrer-prassek",
-    "language": "en",
-    "author": "Erzbistum Hamburg (luebeckermaertyrer.de)",
-    "year": 2011,
-    "url": "https://www.luebeckermaertyrer.de/en/geschichte/portraet/portraet-prassek.html",
-    "title": {
-      "de": "Lübecker Märtyrer: Porträt Johannes Prassek",
-      "en": "Lübeck Martyrs: portrait of Johannes Prassek"
-    },
-    "notes": {
-      "de": "Kurzbiographie von Johannes Prassek (Herkunft aus Hamburg-Barmbek, Priesterweihe 1937, Kaplan in Lübeck).",
-      "en": "Short biography of Johannes Prassek (from Hamburg-Barmbek, ordained in 1937, chaplain in Lübeck)."
-    }
-  },
-  {
-    "key": "luebecker-maertyrer-mueller",
-    "language": "en",
-    "author": "Erzbistum Hamburg (luebeckermaertyrer.de)",
-    "year": 2011,
-    "url": "https://www.luebeckermaertyrer.de/en/geschichte/portraet/portraet-mueller.html",
-    "title": {
-      "de": "Lübecker Märtyrer: Porträt Eduard Müller",
-      "en": "Lübeck Martyrs: portrait of Eduard Müller"
-    },
-    "notes": {
-      "de": "Kurzbiographie von Eduard Müller (geboren in Neumünster, Priesterweihe 1940, Kaplan in Lübeck).",
-      "en": "Short biography of Eduard Müller (born in Neumünster, ordained in 1940, chaplain in Lübeck)."
-    }
-  },
-  {
-    "key": "luebecker-maertyrer-lange",
-    "language": "en",
-    "author": "Erzbistum Hamburg (luebeckermaertyrer.de)",
-    "year": 2011,
-    "url": "https://www.luebeckermaertyrer.de/en/geschichte/portraet/portraet-lange.html",
-    "title": {
-      "de": "Lübecker Märtyrer: Porträt Hermann Lange",
-      "en": "Lübeck Martyrs: portrait of Hermann Lange"
-    },
-    "notes": {
-      "de": "Kurzbiographie von Hermann Lange (geboren in Leer, Ostfriesland, Vikar in Lübeck).",
-      "en": "Short biography of Hermann Lange (born in Leer, East Frisia, curate in Lübeck)."
-    }
-  },
-  {
-    "key": "ewtn-2011-luebeck-martyrs",
-    "language": "en",
-    "author": "EWTN News / CNA",
-    "year": 2011,
-    "url": "https://www.ewtnnews.com/vatican/three-priest-martyrs-of-nazis-beatified-in-germany",
-    "title": {
-      "de": "EWTN News, 25.06.2011: Drei von den Nationalsozialisten getötete Priester in Deutschland seliggesprochen",
-      "en": "EWTN News, 25 June 2011: Three priest-martyrs of Nazis beatified in Germany"
-    },
-    "notes": {
-      "de": "Bericht über die Seligsprechung in Lübeck durch Kardinal Angelo Amato, Präfekt der Kongregation für die Selig- und Heiligsprechungsprozesse.",
-      "en": "Report on the beatification in Lübeck by Cardinal Angelo Amato, Prefect of the Congregation for the Causes of Saints."
-    }
-  },
-  {
-    "key": "vatican-stensen-1988-10-22",
-    "language": "en",
-    "author": "Papst Johannes Paul II.",
-    "year": 1988,
-    "url": "https://www.vatican.va/content/john-paul-ii/en/speeches/1988/october/documents/hf_jp-ii_spe_19881022_beatificazione-stensen.html",
-    "title": {
-      "de": "Johannes Paul II., Ansprache an die Pilger zur Seligsprechung von Niels Stensen, 22.10.1988",
-      "en": "John Paul II, address to the pilgrims for the beatification of Niels Stensen, 22 October 1988"
-    },
-    "notes": {
-      "de": "Ansprache des Papstes an die Pilger aus Dänemark und Deutschland; würdigt Stensen als Naturforscher und Bischof, der in Hannover, Münster, Hamburg und Schwerin wirkte.",
-      "en": "The Pope's address to the pilgrims from Denmark and Germany; honours Stensen as a scientist and as a bishop who served in Hanover, Münster, Hamburg and Schwerin."
-    }
-  },
-  {
-    "key": "vatican-fecisti-nos-1988",
-    "language": "la",
-    "author": "Papst Johannes Paul II.",
-    "year": 1988,
-    "url": "https://www.vatican.va/content/john-paul-ii/la/apost_letters/1988/documents/hf_jp-ii_apl_19881023_fecisti-nos.html",
-    "title": {
-      "de": "Johannes Paul II., Apostolisches Schreiben „Fecisti nos“ zur Seligsprechung von Niels Stensen, 23.10.1988",
-      "en": "John Paul II, Apostolic Letter \"Fecisti nos\" on the beatification of Niels Stensen, 23 October 1988"
-    },
-    "notes": {
-      "de": "Lateinisches Seligsprechungsschreiben mit Lebenslauf (Geburt in Kopenhagen 1638, Tod in Schwerin 1686) und Festlegung des Gedenktags auf den 5. Dezember.",
-      "en": "Latin letter of beatification with a short life (born in Copenhagen in 1638, died in Schwerin in 1686), setting his memorial on 5 December."
-    }
-  },
-  {
     "key": "holysee-press-2004-12-20",
     "language": "it",
     "author": "Sala Stampa della Santa Sede",
@@ -1565,48 +1445,18 @@
     }
   },
   {
-    "key": "vatican-homily-berlin-1996",
-    "language": "it",
-    "author": "Papst Johannes Paul II.",
-    "year": 1996,
-    "url": "https://www.vatican.va/content/john-paul-ii/it/homilies/1996/documents/hf_jp-ii_hom_19960623_berlin-germany.html",
-    "title": {
-      "de": "Johannes Paul II., Predigt zur Seligsprechung von Bernhard Lichtenberg und Karl Leisner, Berlin, 23.06.1996",
-      "en": "John Paul II, homily at the beatification of Bernhard Lichtenberg and Karl Leisner, Berlin, 23 June 1996"
-    },
-    "notes": {
-      "de": "Predigt im Berliner Olympiastadion (italienische Fassung); erinnert an Lichtenbergs tägliches Gebet für die verfolgten Juden und die Gefangenen der Konzentrationslager.",
-      "en": "Homily in Berlin's Olympic Stadium (Italian version); recalls Lichtenberg's daily prayer for the persecuted Jews and the prisoners of the concentration camps."
-    }
-  },
-  {
-    "key": "vatican-ego-veni-1996",
-    "language": "la",
-    "author": "Papst Johannes Paul II.",
-    "year": 1996,
-    "url": "https://www.vatican.va/content/john-paul-ii/la/apost_letters/1996/documents/hf_jp-ii_apl_19960623_ego-veni.html",
-    "title": {
-      "de": "Johannes Paul II., Apostolisches Schreiben „Ego veni“ zur Seligsprechung von Bernhard Lichtenberg und Karl Leisner, 23.06.1996",
-      "en": "John Paul II, Apostolic Letter \"Ego veni\" on the beatification of Bernhard Lichtenberg and Karl Leisner, 23 June 1996"
-    },
-    "notes": {
-      "de": "Lateinisches Seligsprechungsschreiben mit Lebenslauf: Geburt in Ohlau (Schlesien) 1875, Dompropst in Berlin, Verhaftung 1941, Tod 1943 in Hof auf dem Weg nach Dachau.",
-      "en": "Latin letter of beatification with a short life: born in Ohlau (Silesia) in 1875, cathedral provost in Berlin, arrested in 1941, died in Hof in 1943 on the way to Dachau."
-    }
-  },
-  {
-    "key": "vaticannews-2026-ansgar",
+    "key": "paulusdom-2005-galen-wunder",
     "language": "de",
-    "author": "Marco Chwalek, Stefanie Stahlhofen (Vatican News)",
-    "year": 2026,
-    "url": "https://www.vaticannews.va/de/kirche/news/2026-01/heiliger-ansgar-jubilaeum-kopenhagen-hamburg-bischoefe-interview.html",
+    "author": "Michael Bönte (Kirche+Leben), St.-Paulus-Dom Münster",
+    "year": 2005,
+    "url": "https://www.paulusdom.de/gotteshaus/seliger-clemens-august-graf-von-galen/schwester-vianelde-erlebte-im-gebet-zum-kardinal-ein-wunder",
     "title": {
-      "de": "Vatican News, 26.01.2026: 1200 Jahre Mission des heiligen Ansgar",
-      "en": "Vatican News, 26 January 2026: 1,200 years of St Ansgar's mission"
+      "de": "St.-Paulus-Dom Münster / Kirche+Leben, 06.10.2005: Schwester Vianelde erlebte im Gebet zum Kardinal ein Wunder",
+      "en": "St Paul's Cathedral Münster / Kirche+Leben, 6 October 2005: Sister Vianelde experienced a miracle while praying to the Cardinal"
     },
     "notes": {
-      "de": "Bericht über das Jubiläum in Kopenhagen zum Beginn der Mission des heiligen Ansgar vor 1200 Jahren, mit Stimmen der Bischöfe von Kopenhagen und Hamburg.",
-      "en": "Report on the jubilee in Copenhagen marking the start of St Ansgar's mission 1,200 years ago, with the bishops of Copenhagen and Hamburg."
+      "de": "Bericht über die Heilung des 13-jährigen Henrikus Nahak 1995 in Atambua (Timor), um die die Steyler Missionsschwester Vianelde Keuß Kardinal von Galen bat; ihr Zeugnis ging in das Seligsprechungsverfahren ein.",
+      "en": "Report on the healing of 13-year-old Henrikus Nahak in Atambua (Timor) in 1995, for which the Steyl Missionary Sister Vianelde Keuß asked Cardinal von Galen to intercede; her testimony became part of the beatification process."
     }
   }
 ]

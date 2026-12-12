@@ -176,7 +176,9 @@ describe.skipIf(!hasTestDatabase)('curated import (ADR 0008)', () => {
   it('soft-deletes curated rows that left the dataset, and hides them', async () => {
     await applyDataset(prisma(), stub());
     const smaller = stub();
+    // A saint enters the dataset only with its miracle, so both leave together.
     smaller.miracles = [];
+    smaller.saints = [];
 
     const report = await applyDataset(prisma(), smaller);
 
@@ -185,8 +187,12 @@ describe.skipIf(!hasTestDatabase)('curated import (ADR 0008)', () => {
       where: { id: curatedId('miracle', 'stub-miracle') },
     });
     expect(row?.deletedAt).not.toBeNull();
+    const saint = await prisma().saint.findUnique({
+      where: { id: curatedId('saint', 'stub-saint') },
+    });
+    expect(saint?.deletedAt).not.toBeNull();
     expect((await getJson('/v1/miracles')).total).toBe(0);
-    expect((await getJson('/v1/saints')).items[0].miracleCount).toBe(0);
+    expect((await getJson('/v1/saints')).total).toBe(0);
   });
 
   it('leaves the image import\'s translations alone (ADR 0007)', async () => {
