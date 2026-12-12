@@ -1177,6 +1177,44 @@
           "sha256": "7d7b23eb05c1ba2ce51ecdd02d1879c188393b66c4a0fa24d7f233e482af6d16"
         }
       }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "marguerite-bays"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Marguerite Bays.jpg",
+      "translations": {
+        "de": {
+          "alt": "Gemaltes Porträt von Marguerite Bays mit dunkler Haube, Schultertuch und Kreuz",
+          "caption": "Marguerite Bays, 1865"
+        },
+        "en": {
+          "alt": "Painted portrait of Marguerite Bays with a dark bonnet, shawl and cross",
+          "caption": "Marguerite Bays, 1865"
+        }
+      },
+      "creator": "Sister Augustine (Fille-Dieu Abbey)",
+      "license": "PD",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marguerite_Bays.jpg",
+      "files": {
+        "large": {
+          "file": "saint-marguerite-bays-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 825,
+          "height": 1248,
+          "sha256": "2be2dfb6b6c9d9910c6828110b023e7f9dd0b2962829015ff14bcb5f28692c93"
+        },
+        "thumb": {
+          "file": "saint-marguerite-bays-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 317,
+          "height": 480,
+          "sha256": "477150cd8f5da6a7bdbb0f1c084e1875a88959f01a79f72f02076a8b07847e15"
+        }
+      }
     }
   ]
 }
