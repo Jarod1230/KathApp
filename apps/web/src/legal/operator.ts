@@ -2,9 +2,10 @@
  * Angaben zum Betreiber für Impressum und Datenschutzerklärung.
  *
  * Diese Angaben sind gesetzlich vorgeschrieben (§ 5 DDG) und werden vom
- * Betreiber selbst eingetragen — nicht von einem Agenten erraten. Solange ein
- * Feld `null` ist, zeigen beide Seiten sichtbar an, dass etwas fehlt, damit
- * eine unvollständige Seite nicht wie eine fertige aussieht.
+ * Betreiber selbst eingetragen — nicht von einem Agenten erraten. Werte in
+ * eckigen Klammern (`[Vorname Nachname]`) sind Platzhalter: solange einer
+ * übrig ist, zeigen beide Seiten sichtbar an, dass etwas fehlt, damit eine
+ * unvollständige Seite nicht wie eine fertige aussieht.
  *
  * Checkliste vor dem Livegang: docs/deployment.md.
  */
@@ -34,22 +35,56 @@ export interface HostingProvider {
   address: string;
   /** Link zur Datenschutzerklärung des Hosters. */
   privacyUrl: string;
+  /** Wo die Server stehen, wie es in der Datenschutzerklärung erscheint. */
+  serverLocation: string;
 }
 
 export interface LegalConfig {
-  operator: Operator | null;
-  hosting: HostingProvider | null;
-  /** Datum, zu dem die Datenschutzerklärung zuletzt geprüft wurde (JJJJ-MM-TT). */
-  privacyReviewedOn: string | null;
+  operator: Operator;
+  hosting: HostingProvider;
+  /** Stand der Datenschutzerklärung (JJJJ-MM-TT). */
+  privacyAsOf: string;
 }
 
 export const LEGAL: LegalConfig = {
-  operator: null,
-  hosting: null,
-  privacyReviewedOn: null,
+  operator: {
+    name: '[Vorname Nachname]',
+    address: {
+      street: '[Straße Hausnummer]',
+      postalCodeCity: '[PLZ Ort]',
+      country: 'Deutschland',
+    },
+    email: '[E-Mail-Adresse]',
+    phone: null,
+    responsibleForContent: null,
+  },
+  // Gewählt vom Betreiber am 2026-12-12, mit Auftragsverarbeitungsvertrag.
+  // Anschrift: https://www.hetzner.com/de/legal/impressum/
+  hosting: {
+    name: 'Hetzner Online GmbH',
+    address: 'Industriestr. 25, 91710 Gunzenhausen, Deutschland',
+    privacyUrl: 'https://www.hetzner.com/de/legal/privacy-policy/',
+    // Gilt nur bei Standort Nürnberg oder Falkenstein (nicht Helsinki).
+    serverLocation: 'in einem Rechenzentrum in Deutschland',
+  },
+  privacyAsOf: '2026-12-12',
 };
 
-/** True when every field the pages need is filled in. */
-export function isLegalComplete(config: LegalConfig): boolean {
-  return config.operator !== null && config.hosting !== null && config.privacyReviewedOn !== null;
+/** A value still in square brackets has not been filled in. */
+export function isPlaceholder(value: string): boolean {
+  return /^\[.*\]$/.test(value.trim());
+}
+
+/** Every string in the config that is still a placeholder, by path. */
+export function placeholderFields(config: LegalConfig): string[] {
+  const found: string[] = [];
+  const walk = (value: unknown, path: string) => {
+    if (typeof value === 'string') {
+      if (isPlaceholder(value)) found.push(path);
+    } else if (value && typeof value === 'object') {
+      for (const [k, v] of Object.entries(value)) walk(v, path ? `${path}.${k}` : k);
+    }
+  };
+  walk(config, '');
+  return found;
 }

@@ -77,11 +77,37 @@ Dienst aus diesem Repository mit dem `Dockerfile` im Wurzelverzeichnis
 anlegen, Postgres in derselben Region anlegen, `DATABASE_URL`, `JWT_SECRET`,
 `TRUST_PROXY=1` und `CORS_ORIGINS=none` setzen, Health-Check auf `/health`.
 
+## Festgelegt
+
+- Domain: `kath.club` (Maintainer, 12.12.2026).
+- Hoster: Hetzner Online GmbH, mit Auftragsverarbeitungsvertrag
+  (Maintainer, 12.12.2026). Die Datenschutzerklärung sagt „Rechenzentrum in
+  Deutschland“ — beim Anlegen des Servers also **Nürnberg oder Falkenstein**
+  wählen, nicht Helsinki.
+
+## Alles kommt vom eigenen Server
+
+Skripte, Stylesheets, Schriften, Bilder und die Kartengrundlage werden mit der
+App ausgeliefert; kein Aufruf der Seite lädt etwas von einem anderen Host.
+Drei Stellen sichern das ab:
+
+- Die Content-Security-Policy erlaubt für Skripte, Styles, Schriften und
+  Verbindungen nur die eigene Adresse; der Browser blockiert alles andere
+  (Test: `apps/api/test/integration/web-app.http.spec.ts`).
+- Der Smoke-Test der CI prüft `index.html` und die CSS-Dateien des fertigen
+  Images auf fremde Hosts (`scripts/smoke-test.sh`).
+- Eine neue Abhängigkeit, die etwas nachlädt (Schrift-CDN, Analyse,
+  eingebettete Karte), scheitert damit sichtbar — und muss dann auch in die
+  Datenschutzerklärung.
+
+Ausnahme nur auf ausdrücklichen Wunsch: Kartenkacheln über
+`VITE_MAP_TILE_URL` und `CSP_IMG_SRC`.
+
 ## Checkliste vor dem Livegang
 
-- [ ] Betreiberangaben in `apps/web/src/legal/operator.ts` eingetragen
-      (Name, ladungsfähige Anschrift, E-Mail, Hosting-Anbieter, Prüfdatum).
-      Bis dahin zeigen Impressum und Datenschutz „Angaben fehlen noch“.
+- [ ] Platzhalter in `apps/web/src/legal/operator.ts` ersetzt (Name,
+      ladungsfähige Anschrift, E-Mail). Solange Werte in eckigen Klammern
+      stehen, zeigen Impressum und Datenschutz „Angaben fehlen noch“.
 - [ ] Datenschutzerklärung von jemandem mit Rechtskenntnis gelesen. Sie
       beschreibt, was die Anwendung technisch tut; sie ist keine
       Rechtsberatung.

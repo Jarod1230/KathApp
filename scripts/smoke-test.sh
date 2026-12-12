@@ -62,4 +62,15 @@ headers=$(curl -s -D - -o /dev/null "$BASE/de")
 echo "$headers" | grep -qi '^content-security-policy:' || fail "no Content-Security-Policy header"
 echo "$headers" | grep -qi '^x-content-type-options: nosniff' || fail "no X-Content-Type-Options header"
 
+# Everything is served locally: the page references no other host, and its
+# stylesheets load no fonts or images from elsewhere (Datenschutz: no visitor
+# IP address goes to a third party just by opening the site).
+index=$(curl -s "$BASE/de")
+external=$(echo "$index" | grep -oiE '(src|href)="(https?:)?//[^"]*"' || true)
+[ -z "$external" ] || fail "index.html references another host: $external"
+for css in $(echo "$index" | grep -oE 'href="/assets/[^"]+\.css"' | sed 's/href="//; s/"$//'); do
+  found=$(curl -s "$BASE$css" | grep -oiE '(url\(|@import)[[:space:]]*["'"'"']?(https?:)?//[^)"'"'"' ]*' || true)
+  [ -z "$found" ] || fail "$css loads from another host: $found"
+done
+
 echo "Smoke test passed."

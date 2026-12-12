@@ -68,7 +68,14 @@ describe.skipIf(!hasTestDatabase)('web app served by the API', () => {
 
   it('sends security headers and no CORS header when CORS is off', async () => {
     const res = await fetch(`${baseUrl}/de`, { headers: { Origin: 'https://evil.example' } });
-    expect(res.headers.get('content-security-policy')).toContain("img-src 'self' data: blob:");
+    const csp = res.headers.get('content-security-policy') ?? '';
+    expect(csp).toContain("img-src 'self' data: blob:");
+    // Nothing may load from another host: no https: wildcard anywhere.
+    for (const directive of ['default-src', 'script-src', 'style-src', 'font-src', 'connect-src']) {
+      const value = csp.split(';').map((d) => d.trim()).find((d) => d.startsWith(`${directive} `));
+      expect(value, directive).toBeDefined();
+      expect(value, directive).not.toMatch(/https:|\*/);
+    }
     expect(res.headers.get('x-content-type-options')).toBe('nosniff');
     expect(res.headers.get('access-control-allow-origin')).toBeNull();
   });

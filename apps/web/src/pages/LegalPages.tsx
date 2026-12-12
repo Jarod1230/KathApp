@@ -2,7 +2,7 @@ import type { ReactNode } from 'react';
 import { Link } from '@tanstack/react-router';
 import { useTranslation } from 'react-i18next';
 import { Banner, PageHeader } from '../components';
-import { LEGAL, type PostalAddress } from '../legal/operator';
+import { LEGAL, placeholderFields, type PostalAddress } from '../legal/operator';
 import { tileConfig } from '../lib/mapConfig';
 import { CONTRIBUTIONS_ENABLED } from '../lib/features';
 
@@ -27,11 +27,13 @@ function Section({ title, children }: { title: string; children: ReactNode }) {
   );
 }
 
-function Missing({ what }: { what: string }) {
+/** Shown while any value in LEGAL is still a [placeholder]. */
+function Missing() {
+  if (placeholderFields(LEGAL).length === 0) return null;
   return (
     <Banner tone="denied" title="Angaben fehlen noch">
-      {what} sind noch nicht eingetragen. Diese Seite ist ein Gerüst und darf so
-      nicht veröffentlicht werden.
+      Die Angaben in eckigen Klammern sind Platzhalter und müssen vor der
+      Veröffentlichung ersetzt werden.
     </Banner>
   );
 }
@@ -58,28 +60,23 @@ export function ImprintPage() {
   const { i18n } = useTranslation();
   const locale = i18n.language === 'en' ? 'en' : 'de';
   const { operator } = LEGAL;
-  const responsible = operator?.responsibleForContent ?? operator;
+  const responsible = operator.responsibleForContent ?? operator;
   return (
     <article className="flex max-w-3xl flex-col gap-10">
       <PageHeader title="Impressum" />
       <GermanOnlyNote />
-      {operator === null ? <Missing what="Name, Anschrift und Kontakt des Betreibers" /> : null}
+      <Missing />
 
       <Section title="Angaben gemäß § 5 DDG">
-        {operator ? (
-          <p>
+                  <p>
             {operator.name}
             <br />
             <Address address={operator.address} />
           </p>
-        ) : (
-          <p className="italic text-muted">Name und ladungsfähige Anschrift</p>
-        )}
       </Section>
 
       <Section title="Kontakt">
-        {operator ? (
-          <p>
+                  <p>
             E-Mail: <a href={`mailto:${operator.email}`}>{operator.email}</a>
             {operator.phone ? (
               <>
@@ -88,21 +85,14 @@ export function ImprintPage() {
               </>
             ) : null}
           </p>
-        ) : (
-          <p className="italic text-muted">E-Mail-Adresse, optional Telefon</p>
-        )}
       </Section>
 
       <Section title="Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV">
-        {responsible ? (
-          <p>
+                  <p>
             {responsible.name}
             <br />
             <Address address={responsible.address} />
           </p>
-        ) : (
-          <p className="italic text-muted">Name und Anschrift</p>
-        )}
       </Section>
 
       <Section title="Quellen und Bilder">
@@ -124,7 +114,7 @@ export function ImprintPage() {
 }
 
 export function PrivacyPage() {
-  const { operator, hosting, privacyReviewedOn } = LEGAL;
+  const { operator, hosting, privacyAsOf } = LEGAL;
   const tiles = tileConfig(import.meta.env);
   let tileHost: string | null = null;
   if (tiles) {
@@ -139,29 +129,25 @@ export function PrivacyPage() {
     <article className="flex max-w-3xl flex-col gap-10">
       <PageHeader title="Datenschutzerklärung" />
       <GermanOnlyNote />
-      {operator === null || hosting === null ? (
-        <Missing what="Betreiber und Hosting-Anbieter" />
-      ) : null}
+      <Missing />
 
       <Section title="Verantwortlicher">
-        {operator ? (
-          <p>
+                  <p>
             {operator.name}
             <br />
             <Address address={operator.address} />
             <br />
             E-Mail: <a href={`mailto:${operator.email}`}>{operator.email}</a>
           </p>
-        ) : (
-          <p className="italic text-muted">Name, Anschrift und E-Mail des Betreibers</p>
-        )}
       </Section>
 
       <Section title="Das Wichtigste vorab">
         <p>
           Diese Website setzt keine Cookies, verwendet keine Analyse- oder
-          Tracking-Werkzeuge und blendet keine Werbung ein. Schriften, Bilder und
-          die Kartengrundlage werden vom eigenen Server ausgeliefert
+          Tracking-Werkzeuge und blendet keine Werbung ein. Alle Bestandteile der
+          Seite — Programmcode (JavaScript), Gestaltung (CSS), Schriften, Bilder
+          und die Kartengrundlage — werden vom eigenen Server ausgeliefert; beim
+          Aufruf wird nichts von fremden Servern nachgeladen
           {tileHost ? ', mit Ausnahme der Kartenkacheln (siehe unten)' : ''}.
         </p>
       </Section>
@@ -180,22 +166,20 @@ export function PrivacyPage() {
           Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse
           an einem sicheren und funktionsfähigen Angebot).
         </p>
-        {hosting ? (
-          <p>
-            Die Website wird betrieben bei {hosting.name}, {hosting.address}. Mit
+                  <p>
+            Die Website wird {hosting.serverLocation} betrieben, bei {hosting.name},{' '}
+            {hosting.address}. Mit
             dem Anbieter besteht ein Vertrag zur Auftragsverarbeitung nach Art. 28
             DSGVO. Näheres in dessen{' '}
-            <a href={hosting.privacyUrl} rel="noreferrer">
+            <a
+              href={hosting.privacyUrl}
+              rel="noreferrer"
+              className="font-semibold text-accent-text underline-offset-2 hover:underline"
+            >
               Datenschutzhinweisen
             </a>
             .
           </p>
-        ) : (
-          <p className="italic text-muted">
-            Hosting-Anbieter mit Anschrift und Hinweis auf den
-            Auftragsverarbeitungsvertrag
-          </p>
-        )}
       </Section>
 
       <Section title="Speicherung im Browser">
@@ -246,7 +230,7 @@ export function PrivacyPage() {
       </Section>
 
       <p className="text-sm text-muted">
-        {privacyReviewedOn ? `Stand: ${privacyReviewedOn}` : 'Stand: noch nicht geprüft'}
+        Stand: {new Date(`${privacyAsOf}T12:00:00Z`).toLocaleDateString('de-DE', { day: 'numeric', month: 'long', year: 'numeric' })}
       </p>
     </article>
   );

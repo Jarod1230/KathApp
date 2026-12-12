@@ -592,5 +592,7 @@ endet mit „Exit handler never called!“, danach fehlt `tsc`.
   `NODE_EXTRA_CA_CERTS` setzen, `--network host`. Das eingecheckte Dockerfile
   bleibt unverändert; die CI baut es so, wie es ist.
 - Der Daemon läuft nicht von selbst: `sudo dockerd &`.
+- Die Proxy-Adresse wechselt zwischen Sitzungen (Port). Immer den aktuellen
+  Wert aus `$HTTPS_PROXY` einsetzen, nicht einen gemerkten.
 
 **Belege:** `Dockerfile`, CI-Job `image`, `~/.ccr/README.md`.
