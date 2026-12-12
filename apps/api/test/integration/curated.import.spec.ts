@@ -58,10 +58,16 @@ function stub(): CuratedDataset {
             track: 'other',
             standing: 'approved',
             determination: 'stub determination',
+            determinationTranslation: { de: 'Stub-Formel übersetzt (Test)' },
             authority: { de: 'Test-Instanz', en: 'Test authority' },
             explanation: { de: 'Stub-Erklärung (Test)', en: 'Stub explanation (test)' },
             authorityLevel: 'diocesan',
-            citation: { source: 'stub-source', locus: 'p. 4' },
+            citation: {
+              source: 'stub-source',
+              locus: 'p. 4',
+              excerpt: 'stub excerpt',
+              excerptTranslation: { de: 'Stub-Zitat übersetzt (Test)' },
+            },
           },
         ],
         saints: [{ saint: 'stub-saint' }],
@@ -123,6 +129,12 @@ describe.skipIf(!hasTestDatabase)('curated import (ADR 0008)', () => {
       'Stub-Erklärung (Test)',
       'Stub-Erklärung (Test)',
     ]);
+    // ADR 0012 (Nachtrag): quote translations, in the exact locale only.
+    expect(detail.recognitions[0].determinationTranslation).toBe('Stub-Formel übersetzt (Test)');
+    expect(detail.recognitions[0].citation.excerptTranslation).toBe('Stub-Zitat übersetzt (Test)');
+    const detailEn = await getJson(`/v1/miracles/${list.items[0].id}?locale=en`);
+    expect(detailEn.recognitions[0].determinationTranslation).toBeNull();
+    expect(detailEn.recognitions[0].citation.excerptTranslation).toBeNull();
 
     const saints = await getJson('/v1/saints?locale=de');
     expect(saints.items[0]).toMatchObject({ label: 'Stub-Heiliger (Test)', miracleCount: 1 });

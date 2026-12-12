@@ -1,7 +1,11 @@
 import type { ReactNode } from 'react';
 import { useTranslation } from 'react-i18next';
-import { approvalLevelOf, type RecognitionView } from '@kathapp/shared';
-import { determinationInExcerpt, formatDecidedOn, languageName } from '../lib/recognition';
+import {
+  approvalLevelOf,
+  determinationInExcerpt,
+  type RecognitionView,
+} from '@kathapp/shared';
+import { formatDecidedOn, languageName } from '../lib/recognition';
 import { Citation } from './Citation';
 import { StandingBadge } from './StandingBadge';
 
@@ -123,6 +127,11 @@ export function RecognitionHistory({
                       <div className="basis-full">
                         <dt className="inline">{t('standing.determination')}: </dt>
                         <dd className="inline font-serif italic text-text">„{r.determination}“</dd>
+                        {r.determinationTranslation ? (
+                          <dd className="mt-0.5 text-muted">
+                            {t('standing.translation')}: {r.determinationTranslation}
+                          </dd>
+                        ) : null}
                       </div>
                     ) : null}
                   </dl>
@@ -131,6 +140,7 @@ export function RecognitionHistory({
                     externalUrl={r.citation.source?.url}
                     externalLabel={originalLabel}
                     lang={r.citation.source?.language ?? undefined}
+                    translationLabel={t('standing.translation')}
                     heading={[
                       language
                         ? t('standing.quoteIn', { language })

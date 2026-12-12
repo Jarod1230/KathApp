@@ -165,6 +165,13 @@ export interface CitationView extends Citation {
     'id' | 'language' | 'author' | 'year' | 'shelfmark' | 'url' | 'status'
   > | null;
   sourceTitle?: string | null;
+  /**
+   * ADR 0012 (Nachtrag): the excerpt translated into the requested content
+   * locale, meaning rather than word for word. Only in that exact locale,
+   * never through the fallback chain, so a quote is never "translated" into
+   * the language it is already in. Absent or null when there is none.
+   */
+  excerptTranslation?: string | null;
 }
 
 /** Edge as chip data for entity detail relations slot. */
@@ -536,6 +543,11 @@ export interface RecognitionView {
    * Resolved through the content-locale fallback; null when not written.
    */
   explanation: string | null;
+  /**
+   * The determination translated into the requested content locale (ADR 0012,
+   * Nachtrag). Exact locale only; null when there is none.
+   */
+  determinationTranslation: string | null;
   /** Level of that authority, or null when not recorded (ADR 0011). */
   authorityLevel: RecognitionAuthority | null;
   citation: CitationView;
@@ -895,4 +907,19 @@ export function validateImageRecord(input: ImageRecordInput): ImageRecordError[]
   if (!/^https:\/\/\S+$/.test(input.sourceUrl)) errors.push('source_url_invalid');
   if (!(input.alt.de ?? '').trim()) errors.push('alt_de_required');
   return errors;
+}
+
+/**
+ * True when the recorded determination is already part of the quoted excerpt
+ * (ignoring case and spacing). The detail page then prints the quote only,
+ * and the curated import needs no separate translation of the determination
+ * (ADR 0012).
+ */
+export function determinationInExcerpt(
+  determination: string | null | undefined,
+  excerpt: string | null | undefined,
+): boolean {
+  if (!determination || !excerpt) return false;
+  const norm = (s: string) => s.toLowerCase().replace(/\s+/g, ' ').trim();
+  return norm(excerpt).includes(norm(determination));
 }

@@ -33,6 +33,9 @@
         "track": "alleged_phenomenon",
         "standing": "approved",
         "determination": "We judge that the Immaculate Mary, Mother of God, really appeared [to] Bernadette Soubirous on 11th February 1858",
+        "determinationTranslation": {
+          "de": "Wir urteilen, dass die Unbefleckte Maria, die Mutter Gottes, Bernadette Soubirous am 11. Februar 1858 wirklich erschienen ist"
+        },
         "decidedOn": "1862-01-18",
         "authority": {
           "de": "Bischof von Tarbes (Mgr Laurence)",
@@ -46,7 +49,10 @@
         "citation": {
           "source": "lourdes-recognition",
           "locus": "Hirtenbrief vom 18.01.1862 / pastoral letter of 18 January 1862",
-          "excerpt": "the Bishop of Tarbes officially recognised the apparitions"
+          "excerpt": "the Bishop of Tarbes officially recognised the apparitions",
+          "excerptTranslation": {
+            "de": "der Bischof von Tarbes erkannte die Erscheinungen offiziell an"
+          }
         }
       },
       {
@@ -66,7 +72,10 @@
         "citation": {
           "source": "holysee-pius-xii-1957-lourdes",
           "locus": "Nr. 11 / no. 11",
-          "excerpt": "the steadfastness and purity of her testimony, wisely put to the test by episcopal authority and approved as early as 1862"
+          "excerpt": "the steadfastness and purity of her testimony, wisely put to the test by episcopal authority and approved as early as 1862",
+          "excerptTranslation": {
+            "de": "die Festigkeit und Lauterkeit ihres Zeugnisses, von der bischöflichen Autorität weise geprüft und schon 1862 anerkannt"
+          }
         }
       }
     ],
@@ -127,7 +136,11 @@
         "citation": {
           "source": "fatima-first-bishop",
           "locus": "Carta pastoral sobre o culto de Nossa Senhora de Fátima",
-          "excerpt": "dignas de crédito as visões das crianças na Cova da Iria"
+          "excerpt": "dignas de crédito as visões das crianças na Cova da Iria",
+          "excerptTranslation": {
+            "de": "die Visionen der Kinder in der Cova da Iria [sind] glaubwürdig",
+            "en": "the children’s visions at the Cova da Iria [are] worthy of belief"
+          }
         }
       },
       {
@@ -147,7 +160,10 @@
         "citation": {
           "source": "holysee-cdf-2000-message-fatima",
           "locus": "Theological commentary",
-          "excerpt": "the private revelations approved by the Church - and therefore also in Fatima"
+          "excerpt": "the private revelations approved by the Church - and therefore also in Fatima",
+          "excerptTranslation": {
+            "de": "die von der Kirche anerkannten Privatoffenbarungen – und somit auch in Fatima"
+          }
         }
       }
     ],
@@ -217,7 +233,10 @@
         "citation": {
           "source": "lasalette-history",
           "locus": "History",
-          "excerpt": "had all of the characteristics of truth and that the faithful had good grounds to believe in it"
+          "excerpt": "had all of the characteristics of truth and that the faithful had good grounds to believe in it",
+          "excerptTranslation": {
+            "de": "trage alle Merkmale der Wahrheit, und die Gläubigen hätten gute Gründe, daran zu glauben"
+          }
         }
       },
       {
@@ -237,7 +256,11 @@
         "citation": {
           "source": "holysee-jp2-1996-la-salette",
           "locus": "Lettre",
-          "excerpt": "le 150e anniversaire de l'apparition de la Sainte Vierge Marie dans ce site des Alpes"
+          "excerpt": "le 150e anniversaire de l'apparition de la Sainte Vierge Marie dans ce site des Alpes",
+          "excerptTranslation": {
+            "de": "der 150. Jahrestag der Erscheinung der allerseligsten Jungfrau Maria an diesem Ort in den Alpen",
+            "en": "the 150th anniversary of the apparition of the Blessed Virgin Mary at this site in the Alps"
+          }
         }
       }
     ]
@@ -289,7 +312,11 @@
         "citation": {
           "source": "etoilenotredame-pontmain",
           "locus": "Position de l'Église",
-          "excerpt": "Il reconnaissait l'authenticité de l'apparition, approuvait le culte de Notre Dame de l'Espérance de Pontmain"
+          "excerpt": "Il reconnaissait l'authenticité de l'apparition, approuvait le culte de Notre Dame de l'Espérance de Pontmain",
+          "excerptTranslation": {
+            "de": "Er erkannte die Echtheit der Erscheinung an und billigte die Verehrung Unserer Lieben Frau der Hoffnung von Pontmain",
+            "en": "He recognised the authenticity of the apparition and approved the veneration of Our Lady of Hope of Pontmain"
+          }
         }
       },
       {
@@ -309,7 +336,11 @@
         "citation": {
           "source": "vaticannews-2021-pontmain",
           "locus": "Artykuł",
-          "excerpt": "jedno z pięciu oficjalnie uznanych przez Kościół objawień Matki Bożej w tym kraju"
+          "excerpt": "jedno z pięciu oficjalnie uznanych przez Kościół objawień Matki Bożej w tym kraju",
+          "excerptTranslation": {
+            "de": "eine der fünf von der Kirche offiziell anerkannten Marienerscheinungen in diesem Land",
+            "en": "one of the five apparitions of the Mother of God officially recognised by the Church in this country"
+          }
         }
       }
     ]
@@ -360,7 +391,10 @@
         "citation": {
           "source": "knock-shrine-about",
           "locus": "Commission of Inquiry 1879",
-          "excerpt": "testimony of all, taken as a whole, was trustworthy and satisfactory"
+          "excerpt": "testimony of all, taken as a whole, was trustworthy and satisfactory",
+          "excerptTranslation": {
+            "de": "die Aussagen aller, als Ganzes genommen, waren glaubwürdig und zufriedenstellend"
+          }
         }
       },
       {
@@ -380,7 +414,10 @@
         "citation": {
           "source": "holysee-francis-2021-knock",
           "locus": "Video message",
-          "excerpt": "the apparition of 21 August 1879, when the Blessed Virgin Mary appeared to some villagers in Knock"
+          "excerpt": "the apparition of 21 August 1879, when the Blessed Virgin Mary appeared to some villagers in Knock",
+          "excerptTranslation": {
+            "de": "die Erscheinung vom 21. August 1879, als die allerseligste Jungfrau Maria einigen Dorfbewohnern in Knock erschien"
+          }
         }
       }
     ]
@@ -432,7 +469,10 @@
         "citation": {
           "source": "banneux-recognition",
           "locus": "Hirtenbrief vom 22.08.1949 / pastoral letter of 22 August 1949",
-          "excerpt": "we believe in conscience that we can and must recognize this reality without reserve"
+          "excerpt": "we believe in conscience that we can and must recognize this reality without reserve",
+          "excerptTranslation": {
+            "de": "wir glauben im Gewissen, dass wir diese Wirklichkeit ohne Vorbehalt anerkennen können und müssen"
+          }
         }
       },
       {
@@ -452,7 +492,10 @@
         "citation": {
           "source": "holysee-jp2-1999-banneux",
           "locus": "Nr. 1 / no. 1",
-          "excerpt": "Bishop Louis-Joseph Kerkhofs, your predecessor in the see of Liège, definitively recognized the reality of the apparitions"
+          "excerpt": "Bishop Louis-Joseph Kerkhofs, your predecessor in the see of Liège, definitively recognized the reality of the apparitions",
+          "excerptTranslation": {
+            "de": "Bischof Louis-Joseph Kerkhofs, Ihr Vorgänger auf dem Bischofssitz von Lüttich, hat die Wirklichkeit der Erscheinungen endgültig anerkannt"
+          }
         }
       }
     ]
@@ -504,7 +547,11 @@
         "citation": {
           "source": "holysee-press-2001-kibeho",
           "locus": "Déclaration",
-          "excerpt": "Oui, la Vierge Marie est apparue à Kibeho dans la journée du 28 Novembre 1981 et au cours des mois qui ont suivi."
+          "excerpt": "Oui, la Vierge Marie est apparue à Kibeho dans la journée du 28 Novembre 1981 et au cours des mois qui ont suivi.",
+          "excerptTranslation": {
+            "de": "Ja, die Jungfrau Maria ist am 28. November 1981 und in den folgenden Monaten in Kibeho erschienen.",
+            "en": "Yes, the Virgin Mary appeared at Kibeho on 28 November 1981 and during the months that followed."
+          }
         }
       }
     ]
@@ -561,7 +608,10 @@
         "citation": {
           "source": "ddf-2024-medjugorje-note",
           "locus": "Note, conclusion",
-          "excerpt": "the conditions are present to proceed with the determination of a Nihil obstat"
+          "excerpt": "the conditions are present to proceed with the determination of a Nihil obstat",
+          "excerptTranslation": {
+            "de": "die Voraussetzungen sind gegeben, um ein Nihil obstat zu erteilen"
+          }
         }
       }
     ]
@@ -623,7 +673,10 @@
         "citation": {
           "source": "holysee-juan-diego-biography",
           "locus": "Biographie / biography",
-          "excerpt": "the Blessed Mother appeared to him on Tepeyac Hill"
+          "excerpt": "the Blessed Mother appeared to him on Tepeyac Hill",
+          "excerptTranslation": {
+            "de": "die Muttergottes erschien ihm auf dem Hügel Tepeyac"
+          }
         }
       }
     ]
@@ -674,7 +727,10 @@
         "citation": {
           "source": "ddf-2024-maccio-letter",
           "locus": "Letter",
-          "excerpt": "receiving with this letter confirmation for the determination of the Nihil obstat proposed by you"
+          "excerpt": "receiving with this letter confirmation for the determination of the Nihil obstat proposed by you",
+          "excerptTranslation": {
+            "de": "mit diesem Schreiben erhalten Sie die Bestätigung des von Ihnen vorgeschlagenen Nihil obstat"
+          }
         }
       }
     ]
@@ -724,7 +780,10 @@
         "citation": {
           "source": "ddf-2024-placanica-letter",
           "locus": "Letter",
-          "excerpt": "this Dicastery confirms the Nihil Obstat determination that you have proposed"
+          "excerpt": "this Dicastery confirms the Nihil Obstat determination that you have proposed",
+          "excerptTranslation": {
+            "de": "dieses Dikasterium bestätigt das von Ihnen vorgeschlagene Nihil obstat"
+          }
         }
       }
     ]
@@ -781,7 +840,10 @@
         "citation": {
           "source": "ewtn-2016-legnica",
           "locus": "Statement of the bishop",
-          "excerpt": "has the hallmarks of a Eucharistic miracle"
+          "excerpt": "has the hallmarks of a Eucharistic miracle",
+          "excerptTranslation": {
+            "de": "trägt die Merkmale eines eucharistischen Wunders"
+          }
         }
       },
       {
@@ -801,7 +863,11 @@
         "citation": {
           "source": "vaticannews-2026-legnica",
           "locus": "Artykuł",
-          "excerpt": "zgodnie z zaleceniami Stolicy Apostolskiej, biskup legnicki polecił przygotowanie miejsca wystawienia Relikwii"
+          "excerpt": "zgodnie z zaleceniami Stolicy Apostolskiej, biskup legnicki polecił przygotowanie miejsca wystawienia Relikwii",
+          "excerptTranslation": {
+            "de": "gemäß den Empfehlungen des Apostolischen Stuhls ordnete der Bischof von Legnica an, einen Ort für die Ausstellung der Reliquie vorzubereiten",
+            "en": "in accordance with the recommendations of the Apostolic See, the Bishop of Legnica ordered a place to be prepared for displaying the relic"
+          }
         }
       }
     ]
@@ -852,7 +918,11 @@
         "citation": {
           "source": "vaticannews-2018-moriau",
           "locus": "Introduzione",
-          "excerpt": "il 70° miracolo riconosciuto al Santuario mariano"
+          "excerpt": "il 70° miracolo riconosciuto al Santuario mariano",
+          "excerptTranslation": {
+            "de": "das 70. anerkannte Wunder am Marienwallfahrtsort",
+            "en": "the 70th recognised miracle at the Marian shrine"
+          }
         }
       }
     ]
@@ -891,6 +961,9 @@
         "track": "cause_of_saints",
         "standing": "approved",
         "determination": "the miracle attributed to the intercession of Blessed Francisco Marto ... and Blessed Jacinta Marto",
+        "determinationTranslation": {
+          "de": "das Wunder, das der Fürsprache des seligen Francisco Marto … und der seligen Jacinta Marto zugeschrieben wird"
+        },
         "decidedOn": "2017-03-23",
         "authority": {
           "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
@@ -904,7 +977,10 @@
         "citation": {
           "source": "holysee-press-2017-03-23",
           "locus": "Promulgation of Decrees",
-          "excerpt": "the miracle attributed to the intercession of Blessed Francisco Marto, born on 11 June 1908 and died on 4 April 1919"
+          "excerpt": "the miracle attributed to the intercession of Blessed Francisco Marto, born on 11 June 1908 and died on 4 April 1919",
+          "excerptTranslation": {
+            "de": "das Wunder, das der Fürsprache des seligen Francisco Marto zugeschrieben wird, geboren am 11. Juni 1908 und gestorben am 4. April 1919"
+          }
         }
       }
     ],
@@ -960,7 +1036,11 @@
         "citation": {
           "source": "holysee-press-2013-07-05",
           "locus": "Promulgazione di Decreti",
-          "excerpt": "il miracolo, attribuito all'intercessione del Beato Giovanni Paolo II (Carlo Giuseppe Wojtyła), Sommo Pontefice"
+          "excerpt": "il miracolo, attribuito all'intercessione del Beato Giovanni Paolo II (Carlo Giuseppe Wojtyła), Sommo Pontefice",
+          "excerptTranslation": {
+            "de": "das Wunder, das der Fürsprache des seligen Johannes Paul II. (Karol Józef Wojtyła), Papst, zugeschrieben wird",
+            "en": "the miracle attributed to the intercession of Blessed John Paul II (Karol Józef Wojtyła), Supreme Pontiff"
+          }
         }
       }
     ],
@@ -1018,7 +1098,11 @@
         "citation": {
           "source": "holysee-press-2015-12-17",
           "locus": "Promulgazione di Decreti",
-          "excerpt": "il miracolo, attribuito all'intercessione della Beata Teresa di Calcutta (al secolo: Agnese Gonxha Bojaxhiu)"
+          "excerpt": "il miracolo, attribuito all'intercessione della Beata Teresa di Calcutta (al secolo: Agnese Gonxha Bojaxhiu)",
+          "excerptTranslation": {
+            "de": "das Wunder, das der Fürsprache der seligen Teresa von Kalkutta (bürgerlich: Agnes Gonxha Bojaxhiu) zugeschrieben wird",
+            "en": "the miracle attributed to the intercession of Blessed Teresa of Calcutta (born Agnes Gonxha Bojaxhiu)"
+          }
         }
       }
     ],
@@ -1075,7 +1159,10 @@
         "citation": {
           "source": "holysee-press-2024-05-23",
           "locus": "Promulgation of Decrees",
-          "excerpt": "the miracle attributed to the intercession of Blessed Carlo Acutis, lay faithful"
+          "excerpt": "the miracle attributed to the intercession of Blessed Carlo Acutis, lay faithful",
+          "excerptTranslation": {
+            "de": "das Wunder, das der Fürsprache des seligen Carlo Acutis, Laie, zugeschrieben wird"
+          }
         }
       }
     ],
@@ -1132,7 +1219,10 @@
         "citation": {
           "source": "vaticannews-2024-trevignano",
           "locus": "Article",
-          "excerpt": "the judgement of non-supernaturality ('constat de non supernaturalite')"
+          "excerpt": "the judgement of non-supernaturality ('constat de non supernaturalite')",
+          "excerptTranslation": {
+            "de": "das Urteil der Nicht-Übernatürlichkeit („constat de non supernaturalitate“)"
+          }
         }
       }
     ]
@@ -1183,7 +1273,10 @@
         "citation": {
           "source": "holysee-press-2019-02-13",
           "locus": "Promulgation of Decrees",
-          "excerpt": "the miracle attributed to the intercession of Blessed John Henry Newman, Cardinal of the Holy Roman Church"
+          "excerpt": "the miracle attributed to the intercession of Blessed John Henry Newman, Cardinal of the Holy Roman Church",
+          "excerptTranslation": {
+            "de": "das Wunder, das der Fürsprache des seligen John Henry Newman, Kardinal der Heiligen Römischen Kirche, zugeschrieben wird"
+          }
         }
       }
     ],
@@ -1239,7 +1332,11 @@
         "citation": {
           "source": "holysee-press-2018-03-07",
           "locus": "Promulgazione di Decreti",
-          "excerpt": "il miracolo, attribuito all’intercessione del Beato Paolo VI (Giovanni Battista Montini), Sommo Pontefice"
+          "excerpt": "il miracolo, attribuito all’intercessione del Beato Paolo VI (Giovanni Battista Montini), Sommo Pontefice",
+          "excerptTranslation": {
+            "de": "das Wunder, das der Fürsprache des seligen Paul VI. (Giovanni Battista Montini), Papst, zugeschrieben wird",
+            "en": "the miracle attributed to the intercession of Blessed Paul VI (Giovanni Battista Montini), Supreme Pontiff"
+          }
         }
       }
     ],
@@ -1290,7 +1387,11 @@
         "citation": {
           "source": "holysee-press-2018-03-07",
           "locus": "Promulgazione di Decreti",
-          "excerpt": "il miracolo, attribuito all’intercessione del Beato Oscar Arnolfo Romero Galdámez, Arcivescovo di San Salvador"
+          "excerpt": "il miracolo, attribuito all’intercessione del Beato Oscar Arnolfo Romero Galdámez, Arcivescovo di San Salvador",
+          "excerptTranslation": {
+            "de": "das Wunder, das der Fürsprache des seligen Óscar Arnulfo Romero Galdámez, Erzbischof von San Salvador, zugeschrieben wird",
+            "en": "the miracle attributed to the intercession of Blessed Óscar Arnulfo Romero Galdámez, Archbishop of San Salvador"
+          }
         }
       }
     ],
@@ -1347,7 +1448,10 @@
         "citation": {
           "source": "holysee-press-2020-05-27",
           "locus": "Promulgation of Decrees",
-          "excerpt": "the miracle attributed to the intercession of Blessed Charles de Foucauld (known as Charles of Jesus), diocesan priest;"
+          "excerpt": "the miracle attributed to the intercession of Blessed Charles de Foucauld (known as Charles of Jesus), diocesan priest;",
+          "excerptTranslation": {
+            "de": "das Wunder, das der Fürsprache des seligen Charles de Foucauld (genannt Karl von Jesus), Diözesanpriester, zugeschrieben wird"
+          }
         }
       }
     ],
@@ -1405,7 +1509,10 @@
         "citation": {
           "source": "holysee-jp2-2004-lanciano",
           "locus": "Nr. 2 / no. 2",
-          "excerpt": "custodian of two Eucharistic miracles"
+          "excerpt": "custodian of two Eucharistic miracles",
+          "excerptTranslation": {
+            "de": "Hüterin zweier eucharistischer Wunder"
+          }
         }
       }
     ]
@@ -1457,7 +1564,10 @@
         "citation": {
           "source": "holysee-benedikt-2010-11-17",
           "locus": "Generalaudienz / General Audience",
-          "excerpt": "the famous Corporal with the traces of the Eucharistic miracle which had occurred in Bolsena"
+          "excerpt": "the famous Corporal with the traces of the Eucharistic miracle which had occurred in Bolsena",
+          "excerptTranslation": {
+            "de": "das berühmte Korporale mit den Spuren des eucharistischen Wunders, das sich in Bolsena ereignet hatte"
+          }
         }
       }
     ]
@@ -1513,7 +1623,11 @@
         "citation": {
           "source": "holysee-press-2011-12-19",
           "locus": "Promulgazione di decreti",
-          "excerpt": "un miracolo, attribuito all'intercessione della Beata Caterina Tekakwitha, Laica"
+          "excerpt": "un miracolo, attribuito all'intercessione della Beata Caterina Tekakwitha, Laica",
+          "excerptTranslation": {
+            "de": "ein Wunder, das der Fürsprache der seligen Kateri Tekakwitha, Laiin, zugeschrieben wird",
+            "en": "a miracle attributed to the intercession of Blessed Kateri Tekakwitha, laywoman"
+          }
         }
       }
     ],
@@ -1571,7 +1685,11 @@
         "citation": {
           "source": "holysee-press-2011-12-19",
           "locus": "Promulgazione di decreti",
-          "excerpt": "un miracolo, attribuito all'intercessione della Beata Marianna (al secolo: Barbara Cope), Religiosa professa"
+          "excerpt": "un miracolo, attribuito all'intercessione della Beata Marianna (al secolo: Barbara Cope), Religiosa professa",
+          "excerptTranslation": {
+            "de": "ein Wunder, das der Fürsprache der seligen Marianne (bürgerlich: Barbara Cope), Ordensfrau, zugeschrieben wird",
+            "en": "a miracle attributed to the intercession of Blessed Marianne (born Barbara Cope), professed religious"
+          }
         }
       }
     ],
@@ -1632,7 +1750,10 @@
         "citation": {
           "source": "radiovaticana-2015-03-18",
           "locus": "Article",
-          "excerpt": "a miracle attributed to the intercession of Blessed Louis Martin"
+          "excerpt": "a miracle attributed to the intercession of Blessed Louis Martin",
+          "excerptTranslation": {
+            "de": "ein Wunder, das der Fürsprache des seligen Louis Martin zugeschrieben wird"
+          }
         }
       }
     ],
@@ -1694,7 +1815,10 @@
         "citation": {
           "source": "holysee-press-2024-11-25",
           "locus": "Promulgation of Decrees",
-          "excerpt": "the miracle attributed to the intercession of Blessed Pier Giorgio Frassati"
+          "excerpt": "the miracle attributed to the intercession of Blessed Pier Giorgio Frassati",
+          "excerptTranslation": {
+            "de": "das Wunder, das der Fürsprache des seligen Pier Giorgio Frassati zugeschrieben wird"
+          }
         }
       }
     ],
@@ -1757,7 +1881,10 @@
         "citation": {
           "source": "holysee-press-2020-06-19",
           "locus": "Promulgation of Decrees",
-          "excerpt": "the miracle attributed to the intercession of the venerable Servant of God José Gregorio Hernandez"
+          "excerpt": "the miracle attributed to the intercession of the venerable Servant of God José Gregorio Hernandez",
+          "excerptTranslation": {
+            "de": "das Wunder, das der Fürsprache des ehrwürdigen Dieners Gottes José Gregorio Hernández zugeschrieben wird"
+          }
         }
       }
     ],
@@ -1815,7 +1942,10 @@
         "citation": {
           "source": "ddf-2025-litmanova-letter",
           "locus": "Letter",
-          "excerpt": "proceed with the declaration of “nihil obstat” for the Marian devotion that arose on Mount Zvir"
+          "excerpt": "proceed with the declaration of “nihil obstat” for the Marian devotion that arose on Mount Zvir",
+          "excerptTranslation": {
+            "de": "das „Nihil obstat“ für die auf dem Berg Zvir entstandene Marienverehrung zu erklären"
+          }
         }
       }
     ]
@@ -1867,7 +1997,10 @@
         "citation": {
           "source": "ddf-2025-monte-s-onofrio-letter",
           "locus": "Letter",
-          "excerpt": "the determination proposed by the diocesan Ordinary (cf. Art. 20), which is that of prae oculis habeatur"
+          "excerpt": "the determination proposed by the diocesan Ordinary (cf. Art. 20), which is that of prae oculis habeatur",
+          "excerptTranslation": {
+            "de": "die vom Diözesanbischof vorgeschlagene Bestimmung (vgl. Art. 20), nämlich „prae oculis habeatur“"
+          }
         }
       }
     ]
@@ -1922,7 +2055,10 @@
         "citation": {
           "source": "ddf-2025-dozule-letter",
           "locus": "Letter",
-          "excerpt": "is to be regarded, definitively, as not supernatural in origin"
+          "excerpt": "is to be regarded, definitively, as not supernatural in origin",
+          "excerptTranslation": {
+            "de": "ist endgültig als nicht übernatürlichen Ursprungs anzusehen"
+          }
         }
       }
     ]
@@ -1978,7 +2114,11 @@
         "citation": {
           "source": "holysee-decretal-2009-damien",
           "locus": "Litterae decretales",
-          "excerpt": "Pro canonizatione sanatio demonstrata est dominae Audrey Toguchi, quae anno MCMXCVII evenit"
+          "excerpt": "Pro canonizatione sanatio demonstrata est dominae Audrey Toguchi, quae anno MCMXCVII evenit",
+          "excerptTranslation": {
+            "de": "Für die Heiligsprechung wurde die Heilung von Frau Audrey Toguchi nachgewiesen, die sich im Jahr 1997 ereignete",
+            "en": "For the canonisation, the healing of Mrs Audrey Toguchi, which occurred in 1997, was demonstrated"
+          }
         }
       }
     ],
@@ -2036,7 +2176,10 @@
         "citation": {
           "source": "holysee-biography-padre-pio",
           "locus": "Biographie / biography",
-          "excerpt": "On 20 December, in the presence of John Paul II, the Decree on the miracle was promulgated."
+          "excerpt": "On 20 December, in the presence of John Paul II, the Decree on the miracle was promulgated.",
+          "excerptTranslation": {
+            "de": "Am 20. Dezember wurde in Anwesenheit von Johannes Paul II. das Dekret über das Wunder veröffentlicht."
+          }
         }
       }
     ],
@@ -2094,7 +2237,11 @@
         "citation": {
           "source": "holysee-press-2003-12-20",
           "locus": "Promulgazione di decreti",
-          "excerpt": "un miracolo, attribuito all'intercessione della Beata GIANNA BERETTA MOLLA, Madre di famiglia,"
+          "excerpt": "un miracolo, attribuito all'intercessione della Beata GIANNA BERETTA MOLLA, Madre di famiglia,",
+          "excerptTranslation": {
+            "de": "ein Wunder, das der Fürsprache der seligen Gianna Beretta Molla, Familienmutter, zugeschrieben wird",
+            "en": "a miracle attributed to the intercession of Blessed Gianna Beretta Molla, mother of a family"
+          }
         }
       }
     ],
@@ -2151,7 +2298,11 @@
         "citation": {
           "source": "holysee-press-2016-01-22",
           "locus": "Promulgazione di decreti",
-          "excerpt": "il miracolo, attribuito all’intercessione del Beato Giuseppe Gabriele del Rosario Brochero, Sacerdote diocesano;"
+          "excerpt": "il miracolo, attribuito all’intercessione del Beato Giuseppe Gabriele del Rosario Brochero, Sacerdote diocesano;",
+          "excerptTranslation": {
+            "de": "das Wunder, das der Fürsprache des seligen José Gabriel del Rosario Brochero, Diözesanpriester, zugeschrieben wird",
+            "en": "the miracle attributed to the intercession of Blessed José Gabriel del Rosario Brochero, diocesan priest"
+          }
         }
       }
     ],
@@ -2208,7 +2359,11 @@
         "citation": {
           "source": "holysee-press-2016-01-22",
           "locus": "Promulgazione di decreti",
-          "excerpt": "il miracolo, attribuito all’intercessione del Beato Giuseppe Sánchez del Río, Laico, Martire;"
+          "excerpt": "il miracolo, attribuito all’intercessione del Beato Giuseppe Sánchez del Río, Laico, Martire;",
+          "excerptTranslation": {
+            "de": "das Wunder, das der Fürsprache des seligen José Sánchez del Río, Laie, Märtyrer, zugeschrieben wird",
+            "en": "the miracle attributed to the intercession of Blessed José Sánchez del Río, layman, martyr"
+          }
         }
       }
     ],
@@ -2265,7 +2420,10 @@
         "citation": {
           "source": "holysee-press-2016-03-04",
           "locus": "Miracles",
-          "excerpt": "Blessed Elisabeth of the Trinity (née Elisabeth Catez), French professed religious of the Order"
+          "excerpt": "Blessed Elisabeth of the Trinity (née Elisabeth Catez), French professed religious of the Order",
+          "excerptTranslation": {
+            "de": "die selige Elisabeth von der Dreifaltigkeit (geborene Elisabeth Catez), französische Ordensfrau des Ordens"
+          }
         }
       }
     ],
@@ -2322,7 +2480,10 @@
         "citation": {
           "source": "holysee-press-2019-05-14",
           "locus": "Promulgation of Decrees",
-          "excerpt": "the miracle, attributed to the intercession of Blessed Dulce Lopes Pontes (née Maria Rita), of the Congregation of the"
+          "excerpt": "the miracle, attributed to the intercession of Blessed Dulce Lopes Pontes (née Maria Rita), of the Congregation of the",
+          "excerptTranslation": {
+            "de": "das Wunder, das der Fürsprache der seligen Dulce Lopes Pontes (geborene Maria Rita) zugeschrieben wird, von der Kongregation der"
+          }
         }
       }
     ],
@@ -2373,7 +2534,10 @@
         "citation": {
           "source": "holysee-press-2019-01-15",
           "locus": "Promulgation of Decrees",
-          "excerpt": "the miracle attributed to the intercession of Blessed Marguerite Bays, virgin, of the Third Order of Saint Francis of Assisi"
+          "excerpt": "the miracle attributed to the intercession of Blessed Marguerite Bays, virgin, of the Third Order of Saint Francis of Assisi",
+          "excerptTranslation": {
+            "de": "das Wunder, das der Fürsprache der seligen Marguerite Bays, Jungfrau, aus dem Dritten Orden des heiligen Franz von Assisi, zugeschrieben wird"
+          }
         }
       }
     ],

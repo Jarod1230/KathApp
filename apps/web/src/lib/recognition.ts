@@ -123,16 +123,3 @@ export function languageName(code: string | null | undefined, uiLocale: string):
     return null;
   }
 }
-
-/**
- * True when the recorded decision is already part of the quoted excerpt, so
- * the page need not print the same words twice.
- */
-export function determinationInExcerpt(
-  determination: string | null,
-  excerpt: string | null | undefined,
-): boolean {
-  if (!determination || !excerpt) return false;
-  const norm = (s: string) => s.toLowerCase().replace(/\s+/g, ' ').trim();
-  return norm(excerpt).includes(norm(determination));
-}

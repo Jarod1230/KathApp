@@ -68,3 +68,31 @@ Feld, sondern nur im Zitat.
 - Kuratierte Daten: alle 47 Anerkennungen haben eine Erklärung.
 - Die Wunderliste und die Karte zeigen weiter nur den Stand; die Erklärung
   gehört auf die Detailseite.
+
+## Nachtrag 2026-12-12 — Übersetzung der Zitate, Liste ohne Zitat
+
+Rückmeldung des Maintainers zu den zwei offenen Gestaltungsfragen (die
+Entscheidung hat er dem Agenten überlassen):
+
+1. **Wunderliste ohne Originalzitat.** Die Karten der Wunderliste zeigen nur
+   noch Stand und Stufe. Das Zitat steht auf der Detailseite.
+2. **Übersetzung unter jedem fremdsprachigen Zitat** des kirchlichen Stands,
+   dezent und gekennzeichnet als „Übersetzung (sinngemäß)“. Das Original bleibt
+   maßgeblich und steht darüber.
+   - `CitationView.excerptTranslation` (optional) und
+     `RecognitionView.determinationTranslation` (`string | null`), gespeichert
+     als `Translation` (Entität `citation` bzw. `recognition`, Felder
+     `excerptTranslation` bzw. `determinationTranslation`). Additiv, keine
+     Migration.
+   - **Nur in der genau angefragten Sprache**, ohne Fallback-Kette: sonst
+     erschiene auf der englischen Seite eine „Übersetzung“ eines englischen
+     Zitats ins Deutsche.
+   - Im kuratierten Import Pflicht für jede Oberflächensprache, in der die
+     Quelle nicht geschrieben ist, und verboten in ihrer eigenen Sprache. Die
+     Formel der Entscheidung braucht eine Übersetzung nur, wenn die Seite sie
+     druckt, also wenn sie nicht im Zitat steht (`determinationInExcerpt`,
+     jetzt in `packages/shared`, damit Import und Oberfläche dieselbe Regel
+     nutzen).
+   - Vorerst nur für die Belege des kirchlichen Stands. Die übrigen
+     Belegstellen (Wunder, Heilige) können das Feld später bekommen; die
+     Oberfläche zeigt es dann ohne weitere Änderung.

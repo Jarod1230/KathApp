@@ -313,7 +313,6 @@ function MiracleList({
                   variant="pill"
                   standing={item.standing}
                   level={item.approvalLevel}
-                  determination={item.determination}
                 />
                 <span className="font-display text-[1.75rem] font-semibold leading-tight text-text">
                   {item.label}

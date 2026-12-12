@@ -1,4 +1,4 @@
-import { Injectable, NotFoundException } from '@nestjs/common';
+import { Injectable, NotFoundException } from "@nestjs/common";
 import {
   EDGE_ENDPOINT_KINDS,
   type CitationView,
@@ -13,26 +13,26 @@ import {
   type RecognitionView,
   type ResolvedTranslationField,
   type SourceUsage,
-} from '@kathapp/shared';
+} from "@kathapp/shared";
 import {
   EntityType,
   EdgeType as PrismaEdgeType,
   PublishStatus,
-} from '@prisma/client';
-import { PrismaService } from '../prisma/prisma.service';
-import { normalizeContentLocale, pickLocaleValue } from './locale.util';
-import { ImagesService } from './images.service';
+} from "@prisma/client";
+import { PrismaService } from "../prisma/prisma.service";
+import { normalizeContentLocale, pickLocaleValue } from "./locale.util";
+import { ImagesService } from "./images.service";
 
 const LABEL_FIELD: Record<PublicEntityKind, string> = {
-  saint: 'name',
-  miracle: 'title',
-  source: 'title',
+  saint: "name",
+  miracle: "title",
+  source: "title",
 };
 
 const BODY_FIELD: Record<PublicEntityKind, string> = {
-  saint: 'shortBio',
-  miracle: 'summary',
-  source: 'notes',
+  saint: "shortBio",
+  miracle: "summary",
+  source: "notes",
 };
 
 function iso(d: Date | null | undefined): string | null {
@@ -127,7 +127,7 @@ export class EntitiesService {
       entityType: kind,
       id,
       locale,
-      status: 'published',
+      status: "published",
       label: labelPick?.value ?? id,
       body: bodyPick?.value ?? null,
       translations: [...resolvedFields.values()],
@@ -135,11 +135,11 @@ export class EntitiesService {
       edges,
     };
 
-    if (kind === 'saint' || kind === 'miracle') {
+    if (kind === "saint" || kind === "miracle") {
       base.images = await this.images.imagesOf(kind, id, locale);
     }
 
-    if (kind === 'saint' && 'slug' in entity) {
+    if (kind === "saint" && "slug" in entity) {
       base.saint = {
         id: entity.id,
         status: entity.status,
@@ -151,8 +151,9 @@ export class EntitiesService {
         updatedAt: entity.updatedAt.toISOString(),
         deletedAt: iso(entity.deletedAt),
       };
-    } else if (kind === 'miracle' && 'approxDate' in entity) {
-      const latitude = entity.latitude === null ? null : Number(entity.latitude);
+    } else if (kind === "miracle" && "approxDate" in entity) {
+      const latitude =
+        entity.latitude === null ? null : Number(entity.latitude);
       const longitude =
         entity.longitude === null ? null : Number(entity.longitude);
       const precision = entity.locationPrecision as LocationPrecision | null;
@@ -173,9 +174,9 @@ export class EntitiesService {
           ? { latitude, longitude, precision }
           : null;
       base.placeName =
-        pickLocaleValue(translations, 'placeName', locale)?.value ?? null;
+        pickLocaleValue(translations, "placeName", locale)?.value ?? null;
       base.recognitions = await this.loadRecognitions(id, locale);
-    } else if (kind === 'source' && 'language' in entity) {
+    } else if (kind === "source" && "language" in entity) {
       base.source = {
         id: entity.id,
         status: entity.status,
@@ -200,8 +201,8 @@ export class EntitiesService {
       status: PublishStatus.published,
       deletedAt: null,
     };
-    if (kind === 'saint') return this.prisma.saint.findFirst({ where });
-    if (kind === 'miracle') return this.prisma.miracle.findFirst({ where });
+    if (kind === "saint") return this.prisma.saint.findFirst({ where });
+    if (kind === "miracle") return this.prisma.miracle.findFirst({ where });
     return this.prisma.source.findFirst({ where });
   }
 
@@ -222,7 +223,7 @@ export class EntitiesService {
         source: { deletedAt: null, status: PublishStatus.published },
       },
       include: { source: true },
-      orderBy: { createdAt: 'asc' },
+      orderBy: { createdAt: "asc" },
     });
     if (rows.length === 0) return [];
 
@@ -278,7 +279,7 @@ export class EntitiesService {
         },
       },
       include: { citation: { include: { source: true } } },
-      orderBy: [{ createdAt: 'desc' }, { id: 'desc' }],
+      orderBy: [{ createdAt: "desc" }, { id: "desc" }],
     });
     if (rows.length === 0) return [];
 
@@ -297,6 +298,27 @@ export class EntitiesService {
       }),
     ]);
     const authorityRows = groupByEntity(authorities);
+    // ADR 0012 (Nachtrag): translations of a quote are read in the exact
+    // locale only. The fallback chain would "translate" an English quote into
+    // English on an English page.
+    const citationTranslations = groupByEntity(
+      await this.prisma.translation.findMany({
+        where: {
+          deletedAt: null,
+          entityType: EntityType.citation,
+          entityId: { in: rows.map((row) => row.citationId) },
+          field: "excerptTranslation",
+          locale,
+        },
+        select: { entityId: true, locale: true, field: true, value: true },
+      }),
+    );
+    const exact = (
+      rowsOf: { locale: string; field: string; value: string }[] | undefined,
+      field: string,
+    ) =>
+      rowsOf?.find((t) => t.locale === locale && t.field === field)?.value ??
+      null;
 
     return rows.map((row) => {
       const c = row.citation;
@@ -307,12 +329,20 @@ export class EntitiesService {
         determination: row.determination,
         decidedOn: row.decidedOn,
         authority:
-          pickLocaleValue(authorityRows.get(row.id) ?? [], 'authority', locale)
+          pickLocaleValue(authorityRows.get(row.id) ?? [], "authority", locale)
             ?.value ?? null,
         explanation:
-          pickLocaleValue(authorityRows.get(row.id) ?? [], 'explanation', locale)
-            ?.value ?? null,
-        authorityLevel: (row.authorityLevel as RecognitionAuthority | null) ?? null,
+          pickLocaleValue(
+            authorityRows.get(row.id) ?? [],
+            "explanation",
+            locale,
+          )?.value ?? null,
+        determinationTranslation: exact(
+          authorityRows.get(row.id),
+          "determinationTranslation",
+        ),
+        authorityLevel:
+          (row.authorityLevel as RecognitionAuthority | null) ?? null,
         citation: {
           id: c.id,
           sourceId: c.sourceId,
@@ -334,6 +364,10 @@ export class EntitiesService {
             status: c.source.status,
           },
           sourceTitle: titles.get(c.sourceId) ?? null,
+          excerptTranslation: exact(
+            citationTranslations.get(c.id),
+            "excerptTranslation",
+          ),
         },
       };
     });
@@ -358,7 +392,7 @@ export class EntitiesService {
           entityType: { in: [EntityType.saint, EntityType.miracle] },
           entityId: { not: null },
         },
-        orderBy: { createdAt: 'asc' },
+        orderBy: { createdAt: "asc" },
       }),
       this.prisma.recognition.findMany({
         where: {
@@ -367,7 +401,7 @@ export class EntitiesService {
           citation: { sourceId, deletedAt: null },
         },
         include: { citation: true },
-        orderBy: { createdAt: 'asc' },
+        orderBy: { createdAt: "asc" },
       }),
     ]);
 
@@ -391,14 +425,14 @@ export class EntitiesService {
       }),
     ]);
     const published = new Set([
-      ...saints.map((s) => refKey('saint', s.id)),
-      ...miracles.map((m) => refKey('miracle', m.id)),
+      ...saints.map((s) => refKey("saint", s.id)),
+      ...miracles.map((m) => refKey("miracle", m.id)),
     ]);
 
-    const usages: Omit<SourceUsage, 'label'>[] = [];
+    const usages: Omit<SourceUsage, "label">[] = [];
     for (const c of direct) {
       const entityType =
-        c.entityType === EntityType.saint ? 'saint' : 'miracle';
+        c.entityType === EntityType.saint ? "saint" : "miracle";
       if (!published.has(refKey(entityType, c.entityId!))) continue;
       usages.push({
         entityType,
@@ -409,9 +443,9 @@ export class EntitiesService {
       });
     }
     for (const r of recognitions) {
-      if (!published.has(refKey('miracle', r.miracleId))) continue;
+      if (!published.has(refKey("miracle", r.miracleId))) continue;
       usages.push({
-        entityType: 'miracle',
+        entityType: "miracle",
         id: r.miracleId,
         locus: r.citation.locus,
         excerpt: r.citation.excerpt,
@@ -426,12 +460,12 @@ export class EntitiesService {
         OR: [
           {
             entityType: EntityType.saint,
-            field: 'name',
+            field: "name",
             entityId: { in: saints.map((s) => s.id) },
           },
           {
             entityType: EntityType.miracle,
-            field: 'title',
+            field: "title",
             entityId: { in: miracles.map((m) => m.id) },
           },
         ],
@@ -455,7 +489,7 @@ export class EntitiesService {
     return usages
       .map((u) => {
         const rows = byOwner.get(refKey(u.entityType, u.id)) ?? [];
-        const field = u.entityType === 'saint' ? 'name' : 'title';
+        const field = u.entityType === "saint" ? "name" : "title";
         return {
           ...u,
           label: pickLocaleValue(rows, field, locale)?.value ?? u.id,
@@ -485,7 +519,11 @@ export class EntitiesService {
     const grouped = groupByEntity(rows);
     const titles = new Map<string, string>();
     for (const sourceId of sourceIds) {
-      const picked = pickLocaleValue(grouped.get(sourceId) ?? [], 'title', locale);
+      const picked = pickLocaleValue(
+        grouped.get(sourceId) ?? [],
+        "title",
+        locale,
+      );
       if (picked) titles.set(sourceId, picked.value);
     }
     return titles;
@@ -498,7 +536,7 @@ export class EntitiesService {
   ): Promise<EdgeChip[]> {
     const edges = await this.prisma.edge.findMany({
       where: { deletedAt: null, OR: [{ fromId: id }, { toId: id }] },
-      orderBy: { createdAt: 'asc' },
+      orderBy: { createdAt: "asc" },
     });
 
     const candidates = edges
@@ -559,11 +597,17 @@ export class EntitiesService {
         deletedAt: null,
       };
       const rows =
-        kind === 'saint'
+        kind === "saint"
           ? await this.prisma.saint.findMany({ where, select: { id: true } })
-          : kind === 'miracle'
-            ? await this.prisma.miracle.findMany({ where, select: { id: true } })
-            : await this.prisma.source.findMany({ where, select: { id: true } });
+          : kind === "miracle"
+            ? await this.prisma.miracle.findMany({
+                where,
+                select: { id: true },
+              })
+            : await this.prisma.source.findMany({
+                where,
+                select: { id: true },
+              });
       for (const row of rows) found.add(refKey(kind, row.id));
     }
     return found;
