@@ -463,6 +463,46 @@ export const RECOGNITION_STANDINGS: readonly RecognitionStanding[] = [
 ] as const;
 
 /**
+ * Who made or confirmed the decision a Recognition records (ADR 0011).
+ * `holy_see`: the Pope or a Dicastery, including a bishop's determination
+ * that the Dicastery confirmed. `diocesan`: the diocesan bishop alone.
+ */
+export type RecognitionAuthority = 'holy_see' | 'diocesan';
+
+export const RECOGNITION_AUTHORITIES: readonly RecognitionAuthority[] = [
+  'holy_see',
+  'diocesan',
+] as const;
+
+/**
+ * Sub-level of an approved miracle, highest first (ADR 0011):
+ * `cause_of_saints` (a miracle approved for a beatification or
+ * canonization), `holy_see` (Pope or Holy See), `diocesan` (bishop only).
+ */
+export type ApprovalLevel = 'cause_of_saints' | RecognitionAuthority;
+
+export const APPROVAL_LEVELS: readonly ApprovalLevel[] = [
+  'cause_of_saints',
+  'holy_see',
+  'diocesan',
+] as const;
+
+/**
+ * The approval level of a recognition, or null when it is not an approval
+ * or its authority is not recorded. A cause of saints is always decided by
+ * the Holy See, so the track alone decides there.
+ */
+export function approvalLevelOf(recognition: {
+  track: RecognitionTrack;
+  standing: RecognitionStanding;
+  authorityLevel?: RecognitionAuthority | null;
+}): ApprovalLevel | null {
+  if (recognition.standing !== 'approved') return null;
+  if (recognition.track === 'cause_of_saints') return 'cause_of_saints';
+  return recognition.authorityLevel ?? null;
+}
+
+/**
  * Filter value for "no published recognition". Not stored anywhere: the
  * absence of a backed decision is shown as unknown, never as a fact.
  */
@@ -477,6 +517,8 @@ export interface Recognition extends Timestamps {
   standing: RecognitionStanding;
   determination?: string | null;
   decidedOn?: string | null;
+  /** Null: not recorded (ADR 0011). */
+  authorityLevel?: RecognitionAuthority | null;
   citationId: string;
 }
 
@@ -489,6 +531,8 @@ export interface RecognitionView {
   decidedOn: string | null;
   /** Deciding authority, resolved through the content-locale fallback. */
   authority: string | null;
+  /** Level of that authority, or null when not recorded (ADR 0011). */
+  authorityLevel: RecognitionAuthority | null;
   citation: CitationView;
 }
 
@@ -593,6 +637,8 @@ export interface MiraclePoint {
   precision: LocationPrecision;
   /** Null: no published, backed recognition. Shown as unknown. */
   standing: RecognitionStanding | null;
+  /** Set only when standing is approved and the level is known (ADR 0011). */
+  approvalLevel: ApprovalLevel | null;
   /** Title image (ADR 0007), or null. */
   image: ImageView | null;
 }
@@ -619,6 +665,8 @@ export interface MiracleListItem {
   countryCode: string | null;
   location: MiracleLocation | null;
   standing: RecognitionStanding | null;
+  /** Set only when standing is approved and the level is known (ADR 0011). */
+  approvalLevel: ApprovalLevel | null;
   determination: string | null;
   /** Title image (ADR 0007), or null. */
   image: ImageView | null;
@@ -628,6 +676,8 @@ export interface MiracleListResponse {
   locale: ContentLocale;
   q: string;
   standing: StandingFilter[];
+  /** Narrows `approved` to these levels; empty = all levels (ADR 0011). */
+  level: ApprovalLevel[];
   country: string | null;
   items: MiracleListItem[];
   total: number;
@@ -665,6 +715,8 @@ export interface SuggestionRecognitionPayloadV1 {
   standing: RecognitionStanding;
   determination?: string | null;
   decidedOn?: string | null;
+  /** Who decided or confirmed (ADR 0011). Optional; null = not recorded. */
+  authorityLevel?: RecognitionAuthority | null;
   status?: PublishStatus;
   /** Either a new citation… */
   citation?: SuggestionCitationInputV1;

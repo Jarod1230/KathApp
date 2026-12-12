@@ -1601,6 +1601,7 @@
                           "determination",
                           "decidedOn",
                           "authority",
+                          "authorityLevel",
                           "citation"
                         ],
                         "properties": {
@@ -1640,6 +1641,17 @@
                             "type": [
                               "string",
                               "null"
+                            ]
+                          },
+                          "authorityLevel": {
+                            "type": [
+                              "string",
+                              "null"
+                            ],
+                            "enum": [
+                              "holy_see",
+                              "diocesan",
+                              null
                             ]
                           },
                           "citation": {
@@ -1963,6 +1975,13 @@
             "in": "query",
             "description": "Repeatable or comma-separated: under_examination | approved | cautioned | not_approved | unknown",
             "schema": {}
+          },
+          {
+            "name": "level",
+            "required": false,
+            "in": "query",
+            "description": "Repeatable or comma-separated: cause_of_saints | holy_see | diocesan. Narrows `approved` to these approval levels; without `standing` it selects approved miracles of these levels (ADR 0011).",
+            "schema": {}
           }
         ],
         "responses": {
@@ -1977,6 +1996,7 @@
                     "locale",
                     "q",
                     "standing",
+                    "level",
                     "country",
                     "items",
                     "total",
@@ -2003,6 +2023,17 @@
                         ]
                       }
                     },
+                    "level": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "enum": [
+                          "cause_of_saints",
+                          "holy_see",
+                          "diocesan"
+                        ]
+                      }
+                    },
                     "country": {
                       "type": [
                         "string",
@@ -2023,6 +2054,7 @@
                           "countryCode",
                           "location",
                           "standing",
+                          "approvalLevel",
                           "determination",
                           "image"
                         ],
@@ -2104,6 +2136,18 @@
                               "approved",
                               "cautioned",
                               "not_approved",
+                              null
+                            ]
+                          },
+                          "approvalLevel": {
+                            "type": [
+                              "string",
+                              "null"
+                            ],
+                            "enum": [
+                              "cause_of_saints",
+                              "holy_see",
+                              "diocesan",
                               null
                             ]
                           },
@@ -2267,6 +2311,13 @@
             "in": "query",
             "description": "Repeatable or comma-separated: under_examination | approved | cautioned | not_approved | unknown",
             "schema": {}
+          },
+          {
+            "name": "level",
+            "required": false,
+            "in": "query",
+            "description": "Repeatable or comma-separated: cause_of_saints | holy_see | diocesan. Narrows `approved` to these approval levels; without `standing` it selects approved miracles of these levels (ADR 0011).",
+            "schema": {}
           }
         ],
         "responses": {
@@ -2301,6 +2352,7 @@
                           "longitude",
                           "precision",
                           "standing",
+                          "approvalLevel",
                           "image"
                         ],
                         "properties": {
@@ -2345,6 +2397,18 @@
                               "approved",
                               "cautioned",
                               "not_approved",
+                              null
+                            ]
+                          },
+                          "approvalLevel": {
+                            "type": [
+                              "string",
+                              "null"
+                            ],
+                            "enum": [
+                              "cause_of_saints",
+                              "holy_see",
+                              "diocesan",
                               null
                             ]
                           },
@@ -2941,6 +3005,7 @@
                           "determination",
                           "decidedOn",
                           "authority",
+                          "authorityLevel",
                           "citation"
                         ],
                         "properties": {
@@ -2980,6 +3045,17 @@
                             "type": [
                               "string",
                               "null"
+                            ]
+                          },
+                          "authorityLevel": {
+                            "type": [
+                              "string",
+                              "null"
+                            ],
+                            "enum": [
+                              "holy_see",
+                              "diocesan",
+                              null
                             ]
                           },
                           "citation": {
@@ -3720,6 +3796,7 @@
                           "determination",
                           "decidedOn",
                           "authority",
+                          "authorityLevel",
                           "citation"
                         ],
                         "properties": {
@@ -3759,6 +3836,17 @@
                             "type": [
                               "string",
                               "null"
+                            ]
+                          },
+                          "authorityLevel": {
+                            "type": [
+                              "string",
+                              "null"
+                            ],
+                            "enum": [
+                              "holy_see",
+                              "diocesan",
+                              null
                             ]
                           },
                           "citation": {

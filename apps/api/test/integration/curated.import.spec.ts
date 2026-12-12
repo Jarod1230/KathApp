@@ -50,6 +50,7 @@ function stub(): CuratedDataset {
             track: 'other',
             standing: 'under_examination',
             authority: { de: 'Test-Instanz', en: 'Test authority' },
+            authorityLevel: 'diocesan',
             citation: { source: 'stub-source', locus: 'p. 3' },
           },
           {
@@ -57,6 +58,7 @@ function stub(): CuratedDataset {
             standing: 'approved',
             determination: 'stub determination',
             authority: { de: 'Test-Instanz', en: 'Test authority' },
+            authorityLevel: 'diocesan',
             citation: { source: 'stub-source', locus: 'p. 4' },
           },
         ],

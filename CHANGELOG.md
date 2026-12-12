@@ -16,6 +16,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- **Filter „Anerkannt“ nach Stufe (ADR 0011).** Unter „Anerkannt“ lässt sich jetzt wählen, wer anerkannt hat: Selig-/Heiligsprechung (Dekret, vom Papst bestätigt), Papst / Vatikan oder nur der Bischof. Listen, Karte und Detailseiten schreiben die Stufe an den Stand („Anerkannt · Papst / Vatikan“). Neues Feld `authorityLevel` an jeder Anerkennung, im kuratierten Datensatz Pflicht; alle 40 Wunder sind eingeordnet. API: Filter `level`, Feld `approvalLevel`.
 - **Heiligsprechungen vom 13.10.2019:** Irmã Dulce (der blinde Dirigent José Maurício Moreira sieht wieder, Salvador) und Marguerite Bays (Kind überlebt unter einem Traktor, Schweiz), jeweils mit Dekret-Bulletin des Presseamts.
 - **Impressum und Datenschutz ausformuliert:** Hoster Hetzner Online GmbH mit AV-Vertrag, Platzhalter in eckigen Klammern für die Betreiberangaben (Seiten zeigen „Angaben fehlen noch“, bis sie ersetzt sind). Domain `kath.club` in `deploy/.env.example`.
 - **Heiligsprechungen vom 16.10.2016:** José Gabriel Brochero (Heilung Camila Brusotti, San Juan), José Sánchez del Río (Heilung Ximena Magallón, Sahuayo) und Elisabeth von der Dreifaltigkeit (Heilung Marie-Paul Stevens), jeweils mit Dekret-Bulletin des Presseamts.

@@ -18,6 +18,11 @@ const FILTER_QUERIES = [
     description:
       'Repeatable or comma-separated: under_examination | approved | cautioned | not_approved | unknown',
   },
+  {
+    name: 'level',
+    description:
+      'Repeatable or comma-separated: cause_of_saints | holy_see | diocesan. Narrows `approved` to these approval levels; without `standing` it selects approved miracles of these levels (ADR 0011).',
+  },
   { name: 'country', description: 'ISO 3166-1 alpha-2' },
   { name: 'bbox', description: 'west,south,east,north (WGS 84). Malformed values are ignored.' },
 ] as const;
@@ -59,6 +64,7 @@ export class MiraclesController {
     @Query('locale') locale?: string,
     @Query('q') q?: string,
     @Query('standing') standing?: string | string[],
+    @Query('level') level?: string | string[],
     @Query('country') country?: string,
     @Query('bbox') bbox?: string,
     @Query('hasLocation') hasLocation?: string,
@@ -69,6 +75,7 @@ export class MiraclesController {
       locale,
       q,
       standing,
+      level,
       country,
       bbox,
       hasLocation,
@@ -88,10 +95,11 @@ export class MiraclesController {
     @Query('locale') locale?: string,
     @Query('q') q?: string,
     @Query('standing') standing?: string | string[],
+    @Query('level') level?: string | string[],
     @Query('country') country?: string,
     @Query('bbox') bbox?: string,
   ): Promise<MiraclePointsResponse> {
-    return this.directory.miraclePoints({ locale, q, standing, country, bbox });
+    return this.directory.miraclePoints({ locale, q, standing, level, country, bbox });
   }
 
   @Get(':id')

@@ -6,6 +6,8 @@ import {
   STANDING_FILTERS,
   markerShape,
   standingKey,
+  levelsFromParam,
+  levelsToParam,
   standingsFromParam,
   standingsToParam,
 } from '../src/lib/recognition';
@@ -93,5 +95,21 @@ describe('tileConfig', () => {
 
   it('ignores a blank URL', () => {
     expect(tileConfig({ VITE_MAP_TILE_URL: '  ' })).toBeNull();
+  });
+});
+
+describe('approval level helpers (ADR 0011)', () => {
+  it('keeps known levels in level order, whatever order they come in', () => {
+    expect(levelsFromParam('diocesan,bogus,cause_of_saints, holy_see')).toEqual([
+      'cause_of_saints',
+      'holy_see',
+      'diocesan',
+    ]);
+    expect(levelsFromParam(undefined)).toEqual([]);
+  });
+
+  it('writes nothing for no level', () => {
+    expect(levelsToParam([])).toBeUndefined();
+    expect(levelsToParam(['diocesan', 'holy_see'])).toBe('holy_see,diocesan');
   });
 });

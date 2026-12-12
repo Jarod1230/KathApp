@@ -71,6 +71,12 @@ enum RecognitionStanding {
   not_approved
 }
 
+/// ADR 0011: who made or confirmed a recognition's decision.
+enum RecognitionAuthority {
+  holy_see
+  diocesan
+}
+
 /// Contract-v1 edge kinds. fromId/toId follow type-name order
 /// (saint_miracle → fromId=Saint, toId=Miracle).
 enum EdgeType {
@@ -136,6 +142,8 @@ model Recognition {
   determination String?
   /// Free text like Miracle.approxDate: historical dates are often imprecise.
   decidedOn     String?
+  /// ADR 0011. Null: not recorded.
+  authorityLevel RecognitionAuthority?
   citationId    String
   citation      Citation            @relation(fields: [citationId], references: [id])
   createdAt     DateTime            @default(now())

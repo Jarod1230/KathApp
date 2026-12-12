@@ -5,13 +5,21 @@ import { keepPreviousData, useQuery } from '@tanstack/react-query';
 import { useTranslation } from 'react-i18next';
 import {
   formatBoundingBox,
+  type ApprovalLevel,
   type BoundingBox,
   type StandingFilter,
 } from '@kathapp/shared';
-import { IconClose, IconList, IconSearch, ImageThumb, StandingDot } from '../components';
+import {
+  ApprovalLevelChips,
+  IconClose,
+  IconList,
+  IconSearch,
+  ImageThumb,
+  StandingDot,
+} from '../components';
 import { MiracleMap } from '../components/MiracleMap';
 import { miraclePoints } from '../lib/api';
-import { STANDING_FILTERS } from '../lib/recognition';
+import { STANDING_FILTERS, levelsToParam } from '../lib/recognition';
 
 /**
  * The start page is the map: full screen under the header, with a search and
@@ -26,14 +34,17 @@ export function HomePage() {
 
   const [q, setQ] = useState('');
   const [standing, setStanding] = useState<StandingFilter[]>([]);
+  const [level, setLevel] = useState<ApprovalLevel[]>([]);
+  // Levels narrow "approved" only; without it they would filter nothing.
+  const activeLevel = standing.includes('approved') ? level : [];
   const [box, setBox] = useState<BoundingBox | null>(null);
   const [listOpen, setListOpen] = useState(false);
   const bbox = box ? formatBoundingBox(box) : undefined;
 
   const query = useQuery({
-    queryKey: ['miracle-points', 'home', q, standing, locale, bbox],
+    queryKey: ['miracle-points', 'home', q, standing, activeLevel, locale, bbox],
     queryFn: () =>
-      miraclePoints({ q: q || undefined, standing, locale, bbox }),
+      miraclePoints({ q: q || undefined, standing, level: activeLevel, locale, bbox }),
     placeholderData: keepPreviousData,
   });
   const points = useMemo(() => query.data?.items ?? [], [query.data]);
@@ -45,6 +56,13 @@ export function HomePage() {
 
   function toggle(value: StandingFilter) {
     setStanding((current) =>
+      current.includes(value) ? current.filter((v) => v !== value) : [...current, value],
+    );
+    if (value === 'approved') setLevel([]);
+  }
+
+  function toggleLevel(value: ApprovalLevel) {
+    setLevel((current) =>
       current.includes(value) ? current.filter((v) => v !== value) : [...current, value],
     );
   }
@@ -90,6 +108,7 @@ export function HomePage() {
                   <span className="font-serif font-semibold leading-snug text-text">{p.label}</span>
                   <span className="text-[0.8125rem] text-muted">
                     {te(`standing.${p.standing ?? 'unknown'}`)}
+                    {p.approvalLevel ? ` · ${te(`level.${p.approvalLevel}`)}` : ''}
                     {p.placeName ? ` · ${p.placeName}` : ''}
                   </span>
                 </span>
@@ -111,6 +130,7 @@ export function HomePage() {
           search={{
             q: q || undefined,
             standing: standing.length ? standing.join(',') : undefined,
+            level: levelsToParam(activeLevel),
             country: undefined,
             offset: undefined,
             view: undefined,
@@ -193,6 +213,7 @@ export function HomePage() {
                 type="button"
                 onClick={() => {
                   setStanding([]);
+                  setLevel([]);
                   setQ('');
                 }}
                 className="inline-flex shrink-0 items-center gap-1.5 rounded-full px-3 py-1.5 text-sm font-medium text-muted hover:text-text"
@@ -202,6 +223,11 @@ export function HomePage() {
               </button>
             ) : null}
           </fieldset>
+          {standing.includes('approved') ? (
+            <div className="-mx-3 overflow-x-auto px-3 pb-1 md:mx-0 md:overflow-visible md:px-0">
+              <ApprovalLevelChips floating selected={level} onToggle={toggleLevel} />
+            </div>
+          ) : null}
         </div>
       </div>
 

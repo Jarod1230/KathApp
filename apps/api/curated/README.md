@@ -25,6 +25,10 @@ npm run import:curated -w @kathapp/api   # in DATABASE_URL schreiben (idempotent
 - Anerkennungen chronologisch eintragen; die letzte ist der aktuelle Stand und
   muss eine Quelle des Heiligen Stuhls (`*.va`) zitieren — der Stand wird aus
   Sicht des Vatikans gezeigt (ADR 0008, Nachtrag).
+- `authorityLevel` (Pflicht, ADR 0011): `holy_see`, wenn Papst, Kongregation
+  oder Dikasterium entschieden oder bestätigt haben, sonst `diocesan`.
+  Gemeint ist, wer entschieden hat, nicht wer berichtet. Ein
+  Heiligsprechungsverfahren ist immer `holy_see`.
 - Ohne belegte kirchliche Entscheidung: keine `recognitions` — die Seite
   zeigt dann „unbekannt“.
 - Koordinaten: derzeit aus GeoNames (über das npm-Paket `cities.json`,

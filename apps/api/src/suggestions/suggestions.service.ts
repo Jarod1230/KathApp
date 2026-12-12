@@ -17,6 +17,7 @@ import type {
 import {
   EDGE_ENDPOINT_KINDS,
   PUBLIC_ENTITY_KINDS,
+  RECOGNITION_AUTHORITIES,
   RECOGNITION_STANDINGS,
   RECOGNITION_TRACKS,
   validateLocationFields,
@@ -26,6 +27,7 @@ import {
   EdgeType as PrismaEdgeType,
   LocationPrecision,
   PublishStatus,
+  RecognitionAuthority,
   RecognitionStanding,
   RecognitionTrack,
   SuggestionStatus as PrismaSuggestionStatus,
@@ -505,6 +507,20 @@ export class SuggestionsService {
         `recognition standing must be one of ${RECOGNITION_STANDINGS.join('|')}`,
       );
     }
+    const authorityLevel = payload.authorityLevel ?? null;
+    if (
+      authorityLevel !== null &&
+      !(RECOGNITION_AUTHORITIES as readonly string[]).includes(authorityLevel)
+    ) {
+      throw new BadRequestException(
+        `recognition authorityLevel must be one of ${RECOGNITION_AUTHORITIES.join('|')}`,
+      );
+    }
+    if (payload.track === 'cause_of_saints' && authorityLevel === 'diocesan') {
+      throw new BadRequestException(
+        'a cause of saints is decided by the Holy See: authorityLevel cannot be diocesan',
+      );
+    }
     const miracle = await tx.miracle.count({
       where: { id: payload.miracleId, deletedAt: null },
     });
@@ -572,6 +588,7 @@ export class SuggestionsService {
         standing: payload.standing as RecognitionStanding,
         determination: payload.determination ?? null,
         decidedOn: payload.decidedOn ?? null,
+        authorityLevel: authorityLevel as RecognitionAuthority | null,
         citationId,
       },
     });

@@ -38,6 +38,7 @@
           "de": "Bischof von Tarbes (Mgr Laurence)",
           "en": "Bishop of Tarbes (Mgr Laurence)"
         },
+        "authorityLevel": "diocesan",
         "citation": {
           "source": "lourdes-recognition",
           "locus": "Hirtenbrief vom 18.01.1862 / pastoral letter of 18 January 1862",
@@ -53,6 +54,7 @@
           "de": "Papst Pius XII., Enzyklika „Le pèlerinage de Lourdes“",
           "en": "Pope Pius XII, encyclical “Le Pèlerinage de Lourdes”"
         },
+        "authorityLevel": "holy_see",
         "citation": {
           "source": "holysee-pius-xii-1957-lourdes",
           "locus": "Nr. 11 / no. 11",
@@ -109,6 +111,7 @@
           "de": "Bischof von Leiria (D. José Alves Correia da Silva)",
           "en": "Bishop of Leiria (D. José Alves Correia da Silva)"
         },
+        "authorityLevel": "diocesan",
         "citation": {
           "source": "fatima-first-bishop",
           "locus": "Carta pastoral sobre o culto de Nossa Senhora de Fátima",
@@ -124,6 +127,7 @@
           "de": "Kongregation für die Glaubenslehre",
           "en": "Congregation for the Doctrine of the Faith"
         },
+        "authorityLevel": "holy_see",
         "citation": {
           "source": "holysee-cdf-2000-message-fatima",
           "locus": "Theological commentary",
@@ -189,6 +193,7 @@
           "de": "Bischof von Grenoble (Mgr Philibert de Bruillard)",
           "en": "Bishop of Grenoble (Mgr Philibert de Bruillard)"
         },
+        "authorityLevel": "diocesan",
         "citation": {
           "source": "lasalette-history",
           "locus": "History",
@@ -204,6 +209,7 @@
           "de": "Papst Johannes Paul II., Brief an den Bischof von Grenoble",
           "en": "Pope John Paul II, letter to the Bishop of Grenoble"
         },
+        "authorityLevel": "holy_see",
         "citation": {
           "source": "holysee-jp2-1996-la-salette",
           "locus": "Lettre",
@@ -251,6 +257,7 @@
           "de": "Bischof von Laval (Mgr Casimir Wicart)",
           "en": "Bishop of Laval (Mgr Casimir Wicart)"
         },
+        "authorityLevel": "diocesan",
         "citation": {
           "source": "etoilenotredame-pontmain",
           "locus": "Position de l'Église",
@@ -266,6 +273,7 @@
           "de": "Vatican News (Medien des Heiligen Stuhls)",
           "en": "Vatican News (Holy See media)"
         },
+        "authorityLevel": "diocesan",
         "citation": {
           "source": "vaticannews-2021-pontmain",
           "locus": "Artykuł",
@@ -312,6 +320,7 @@
           "de": "Untersuchungskommission des Erzbischofs von Tuam (John MacHale), eingesetzt am 8. Oktober 1879",
           "en": "Commission of inquiry of the Archbishop of Tuam (John MacHale), set up on 8 October 1879"
         },
+        "authorityLevel": "diocesan",
         "citation": {
           "source": "knock-shrine-about",
           "locus": "Commission of Inquiry 1879",
@@ -327,6 +336,7 @@
           "de": "Papst Franziskus, Videobotschaft zur Erhebung zum internationalen Heiligtum",
           "en": "Pope Francis, video message on the elevation to an International Shrine"
         },
+        "authorityLevel": "holy_see",
         "citation": {
           "source": "holysee-francis-2021-knock",
           "locus": "Video message",
@@ -374,6 +384,7 @@
           "de": "Bischof von Lüttich (Mgr Louis-Joseph Kerkhofs)",
           "en": "Bishop of Liège (Mgr Louis-Joseph Kerkhofs)"
         },
+        "authorityLevel": "diocesan",
         "citation": {
           "source": "banneux-recognition",
           "locus": "Hirtenbrief vom 22.08.1949 / pastoral letter of 22 August 1949",
@@ -389,6 +400,7 @@
           "de": "Papst Johannes Paul II., Brief an den Bischof von Lüttich",
           "en": "Pope John Paul II, letter to the Bishop of Liège"
         },
+        "authorityLevel": "holy_see",
         "citation": {
           "source": "holysee-jp2-1999-banneux",
           "locus": "Nr. 1 / no. 1",
@@ -436,6 +448,7 @@
           "de": "Bischof von Gikongoro (Mgr Augustin Misago)",
           "en": "Bishop of Gikongoro (Mgr Augustin Misago)"
         },
+        "authorityLevel": "diocesan",
         "citation": {
           "source": "holysee-press-2001-kibeho",
           "locus": "Déclaration",
@@ -488,6 +501,7 @@
           "de": "Dikasterium für die Glaubenslehre, gebilligt von Papst Franziskus",
           "en": "Dicastery for the Doctrine of the Faith, approved by Pope Francis"
         },
+        "authorityLevel": "holy_see",
         "citation": {
           "source": "ddf-2024-medjugorje-note",
           "locus": "Note, conclusion",
@@ -545,6 +559,7 @@
           "de": "Heiliger Stuhl, Biographie zur Heiligsprechung Juan Diegos",
           "en": "Holy See, biography for the canonization of Juan Diego"
         },
+        "authorityLevel": "holy_see",
         "citation": {
           "source": "holysee-juan-diego-biography",
           "locus": "Biographie / biography",
@@ -591,6 +606,7 @@
           "de": "Bischof von Como, bestätigt durch das Dikasterium für die Glaubenslehre",
           "en": "Bishop of Como, confirmed by the Dicastery for the Doctrine of the Faith"
         },
+        "authorityLevel": "holy_see",
         "citation": {
           "source": "ddf-2024-maccio-letter",
           "locus": "Letter",
@@ -636,6 +652,7 @@
           "de": "Bischof von Locri-Gerace, bestätigt durch das Dikasterium für die Glaubenslehre",
           "en": "Bishop of Locri-Gerace, confirmed by the Dicastery for the Doctrine of the Faith"
         },
+        "authorityLevel": "holy_see",
         "citation": {
           "source": "ddf-2024-placanica-letter",
           "locus": "Letter",
@@ -688,6 +705,7 @@
           "de": "Bischof von Legnica (Zbigniew Kiernikowski)",
           "en": "Bishop of Legnica (Zbigniew Kiernikowski)"
         },
+        "authorityLevel": "diocesan",
         "citation": {
           "source": "ewtn-2016-legnica",
           "locus": "Statement of the bishop",
@@ -703,6 +721,7 @@
           "de": "Bischof von Legnica nach Empfehlungen des Heiligen Stuhls",
           "en": "Bishop of Legnica following recommendations of the Holy See"
         },
+        "authorityLevel": "holy_see",
         "citation": {
           "source": "vaticannews-2026-legnica",
           "locus": "Artykuł",
@@ -749,6 +768,7 @@
           "de": "Bistum Beauvais, gemeldet von Vatican News",
           "en": "Diocese of Beauvais, reported by Vatican News"
         },
+        "authorityLevel": "diocesan",
         "citation": {
           "source": "vaticannews-2018-moriau",
           "locus": "Introduzione",
@@ -796,6 +816,7 @@
           "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
           "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
         },
+        "authorityLevel": "holy_see",
         "citation": {
           "source": "holysee-press-2017-03-23",
           "locus": "Promulgation of Decrees",
@@ -847,6 +868,7 @@
           "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
           "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
         },
+        "authorityLevel": "holy_see",
         "citation": {
           "source": "holysee-press-2013-07-05",
           "locus": "Promulgazione di Decreti",
@@ -900,6 +922,7 @@
           "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
           "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
         },
+        "authorityLevel": "holy_see",
         "citation": {
           "source": "holysee-press-2015-12-17",
           "locus": "Promulgazione di Decreti",
@@ -952,6 +975,7 @@
           "de": "Papst Franziskus, Dekret des Dikasteriums für die Heiligsprechungsprozesse",
           "en": "Pope Francis, decree of the Dicastery for the Causes of Saints"
         },
+        "authorityLevel": "holy_see",
         "citation": {
           "source": "holysee-press-2024-05-23",
           "locus": "Promulgation of Decrees",
@@ -1004,6 +1028,7 @@
           "de": "Bischof von Civita Castellana, bestätigt durch das Dikasterium für die Glaubenslehre",
           "en": "Bishop of Civita Castellana, confirmed by the Dicastery for the Doctrine of the Faith"
         },
+        "authorityLevel": "holy_see",
         "citation": {
           "source": "vaticannews-2024-trevignano",
           "locus": "Article",
@@ -1050,6 +1075,7 @@
           "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
           "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
         },
+        "authorityLevel": "holy_see",
         "citation": {
           "source": "holysee-press-2019-02-13",
           "locus": "Promulgation of Decrees",
@@ -1101,6 +1127,7 @@
           "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
           "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
         },
+        "authorityLevel": "holy_see",
         "citation": {
           "source": "holysee-press-2018-03-07",
           "locus": "Promulgazione di Decreti",
@@ -1147,6 +1174,7 @@
           "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
           "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
         },
+        "authorityLevel": "holy_see",
         "citation": {
           "source": "holysee-press-2018-03-07",
           "locus": "Promulgazione di Decreti",
@@ -1199,6 +1227,7 @@
           "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
           "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
         },
+        "authorityLevel": "holy_see",
         "citation": {
           "source": "holysee-press-2020-05-27",
           "locus": "Promulgation of Decrees",
@@ -1252,6 +1281,7 @@
           "de": "Papst Johannes Paul II., Brief an den Erzbischof von Lanciano-Ortona (keine förmliche Entscheidung)",
           "en": "Pope John Paul II, letter to the Archbishop of Lanciano-Ortona (no formal decision)"
         },
+        "authorityLevel": "holy_see",
         "citation": {
           "source": "holysee-jp2-2004-lanciano",
           "locus": "Nr. 2 / no. 2",
@@ -1299,6 +1329,7 @@
           "de": "Papst Benedikt XVI., Generalaudienz (keine förmliche Entscheidung)",
           "en": "Pope Benedict XVI, General Audience (no formal decision)"
         },
+        "authorityLevel": "holy_see",
         "citation": {
           "source": "holysee-benedikt-2010-11-17",
           "locus": "Generalaudienz / General Audience",
@@ -1350,6 +1381,7 @@
           "de": "Papst Benedikt XVI., Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
           "en": "Pope Benedict XVI, decree of the Congregation for the Causes of Saints"
         },
+        "authorityLevel": "holy_see",
         "citation": {
           "source": "holysee-press-2011-12-19",
           "locus": "Promulgazione di decreti",
@@ -1403,6 +1435,7 @@
           "de": "Papst Benedikt XVI., Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
           "en": "Pope Benedict XVI, decree of the Congregation for the Causes of Saints"
         },
+        "authorityLevel": "holy_see",
         "citation": {
           "source": "holysee-press-2011-12-19",
           "locus": "Promulgazione di decreti",
@@ -1459,6 +1492,7 @@
           "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
           "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
         },
+        "authorityLevel": "holy_see",
         "citation": {
           "source": "radiovaticana-2015-03-18",
           "locus": "Article",
@@ -1516,6 +1550,7 @@
           "de": "Papst Franziskus, Dekret des Dikasteriums für die Selig- und Heiligsprechungsprozesse",
           "en": "Pope Francis, decree of the Dicastery for the Causes of Saints"
         },
+        "authorityLevel": "holy_see",
         "citation": {
           "source": "holysee-press-2024-11-25",
           "locus": "Promulgation of Decrees",
@@ -1574,6 +1609,7 @@
           "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
           "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
         },
+        "authorityLevel": "holy_see",
         "citation": {
           "source": "holysee-press-2020-06-19",
           "locus": "Promulgation of Decrees",
@@ -1627,6 +1663,7 @@
           "de": "Erzbischof von Prešov (byzantinischer Ritus), bestätigt durch das Dikasterium für die Glaubenslehre",
           "en": "Archbishop of Prešov (Byzantine rite), confirmed by the Dicastery for the Doctrine of the Faith"
         },
+        "authorityLevel": "holy_see",
         "citation": {
           "source": "ddf-2025-litmanova-letter",
           "locus": "Letter",
@@ -1674,6 +1711,7 @@
           "de": "Bischof von Isernia-Venafro und Trivento, bestätigt durch das Dikasterium für die Glaubenslehre",
           "en": "Bishop of Isernia-Venafro and Trivento, confirmed by the Dicastery for the Doctrine of the Faith"
         },
+        "authorityLevel": "holy_see",
         "citation": {
           "source": "ddf-2025-monte-s-onofrio-letter",
           "locus": "Letter",
@@ -1724,6 +1762,7 @@
           "de": "Dikasterium für die Glaubenslehre, vom Papst gebilligt; Dekret des Bischofs von Bayeux-Lisieux",
           "en": "Dicastery for the Doctrine of the Faith, approved by the Pope; decree of the Bishop of Bayeux-Lisieux"
         },
+        "authorityLevel": "holy_see",
         "citation": {
           "source": "ddf-2025-dozule-letter",
           "locus": "Letter",
@@ -1775,6 +1814,7 @@
           "de": "Papst Benedikt XVI., Dekretalbrief zur Heiligsprechung",
           "en": "Pope Benedict XVI, decretal letter of canonization"
         },
+        "authorityLevel": "holy_see",
         "citation": {
           "source": "holysee-decretal-2009-damien",
           "locus": "Litterae decretales",
@@ -1828,6 +1868,7 @@
           "de": "Papst Johannes Paul II., Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
           "en": "Pope John Paul II, decree of the Congregation for the Causes of Saints"
         },
+        "authorityLevel": "holy_see",
         "citation": {
           "source": "holysee-biography-padre-pio",
           "locus": "Biographie / biography",
@@ -1881,6 +1922,7 @@
           "de": "Papst Johannes Paul II., Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
           "en": "Pope John Paul II, decree of the Congregation for the Causes of Saints"
         },
+        "authorityLevel": "holy_see",
         "citation": {
           "source": "holysee-press-2003-12-20",
           "locus": "Promulgazione di decreti",
@@ -1933,6 +1975,7 @@
           "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
           "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
         },
+        "authorityLevel": "holy_see",
         "citation": {
           "source": "holysee-press-2016-01-22",
           "locus": "Promulgazione di decreti",
@@ -1985,6 +2028,7 @@
           "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
           "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
         },
+        "authorityLevel": "holy_see",
         "citation": {
           "source": "holysee-press-2016-01-22",
           "locus": "Promulgazione di decreti",
@@ -2037,6 +2081,7 @@
           "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
           "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
         },
+        "authorityLevel": "holy_see",
         "citation": {
           "source": "holysee-press-2016-03-04",
           "locus": "Miracles",
@@ -2089,6 +2134,7 @@
           "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
           "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
         },
+        "authorityLevel": "holy_see",
         "citation": {
           "source": "holysee-press-2019-05-14",
           "locus": "Promulgation of Decrees",
@@ -2135,6 +2181,7 @@
           "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
           "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
         },
+        "authorityLevel": "holy_see",
         "citation": {
           "source": "holysee-press-2019-01-15",
           "locus": "Promulgation of Decrees",

@@ -12,6 +12,7 @@ import type {
   SaintListResponse,
   SearchResponse,
   StandingFilter,
+  ApprovalLevel,
   SuggestionCreateRequest,
   SuggestionRejectRequest,
   SuggestionStatus,
@@ -217,6 +218,8 @@ export type MiracleFilterParams = {
   q?: string;
   locale?: string;
   standing?: readonly StandingFilter[];
+  /** Narrows `approved` (ADR 0011). */
+  level?: readonly ApprovalLevel[];
   country?: string;
   bbox?: string;
 };
@@ -228,6 +231,7 @@ function miracleQuery(
   if (params.q) qs.set('q', params.q);
   if (params.locale) qs.set('locale', params.locale);
   if (params.standing?.length) qs.set('standing', params.standing.join(','));
+  if (params.level?.length) qs.set('level', params.level.join(','));
   if (params.country) qs.set('country', params.country);
   if (params.bbox) qs.set('bbox', params.bbox);
   if (params.limit !== undefined) qs.set('limit', String(params.limit));

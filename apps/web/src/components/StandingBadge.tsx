@@ -1,5 +1,5 @@
 import { useTranslation } from 'react-i18next';
-import type { RecognitionStanding } from '@kathapp/shared';
+import type { ApprovalLevel, RecognitionStanding } from '@kathapp/shared';
 import { STANDING_COLOR_VAR, standingKey } from '../lib/recognition';
 
 /**
@@ -8,23 +8,33 @@ import { STANDING_COLOR_VAR, standingKey } from '../lib/recognition';
  * simplified group (ADR 0006); `determination` is what the source says.
  *
  * `variant="pill"` sets the label in a tinted capsule for lists and headers.
+ * `level` adds who approved it (ADR 0011), e.g. "Anerkannt · Papst / Vatikan".
  */
 export function StandingBadge({
   standing,
   determination,
+  level,
   variant = 'inline',
 }: {
   standing: RecognitionStanding | null;
   determination?: string | null;
+  level?: ApprovalLevel | null;
   variant?: 'inline' | 'pill';
 }) {
   const { t } = useTranslation('entity');
   const key = standingKey(standing);
   const color = `var(${STANDING_COLOR_VAR[key]})`;
+  const shownLevel = standing === 'approved' && level ? level : null;
+  const label = shownLevel
+    ? `${t(`standing.${key}`)} · ${t(`level.${shownLevel}`)}`
+    : t(`standing.${key}`);
+  const hint = shownLevel ? t(`level.hint_${shownLevel}`) : undefined;
   return (
     <span
       data-testid="standing"
       data-standing={key}
+      data-level={shownLevel ?? undefined}
+      title={hint}
       className="inline-flex flex-wrap items-baseline gap-x-2 gap-y-1 text-sm"
     >
       {variant === 'pill' ? (
@@ -33,12 +43,12 @@ export function StandingBadge({
           style={{ ['--pill-color' as string]: color }}
         >
           <StandingDot standing={standing} />
-          {t(`standing.${key}`)}
+          {label}
         </span>
       ) : (
         <span className="inline-flex items-baseline gap-1.5">
           <StandingDot standing={standing} />
-          <span className="font-medium text-text">{t(`standing.${key}`)}</span>
+          <span className="font-medium text-text">{label}</span>
         </span>
       )}
       {determination ? (

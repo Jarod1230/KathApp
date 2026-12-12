@@ -14,6 +14,7 @@ function recognition(over: Partial<RecognitionView>): RecognitionView {
     determination: null,
     decidedOn: null,
     authority: null,
+    authorityLevel: null,
     citation: {
       id: 'c1',
       sourceId: 's1',
@@ -39,6 +40,24 @@ describe('StandingBadge', () => {
     const badge = screen.getByTestId('standing');
     expect(badge.textContent).toContain('Mit Vorbehalt');
     expect(badge.textContent).toContain('stub formula');
+  });
+});
+
+describe('StandingBadge approval level (ADR 0011)', () => {
+  afterEach(cleanup);
+
+  it('names who approved it', () => {
+    render(<StandingBadge standing="approved" level="diocesan" />);
+    const badge = screen.getByTestId('standing');
+    expect(badge.textContent).toContain('Anerkannt · Nur Bischof');
+    expect(badge.getAttribute('data-level')).toBe('diocesan');
+  });
+
+  it('never shows a level on anything but an approval', () => {
+    render(<StandingBadge standing="cautioned" level="holy_see" />);
+    const badge = screen.getByTestId('standing');
+    expect(badge.textContent).not.toContain('Vatikan');
+    expect(badge.getAttribute('data-level')).toBeNull();
   });
 });
 
@@ -79,6 +98,22 @@ describe('RecognitionHistory', () => {
     );
     expect(screen.getByText('source-a')).toBeTruthy();
     expect(screen.getByText('source-b')).toBeTruthy();
+  });
+
+  it('derives the level of the current approval from its track and authority', () => {
+    render(
+      <RecognitionHistory
+        recognitions={[
+          recognition({ id: 'new', track: 'cause_of_saints', authorityLevel: null }),
+          recognition({ id: 'old', authorityLevel: 'diocesan' }),
+        ]}
+        sourceLink={() => <a href="#x">x</a>}
+      />,
+    );
+    expect(screen.getAllByTestId('standing')[0].getAttribute('data-level')).toBe(
+      'cause_of_saints',
+    );
+    expect(screen.getByText('Bistum (Ortsbischof)')).toBeTruthy();
   });
 
   it('always carries the simplification note', () => {

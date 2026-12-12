@@ -1,9 +1,11 @@
 import { Injectable } from '@nestjs/common';
 import {
+  APPROVAL_LEVELS,
   MIRACLE_POINTS_MAX,
   RECOGNITION_STANDINGS,
   STANDING_UNKNOWN,
   parseBoundingBox,
+  type ApprovalLevel,
   type BoundingBox,
   type LocationPrecision,
   type MiracleListItem,
@@ -35,6 +37,7 @@ export type MiracleListParams = {
   q?: string;
   locale?: string;
   standing?: string | string[];
+  level?: string | string[];
   country?: string;
   bbox?: string;
   hasLocation?: string;
@@ -60,6 +63,15 @@ export function parseStandings(raw: string | string[] | undefined): StandingFilt
     .map((v) => v.trim());
   const allowed = new Set<string>([...RECOGNITION_STANDINGS, STANDING_UNKNOWN]);
   return [...new Set(values.filter((v) => allowed.has(v)))] as StandingFilter[];
+}
+
+/** Accepts `level=a&level=b` and `level=a,b`; drops unknown values. */
+export function parseLevels(raw: string | string[] | undefined): ApprovalLevel[] {
+  const values = (Array.isArray(raw) ? raw : raw ? [raw] : [])
+    .flatMap((v) => v.split(','))
+    .map((v) => v.trim());
+  const allowed = new Set<string>(APPROVAL_LEVELS);
+  return [...new Set(values.filter((v) => allowed.has(v)))] as ApprovalLevel[];
 }
 
 export function parseCountry(raw: string | undefined): string | null {
@@ -120,10 +132,19 @@ function matchesQuery(kind: Kind, idColumn: Prisma.Sql, q: string): Prisma.Sql {
  * The current standing of each miracle: its newest published recognition
  * whose citation and source are both live and published. A recognition whose
  * provenance is not public does not count, so the miracle shows as unknown.
+ *
+ * `level` mirrors `approvalLevelOf` in @kathapp/shared (ADR 0011): only an
+ * approval has a level, a cause of saints always has its own, and otherwise
+ * the recorded authority decides (null when not recorded).
  */
 const CURRENT_RECOGNITION = Prisma.sql`
   SELECT DISTINCT ON (r."miracleId")
-    r."miracleId", r.standing::text AS standing, r.determination
+    r."miracleId", r.standing::text AS standing, r.determination,
+    CASE
+      WHEN r.standing <> 'approved' THEN NULL
+      WHEN r.track = 'cause_of_saints' THEN 'cause_of_saints'
+      ELSE r."authorityLevel"::text
+    END AS level
   FROM "Recognition" r
   JOIN "Citation" c ON c.id = r."citationId" AND c."deletedAt" IS NULL
   JOIN "Source" s ON s.id = c."sourceId"
@@ -135,6 +156,7 @@ const CURRENT_RECOGNITION = Prisma.sql`
 type MiracleFilter = {
   q: string;
   standing: StandingFilter[];
+  level: ApprovalLevel[];
   country: string | null;
   bbox: BoundingBox | null;
   hasLocation: boolean | null;
@@ -150,11 +172,23 @@ function miracleConditions(filter: MiracleFilter): Prisma.Sql {
   if (filter.hasLocation === true) conds.push(Prisma.sql`m.latitude IS NOT NULL`);
   if (filter.hasLocation === false) conds.push(Prisma.sql`m.latitude IS NULL`);
 
-  if (filter.standing.length > 0) {
-    const known = filter.standing.filter((s) => s !== STANDING_UNKNOWN);
+  // ADR 0011: `level` narrows `approved` and nothing else. Without a
+  // standing filter it selects approved miracles of those levels only.
+  const standing: StandingFilter[] =
+    filter.standing.length === 0 && filter.level.length > 0 ? ['approved'] : filter.standing;
+  if (standing.length > 0) {
+    const narrowApproved = filter.level.length > 0 && standing.includes('approved');
+    const known = standing.filter(
+      (s) => s !== STANDING_UNKNOWN && !(narrowApproved && s === 'approved'),
+    );
     const parts: Prisma.Sql[] = [];
     if (known.length) parts.push(Prisma.sql`cur.standing = ANY(${known}::text[])`);
-    if (filter.standing.includes(STANDING_UNKNOWN)) {
+    if (narrowApproved) {
+      parts.push(
+        Prisma.sql`(cur.standing = 'approved' AND cur.level = ANY(${filter.level}::text[]))`,
+      );
+    }
+    if (standing.includes(STANDING_UNKNOWN)) {
       parts.push(Prisma.sql`cur.standing IS NULL`);
     }
     conds.push(Prisma.sql`(${Prisma.join(parts, ' OR ')})`);
@@ -184,6 +218,7 @@ type MiracleRow = {
   longitude: number | null;
   locationPrecision: LocationPrecision | null;
   standing: RecognitionStanding | null;
+  level: ApprovalLevel | null;
   determination: string | null;
 };
 
@@ -198,6 +233,7 @@ export class DirectoryService {
     return {
       q: (params.q ?? '').trim(),
       standing: parseStandings(params.standing),
+      level: parseLevels(params.level),
       country: parseCountry(params.country),
       bbox: parseBoundingBox(params.bbox),
       hasLocation: parseBool(params.hasLocation),
@@ -223,6 +259,7 @@ export class DirectoryService {
           m.longitude::float8 AS longitude,
           m."locationPrecision"::text AS "locationPrecision",
           cur.standing,
+          cur.level,
           cur.determination
         FROM "Miracle" m
         LEFT JOIN (${CURRENT_RECOGNITION}) cur ON cur."miracleId" = m.id
@@ -275,6 +312,7 @@ export class DirectoryService {
             }
           : null,
       standing: row.standing,
+      approvalLevel: row.level,
       determination: row.determination,
       image: images.get(row.id) ?? null,
     }));
@@ -283,6 +321,7 @@ export class DirectoryService {
       locale,
       q: filter.q,
       standing: filter.standing,
+      level: filter.level,
       country: filter.country,
       items,
       total,
@@ -325,6 +364,7 @@ export class DirectoryService {
         longitude: row.longitude,
         precision: row.locationPrecision,
         standing: row.standing,
+        approvalLevel: row.level,
         image: images.get(row.id) ?? null,
       }));
 
