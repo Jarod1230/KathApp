@@ -355,6 +355,7 @@ export function validateDataset(data: CuratedDataset): string[] {
       .map((s) => s.key),
   );
 
+  const saintsWithMiracle = new Set<string>();
   data.miracles.forEach((m, i) => {
     const where = `miracles.${m.key ?? i}`;
     const published = (m.status ?? 'published') === 'published';
@@ -450,7 +451,15 @@ export function validateDataset(data: CuratedDataset): string[] {
       if (link.citation !== undefined) {
         checkCitation(`${lw}.citation`, link.citation, published);
       }
+      if (published) saintsWithMiracle.add(link.saint);
     });
+  });
+
+  // The directory is about miracles and the saints behind them: a saint
+  // enters the dataset only together with a miracle (maintainer, 2026-12-12).
+  data.saints.forEach((s, i) => {
+    if ((s.status ?? 'published') !== 'published' || saintsWithMiracle.has(s.key)) return;
+    err(`saints.${s.key ?? i}`, 'is linked to no published miracle; add a saint only with its miracle');
   });
 
   return errors;

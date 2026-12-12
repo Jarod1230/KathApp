@@ -174,12 +174,27 @@ describe('validateDataset', () => {
     unknown.miracles[0].saints = [{ saint: 'nobody' }];
     expect(validateDataset(unknown)).toEqual([
       'miracles.stub-miracle.saints[0]: saint "nobody" is not in saints.json',
+      'saints.stub-saint: is linked to no published miracle; add a saint only with its miracle',
     ]);
 
     const draft = valid();
     draft.saints[0].status = 'draft';
     expect(validateDataset(draft)).toEqual([
       'miracles.stub-miracle.saints[0]: saint "stub-saint" is not published',
+    ]);
+  });
+
+  it('admits a saint only together with a published miracle', () => {
+    const alone = valid();
+    alone.miracles[0].saints = [];
+    expect(validateDataset(alone)).toEqual([
+      'saints.stub-saint: is linked to no published miracle; add a saint only with its miracle',
+    ]);
+
+    const draftMiracle = valid();
+    draftMiracle.miracles[0].status = 'draft';
+    expect(validateDataset(draftMiracle)).toEqual([
+      'saints.stub-saint: is linked to no published miracle; add a saint only with its miracle',
     ]);
   });
 
