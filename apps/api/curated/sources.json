@@ -1083,5 +1083,140 @@
       "de": "Meldung von Vatican News zur Entscheidung über Dozulé: Madeleine Aumont gab an, Jesus sei ihr ab 1972 erschienen; der Papst billigte die Entscheidung am 3. November 2025.",
       "en": "Vatican News report on the Dozulé ruling: Madeleine Aumont claimed that Jesus appeared to her from 1972; the Pope approved the decision on 3 November 2025."
     }
+  },
+  {
+    "key": "holysee-decretal-2009-damien",
+    "language": "la",
+    "author": "Papst Benedikt XVI. / Pope Benedict XVI",
+    "year": 2009,
+    "url": "https://www.vatican.va/content/benedict-xvi/la/apost_letters/documents/hf_ben-xvi_apl_20091011_damiano-de-veuster.html",
+    "title": {
+      "de": "Dekretalbrief zur Heiligsprechung von Damian de Veuster, 11.10.2009",
+      "en": "Decretal letter for the canonization of Damien de Veuster (11 October 2009)"
+    },
+    "notes": {
+      "de": "Lateinischer Dekretalbrief von Papst Benedikt XVI. (vatican.va), mit dem Damian de Veuster heiliggesprochen wurde. Er nennt die Heilung von Audrey Toguchi als Wunder zur Heiligsprechung und die Lebensdaten des Heiligen.",
+      "en": "Latin decretal letter of Pope Benedict XVI (vatican.va) by which Damien de Veuster was canonized. It names the healing of Audrey Toguchi as the miracle for canonization and gives the saint's dates."
+    }
+  },
+  {
+    "key": "holysee-biography-damien",
+    "language": "en",
+    "author": "Heiliger Stuhl / Holy See",
+    "year": 2009,
+    "url": "https://www.vatican.va/news_services/liturgy/saints/2009/ns_lit_doc_20091011_de-veuster_en.html",
+    "title": {
+      "de": "Biographie: Hl. Jozef Damien De Veuster (1840–1889)",
+      "en": "Biography: St Jozef Damien De Veuster (1840–1889)"
+    },
+    "notes": {
+      "de": "Biographie auf vatican.va, veröffentlicht zur Heiligsprechung 2009: Herkunft aus Tremelo, Aufbruch nach Kalaupapa 1873, Erkrankung an Lepra und Tod 1889.",
+      "en": "Biography on vatican.va, published for the canonization in 2009: origins in Tremelo, departure for Kalaupapa in 1873, leprosy and death in 1889."
+    }
+  },
+  {
+    "key": "starbulletin-2008-toguchi",
+    "language": "en",
+    "author": "Victor L. Simpson, Associated Press (Honolulu Star-Bulletin)",
+    "year": 2008,
+    "url": "https://archives.starbulletin.com/2008/07/03/news/story11.html",
+    "title": {
+      "de": "Honolulu Star-Bulletin, 03.07.2008: Damians Wunder besteht die päpstliche Prüfung",
+      "en": "Honolulu Star-Bulletin, 3 July 2008: Damien miracle passes papal muster"
+    },
+    "notes": {
+      "de": "Zeitungsbericht über Audrey Toguchi aus Honolulu, deren unheilbarer Lungenkrebs sich nach Gebet zu Pater Damian vollständig zurückbildete.",
+      "en": "Newspaper report on Audrey Toguchi of Honolulu, whose terminal lung cancer regressed completely after prayer to Father Damien."
+    }
+  },
+  {
+    "key": "ewtn-2008-damien-martin",
+    "language": "en",
+    "author": "EWTN News / CNA",
+    "year": 2008,
+    "url": "https://www.ewtnnews.com/vatican/fr-damien-parents-of-st-therese-advance-toward-sainthood-vatican-announces",
+    "title": {
+      "de": "EWTN News, 03.07.2008: Pater Damian und die Eltern der hl. Thérèse auf dem Weg zur Heiligsprechung",
+      "en": "EWTN News, 3 July 2008: Fr Damien, parents of St Therese advance toward sainthood"
+    },
+    "notes": {
+      "de": "Bericht über die am 3. Juli 2008 vorgelegten Dekrete, mit einer Beschreibung der Heilung von Audrey Toguchi (Krebs im Oberschenkel, Metastasen in der Lunge).",
+      "en": "Report on the decrees presented on 3 July 2008, with a description of Audrey Toguchi's healing (cancer in the thigh, spread to the lungs)."
+    }
+  },
+  {
+    "key": "holysee-biography-padre-pio",
+    "language": "en",
+    "author": "Heiliger Stuhl / Holy See",
+    "year": 2002,
+    "url": "https://www.vatican.va/news_services/liturgy/saints/ns_lit_doc_20020616_padre-pio_en.html",
+    "title": {
+      "de": "Biographie: Padre Pio da Pietrelcina (1887–1968)",
+      "en": "Biography: Padre Pio da Pietrelcina (1887–1968)"
+    },
+    "notes": {
+      "de": "Biographie auf vatican.va zur Heiligsprechung am 16.06.2002, mit dem Verlauf des Verfahrens: Seligsprechung 1999, Heilung von Matteo Pio Colella, Dekret über das Wunder am 20. Dezember 2001.",
+      "en": "Biography on vatican.va for the canonization on 16 June 2002, including the course of the cause: beatification in 1999, the cure of Matteo Pio Colella, decree on the miracle on 20 December 2001."
+    }
+  },
+  {
+    "key": "cwr-2018-colella",
+    "language": "en",
+    "author": "CNA / ACI Prensa (Catholic World Report)",
+    "year": 2018,
+    "url": "https://www.catholicworldreport.com/2018/11/19/young-man-healed-by-padre-pio-recounts-story-of-miraculous-cure",
+    "title": {
+      "de": "Catholic World Report, 19.11.2018: Von Padre Pio geheilter junger Mann erzählt von seiner Heilung",
+      "en": "Catholic World Report, 19 November 2018: Young man healed by Padre Pio recounts story of miraculous cure"
+    },
+    "notes": {
+      "de": "Interview mit Matteo Pio Colella, der im Jahr 2000 als Siebenjähriger an einer fulminanten Hirnhautentzündung erkrankte und in der Casa Sollievo della Sofferenza in San Giovanni Rotondo genas.",
+      "en": "Interview with Matteo Pio Colella, who at seven fell ill with fulminant meningitis in 2000 and recovered at the Casa Sollievo della Sofferenza in San Giovanni Rotondo."
+    }
+  },
+  {
+    "key": "holysee-press-2003-12-20",
+    "language": "it",
+    "author": "Sala Stampa della Santa Sede",
+    "year": 2003,
+    "url": "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2003/12/20/0649.pdf",
+    "title": {
+      "de": "Presseamt des Heiligen Stuhls, 20.12.2003: Promulgation von Dekreten der Kongregation für die Selig- und Heiligsprechungsprozesse",
+      "en": "Holy See Press Office, 20 December 2003: Promulgation of Decrees of the Congregation for the Causes of Saints"
+    },
+    "notes": {
+      "de": "Bulletin Nr. 0649 (italienisch) mit dem Dekret über das Wunder auf die Fürsprache von Gianna Beretta Molla, samt Lebensdaten.",
+      "en": "Bulletin no. 0649 (Italian) with the decree on the miracle attributed to the intercession of Gianna Beretta Molla, including her dates."
+    }
+  },
+  {
+    "key": "holysee-biography-beretta-molla",
+    "language": "en",
+    "author": "Heiliger Stuhl / Holy See",
+    "year": 2004,
+    "url": "https://www.vatican.va/news_services/liturgy/saints/ns_lit_doc_20040516_beretta-molla_en.html",
+    "title": {
+      "de": "Biographie: Gianna Beretta Molla (1922–1962)",
+      "en": "Biography: Gianna Beretta Molla (1922–1962)"
+    },
+    "notes": {
+      "de": "Biographie auf vatican.va zur Heiligsprechung am 16.05.2004: Ärztin und Kinderärztin, Ehe mit Pietro Molla, vier Kinder, ihre Entscheidung für das Leben ihres vierten Kindes.",
+      "en": "Biography on vatican.va for the canonization on 16 May 2004: physician and paediatrician, marriage to Pietro Molla, four children, her choice for the life of her fourth child."
+    }
+  },
+  {
+    "key": "ncregister-2004-beretta-molla",
+    "language": "en",
+    "author": "Tim Drake, National Catholic Register",
+    "year": 2004,
+    "url": "https://www.ncregister.com/news/mother-of-the-family",
+    "title": {
+      "de": "National Catholic Register, 16.05.2004: Mutter der Familie",
+      "en": "National Catholic Register, 16 May 2004: Mother of the Family"
+    },
+    "notes": {
+      "de": "Bericht über Elisabeth Comparini Arcolino aus dem Bistum Franca (Brasilien), die im Jahr 2000 trotz Verlust des Fruchtwassers ein gesundes Kind zur Welt brachte, das Wunder zur Heiligsprechung von Gianna Beretta Molla.",
+      "en": "Report on Elisabeth Comparini Arcolino of the Diocese of Franca (Brazil), who in 2000 gave birth to a healthy child despite losing her amniotic fluid, the miracle for the canonization of Gianna Beretta Molla."
+    }
   }
 ]

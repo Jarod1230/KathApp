@@ -16,6 +16,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 
 - **Impressum und Datenschutz ausformuliert:** Hoster Hetzner Online GmbH mit AV-Vertrag, Platzhalter in eckigen Klammern für die Betreiberangaben (Seiten zeigen „Angaben fehlen noch“, bis sie ersetzt sind). Domain `kath.club` in `deploy/.env.example`.
+- **Drei weitere Heiligsprechungswunder:** Damian de Veuster (Heilung Audrey Toguchi, Honolulu), Pater Pio (Heilung Matteo Pio Colella, San Giovanni Rotondo) und Gianna Beretta Molla (Geburt in Franca, Brasilien), jeweils mit Dekret bzw. Dekretalbrief des Heiligen Stuhls, dazu die drei Heiligen mit gemeinfreien Porträts.
 
 ### Security
 
@@ -64,6 +65,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Regression guard asserting the search issues a constant number of statements regardless of result count
 
 ### Fixed
+
+- **`import:curated` nahm den Fotos die Alt-Texte.** Der Import zog alle Übersetzungen mit kuratierter Kennung zurück, die nicht im Datensatz stehen — auch Alt-Text und Bildunterschrift der Fotos, die `import:images` schreibt. Bis zum nächsten Bildimport standen die Fotos ohne Beschreibung da. Der Import fasst jetzt nur noch die Arten an, die er selbst schreibt.
 
 - **`GET /health` reported `ok` while the database was unreachable.** It never touched Postgres, so a load balancer or uptime check acting on it would have kept sending traffic to an API that could not answer a single public route. Liveness now stays dependency-free on purpose, and a new `GET /health/ready` probes the database and answers 503 when it is down.
 - **Accepted suggestions could write edges pointing at nothing.** The accept path took `fromId` and `toId` straight from the payload after only a presence check, so an edge could reference a non-existent id, a soft-deleted entity, or an entity of the wrong kind for its type (a `saint_miracle` edge ending at a Source). The read paths skip such rows silently, so the damage would have shown up as content quietly missing from pages rather than as an error. Both write paths now validate the endpoints inside the accept transaction.

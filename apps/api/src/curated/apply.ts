@@ -18,6 +18,20 @@ import {
 } from './dataset';
 import { CURATED_ID_PREFIX, curatedId } from './ids';
 
+/**
+ * The entity types whose translations this import writes, and therefore the
+ * only ones it may retire. Images have curated ids as well, but their alt texts
+ * and captions belong to the image import (ADR 0007). `translate` accepts only
+ * these types, so a new one cannot be written without being listed here.
+ */
+const TRANSLATED_TYPES = [
+  EntityType.source,
+  EntityType.saint,
+  EntityType.miracle,
+  EntityType.recognition,
+] as const;
+type TranslatedType = (typeof TRANSLATED_TYPES)[number];
+
 export class CuratedImportError extends Error {
   constructor(readonly problems: string[]) {
     super(`Curated import rejected:\n- ${problems.join('\n- ')}`);
@@ -84,7 +98,7 @@ export async function applyDataset(
       const translationKeys = new Map<string, Set<string>>();
 
       const translate = async (
-        entityType: EntityType,
+        entityType: TranslatedType,
         entityId: string,
         field: string,
         value: Localized | undefined,
@@ -280,7 +294,11 @@ export async function applyDataset(
       // Translations of a curated entity that the dataset no longer sets, and
       // every translation of a curated entity that was just retired.
       const curatedTranslations = await tx.translation.findMany({
-        where: { entityId: { startsWith: CURATED_ID_PREFIX }, deletedAt: null },
+        where: {
+          entityId: { startsWith: CURATED_ID_PREFIX },
+          entityType: { in: [...TRANSLATED_TYPES] },
+          deletedAt: null,
+        },
         select: { id: true, entityType: true, entityId: true, locale: true, field: true },
       });
       const obsolete = curatedTranslations
