@@ -471,5 +471,72 @@
         "excerpt": "pleaded with the surgeon to save the life of the child she was carrying"
       }
     ]
+  },
+  {
+    "key": "jose-gabriel-brochero",
+    "deathYear": 1914,
+    "name": {
+      "de": "Hl. José Gabriel del Rosario Brochero",
+      "en": "St José Gabriel del Rosario Brochero"
+    },
+    "shortBio": {
+      "de": "Argentinischer Diözesanpriester, bekannt als „Cura Brochero“, geboren am 16. März 1840, gestorben am 26. Januar 1914. Am 16. Oktober 2016 von Papst Franziskus heiliggesprochen.",
+      "en": "Argentine diocesan priest known as “Cura Brochero”, born on 16 March 1840, died on 26 January 1914. Canonized by Pope Francis on 16 October 2016."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-2016-01-22",
+        "locus": "Promulgazione di decreti",
+        "excerpt": "nato il 16 marzo 1840 e morto il 26 gennaio 1914;"
+      },
+      {
+        "source": "holysee-press-2016-10-16",
+        "locus": "Bulletin",
+        "excerpt": "José Gabriel del Rosario Brochero (1840-1914), Argentine diocesan priest"
+      }
+    ]
+  },
+  {
+    "key": "jose-sanchez-del-rio",
+    "deathYear": 1928,
+    "name": {
+      "de": "Hl. José Sánchez del Río",
+      "en": "St José Sánchez del Río"
+    },
+    "shortBio": {
+      "de": "Mexikanischer Laie und Märtyrer, geboren am 28. März 1913, getötet am 10. Februar 1928 im Alter von 14 Jahren. Am 16. Oktober 2016 von Papst Franziskus heiliggesprochen.",
+      "en": "Mexican layman and martyr, born on 28 March 1913, killed on 10 February 1928 at the age of 14. Canonized by Pope Francis on 16 October 2016."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-2016-01-22",
+        "locus": "Promulgazione di decreti",
+        "excerpt": "nato il 28 marzo 1913 e ucciso il 10 febbraio 1928;"
+      },
+      {
+        "source": "holysee-press-2016-10-16",
+        "locus": "Bulletin",
+        "excerpt": "José Sanchez del Rio (1913-1928), Mexican layperson and martyr"
+      }
+    ]
+  },
+  {
+    "key": "elisabeth-von-der-dreifaltigkeit",
+    "deathYear": 1906,
+    "name": {
+      "de": "Hl. Elisabeth von der Dreifaltigkeit",
+      "en": "St Elisabeth of the Trinity"
+    },
+    "shortBio": {
+      "de": "Geboren 1880 als Elisabeth Catez, französische Unbeschuhte Karmelitin, gestorben 1906. Am 16. Oktober 2016 von Papst Franziskus heiliggesprochen.",
+      "en": "Born Elisabeth Catez in 1880, French professed religious of the Discalced Carmelites, died in 1906. Canonized by Pope Francis on 16 October 2016."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-2016-10-16",
+        "locus": "Bulletin",
+        "excerpt": "Elisabeth of the Trinity (1880-1906), born Elisabeth Catez, French professed religious of the Order of Discalced Carmelites."
+      }
+    ]
   }
 ]

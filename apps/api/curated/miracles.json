@@ -1894,5 +1894,161 @@
         "note": "Fürsprecherin / intercessor"
       }
     ]
+  },
+  {
+    "key": "heilung-brusotti-2013",
+    "approxDate": "2013-10",
+    "countryCode": "AR",
+    "location": {
+      "latitude": -31.53726,
+      "longitude": -68.52568,
+      "precision": "locality"
+    },
+    "locationNote": "GeoNames (cities.json 1.1.67): San Juan (Argentinien), Ort des Krankenhauses Cimyn",
+    "title": {
+      "de": "Heilung von Camila Brusotti (Heiligsprechung von José Gabriel Brochero)",
+      "en": "Recovery of Camila Brusotti (canonization of José Gabriel Brochero)"
+    },
+    "summary": {
+      "de": "Die achtjährige Camila Brusotti wurde am 30. Oktober 2013 von ihrer Mutter und ihrem Stiefvater schwer misshandelt und kam bewusstlos in die Notaufnahme des Kinderkrankenhauses Cimyn in San Juan (Argentinien). Sie lag zwei Monate auf der Intensivstation; ihre Familie betete zum Cura Brochero, und das Mädchen erholte sich. Im Januar 2016 billigte Papst Franziskus das Dekret über das Wunder.",
+      "en": "On 30 October 2013 eight-year-old Camila Brusotti was severely beaten by her mother and stepfather and arrived unconscious at the emergency department of the Cimyn hospital in San Juan (Argentina). She spent two months in intensive care; her family prayed to Cura Brochero, and the girl recovered. In January 2016 Pope Francis approved the decree on the miracle."
+    },
+    "placeName": {
+      "de": "San Juan (Argentinien)",
+      "en": "San Juan (Argentina)"
+    },
+    "citations": [
+      {
+        "source": "losandes-2016-brochero-milagros",
+        "locus": "Artículo"
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "il miracolo, attribuito all’intercessione del Beato Giuseppe Gabriele del Rosario Brochero",
+        "decidedOn": "2016-01",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "citation": {
+          "source": "holysee-press-2016-01-22",
+          "locus": "Promulgazione di decreti",
+          "excerpt": "il miracolo, attribuito all’intercessione del Beato Giuseppe Gabriele del Rosario Brochero, Sacerdote diocesano;"
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "jose-gabriel-brochero",
+        "note": "Fürsprecher / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-magallon-2008",
+    "approxDate": "2008-09",
+    "countryCode": "MX",
+    "location": {
+      "latitude": 20.057,
+      "longitude": -102.7164,
+      "precision": "region"
+    },
+    "locationNote": "GeoNames (cities.json 1.1.67): Sahuayo de Morelos, Wohnort der Familie; behandelt wurde das Kind in Krankenhäusern im Bundesstaat Aguascalientes",
+    "title": {
+      "de": "Heilung von Ximena Magallón (Heiligsprechung von José Sánchez del Río)",
+      "en": "Healing of Ximena Magallón (canonization of José Sánchez del Río)"
+    },
+    "summary": {
+      "de": "Der wenige Wochen alte Säugling Ximena Guadalupe Magallón Gálvez aus Sahuayo (Michoacán, Mexiko) erkrankte im September 2008 an einer Pneumokokken-Infektion, Tuberkulose und einem Schlaganfall; die Ärzte gaben ihr keine Überlebenschance. Ihre Eltern beteten zu „Joselito“ Sánchez del Río. Als die Geräte abgeschaltet wurden, öffnete sie die Augen; spätere Untersuchungen zeigten ein gesundes Gehirn. Im Januar 2016 billigte Papst Franziskus das Dekret über das Wunder.",
+      "en": "In September 2008 Ximena Guadalupe Magallón Gálvez, a baby a few weeks old from Sahuayo (Michoacán, Mexico), suffered a pneumococcal infection, tuberculosis and a stroke; doctors gave her no hope of survival. Her parents prayed to “Joselito” Sánchez del Río. When she was disconnected she opened her eyes; later scans showed a healthy brain. In January 2016 Pope Francis approved the decree on the miracle."
+    },
+    "placeName": {
+      "de": "Sahuayo (Michoacán, Mexiko)",
+      "en": "Sahuayo (Michoacán, Mexico)"
+    },
+    "citations": [
+      {
+        "source": "ewtn-2016-magallon",
+        "locus": "Article"
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "il miracolo, attribuito all’intercessione del Beato Giuseppe Sánchez del Río",
+        "decidedOn": "2016-01",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "citation": {
+          "source": "holysee-press-2016-01-22",
+          "locus": "Promulgazione di decreti",
+          "excerpt": "il miracolo, attribuito all’intercessione del Beato Giuseppe Sánchez del Río, Laico, Martire;"
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "jose-sanchez-del-rio",
+        "note": "Fürsprecher / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-stevens",
+    "countryCode": "FR",
+    "location": {
+      "latitude": 47.31344,
+      "longitude": 5.01391,
+      "precision": "region"
+    },
+    "locationNote": "GeoNames (cities.json 1.1.67): Dijon; die Quelle nennt nur einen Wallfahrtsort „in der Nähe von Dijon“",
+    "title": {
+      "de": "Heilung von Marie-Paul Stevens (Heiligsprechung von Elisabeth von der Dreifaltigkeit)",
+      "en": "Healing of Marie-Paul Stevens (canonization of Elisabeth of the Trinity)"
+    },
+    "summary": {
+      "de": "Marie-Paul Stevens aus Malmedy (Belgien) litt an einem Gougerot-Sjögren-Syndrom, war in den Beinen fast gelähmt und musste ihren Beruf als Religionslehrerin aufgeben. Bei einer Wallfahrt zu einem Ort, der mit Elisabeth von der Dreifaltigkeit verbunden ist, in der Nähe von Dijon, verschwanden Schmerzen und Ausfälle plötzlich. Im März 2016 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "Marie-Paul Stevens of Malmedy (Belgium) suffered from Gougerot-Sjögren syndrome, was nearly paralysed in her legs and had to give up teaching religion. On a pilgrimage near Dijon to a place connected with Elisabeth of the Trinity, the pain and loss of function suddenly left her. In March 2016 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "bei Dijon (Frankreich)",
+      "en": "near Dijon (France)"
+    },
+    "citations": [
+      {
+        "source": "rtbf-2016-stevens",
+        "locus": "Article",
+        "excerpt": "Je me regardais stupéfaite, et je ne comprenais pas."
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "Blessed Elisabeth of the Trinity (née Elisabeth Catez)",
+        "decidedOn": "2016-03",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "citation": {
+          "source": "holysee-press-2016-03-04",
+          "locus": "Miracles",
+          "excerpt": "Blessed Elisabeth of the Trinity (née Elisabeth Catez), French professed religious of the Order"
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "elisabeth-von-der-dreifaltigkeit",
+        "note": "Fürsprecherin / intercessor"
+      }
+    ]
   }
 ]
