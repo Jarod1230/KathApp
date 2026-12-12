@@ -2654,5 +2654,85 @@
         "note": "Fürsprecherin / intercessor"
       }
     ]
+  },
+  {
+    "key": "heilung-nahak-1995",
+    "countryCode": "ID",
+    "location": {
+      "latitude": -9.10611,
+      "longitude": 124.8925,
+      "precision": "locality"
+    },
+    "locationNote": "GeoNames (cities.json 1.1.67): Atambua",
+    "title": {
+      "de": "Henrikus Nahak wird gesund (Seligsprechung von Clemens August von Galen)",
+      "en": "Henrikus Nahak recovers (beatification of Clemens August von Galen)"
+    },
+    "summary": {
+      "de": "1995 lag der 13-jährige Henrikus Nahak in der staatlichen Poliklinik in Atambua (Timor) im Sterben: Nach einem Blinddarmdurchbruch war sein Bauchraum entzündet, eine Operation half kaum. Die Steyler Missionsschwester Vianelde Keuß betete zu Kardinal von Galen und legte sein Bild auf den Verband; der Junge wurde gesund. Am 20. Dezember 2004 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "In 1995, 13-year-old Henrikus Nahak lay dying in the state polyclinic in Atambua (Timor): after a burst appendix his abdomen was inflamed, and surgery barely helped. The Steyl Missionary Sister Vianelde Keuß prayed to Cardinal von Galen and placed his picture on the bandage; the boy recovered. On 20 December 2004 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Atambua (Timor, Indonesien)",
+      "en": "Atambua (Timor, Indonesia)"
+    },
+    "citations": [
+      {
+        "source": "paulusdom-2005-galen-wunder",
+        "locus": "Artikel",
+        "excerpt": "der 13-jährige Henrikus Nahak hin- und hergewälzt",
+        "excerptTranslation": {
+          "en": "13-year-old Henrikus Nahak tossing and turning"
+        }
+      },
+      {
+        "source": "paulusdom-2005-galen-wunder",
+        "locus": "Artikel",
+        "excerpt": "Folgen eines Blinddarmdurchbruchs, der den Bauchraum entzündet hatte.",
+        "excerptTranslation": {
+          "en": "consequences of a burst appendix that had inflamed the abdomen."
+        }
+      },
+      {
+        "source": "paulusdom-2005-galen-wunder",
+        "locus": "Artikel",
+        "excerpt": "in die staatliche Poliklinik neben dem Kloster in Atamboa",
+        "excerptTranslation": {
+          "en": "to the state polyclinic next to the convent in Atamboa"
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "un miracolo, attribuito all'intercessione del Venerabile Servo di Dio CLEMENTE AGOSTINO VON GALEN",
+        "decidedOn": "2004-12-20",
+        "authority": {
+          "de": "Papst Johannes Paul II., Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope John Paul II, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Johannes Paul II. ließ am 20. Dezember 2004 ein Dekret des Vatikans veröffentlichen: Ein Wunder auf die Fürsprache von Clemens August von Galen ist anerkannt. Dieses Wunder war der Weg zu seiner Seligsprechung im Oktober 2005.",
+          "en": "On 20 December 2004 Pope John Paul II had a Vatican decree promulgated: a miracle through the intercession of Clemens August von Galen is recognised. This miracle opened the way to his beatification in October 2005."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "holysee-press-2004-12-20",
+          "locus": "Promulgazione di Decreti",
+          "excerpt": "un miracolo, attribuito all'intercessione del Venerabile Servo di Dio CLEMENTE AGOSTINO VON GALEN,",
+          "excerptTranslation": {
+            "de": "ein Wunder, zugeschrieben der Fürsprache des ehrwürdigen Dieners Gottes Clemens August von Galen,",
+            "en": "a miracle attributed to the intercession of the Venerable Servant of God Clemens August von Galen,"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "clemens-august-von-galen",
+        "note": "Fürsprecher / intercessor"
+      }
+    ]
   }
 ]

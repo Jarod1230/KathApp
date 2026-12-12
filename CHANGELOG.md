@@ -16,6 +16,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- **Wunder für die Seligsprechung von Clemens August von Galen auf der Karte.** Heilung des 13-jährigen Henrikus Nahak 1995 in Atambua (Timor, Indonesien), Dekret vom 20.12.2004, verknüpft mit Galen (jetzt 41 Wunder, 109 Quellen).
 - **Selige und Heilige aus Norddeutschland.** Neu im Heiligenverzeichnis: Ansgar (erster Erzbischof von Hamburg), Niels Stensen (gestorben in Schwerin), die Lübecker Märtyrer Johannes Prassek, Eduard Müller und Hermann Lange, Clemens August von Galen (aus Dinklage) und Bernhard Lichtenberg (Berlin), mit Vatikan-Belegen und 7 freien Commons-Bildern (jetzt 40 Wunder, 32 Heilige, 108 Quellen). Für Stralsund selbst gibt es kein vom Vatikan anerkanntes Wunder und keinen Seligen.
 - **Alle Belegzitate übersetzt.** Auch die Belegstellen von Wundern und Heiligen und die Liste „Belegt in diesen Einträgen“ auf Quellenseiten zeigen unter fremdsprachigen Zitaten eine „Übersetzung (sinngemäß)“ (79 weitere Zitate). Im kuratierten Import ist die Übersetzung jetzt für jedes Zitat Pflicht.
 - **Zitate im kirchlichen Stand übersetzt (ADR 0012, Nachtrag).** Unter jedem fremdsprachigen Zitat steht eine Übersetzung, gekennzeichnet als „Übersetzung (sinngemäß)“; das Original bleibt maßgeblich. Die Wunderliste zeigt neben dem Stand kein Originalzitat mehr. API: `citation.excerptTranslation`, `determinationTranslation`, nur in der angefragten Sprache.
