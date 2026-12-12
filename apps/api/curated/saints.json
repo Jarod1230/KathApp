@@ -590,5 +590,229 @@
         "locus": "Article"
       }
     ]
+  },
+  {
+    "key": "ansgar",
+    "name": {
+      "de": "Hl. Ansgar",
+      "en": "St Ansgar"
+    },
+    "shortBio": {
+      "de": "Mönch und Missionar, im Jahr 831 zum ersten Erzbischof von Hamburg ernannt. Von Hamburg aus reiste er nach Dänemark und Schweden; er wird als „Apostel des Nordens“ verehrt. 2026 feierten Kopenhagen und Hamburg 1200 Jahre seit dem Beginn seiner Mission in Dänemark.",
+      "en": "Monk and missionary, appointed the first Archbishop of Hamburg in 831. From Hamburg he travelled to Denmark and Sweden; he is venerated as the \"Apostle of the North\". In 2026 Copenhagen and Hamburg marked 1,200 years since the start of his mission in Denmark."
+    },
+    "citations": [
+      {
+        "source": "vaticannews-2026-ansgar",
+        "locus": "Artikel",
+        "excerpt": "831 wurde er zum ersten Erzbischof von Hamburg ernannt."
+      }
+    ]
+  },
+  {
+    "key": "niels-stensen",
+    "deathYear": 1686,
+    "name": {
+      "de": "Sel. Niels Stensen",
+      "en": "Bl. Niels Stensen (Nicolas Steno)"
+    },
+    "shortBio": {
+      "de": "Naturforscher (Anatom und Geologe) und Bischof, geboren 1638 in Kopenhagen. Nach seiner Konversion zum katholischen Glauben wurde er Priester und Bischof und wirkte als Apostolischer Vikar im Norden, unter anderem in Hannover, Münster, Hamburg und Schwerin, wo er 1686 starb. Am 23. Oktober 1988 von Papst Johannes Paul II. seliggesprochen; Gedenktag ist der 5. Dezember.",
+      "en": "Scientist (anatomist and geologist) and bishop, born in Copenhagen in 1638. After his conversion to the Catholic faith he became a priest and bishop and served as Apostolic Vicar in the North, among other places in Hanover, Münster, Hamburg and Schwerin, where he died in 1686. Beatified by Pope John Paul II on 23 October 1988; his memorial is 5 December."
+    },
+    "citations": [
+      {
+        "source": "vatican-fecisti-nos-1988",
+        "locus": "Litterae apostolicae",
+        "excerpt": "natus est Havniae anno MDCXXXVIII"
+      },
+      {
+        "source": "vatican-fecisti-nos-1988",
+        "locus": "Litterae apostolicae",
+        "excerpt": "Sverini pie ad Dominum anno MDCLXXXVI remigravit"
+      },
+      {
+        "source": "vatican-stensen-1988-10-22",
+        "locus": "Address",
+        "excerpt": "His ministry as a Bishop led him to Hannover, Münster, Hamburg and Schwerin."
+      }
+    ]
+  },
+  {
+    "key": "johannes-prassek",
+    "deathYear": 1943,
+    "name": {
+      "de": "Sel. Johannes Prassek",
+      "en": "Bl. Johannes Prassek"
+    },
+    "shortBio": {
+      "de": "Priester, geboren 1911 in Hamburg-Barmbek, 1937 zum Priester geweiht, Kaplan in Lübeck. Am 28. Mai 1942 wurde er verhaftet. Er wurde vom Volksgerichtshof in Lübeck zum Tode verurteilt und am 10. November 1943 im Hamburger Gefängnis am Holstenglacis hingerichtet. Am 25. Juni 2011 in Lübeck seliggesprochen; Papst Benedikt XVI. würdigte die Lübecker Märtyrer, zu denen auch der evangelische Pastor Karl Friedrich Stellbrink gehört, am folgenden Tag beim Angelus.",
+      "en": "Priest, born in Hamburg-Barmbek in 1911, ordained in 1937, chaplain in Lübeck. He was arrested on 28 May 1942. He was sentenced to death by the People's Court sitting in Lübeck and executed on 10 November 1943 in Hamburg's Holstenglacis prison. Beatified in Lübeck on 25 June 2011; on the following day Pope Benedict XVI honoured the Lübeck martyrs, who also include the Lutheran pastor Karl Friedrich Stellbrink, at the Angelus."
+    },
+    "citations": [
+      {
+        "source": "luebecker-maertyrer-prassek",
+        "locus": "Portrait",
+        "excerpt": "Born 1911 in Hamburg-Barmbek"
+      },
+      {
+        "source": "luebecker-maertyrer-chronik",
+        "locus": "28 May 1942",
+        "excerpt": "Johannes Prassek is arrested and transferred to the Marstall Prison in the Burgkloster."
+      },
+      {
+        "source": "luebecker-maertyrer-chronik",
+        "locus": "1943",
+        "excerpt": "The senate of the Volksgerichtshof in Lübeck sentences the four Lübeck clergymen to death."
+      },
+      {
+        "source": "vatican-angelus-2011-06-26",
+        "locus": "Angelus",
+        "excerpt": "Gestern wurden in Lübeck Johannes Prassek, Eduard Müller und Hermann Lange seliggesprochen,"
+      },
+      {
+        "source": "ewtn-2011-luebeck-martyrs",
+        "locus": "Article"
+      }
+    ]
+  },
+  {
+    "key": "eduard-mueller",
+    "deathYear": 1943,
+    "name": {
+      "de": "Sel. Eduard Müller",
+      "en": "Bl. Eduard Müller"
+    },
+    "shortBio": {
+      "de": "Priester, geboren 1911 in Neumünster als jüngstes von sieben Kindern, 1940 zum Priester geweiht, Kaplan in Lübeck. Am 22. Juni 1942 wurde er verhaftet. Er wurde vom Volksgerichtshof in Lübeck zum Tode verurteilt und am 10. November 1943 im Hamburger Gefängnis am Holstenglacis hingerichtet. Am 25. Juni 2011 in Lübeck seliggesprochen; Papst Benedikt XVI. würdigte die Lübecker Märtyrer, zu denen auch der evangelische Pastor Karl Friedrich Stellbrink gehört, am folgenden Tag beim Angelus.",
+      "en": "Priest, born in Neumünster in 1911 as the youngest of seven children, ordained in 1940, chaplain in Lübeck. He was arrested on 22 June 1942. He was sentenced to death by the People's Court sitting in Lübeck and executed on 10 November 1943 in Hamburg's Holstenglacis prison. Beatified in Lübeck on 25 June 2011; on the following day Pope Benedict XVI honoured the Lübeck martyrs, who also include the Lutheran pastor Karl Friedrich Stellbrink, at the Angelus."
+    },
+    "citations": [
+      {
+        "source": "luebecker-maertyrer-mueller",
+        "locus": "Portrait",
+        "excerpt": "Born in Neumünster in 1911 as the youngest of seven children."
+      },
+      {
+        "source": "luebecker-maertyrer-chronik",
+        "locus": "22 June 1942",
+        "excerpt": "Adjunct Müller is arrested and transferred to Marstall Prison in the Burgkloster Prison."
+      },
+      {
+        "source": "luebecker-maertyrer-chronik",
+        "locus": "1943",
+        "excerpt": "The senate of the Volksgerichtshof in Lübeck sentences the four Lübeck clergymen to death."
+      },
+      {
+        "source": "vatican-angelus-2011-06-26",
+        "locus": "Angelus",
+        "excerpt": "Gestern wurden in Lübeck Johannes Prassek, Eduard Müller und Hermann Lange seliggesprochen,"
+      },
+      {
+        "source": "ewtn-2011-luebeck-martyrs",
+        "locus": "Article"
+      }
+    ]
+  },
+  {
+    "key": "hermann-lange",
+    "deathYear": 1943,
+    "name": {
+      "de": "Sel. Hermann Lange",
+      "en": "Bl. Hermann Lange"
+    },
+    "shortBio": {
+      "de": "Priester, geboren 1912 in Leer (Ostfriesland), Vikar in Lübeck. Am 15. Juni 1942 wurde er verhaftet. Er wurde vom Volksgerichtshof in Lübeck zum Tode verurteilt und am 10. November 1943 im Hamburger Gefängnis am Holstenglacis hingerichtet. Am 25. Juni 2011 in Lübeck seliggesprochen; Papst Benedikt XVI. würdigte die Lübecker Märtyrer, zu denen auch der evangelische Pastor Karl Friedrich Stellbrink gehört, am folgenden Tag beim Angelus.",
+      "en": "Priest, born in Leer (East Frisia) in 1912, curate in Lübeck. He was arrested on 15 June 1942. He was sentenced to death by the People's Court sitting in Lübeck and executed on 10 November 1943 in Hamburg's Holstenglacis prison. Beatified in Lübeck on 25 June 2011; on the following day Pope Benedict XVI honoured the Lübeck martyrs, who also include the Lutheran pastor Karl Friedrich Stellbrink, at the Angelus."
+    },
+    "citations": [
+      {
+        "source": "luebecker-maertyrer-lange",
+        "locus": "Portrait",
+        "excerpt": "born in 1912 in Leer, East Friesland"
+      },
+      {
+        "source": "luebecker-maertyrer-chronik",
+        "locus": "15 June 1942",
+        "excerpt": "Vicar Lange is arrested and transferred to Lauerhof Prison."
+      },
+      {
+        "source": "luebecker-maertyrer-chronik",
+        "locus": "1943",
+        "excerpt": "The senate of the Volksgerichtshof in Lübeck sentences the four Lübeck clergymen to death."
+      },
+      {
+        "source": "vatican-angelus-2011-06-26",
+        "locus": "Angelus",
+        "excerpt": "Gestern wurden in Lübeck Johannes Prassek, Eduard Müller und Hermann Lange seliggesprochen,"
+      },
+      {
+        "source": "ewtn-2011-luebeck-martyrs",
+        "locus": "Article"
+      }
+    ]
+  },
+  {
+    "key": "clemens-august-von-galen",
+    "deathYear": 1946,
+    "name": {
+      "de": "Sel. Clemens August von Galen",
+      "en": "Bl. Clemens August von Galen"
+    },
+    "shortBio": {
+      "de": "Kardinal, geboren am 16. März 1878 auf Burg Dinklage im Oldenburger Land, ab 1933 Bischof von Münster. Mit drei Predigten im Juli und August 1941 trat er öffentlich gegen das NS-Regime auf. Er starb am 22. März 1946, kurz nach seiner Rückkehr nach Münster. Im Dezember 2004 erkannte der Vatikan ein Wunder auf seine Fürsprache an; am 9. Oktober 2005 wurde er in Rom seliggesprochen.",
+      "en": "Cardinal, born at Dinklage Castle in the Oldenburg region on 16 March 1878, Bishop of Münster from 1933. In three homilies in July and August 1941 he spoke out publicly against the Nazi regime. He died on 22 March 1946, shortly after returning to Münster. In December 2004 the Vatican recognised a miracle attributed to his intercession; he was beatified in Rome on 9 October 2005."
+    },
+    "citations": [
+      {
+        "source": "vatican-csaints-galen-2005",
+        "locus": "Biography",
+        "excerpt": "Clemens August von Galen was born on 16 March 1878 in Dinklage Castle in the region of Oldenburg near Münster."
+      },
+      {
+        "source": "holysee-press-2004-12-20",
+        "locus": "Promulgazione di Decreti",
+        "excerpt": "un miracolo, attribuito all'intercessione del Venerabile Servo di Dio CLEMENTE AGOSTINO VON GALEN,"
+      },
+      {
+        "source": "vatican-galen-beatification-2005",
+        "locus": "Apostolic Letter",
+        "excerpt": "every year on 22 March, the day of his death"
+      },
+      {
+        "source": "tagesspiegel-2005-galen",
+        "locus": "Artikel",
+        "excerpt": "stirbt drei weitere Tage darauf am 22. März 1946."
+      }
+    ]
+  },
+  {
+    "key": "bernhard-lichtenberg",
+    "deathYear": 1943,
+    "name": {
+      "de": "Sel. Bernhard Lichtenberg",
+      "en": "Bl. Bernhard Lichtenberg"
+    },
+    "shortBio": {
+      "de": "Priester, geboren am 3. Dezember 1875 in Ohlau (Schlesien), Pfarrer in Berlin und später Dompropst. Er betete täglich öffentlich für die verfolgten Juden und die Gefangenen in den Konzentrationslagern und wurde 1941 von der Gestapo verhaftet. Auf dem Transport nach Dachau starb er am 5. November 1943 in Hof. Am 23. Juni 1996 in Berlin von Papst Johannes Paul II. seliggesprochen.",
+      "en": "Priest, born in Ohlau (Silesia) on 3 December 1875, parish priest in Berlin and later cathedral provost. He prayed publicly every day for the persecuted Jews and the prisoners in the concentration camps and was arrested by the Gestapo in 1941. While being taken to Dachau he died in Hof on 5 November 1943. Beatified in Berlin by Pope John Paul II on 23 June 1996."
+    },
+    "citations": [
+      {
+        "source": "vatican-ego-veni-1996",
+        "locus": "Litterae apostolicae",
+        "excerpt": "die III mensis Decembris anno MDCCCLXXV in oppido, quod Ohlau in Silesia appellant, ortus est"
+      },
+      {
+        "source": "vatican-ego-veni-1996",
+        "locus": "Litterae apostolicae",
+        "excerpt": "in oppido Hof, die V mensis Novembris anno MCMXLIII mortuus est"
+      },
+      {
+        "source": "vatican-homily-berlin-1996",
+        "locus": "Omelia",
+        "excerpt": "per gli ebrei perseguitati, per i prigionieri nei campi di concentramento"
+      }
+    ]
   }
 ]
