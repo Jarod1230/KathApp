@@ -1139,6 +1139,44 @@
           "sha256": "e3e23f1c691e02fad3930b428af9fb20956f893d1af7517eea4efc334affac1d"
         }
       }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "jose-sanchez-del-rio"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:José Sánchez del Río.jpg",
+      "translations": {
+        "de": {
+          "alt": "Altes Schwarzweißfoto des jungen José Sánchez del Río",
+          "caption": "José Sánchez del Río"
+        },
+        "en": {
+          "alt": "Old black-and-white photograph of the young José Sánchez del Río",
+          "caption": "José Sánchez del Río"
+        }
+      },
+      "creator": null,
+      "license": "PD",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_S%C3%A1nchez_del_R%C3%ADo.jpg",
+      "files": {
+        "large": {
+          "file": "saint-jose-sanchez-del-rio-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 234,
+          "height": 340,
+          "sha256": "7d7b23eb05c1ba2ce51ecdd02d1879c188393b66c4a0fa24d7f233e482af6d16"
+        },
+        "thumb": {
+          "file": "saint-jose-sanchez-del-rio-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 234,
+          "height": 340,
+          "sha256": "7d7b23eb05c1ba2ce51ecdd02d1879c188393b66c4a0fa24d7f233e482af6d16"
+        }
+      }
     }
   ]
 }
