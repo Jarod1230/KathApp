@@ -1,6 +1,7 @@
 import { useTranslation } from 'react-i18next';
 import type { ApprovalLevel, RecognitionStanding } from '@kathapp/shared';
 import { STANDING_COLOR_VAR, standingKey } from '../lib/recognition';
+import { ApprovalLevelIcon } from './ApprovalLevelIcon';
 
 /**
  * The ecclesiastical standing of a miracle: a coloured dot plus a written
@@ -25,9 +26,16 @@ export function StandingBadge({
   const key = standingKey(standing);
   const color = `var(${STANDING_COLOR_VAR[key]})`;
   const shownLevel = standing === 'approved' && level ? level : null;
-  const label = shownLevel
-    ? `${t(`standing.${key}`)} · ${t(`level.${shownLevel}`)}`
-    : t(`standing.${key}`);
+  const label = t(`standing.${key}`);
+  const levelPart = shownLevel ? (
+    <>
+      <span aria-hidden="true" className="text-muted">
+        ·
+      </span>
+      <ApprovalLevelIcon level={shownLevel} className="h-3.5 w-3.5 self-center" />
+      <span>{t(`level.${shownLevel}`)}</span>
+    </>
+  ) : null;
   const hint = shownLevel ? t(`level.hint_${shownLevel}`) : undefined;
   return (
     <span
@@ -44,11 +52,15 @@ export function StandingBadge({
         >
           <StandingDot standing={standing} />
           {label}
+          {levelPart}
         </span>
       ) : (
         <span className="inline-flex items-baseline gap-1.5">
           <StandingDot standing={standing} />
-          <span className="font-medium text-text">{label}</span>
+          <span className="inline-flex items-baseline gap-1.5 font-medium text-text">
+            {label}
+            {levelPart}
+          </span>
         </span>
       )}
       {determination ? (

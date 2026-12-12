@@ -157,13 +157,15 @@ export function MiracleMap({
 
     for (const point of points) {
       const key = standingKey(point.standing);
+      const level = point.approvalLevel ? ` kath-marker--level-${point.approvalLevel}` : '';
+      const areaLevel = point.approvalLevel ? ` kath-area--level-${point.approvalLevel}` : '';
       const shape = markerShape(point.precision);
       const latLng: L.LatLngTuple = [point.latitude, point.longitude];
       const marker =
         shape.kind === 'point'
           ? L.circleMarker(latLng, {
-              radius: 7,
-              className: `kath-marker kath-marker--${key}`,
+              radius: point.approvalLevel === 'cause_of_saints' ? 8 : 7,
+              className: `kath-marker kath-marker--${key}${level}`,
             })
           : L.featureGroup([
               L.circle(latLng, {
@@ -174,7 +176,7 @@ export function MiracleMap({
               // stays visible at world zoom where its area is a few pixels.
               L.circleMarker(latLng, {
                 radius: 9,
-                className: `kath-area kath-area--${key} kath-area-ring`,
+                className: `kath-area kath-area--${key} kath-area-ring${areaLevel}`,
               }),
             ]);
       marker

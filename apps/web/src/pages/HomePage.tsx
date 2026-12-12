@@ -4,13 +4,15 @@ import { Link, useNavigate } from '@tanstack/react-router';
 import { keepPreviousData, useQuery } from '@tanstack/react-query';
 import { useTranslation } from 'react-i18next';
 import {
+  APPROVAL_LEVELS,
   formatBoundingBox,
   type ApprovalLevel,
   type BoundingBox,
   type StandingFilter,
 } from '@kathapp/shared';
 import {
-  ApprovalLevelChips,
+  ApprovalLevelIcon,
+  ApprovedFilter,
   IconClose,
   IconList,
   IconSearch,
@@ -108,7 +110,16 @@ export function HomePage() {
                   <span className="font-serif font-semibold leading-snug text-text">{p.label}</span>
                   <span className="text-[0.8125rem] text-muted">
                     {te(`standing.${p.standing ?? 'unknown'}`)}
-                    {p.approvalLevel ? ` · ${te(`level.${p.approvalLevel}`)}` : ''}
+                    {p.approvalLevel ? (
+                      <>
+                        {' · '}
+                        <ApprovalLevelIcon
+                          level={p.approvalLevel}
+                          className="-mt-0.5 mr-1 inline h-3.5 w-3.5"
+                        />
+                        {te(`level.${p.approvalLevel}`)}
+                      </>
+                    ) : null}
                     {p.placeName ? ` · ${p.placeName}` : ''}
                   </span>
                 </span>
@@ -193,7 +204,18 @@ export function HomePage() {
           </form>
           <fieldset className="-mx-3 flex gap-2 overflow-x-auto px-3 pb-1 md:mx-0 md:flex-wrap md:overflow-visible md:px-0">
             <legend className="sr-only">{t('home.filterLabel')}</legend>
-            {STANDING_FILTERS.map((value) => (
+            {STANDING_FILTERS.map((value) =>
+              value === 'approved' ? (
+                <ApprovedFilter
+                  key={value}
+                  floating
+                  open={standing.includes('approved')}
+                  checked={standing.includes('approved')}
+                  onCheckedChange={() => toggle('approved')}
+                  levels={level}
+                  onToggleLevel={toggleLevel}
+                />
+              ) : (
               <label
                 key={value}
                 className="chip-toggle inline-flex shrink-0 cursor-pointer select-none items-center gap-2 rounded-full px-3.5 py-1.5 text-sm font-medium shadow-elev-1"
@@ -207,7 +229,8 @@ export function HomePage() {
                 <StandingDot standing={value === 'unknown' ? null : value} />
                 {te(`standing.${value}`)}
               </label>
-            ))}
+              ),
+            )}
             {standing.length > 0 || q ? (
               <button
                 type="button"
@@ -223,13 +246,13 @@ export function HomePage() {
               </button>
             ) : null}
           </fieldset>
-          {standing.includes('approved') ? (
-            <div className="-mx-3 overflow-x-auto px-3 pb-1 md:mx-0 md:overflow-visible md:px-0">
-              <ApprovalLevelChips floating selected={level} onToggle={toggleLevel} />
-            </div>
-          ) : null}
         </div>
       </div>
+
+      {/* What the approved markers mean, while "Anerkannt" is open. */}
+      {standing.includes('approved') ? (
+        <LevelLegend className="absolute bottom-24 left-3 z-[500] lg:bottom-5 lg:left-auto lg:right-16" />
+      ) : null}
 
       {/* Side panel on wide screens. */}
       <aside className="card absolute bottom-4 left-4 top-4 z-[500] hidden w-[23rem] flex-col overflow-hidden !rounded-xl !shadow-elev-2 lg:flex">
@@ -275,6 +298,25 @@ export function HomePage() {
           </button>
         ) : null}
       </div>
+    </div>
+  );
+}
+
+function LevelLegend({ className }: { className?: string }) {
+  const { t } = useTranslation('entity');
+  return (
+    <div
+      data-testid="level-legend"
+      className={`flex flex-row gap-3 rounded-full border border-border bg-surface/95 px-3.5 py-2 text-xs text-muted shadow-elev-2 backdrop-blur lg:flex-col lg:gap-1.5 lg:rounded-lg lg:py-2.5 ${className ?? ''}`}
+    >
+      <span className="eyebrow hidden text-[0.65rem] lg:block">{t('level.filterLabel')}</span>
+      {APPROVAL_LEVELS.map((value) => (
+        <span key={value} className="inline-flex items-center gap-2">
+          <span aria-hidden="true" className={`marker-swatch marker-swatch--${value}`} />
+          <span className="text-text lg:hidden">{t(`level.short_${value}`)}</span>
+          <span className="hidden text-text lg:inline">{t(`level.${value}`)}</span>
+        </span>
+      ))}
     </div>
   );
 }
