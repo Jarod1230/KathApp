@@ -11,8 +11,8 @@ import {
   standingsFromParam,
   standingsToParam,
   formatDecidedOn,
-  determinationInExcerpt,
 } from '../src/lib/recognition';
+import { determinationInExcerpt } from '@kathapp/shared';
 import { tileConfig } from '../src/lib/mapConfig';
 
 describe('standing helpers', () => {

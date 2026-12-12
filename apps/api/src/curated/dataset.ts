@@ -4,6 +4,7 @@ import {
   RECOGNITION_AUTHORITIES,
   RECOGNITION_STANDINGS,
   RECOGNITION_TRACKS,
+  determinationInExcerpt,
   validateLocationFields,
   type LocationPrecision,
   type RecognitionAuthority,
@@ -23,6 +24,8 @@ import { CURATED_KEY_PATTERN } from './ids';
 
 /** Both content locales are required. CLAUDE.md: DE and EN, never one alone. */
 export type Localized = { de: string; en: string };
+/** A translation that is only needed in the locales the source is not in. */
+export type PartialLocalized = Partial<Localized>;
 
 export type CuratedStatus = 'published' | 'draft';
 
@@ -34,6 +37,12 @@ export interface CuratedCitation {
   /** Short verbatim quote from the source, in its original language. */
   excerpt?: string;
   excerptLatin?: string;
+  /**
+   * ADR 0012 (Nachtrag): the excerpt translated by meaning, keyed by locale.
+   * Required on a recognition's citation for every locale other than the
+   * source's language; never in the source's own language.
+   */
+  excerptTranslation?: PartialLocalized;
 }
 
 export interface CuratedSource {
@@ -78,6 +87,12 @@ export interface CuratedRecognition {
    * determination, the excerpt and the fields above already say.
    */
   explanation: Localized;
+  /**
+   * The determination translated by meaning, like `citation.excerptTranslation`.
+   * Needed only when the determination is not already part of the excerpt,
+   * because only then does the page print it.
+   */
+  determinationTranslation?: PartialLocalized;
   /**
    * ADR 0011: the highest instance whose decision or confirmation this entry
    * documents. Required here; a report by Holy See media of a bishop's
@@ -203,6 +218,41 @@ export function validateDataset(data: CuratedDataset): string[] {
   const sourceKeys = checkKeys('sources', data.sources);
   const saintKeys = checkKeys('saints', data.saints);
   checkKeys('miracles', data.miracles);
+
+  const sourceLanguage = new Map(
+    data.sources.map((s) => [s.key, typeof s.language === 'string' ? s.language : '']),
+  );
+  /**
+   * ADR 0012 (Nachtrag): a quote needs a translation into each UI locale it
+   * is not written in, and none into its own language.
+   */
+  const checkTranslation = (
+    where: string,
+    field: string,
+    sourceKey: string,
+    value: unknown,
+    needed: boolean,
+  ): void => {
+    const lang = (sourceLanguage.get(sourceKey) ?? '').split('-')[0];
+    if (value !== undefined && (typeof value !== 'object' || value === null)) {
+      err(where, `${field} must be an object keyed by "de"/"en"`);
+      return;
+    }
+    const v = (value ?? {}) as Record<string, unknown>;
+    for (const key of Object.keys(v)) {
+      if (key !== 'de' && key !== 'en') err(where, `${field}.${key} is not a UI locale`);
+    }
+    for (const locale of ['de', 'en'] as const) {
+      const present = v[locale] !== undefined;
+      if (locale === lang) {
+        if (present) err(where, `${field}.${locale} repeats the quote in its own language`);
+      } else if (present && !isNonEmpty(v[locale])) {
+        err(where, `${field}.${locale} must be non-empty text`);
+      } else if (needed && !present) {
+        err(where, `${field}.${locale} is required (the quote is in "${lang}")`);
+      }
+    }
+  };
 
   const publishedSources = new Set(
     data.sources
@@ -346,6 +396,23 @@ export function validateDataset(data: CuratedDataset): string[] {
       checkLocalized(rw, 'authority', r.authority, true);
       checkLocalized(rw, 'explanation', r.explanation, true);
       checkCitation(`${rw}.citation`, r.citation, rPublished);
+      if (r.citation && isNonEmpty(r.citation.source)) {
+        checkTranslation(
+          `${rw}.citation`,
+          'excerptTranslation',
+          r.citation.source,
+          r.citation.excerptTranslation,
+          isNonEmpty(r.citation.excerpt),
+        );
+        checkTranslation(
+          rw,
+          'determinationTranslation',
+          r.citation.source,
+          r.determinationTranslation,
+          isNonEmpty(r.determination) &&
+            !determinationInExcerpt(r.determination, r.citation.excerpt),
+        );
+      }
     });
 
     // The current standing (the last published recognition, ADR 0006) must

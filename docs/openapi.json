@@ -1431,6 +1431,12 @@
                               "null"
                             ]
                           },
+                          "excerptTranslation": {
+                            "type": [
+                              "string",
+                              "null"
+                            ]
+                          },
                           "source": {
                             "type": [
                               "object",
@@ -1602,6 +1608,7 @@
                           "decidedOn",
                           "authority",
                           "explanation",
+                          "determinationTranslation",
                           "authorityLevel",
                           "citation"
                         ],
@@ -1645,6 +1652,12 @@
                             ]
                           },
                           "explanation": {
+                            "type": [
+                              "string",
+                              "null"
+                            ]
+                          },
+                          "determinationTranslation": {
                             "type": [
                               "string",
                               "null"
@@ -1705,6 +1718,12 @@
                                 ]
                               },
                               "sourceTitle": {
+                                "type": [
+                                  "string",
+                                  "null"
+                                ]
+                              },
+                              "excerptTranslation": {
                                 "type": [
                                   "string",
                                   "null"
@@ -2842,6 +2861,12 @@
                               "null"
                             ]
                           },
+                          "excerptTranslation": {
+                            "type": [
+                              "string",
+                              "null"
+                            ]
+                          },
                           "source": {
                             "type": [
                               "object",
@@ -3013,6 +3038,7 @@
                           "decidedOn",
                           "authority",
                           "explanation",
+                          "determinationTranslation",
                           "authorityLevel",
                           "citation"
                         ],
@@ -3056,6 +3082,12 @@
                             ]
                           },
                           "explanation": {
+                            "type": [
+                              "string",
+                              "null"
+                            ]
+                          },
+                          "determinationTranslation": {
                             "type": [
                               "string",
                               "null"
@@ -3116,6 +3148,12 @@
                                 ]
                               },
                               "sourceTitle": {
+                                "type": [
+                                  "string",
+                                  "null"
+                                ]
+                              },
+                              "excerptTranslation": {
                                 "type": [
                                   "string",
                                   "null"
@@ -3640,6 +3678,12 @@
                               "null"
                             ]
                           },
+                          "excerptTranslation": {
+                            "type": [
+                              "string",
+                              "null"
+                            ]
+                          },
                           "source": {
                             "type": [
                               "object",
@@ -3811,6 +3855,7 @@
                           "decidedOn",
                           "authority",
                           "explanation",
+                          "determinationTranslation",
                           "authorityLevel",
                           "citation"
                         ],
@@ -3854,6 +3899,12 @@
                             ]
                           },
                           "explanation": {
+                            "type": [
+                              "string",
+                              "null"
+                            ]
+                          },
+                          "determinationTranslation": {
                             "type": [
                               "string",
                               "null"
@@ -3914,6 +3965,12 @@
                                 ]
                               },
                               "sourceTitle": {
+                                "type": [
+                                  "string",
+                                  "null"
+                                ]
+                              },
+                              "excerptTranslation": {
                                 "type": [
                                   "string",
                                   "null"

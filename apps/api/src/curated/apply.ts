@@ -30,6 +30,7 @@ const TRANSLATED_TYPES = [
   EntityType.saint,
   EntityType.miracle,
   EntityType.recognition,
+  EntityType.citation,
 ] as const;
 type TranslatedType = (typeof TRANSLATED_TYPES)[number];
 
@@ -102,7 +103,7 @@ export async function applyDataset(
         entityType: TranslatedType,
         entityId: string,
         field: string,
-        value: Localized | undefined,
+        value: Partial<Localized> | undefined,
       ): Promise<void> => {
         const owner = `${entityType}:${entityId}`;
         let keys = translationKeys.get(owner);
@@ -112,13 +113,17 @@ export async function applyDataset(
         }
         if (!value) return;
         for (const locale of ['de', 'en'] as const) {
+          const text = value[locale];
+          // Quote translations exist only for the locales the source is not
+          // in (ADR 0012); the missing one is left out, not written empty.
+          if (text === undefined) continue;
           keys.add(`${locale}:${field}`);
           await tx.translation.upsert({
             where: {
               entityType_entityId_locale_field: { entityType, entityId, locale, field },
             },
-            create: { entityType, entityId, locale, field, value: value[locale] },
-            update: { value: value[locale], deletedAt: null },
+            create: { entityType, entityId, locale, field, value: text },
+            update: { value: text, deletedAt: null },
           });
           report.translations += 1;
         }
@@ -144,6 +149,7 @@ export async function applyDataset(
           create: { id, ...data },
           update: data,
         });
+        await translate(EntityType.citation, id, 'excerptTranslation', c.excerptTranslation);
         written.citation.add(id);
         report.citations += 1;
         return id;
@@ -250,6 +256,12 @@ export async function applyDataset(
           });
           await translate(EntityType.recognition, rid, 'authority', r.authority);
           await translate(EntityType.recognition, rid, 'explanation', r.explanation);
+          await translate(
+            EntityType.recognition,
+            rid,
+            'determinationTranslation',
+            r.determinationTranslation,
+          );
           written.recognition.add(rid);
           report.recognitions += 1;
         }

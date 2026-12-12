@@ -208,6 +208,33 @@ describe('validateDataset', () => {
     ]);
   });
 
+  it('requires a quote translation into each locale the source is not in (ADR 0012)', () => {
+    const d = valid();
+    const r = d.miracles[0].recognitions![0];
+    r.citation = { ...r.citation, excerpt: 'stub excerpt' };
+    expect(validateDataset(d)).toEqual([
+      'miracles.stub-miracle.recognitions[0].citation: excerptTranslation.de is required (the quote is in "en")',
+    ]);
+    r.citation.excerptTranslation = { de: 'Stub (Test)', en: 'Stub (test)' };
+    expect(validateDataset(d)).toEqual([
+      'miracles.stub-miracle.recognitions[0].citation: excerptTranslation.en repeats the quote in its own language',
+    ]);
+    r.citation.excerptTranslation = { de: 'Stub (Test)' };
+    expect(validateDataset(d)).toEqual([]);
+  });
+
+  it('asks for a determination translation only when the page prints the determination', () => {
+    const d = valid();
+    const r = d.miracles[0].recognitions![0];
+    r.citation = { ...r.citation, excerpt: 'the stub formula was granted', excerptTranslation: { de: 'x' } };
+    r.determination = 'Stub Formula';
+    expect(validateDataset(d)).toEqual([]);
+    r.determination = 'other stub words';
+    expect(validateDataset(d)).toEqual([
+      'miracles.stub-miracle.recognitions[0]: determinationTranslation.de is required (the quote is in "en")',
+    ]);
+  });
+
   it('refuses a cause of saints decided by a bishop alone', () => {
     const d = valid();
     d.miracles[0].recognitions![0].track = 'cause_of_saints';

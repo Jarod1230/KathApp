@@ -68,6 +68,7 @@ const citationView = {
     entityType: nullableString,
     entityId: nullableString,
     sourceTitle: nullableString,
+    excerptTranslation: nullableString,
     source: {
       type: ['object', 'null'],
       properties: {
@@ -123,6 +124,7 @@ const recognitionView = {
     'decidedOn',
     'authority',
     'explanation',
+    'determinationTranslation',
     'authorityLevel',
     'citation',
   ],
@@ -134,6 +136,7 @@ const recognitionView = {
     decidedOn: nullableString,
     authority: nullableString,
     explanation: nullableString,
+    determinationTranslation: nullableString,
     authorityLevel: { type: ['string', 'null'], enum: [...RECOGNITION_AUTHORITIES, null] },
     citation: citationView,
   },
