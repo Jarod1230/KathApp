@@ -34,8 +34,8 @@ npm run import:curated -w @kathapp/api   # in DATABASE_URL schreiben (idempotent
   was entschieden — ohne Fachwörter, oder mit Erklärung („Nihil obstat“ heißt
   „es steht nichts entgegen“). Nur sagen, was Wortlaut, Zitat und die übrigen
   Felder schon belegen; nichts dazuerfinden.
-- `citation.excerptTranslation` und `determinationTranslation` (ADR 0012,
-  Nachtrag): sinngemäße Übersetzung des Zitats in jede der Sprachen `de`/`en`,
+- `excerptTranslation` an **jeder** Citation mit `excerpt`, dazu
+  `determinationTranslation` (ADR 0012, Nachtrag): sinngemäße Übersetzung des Zitats in jede der Sprachen `de`/`en`,
   in der die Quelle **nicht** geschrieben ist (englische Quelle: nur `de`).
   Die Formel braucht eine Übersetzung nur, wenn sie nicht schon im Zitat
   steht. Übersetzen, nicht deuten.

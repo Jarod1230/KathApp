@@ -230,6 +230,8 @@ export interface SourceUsage {
   excerpt: string | null;
   /** True when the citation backs an ecclesiastical decision (recognition). */
   viaRecognition: boolean;
+  /** The excerpt translated into the requested locale (ADR 0012, Nachtrag). */
+  excerptTranslation?: string | null;
 }
 
 export const PUBLISH_STATUSES: readonly PublishStatus[] = [

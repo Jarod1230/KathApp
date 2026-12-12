@@ -1,6 +1,6 @@
-import type { ReactNode } from "react";
-import { Slot } from "@radix-ui/react-slot";
-import type { CitationView } from "@kathapp/shared";
+import type { ReactNode } from 'react';
+import { Slot } from '@radix-ui/react-slot';
+import type { CitationView } from '@kathapp/shared';
 
 /**
  * A citation is the provenance of everything around it, so it carries weight
@@ -19,10 +19,7 @@ export function Citation({
   lang,
   translationLabel,
 }: {
-  citation: Pick<
-    CitationView,
-    "locus" | "excerpt" | "excerptLatin" | "excerptTranslation"
-  >;
+  citation: Pick<CitationView, 'locus' | 'excerpt' | 'excerptLatin' | 'excerptTranslation'>;
   /** The source link, already built by the caller so routing survives. */
   children: ReactNode;
   /** The original document on the web, opened in a new tab. */
@@ -39,18 +36,12 @@ export function Citation({
     <div className="relative mb-5 flex flex-col gap-2.5 rounded-r-md border-l-2 border-accent/50 bg-surface py-4 pl-5 pr-4 shadow-elev-1 transition-colors hover:border-accent">
       <span className="eyebrow text-muted">{heading ?? citation.locus}</span>
       {citation.excerptLatin ? (
-        <p
-          lang="la"
-          className="max-w-measure font-serif text-[1.0625rem] italic leading-prose"
-        >
+        <p lang="la" className="max-w-measure font-serif text-[1.0625rem] italic leading-prose">
           {citation.excerptLatin}
         </p>
       ) : null}
       {citation.excerpt ? (
-        <p
-          lang={lang}
-          className="max-w-measure font-serif text-sm leading-prose text-muted"
-        >
+        <p lang={lang} className="max-w-measure font-serif text-sm leading-prose text-muted">
           {citation.excerpt}
         </p>
       ) : null}
@@ -59,9 +50,7 @@ export function Citation({
           data-testid="excerpt-translation"
           className="max-w-measure text-[0.8125rem] leading-prose text-muted"
         >
-          {translationLabel ? (
-            <span className="font-semibold">{translationLabel}: </span>
-          ) : null}
+          {translationLabel ? <span className="font-semibold">{translationLabel}: </span> : null}
           {citation.excerptTranslation}
         </p>
       ) : null}
@@ -77,7 +66,7 @@ export function Citation({
             target="_blank"
             className="ml-auto shrink-0 font-semibold text-accent-text underline-offset-4 hover:underline"
           >
-            {externalLabel ?? "Original"} ↗
+            {externalLabel ?? 'Original'} ↗
           </a>
         ) : null}
       </p>

@@ -190,6 +190,7 @@ const sourceUsage = {
     label: { type: 'string' },
     locus: { type: 'string' },
     excerpt: nullableString,
+    excerptTranslation: nullableString,
     viaRecognition: { type: 'boolean' },
   },
 };

@@ -25,7 +25,10 @@
       {
         "source": "lourdes-recognition",
         "locus": "The recognition of the Lourdes Apparitions",
-        "excerpt": "eighteen times in the Grotto of Massabielle"
+        "excerpt": "eighteen times in the Grotto of Massabielle",
+        "excerptTranslation": {
+          "de": "achtzehnmal in der Grotte von Massabielle"
+        }
       }
     ],
     "recognitions": [
@@ -212,7 +215,10 @@
       {
         "source": "lasalette-history",
         "locus": "The Apparition of the Virgin Mary",
-        "excerpt": "On 19 September 1846, in the mountain pastures above the village of La Salette in Isère"
+        "excerpt": "On 19 September 1846, in the mountain pastures above the village of La Salette in Isère",
+        "excerptTranslation": {
+          "de": "Am 19. September 1846, auf den Bergweiden oberhalb des Dorfes La Salette im Département Isère"
+        }
       }
     ],
     "recognitions": [
@@ -291,7 +297,11 @@
       {
         "source": "lille-pontmain",
         "locus": "Pontmain",
-        "excerpt": "deux enfants, Eugène et Joseph Barbedette"
+        "excerpt": "deux enfants, Eugène et Joseph Barbedette",
+        "excerptTranslation": {
+          "de": "zwei Kinder, Eugène und Joseph Barbedette",
+          "en": "two children, Eugène and Joseph Barbedette"
+        }
       }
     ],
     "recognitions": [
@@ -371,7 +381,10 @@
       {
         "source": "knock-shrine-about",
         "locus": "About Knock Shrine",
-        "excerpt": "the evening of the 21st of August 1879"
+        "excerpt": "the evening of the 21st of August 1879",
+        "excerptTranslation": {
+          "de": "der Abend des 21. August 1879"
+        }
       }
     ],
     "recognitions": [
@@ -448,7 +461,10 @@
       {
         "source": "banneux-recognition",
         "locus": "Recognition of apparitions",
-        "excerpt": "the 15th, January 18, 19 and 20, February 11, 15 and 20 and March 2, 1933"
+        "excerpt": "the 15th, January 18, 19 and 20, February 11, 15 and 20 and March 2, 1933",
+        "excerptTranslation": {
+          "de": "am 15., am 18., 19. und 20. Januar, am 11., 15. und 20. Februar und am 2. März 1933"
+        }
       }
     ],
     "recognitions": [
@@ -526,7 +542,11 @@
       {
         "source": "holysee-press-2001-kibeho",
         "locus": "Déclaration",
-        "excerpt": "Oui, la Vierge Marie est apparue à Kibeho dans la journée du 28 Novembre 1981 et au cours des mois qui ont suivi."
+        "excerpt": "Oui, la Vierge Marie est apparue à Kibeho dans la journée du 28 Novembre 1981 et au cours des mois qui ont suivi.",
+        "excerptTranslation": {
+          "de": "Ja, die Jungfrau Maria ist am 28. November 1981 und in den folgenden Monaten in Kibeho erschienen.",
+          "en": "Yes, the Virgin Mary appeared at Kibeho on 28 November 1981 and during the months that followed."
+        }
       }
     ],
     "recognitions": [
@@ -582,12 +602,19 @@
       {
         "source": "ddf-2024-medjugorje-presentation",
         "locus": "Presentazione",
-        "excerpt": "nelle prime sette apparizioni, tra il 24 giugno e il 3 luglio 1981"
+        "excerpt": "nelle prime sette apparizioni, tra il 24 giugno e il 3 luglio 1981",
+        "excerptTranslation": {
+          "de": "in den ersten sieben Erscheinungen, zwischen dem 24. Juni und dem 3. Juli 1981",
+          "en": "in the first seven apparitions, between 24 June and 3 July 1981"
+        }
       },
       {
         "source": "ddf-2024-medjugorje-note",
         "locus": "Note",
-        "excerpt": "does not imply a declaration of the supernatural character of the phenomenon"
+        "excerpt": "does not imply a declaration of the supernatural character of the phenomenon",
+        "excerptTranslation": {
+          "de": "bedeutet keine Erklärung des übernatürlichen Charakters des Phänomens"
+        }
       }
     ],
     "recognitions": [
@@ -642,7 +669,10 @@
       {
         "source": "holysee-juan-diego-biography",
         "locus": "Biographie / biography",
-        "excerpt": "On 9 December 1531"
+        "excerpt": "On 9 December 1531",
+        "excerptTranslation": {
+          "de": "Am 9. Dezember 1531"
+        }
       }
     ],
     "saints": [
@@ -706,7 +736,10 @@
       {
         "source": "ddf-2024-maccio-letter",
         "locus": "Letter",
-        "excerpt": "The Trinity is the source of mercy and its perfect realization."
+        "excerpt": "The Trinity is the source of mercy and its perfect realization.",
+        "excerptTranslation": {
+          "de": "Die Dreifaltigkeit ist die Quelle der Barmherzigkeit und ihre vollkommene Verwirklichung."
+        }
       }
     ],
     "recognitions": [
@@ -814,12 +847,19 @@
       {
         "source": "gosc-legnica-2018",
         "locus": "Znak Boga",
-        "excerpt": "25 grudnia 2013 r. kapłanowi rozdającemu Komunię św. spadł na ziemię jeden komunikat."
+        "excerpt": "25 grudnia 2013 r. kapłanowi rozdającemu Komunię św. spadł na ziemię jeden komunikat.",
+        "excerptTranslation": {
+          "de": "Am 25. Dezember 2013 fiel dem Priester, der die heilige Kommunion austeilte, eine Hostie zu Boden.",
+          "en": "On 25 December 2013 a host fell to the floor from the priest distributing Holy Communion."
+        }
       },
       {
         "source": "ewtn-2016-legnica",
         "locus": "Forensic findings",
-        "excerpt": "the fragmented parts of the cross striated muscle"
+        "excerpt": "the fragmented parts of the cross striated muscle",
+        "excerptTranslation": {
+          "de": "die zerstückelten Teile des quergestreiften Muskels"
+        }
       }
     ],
     "recognitions": [
@@ -892,12 +932,19 @@
       {
         "source": "vaticannews-2018-moriau",
         "locus": "Articolo",
-        "excerpt": "inspiegabile allo stato attuale"
+        "excerpt": "inspiegabile allo stato attuale",
+        "excerptTranslation": {
+          "de": "nach heutigem Wissensstand unerklärlich",
+          "en": "inexplicable in the current state of knowledge"
+        }
       },
       {
         "source": "lourdes-healings",
         "locus": "Nr. 70 / no. 70",
-        "excerpt": "Sister Bernadette MORIAU from Beauvais (France). Date of recognition : 11th February 2018."
+        "excerpt": "Sister Bernadette MORIAU from Beauvais (France). Date of recognition : 11th February 2018.",
+        "excerptTranslation": {
+          "de": "Schwester Bernadette Moriau aus Beauvais (Frankreich). Datum der Anerkennung: 11. Februar 2018."
+        }
       }
     ],
     "recognitions": [
@@ -953,7 +1000,10 @@
       {
         "source": "ewtn-2017-fatima-miracle",
         "locus": "Article",
-        "excerpt": "fell out of a window from a height of 20 feet"
+        "excerpt": "fell out of a window from a height of 20 feet",
+        "excerptTranslation": {
+          "de": "stürzte aus etwa sechs Metern Höhe aus einem Fenster"
+        }
       }
     ],
     "recognitions": [
@@ -1015,7 +1065,10 @@
       {
         "source": "ncregister-2013-mora",
         "locus": "Article",
-        "excerpt": "an inoperable brain aneurysm"
+        "excerpt": "an inoperable brain aneurysm",
+        "excerptTranslation": {
+          "de": "ein inoperables Hirnaneurysma"
+        }
       }
     ],
     "recognitions": [
@@ -1077,7 +1130,10 @@
       {
         "source": "asianews-2015-teresa-miracle",
         "locus": "Article",
-        "excerpt": "inexplicably awake and without pain"
+        "excerpt": "inexplicably awake and without pain",
+        "excerptTranslation": {
+          "de": "unerklärlicherweise wach und ohne Schmerzen"
+        }
       }
     ],
     "recognitions": [
@@ -1198,7 +1254,10 @@
       {
         "source": "vaticannews-2024-trevignano",
         "locus": "Article",
-        "excerpt": "denies the supernatural character of apparitions and revelations"
+        "excerpt": "denies the supernatural character of apparitions and revelations",
+        "excerptTranslation": {
+          "de": "bestreitet den übernatürlichen Charakter der Erscheinungen und Offenbarungen"
+        }
       }
     ],
     "recognitions": [
@@ -1488,7 +1547,10 @@
       {
         "source": "holysee-jp2-2004-lanciano",
         "locus": "Nr. 2 / no. 2",
-        "excerpt": "custodian of two Eucharistic miracles"
+        "excerpt": "custodian of two Eucharistic miracles",
+        "excerptTranslation": {
+          "de": "Hüterin zweier eucharistischer Wunder"
+        }
       }
     ],
     "recognitions": [
@@ -1543,7 +1605,10 @@
       {
         "source": "holysee-benedikt-2010-11-17",
         "locus": "Generalaudienz / General Audience",
-        "excerpt": "A few drops of blood began miraculously to ooze from the consecrated Host, thereby confirming what our faith professes."
+        "excerpt": "A few drops of blood began miraculously to ooze from the consecrated Host, thereby confirming what our faith professes.",
+        "excerptTranslation": {
+          "de": "Einige Blutstropfen begannen auf wunderbare Weise aus der konsekrierten Hostie zu treten und bestätigten so, was unser Glaube bekennt."
+        }
       }
     ],
     "recognitions": [
@@ -1598,7 +1663,10 @@
       {
         "source": "heraldnet-2011-finkbonner",
         "locus": "Article",
-        "excerpt": "They thought every night he was going to die."
+        "excerpt": "They thought every night he was going to die.",
+        "excerptTranslation": {
+          "de": "Sie dachten jede Nacht, er würde sterben."
+        }
       },
       {
         "source": "npr-2011-finkbonner",
@@ -1664,7 +1732,10 @@
       {
         "source": "cns-2012-sharon-smith",
         "locus": "Article",
-        "excerpt": "Sharon, you're not going to make it."
+        "excerpt": "Sharon, you're not going to make it.",
+        "excerptTranslation": {
+          "de": "Sharon, du wirst es nicht schaffen."
+        }
       }
     ],
     "recognitions": [
@@ -1794,7 +1865,10 @@
       {
         "source": "ewtn-2025-frassati-miracle",
         "locus": "Article",
-        "excerpt": "I was praying, and I started to feel a sensation of heat around the area of my injury."
+        "excerpt": "I was praying, and I started to feel a sensation of heat around the area of my injury.",
+        "excerptTranslation": {
+          "de": "Ich betete und begann, ein Wärmegefühl rund um die verletzte Stelle zu spüren."
+        }
       }
     ],
     "recognitions": [
@@ -1855,12 +1929,19 @@
       {
         "source": "natgeo-2021-hernandez",
         "locus": "Article",
-        "excerpt": "Within a week of surgery, the girl had recovered completely."
+        "excerpt": "Within a week of surgery, the girl had recovered completely.",
+        "excerptTranslation": {
+          "de": "Innerhalb einer Woche nach der Operation war das Mädchen vollständig genesen."
+        }
       },
       {
         "source": "aciprensa-2020-solorzano",
         "locus": "Artículo",
-        "excerpt": "la niña se curó totalmente, de manera inexplicable"
+        "excerpt": "la niña se curó totalmente, de manera inexplicable",
+        "excerptTranslation": {
+          "de": "das Mädchen wurde vollständig und auf unerklärliche Weise geheilt",
+          "en": "the girl was completely healed, inexplicably"
+        }
       }
     ],
     "recognitions": [
@@ -1921,7 +2002,10 @@
       {
         "source": "ddf-2025-litmanova-letter",
         "locus": "Letter",
-        "excerpt": "Although this declaration does not imply recognition of the supernatural authenticity of the alleged apparitions"
+        "excerpt": "Although this declaration does not imply recognition of the supernatural authenticity of the alleged apparitions",
+        "excerptTranslation": {
+          "de": "Auch wenn diese Erklärung keine Anerkennung der übernatürlichen Echtheit der angeblichen Erscheinungen bedeutet"
+        }
       }
     ],
     "recognitions": [
@@ -1976,7 +2060,10 @@
       {
         "source": "ddf-2025-monte-s-onofrio-letter",
         "locus": "Letter",
-        "excerpt": "given that no serious concerns have emerged that would require further intervention, private worship is permitted"
+        "excerpt": "given that no serious concerns have emerged that would require further intervention, private worship is permitted",
+        "excerptTranslation": {
+          "de": "da sich keine ernsten Bedenken ergeben haben, die ein weiteres Eingreifen erfordern würden, ist die private Verehrung erlaubt"
+        }
       }
     ],
     "recognitions": [
@@ -2089,7 +2176,10 @@
       {
         "source": "starbulletin-2008-toguchi",
         "locus": "Article",
-        "excerpt": "complete spontaneous regression"
+        "excerpt": "complete spontaneous regression",
+        "excerptTranslation": {
+          "de": "vollständige spontane Rückbildung"
+        }
       },
       {
         "source": "ewtn-2008-damien-martin",
@@ -2155,7 +2245,10 @@
       {
         "source": "cwr-2018-colella",
         "locus": "Article",
-        "excerpt": "Doctors believed there was no hope for the boy, but he made a full recovery."
+        "excerpt": "Doctors believed there was no hope for the boy, but he made a full recovery.",
+        "excerptTranslation": {
+          "de": "Die Ärzte glaubten, es gebe keine Hoffnung mehr für den Jungen, doch er wurde vollständig gesund."
+        }
       }
     ],
     "recognitions": [
@@ -2216,7 +2309,10 @@
       {
         "source": "ncregister-2004-beretta-molla",
         "locus": "Article",
-        "excerpt": "You don't kill life inside the mother."
+        "excerpt": "You don't kill life inside the mother.",
+        "excerptTranslation": {
+          "de": "Man tötet kein Leben im Mutterleib."
+        }
       }
     ],
     "recognitions": [
@@ -2399,7 +2495,11 @@
       {
         "source": "rtbf-2016-stevens",
         "locus": "Article",
-        "excerpt": "Je me regardais stupéfaite, et je ne comprenais pas."
+        "excerpt": "Je me regardais stupéfaite, et je ne comprenais pas.",
+        "excerptTranslation": {
+          "de": "Ich sah mich verblüfft an und verstand nicht.",
+          "en": "I looked at myself in amazement and did not understand."
+        }
       }
     ],
     "recognitions": [
@@ -2459,7 +2559,11 @@
       {
         "source": "vaticannews-2019-jose-mauricio",
         "locus": "Artigo",
-        "excerpt": "Eu era cego dos dois olhos"
+        "excerpt": "Eu era cego dos dois olhos",
+        "excerptTranslation": {
+          "de": "Ich war auf beiden Augen blind",
+          "en": "I was blind in both eyes"
+        }
       }
     ],
     "recognitions": [
@@ -2513,7 +2617,10 @@
       {
         "source": "ewtn-2019-newman-four-women",
         "locus": "Marguerite Bays",
-        "excerpt": "a 2 year old child was completely healed after being run over by a 1,800 lb tractor wheel"
+        "excerpt": "a 2 year old child was completely healed after being run over by a 1,800 lb tractor wheel",
+        "excerptTranslation": {
+          "de": "ein zweijähriges Kind wurde vollständig geheilt, nachdem es von einem rund 800 Kilogramm schweren Traktorrad überrollt worden war"
+        }
       }
     ],
     "recognitions": [
