@@ -2388,5 +2388,185 @@
       "de": "Italienische Seite des Dikasteriums mit Lebenslauf und den Wundern für Selig- und Heiligsprechung (Caracas 2003 und 2018).",
       "en": "Italian page of the Dicastery with a biography and the miracles for beatification and canonisation (Caracas 2003 and 2018)."
     }
+  },
+  {
+    "key": "holysee-press-en-2018-03-06",
+    "language": "en",
+    "author": "Holy See Press Office",
+    "year": 2018,
+    "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2018/03/07/180307c.html",
+    "title": {
+      "de": "Presseamt des Heiligen Stuhls, 07.03.2018: Dekrete der Kongregation für die Selig- und Heiligsprechungsprozesse",
+      "en": "Holy See Press Office, 7 March 2018: Promulgation of the Decrees of the Congregation for the Causes of Saints"
+    },
+    "notes": {
+      "de": "Tagesbulletin (englisch) mit dem Dekret über ein Wunder auf die Fürsprache von Paul VI., Óscar Romero, Francesco Spinelli, Vincenzo Romano, Maria Katharina Kasper und María Felicia Guggiari.",
+      "en": "Daily bulletin (English) with the decree on a miracle attributed to the intercession of Paul VI, Óscar Romero, Francesco Spinelli, Vincenzo Romano, Maria Katharina Kasper and María Felicia Guggiari."
+    }
+  },
+  {
+    "key": "holysee-press-en-2018-06-08",
+    "language": "en",
+    "author": "Holy See Press Office",
+    "year": 2018,
+    "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2018/06/09/180609a.html",
+    "title": {
+      "de": "Presseamt des Heiligen Stuhls, 09.06.2018: Dekrete der Kongregation für die Selig- und Heiligsprechungsprozesse",
+      "en": "Holy See Press Office, 9 June 2018: Promulgation of Decrees of the Congregation for the Causes of Saints"
+    },
+    "notes": {
+      "de": "Tagesbulletin (englisch) mit dem Dekret über ein Wunder auf die Fürsprache von Nunzio Sulprizio, Concepción Cabrera de Armida und Guadalupe Ortiz de Landázuri.",
+      "en": "Daily bulletin (English) with the decree on a miracle attributed to the intercession of Nunzio Sulprizio, Concepción Cabrera de Armida and Guadalupe Ortiz de Landázuri."
+    }
+  },
+  {
+    "key": "holysee-press-en-2018-11-07",
+    "language": "en",
+    "author": "Holy See Press Office",
+    "year": 2018,
+    "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2018/11/08/181108b.html",
+    "title": {
+      "de": "Presseamt des Heiligen Stuhls, 08.11.2018: Dekrete der Kongregation für die Selig- und Heiligsprechungsprozesse",
+      "en": "Holy See Press Office, 8 November 2018: Promulgation of Decrees of the Congregation for the Causes of Saints"
+    },
+    "notes": {
+      "de": "Tagesbulletin (englisch) mit dem Dekret über ein Wunder auf die Fürsprache von Edvige Carboni und Benedetta Bianchi Porro.",
+      "en": "Daily bulletin (English) with the decree on a miracle attributed to the intercession of Edvige Carboni and Benedetta Bianchi Porro."
+    }
+  },
+  {
+    "key": "causesanti-maria-caterina-kasper",
+    "language": "it",
+    "author": "Dicastero delle Cause dei Santi",
+    "year": 2018,
+    "url": "https://www.causesanti.va/it/santi-e-beati/maria-caterina-kasper.html",
+    "title": {
+      "de": "Dikasterium für die Selig- und Heiligsprechungsprozesse: Maria Katharina Kasper",
+      "en": "Dicastery for the Causes of Saints: Maria Katharina Kasper"
+    },
+    "notes": {
+      "de": "Italienische Seite des Dikasteriums mit Lebenslauf und den Wundern für Selig- und Heiligsprechung (1945, Madhya Pradesh 2011).",
+      "en": "Italian page of the Dicastery with a biography and the miracles for beatification and canonisation (1945, Madhya Pradesh 2011)."
+    }
+  },
+  {
+    "key": "causesanti-francesco-spinelli",
+    "language": "it",
+    "author": "Dicastero delle Cause dei Santi",
+    "year": 2018,
+    "url": "https://www.causesanti.va/it/santi-e-beati/francesco-spinelli.html",
+    "title": {
+      "de": "Dikasterium für die Selig- und Heiligsprechungsprozesse: Francesco Spinelli",
+      "en": "Dicastery for the Causes of Saints: Francesco Spinelli"
+    },
+    "notes": {
+      "de": "Italienische Seite des Dikasteriums mit Lebenslauf und dem Wunder für die Heiligsprechung (Kinshasa, 2007).",
+      "en": "Italian page of the Dicastery with a biography and the miracle for the canonisation (Kinshasa, 2007)."
+    }
+  },
+  {
+    "key": "causesanti-vincenzo-romano",
+    "language": "it",
+    "author": "Dicastero delle Cause dei Santi",
+    "year": 2018,
+    "url": "https://www.causesanti.va/it/santi-e-beati/vincenzo-romano.html",
+    "title": {
+      "de": "Dikasterium für die Selig- und Heiligsprechungsprozesse: Vincenzo Romano",
+      "en": "Dicastery for the Causes of Saints: Vincenzo Romano"
+    },
+    "notes": {
+      "de": "Italienische Seite des Dikasteriums mit Lebenslauf und den Wundern für Selig- und Heiligsprechung (Torre del Greco, 1989).",
+      "en": "Italian page of the Dicastery with a biography and the miracles for beatification and canonisation (Torre del Greco, 1989)."
+    }
+  },
+  {
+    "key": "causesanti-nunzio-sulprizio",
+    "language": "it",
+    "author": "Dicastero delle Cause dei Santi",
+    "year": 2018,
+    "url": "https://www.causesanti.va/it/santi-e-beati/nunzio-sulprizio.html",
+    "title": {
+      "de": "Dikasterium für die Selig- und Heiligsprechungsprozesse: Nunzio Sulprizio",
+      "en": "Dicastery for the Causes of Saints: Nunzio Sulprizio"
+    },
+    "notes": {
+      "de": "Italienische Seite des Dikasteriums mit Lebenslauf und dem Wunder für die Heiligsprechung (Motorradunfall 2004).",
+      "en": "Italian page of the Dicastery with a biography and the miracle for the canonisation (motorcycle accident 2004)."
+    }
+  },
+  {
+    "key": "causesanti-nazaria-ignazia-di-santa-teresa-di-gesu",
+    "language": "it",
+    "author": "Dicastero delle Cause dei Santi",
+    "year": 2018,
+    "url": "https://www.causesanti.va/it/santi-e-beati/nazaria-ignazia-di-santa-teresa-di-gesu.html",
+    "title": {
+      "de": "Dikasterium für die Selig- und Heiligsprechungsprozesse: Nazaria Ignacia March Mesa",
+      "en": "Dicastery for the Causes of Saints: Nazaria Ignacia March Mesa"
+    },
+    "notes": {
+      "de": "Italienische Seite des Dikasteriums mit Lebenslauf und dem Wunder für die Heiligsprechung (2010).",
+      "en": "Italian page of the Dicastery with a biography and the miracle for the canonisation (2010)."
+    }
+  },
+  {
+    "key": "causesanti-maria-guadalupe-ortiz",
+    "language": "it",
+    "author": "Dicastero delle Cause dei Santi",
+    "year": 2019,
+    "url": "https://www.causesanti.va/it/santi-e-beati/maria-guadalupe-ortiz.html",
+    "title": {
+      "de": "Dikasterium für die Selig- und Heiligsprechungsprozesse: Guadalupe Ortiz de Landázuri",
+      "en": "Dicastery for the Causes of Saints: Guadalupe Ortiz de Landázuri"
+    },
+    "notes": {
+      "de": "Italienische Seite des Dikasteriums mit Lebenslauf und dem Wunder für die Seligsprechung (2002).",
+      "en": "Italian page of the Dicastery with a biography and the miracle for the beatification (2002)."
+    }
+  },
+  {
+    "key": "causesanti-maria-concepcion-cabrera-arias",
+    "language": "it",
+    "author": "Dicastero delle Cause dei Santi",
+    "year": 2019,
+    "url": "https://www.causesanti.va/it/santi-e-beati/maria-concepcion-cabrera-arias.html",
+    "title": {
+      "de": "Dikasterium für die Selig- und Heiligsprechungsprozesse: Concepción Cabrera de Armida",
+      "en": "Dicastery for the Causes of Saints: Concepción Cabrera de Armida"
+    },
+    "notes": {
+      "de": "Italienische Seite des Dikasteriums mit Lebenslauf und dem Wunder für die Seligsprechung (Monterrey, 2008).",
+      "en": "Italian page of the Dicastery with a biography and the miracle for the beatification (Monterrey, 2008)."
+    }
+  },
+  {
+    "key": "causesanti-edvige-carboni",
+    "language": "it",
+    "author": "Dicastero delle Cause dei Santi",
+    "year": 2019,
+    "url": "https://www.causesanti.va/it/santi-e-beati/edvige-carboni.html",
+    "title": {
+      "de": "Dikasterium für die Selig- und Heiligsprechungsprozesse: Edvige Carboni",
+      "en": "Dicastery for the Causes of Saints: Edvige Carboni"
+    },
+    "notes": {
+      "de": "Italienische Seite des Dikasteriums mit Lebenslauf und dem Wunder für die Seligsprechung (1954).",
+      "en": "Italian page of the Dicastery with a biography and the miracle for the beatification (1954)."
+    }
+  },
+  {
+    "key": "causesanti-benedetta-bianchi-porro",
+    "language": "it",
+    "author": "Dicastero delle Cause dei Santi",
+    "year": 2019,
+    "url": "https://www.causesanti.va/it/santi-e-beati/benedetta-bianchi-porro.html",
+    "title": {
+      "de": "Dikasterium für die Selig- und Heiligsprechungsprozesse: Benedetta Bianchi Porro",
+      "en": "Dicastery for the Causes of Saints: Benedetta Bianchi Porro"
+    },
+    "notes": {
+      "de": "Italienische Seite des Dikasteriums mit Lebenslauf und dem Wunder für die Seligsprechung (Genua, 1986).",
+      "en": "Italian page of the Dicastery with a biography and the miracle for the beatification (Genoa, 1986)."
+    }
   }
 ]

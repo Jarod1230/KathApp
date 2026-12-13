@@ -1752,5 +1752,235 @@
         }
       }
     ]
+  },
+  {
+    "key": "maria-katharina-kasper",
+    "deathYear": 1898,
+    "name": {
+      "de": "Hl. Maria Katharina Kasper",
+      "en": "St Maria Katharina Kasper"
+    },
+    "shortBio": {
+      "de": "Gründerin der Armen Dienstmägde Jesu Christi, geboren am 26. Mai 1820 in Dernbach, gestorben am 2. Februar 1898 in Dernbach. Am 16. April 1978 von Papst Paul VI. seliggesprochen; 2018 erkannte Papst Franziskus ein zweites Wunder an; am 14. Oktober 2018 wurde sie heiliggesprochen.",
+      "en": "Foundress of the Poor Handmaids of Jesus Christ, born in Dernbach on 26 May 1820, died in Dernbach on 2 February 1898. Beatified by Pope Paul VI on 16 April 1978; in 2018 Pope Francis recognised a second miracle; she was canonised on 14 October 2018."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-en-2018-03-06",
+        "locus": "Miracles"
+      },
+      {
+        "source": "causesanti-maria-caterina-kasper",
+        "locus": "Biografia",
+        "excerpt": "Caterina Kasper nacque il 26 maggio 1820 a Dernbach",
+        "excerptTranslation": {
+          "de": "Katharina Kasper wurde am 26. Mai 1820 in Dernbach geboren",
+          "en": "Katharina Kasper was born in Dernbach on 26 May 1820"
+        }
+      }
+    ]
+  },
+  {
+    "key": "francesco-spinelli",
+    "deathYear": 1913,
+    "name": {
+      "de": "Hl. Francesco Spinelli",
+      "en": "St Francesco Spinelli"
+    },
+    "shortBio": {
+      "de": "Diözesanpriester und Gründer der Anbetungsschwestern vom Allerheiligsten Sakrament, geboren am 14. April 1853 in Mailand, gestorben am 6. Februar 1913 in Rivolta d’Adda. Am 21. Juni 1992 seliggesprochen; 2018 erkannte Papst Franziskus ein zweites Wunder an; am 14. Oktober 2018 wurde er heiliggesprochen.",
+      "en": "Diocesan priest and founder of the Sisters Adorers of the Blessed Sacrament, born in Milan on 14 April 1853, died in Rivolta d’Adda on 6 February 1913. Beatified on 21 June 1992; in 2018 Pope Francis recognised a second miracle; he was canonised on 14 October 2018."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-en-2018-03-06",
+        "locus": "Miracles"
+      },
+      {
+        "source": "causesanti-francesco-spinelli",
+        "locus": "Biografia",
+        "excerpt": "nasce a Milano il 14 aprile 1853",
+        "excerptTranslation": {
+          "de": "wird am 14. April 1853 in Mailand geboren",
+          "en": "is born in Milan on 14 April 1853"
+        }
+      }
+    ]
+  },
+  {
+    "key": "vincenzo-romano",
+    "deathYear": 1831,
+    "name": {
+      "de": "Hl. Vincenzo Romano",
+      "en": "St Vincenzo Romano"
+    },
+    "shortBio": {
+      "de": "Diözesanpriester, geboren in Torre del Greco am 3. Juni 1751, gestorben am 20. Dezember 1831. Am 17. November 1963 seliggesprochen; 2018 erkannte Papst Franziskus ein weiteres Wunder an; am 14. Oktober 2018 wurde er heiliggesprochen.",
+      "en": "Diocesan priest, born in Torre del Greco on 3 June 1751, died on 20 December 1831. Beatified on 17 November 1963; in 2018 Pope Francis recognised a further miracle; he was canonised on 14 October 2018."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-en-2018-03-06",
+        "locus": "Miracles"
+      }
+    ]
+  },
+  {
+    "key": "nunzio-sulprizio",
+    "deathYear": 1836,
+    "name": {
+      "de": "Hl. Nunzio Sulprizio",
+      "en": "St Nunzio Sulprizio"
+    },
+    "shortBio": {
+      "de": "Junger Laie, geboren am 13. April 1817 in Pescosansonesco (Pescara), gestorben am 5. Mai 1836 in Neapel mit 19 Jahren. Am 1. Dezember 1963 seliggesprochen; 2018 erkannte Papst Franziskus ein weiteres Wunder an; am 14. Oktober 2018 wurde er heiliggesprochen.",
+      "en": "Young layman, born in Pescosansonesco (Pescara) on 13 April 1817, died in Naples on 5 May 1836, aged 19. Beatified on 1 December 1963; in 2018 Pope Francis recognised a further miracle; he was canonised on 14 October 2018."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-en-2018-06-08",
+        "locus": "Miracles"
+      },
+      {
+        "source": "causesanti-nunzio-sulprizio",
+        "locus": "Biografia",
+        "excerpt": "Nunzio Sulprizio nacque il 13 aprile 1817 a Pescosansonesco, in provincia di Pescara.",
+        "excerptTranslation": {
+          "de": "Nunzio Sulprizio wurde am 13. April 1817 in Pescosansonesco in der Provinz Pescara geboren.",
+          "en": "Nunzio Sulprizio was born in Pescosansonesco, in the province of Pescara, on 13 April 1817."
+        }
+      }
+    ]
+  },
+  {
+    "key": "nazaria-ignacia-march-mesa",
+    "deathYear": 1943,
+    "name": {
+      "de": "Hl. Nazaria Ignacia March Mesa",
+      "en": "St Nazaria Ignacia March Mesa"
+    },
+    "shortBio": {
+      "de": "Gründerin der Missionarinnen vom Kreuzzug der Kirche, geboren am 10. Januar 1889 in Madrid, gestorben am 6. Juli 1943. Am 27. September 1992 seliggesprochen; 2018 erkannte Papst Franziskus ein zweites Wunder an; am 14. Oktober 2018 wurde sie heiliggesprochen.",
+      "en": "Foundress of the Missionary Crusaders of the Church, born in Madrid on 10 January 1889, died on 6 July 1943. Beatified on 27 September 1992; in 2018 Pope Francis recognised a second miracle; she was canonised on 14 October 2018."
+    },
+    "citations": [
+      {
+        "source": "causesanti-nazaria-ignazia-di-santa-teresa-di-gesu",
+        "locus": "Biografia",
+        "excerpt": "Nazaria Ignazia March Mesa nacque a Madrid il 10 gennaio 1889",
+        "excerptTranslation": {
+          "de": "Nazaria Ignacia March Mesa wurde am 10. Januar 1889 in Madrid geboren",
+          "en": "Nazaria Ignacia March Mesa was born in Madrid on 10 January 1889"
+        }
+      }
+    ]
+  },
+  {
+    "key": "guadalupe-ortiz-de-landazuri",
+    "deathYear": 1975,
+    "name": {
+      "de": "Sel. Guadalupe Ortiz de Landázuri",
+      "en": "Bl. Guadalupe Ortiz de Landázuri"
+    },
+    "shortBio": {
+      "de": "Laiin des Opus Dei, geboren am 12. Dezember 1916 in Madrid, gestorben am 16. Juli 1975 in Pamplona. 2018 erkannte Papst Franziskus ein Wunder auf ihre Fürsprache an; am 18. Mai 2019 wurde sie in Madrid seliggesprochen.",
+      "en": "Lay member of Opus Dei, born in Madrid on 12 December 1916, died in Pamplona on 16 July 1975. In 2018 Pope Francis recognised a miracle attributed to her intercession; she was beatified in Madrid on 18 May 2019."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-en-2018-06-08",
+        "locus": "Miracles"
+      },
+      {
+        "source": "causesanti-maria-guadalupe-ortiz",
+        "locus": "Biografia",
+        "excerpt": "nacque a Madrid il 12 dicembre 1916.",
+        "excerptTranslation": {
+          "de": "wurde am 12. Dezember 1916 in Madrid geboren.",
+          "en": "was born in Madrid on 12 December 1916."
+        }
+      }
+    ]
+  },
+  {
+    "key": "concepcion-cabrera-de-armida",
+    "deathYear": 1937,
+    "name": {
+      "de": "Sel. Concepción Cabrera de Armida",
+      "en": "Bl. Concepción Cabrera de Armida"
+    },
+    "shortBio": {
+      "de": "Mexikanische Laiin und Mutter („Conchita“), geboren am 8. Dezember 1862 in San Luis Potosí, gestorben am 3. März 1937 in Mexiko-Stadt. 2018 erkannte Papst Franziskus ein Wunder auf ihre Fürsprache an; am 4. Mai 2019 wurde sie in Mexiko-Stadt seliggesprochen.",
+      "en": "Mexican laywoman and mother (\"Conchita\"), born in San Luis Potosí on 8 December 1862, died in Mexico City on 3 March 1937. In 2018 Pope Francis recognised a miracle attributed to her intercession; she was beatified in Mexico City on 4 May 2019."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-en-2018-06-08",
+        "locus": "Miracles"
+      },
+      {
+        "source": "causesanti-maria-concepcion-cabrera-arias",
+        "locus": "Biografia",
+        "excerpt": "nacque a San Luis Potosí, in Messico, l'8 dicembre 1862",
+        "excerptTranslation": {
+          "de": "wurde am 8. Dezember 1862 in San Luis Potosí in Mexiko geboren",
+          "en": "was born in San Luis Potosí, Mexico, on 8 December 1862"
+        }
+      }
+    ]
+  },
+  {
+    "key": "edvige-carboni",
+    "deathYear": 1952,
+    "name": {
+      "de": "Sel. Edvige Carboni",
+      "en": "Bl. Edvige Carboni"
+    },
+    "shortBio": {
+      "de": "Laiin aus Sardinien, geboren am 2. Mai 1880 in Pozzomaggiore (Sassari), gestorben am 17. Februar 1952 in Rom. 2018 erkannte Papst Franziskus ein Wunder auf ihre Fürsprache an; am 15. Juni 2019 wurde sie seliggesprochen.",
+      "en": "Laywoman from Sardinia, born in Pozzomaggiore (Sassari) on 2 May 1880, died in Rome on 17 February 1952. In 2018 Pope Francis recognised a miracle attributed to her intercession; she was beatified on 15 June 2019."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-en-2018-11-07",
+        "locus": "Miracles"
+      },
+      {
+        "source": "causesanti-edvige-carboni",
+        "locus": "Biografia",
+        "excerpt": "nasce a Pozzomaggiore (Sassari) il 2 maggio 1880",
+        "excerptTranslation": {
+          "de": "wird am 2. Mai 1880 in Pozzomaggiore (Sassari) geboren",
+          "en": "is born in Pozzomaggiore (Sassari) on 2 May 1880"
+        }
+      }
+    ]
+  },
+  {
+    "key": "benedetta-bianchi-porro",
+    "deathYear": 1964,
+    "name": {
+      "de": "Sel. Benedetta Bianchi Porro",
+      "en": "Bl. Benedetta Bianchi Porro"
+    },
+    "shortBio": {
+      "de": "Laiin, geboren am 8. August 1936 in Dovadola (Forlì), gestorben am 23. Januar 1964 in Sirmione. 2018 erkannte Papst Franziskus ein Wunder auf ihre Fürsprache an; am 14. September 2019 wurde sie in Forlì seliggesprochen.",
+      "en": "Laywoman, born in Dovadola (Forlì) on 8 August 1936, died in Sirmione on 23 January 1964. In 2018 Pope Francis recognised a miracle attributed to her intercession; she was beatified in Forlì on 14 September 2019."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-en-2018-11-07",
+        "locus": "Miracles"
+      },
+      {
+        "source": "causesanti-benedetta-bianchi-porro",
+        "locus": "Biografia",
+        "excerpt": "nacque a Dovadola, in provincia di Forlì, l’8 agosto 1936",
+        "excerptTranslation": {
+          "de": "wurde am 8. August 1936 in Dovadola in der Provinz Forlì geboren",
+          "en": "was born in Dovadola, in the province of Forlì, on 8 August 1936"
+        }
+      }
+    ]
   }
 ]
