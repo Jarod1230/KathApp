@@ -2734,5 +2734,279 @@
         "note": "Fürsprecher / intercessor"
       }
     ]
+  },
+  {
+    "key": "heilung-burgie-1999",
+    "countryCode": "US",
+    "location": {
+      "latitude": 38.83388,
+      "longitude": -104.82136,
+      "precision": "locality"
+    },
+    "locationNote": "GeoNames (cities.json 1.1.67): Colorado Springs",
+    "title": {
+      "de": "Luke Burgie wird gesund (Seligsprechung von Maria Theresia Bonzel)",
+      "en": "Luke Burgie recovers (beatification of Maria Theresia Bonzel)"
+    },
+    "summary": {
+      "de": "Der vierjährige Luke Burgie aus Colorado Springs erkrankte im September 1998 an einer schweren Virusinfektion mit chronischem Durchfall, die viele Ärzte nicht heilen konnten. Ende Januar 1999 begannen Olper Franziskanerinnen eine Novene zu Mutter Maria Theresia Bonzel; am 22. Februar 1999 war Luke plötzlich gesund. Im März 2013 wurde das Dekret über das Wunder bekannt gegeben.",
+      "en": "Four-year-old Luke Burgie of Colorado Springs fell ill in September 1998 with a severe viral infection causing chronic diarrhoea that many doctors could not cure. In late January 1999 Sisters of St Francis of Olpe began a novena to Mother Maria Theresia Bonzel; on 22 February 1999 Luke was suddenly cured. In March 2013 the decree on the miracle was announced."
+    },
+    "placeName": {
+      "de": "Colorado Springs (USA)",
+      "en": "Colorado Springs (USA)"
+    },
+    "citations": [
+      {
+        "source": "ewtn-2013-bonzel-burgie",
+        "locus": "Article",
+        "excerpt": "Luke was suddenly cured on Feb. 22, 1999, without scientific explanation.",
+        "excerptTranslation": {
+          "de": "Luke wurde am 22. Februar 1999 plötzlich geheilt, ohne wissenschaftliche Erklärung."
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "attributed to the intercession of the Venerable Servant of God Maria Theresia Bonzel",
+        "decidedOn": "2013-03",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im März 2013 ein Dekret des Vatikans: Die Heilung von Luke Burgie gilt als Wunder auf die Fürsprache von Maria Theresia Bonzel. Dieses Wunder war der Weg zu ihrer Seligsprechung.",
+          "en": "In March 2013 Pope Francis approved a Vatican decree: the healing of Luke Burgie is recognised as a miracle through the intercession of Maria Theresia Bonzel. This miracle opened the way to her beatification."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "radiovaticana-2013-03-28-decrees",
+          "locus": "Decrees",
+          "excerpt": "attributed to the intercession of the Venerable Servant of God Maria Theresia Bonzel (nee Regina Christine Wilhelmine Bonzel)",
+          "excerptTranslation": {
+            "de": "zugeschrieben der Fürsprache der ehrwürdigen Dienerin Gottes Maria Theresia Bonzel (geborene Regina Christine Wilhelmine Bonzel)"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "maria-theresia-bonzel",
+        "note": "Fürsprecherin / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-ureta-wilson-2003",
+    "countryCode": "CL",
+    "location": {
+      "latitude": -33.45694,
+      "longitude": -70.64827,
+      "precision": "locality"
+    },
+    "locationNote": "GeoNames (cities.json 1.1.67): Santiago",
+    "title": {
+      "de": "José Ignacio Ureta Wilson überlebt (Seligsprechung von Álvaro del Portillo)",
+      "en": "José Ignacio Ureta Wilson survives (beatification of Álvaro del Portillo)"
+    },
+    "summary": {
+      "de": "José Ignacio Ureta Wilson kam am 10. Juli 2003 in Santiago de Chile schwer krank zur Welt. Am 2. August 2003 erlitt er einen Herzstillstand von mehr als einer halben Stunde. Das Kind erholte sich vollständig. Am 5. Juli 2013 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "José Ignacio Ureta Wilson was born gravely ill in Santiago de Chile on 10 July 2003. On 2 August 2003 he suffered a cardiac arrest lasting more than half an hour. The child recovered completely. On 5 July 2013 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Santiago de Chile",
+      "en": "Santiago, Chile"
+    },
+    "citations": [
+      {
+        "source": "opusdei-2013-ureta-wilson",
+        "locus": "Artículo",
+        "excerpt": "José Ignacio nació el 10 de julio de 2003 en Santiago de Chile con un cuadro clínico grave",
+        "excerptTranslation": {
+          "de": "José Ignacio wurde am 10. Juli 2003 in Santiago de Chile mit einem schweren Krankheitsbild geboren",
+          "en": "José Ignacio was born in Santiago de Chile on 10 July 2003 in a grave clinical condition"
+        }
+      },
+      {
+        "source": "opusdei-2013-ureta-wilson",
+        "locus": "Artículo",
+        "excerpt": "La Santa Sede ha reconocido como milagrosa la recuperación del niño José Ignacio Ureta Wilson",
+        "excerptTranslation": {
+          "de": "Der Heilige Stuhl hat die Genesung des Kindes José Ignacio Ureta Wilson als Wunder anerkannt",
+          "en": "The Holy See has recognised the recovery of the child José Ignacio Ureta Wilson as miraculous"
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "il miracolo, attribuito all'intercessione del Venerabile Servo di Dio Alvaro del Portillo y Diez de Sollano",
+        "decidedOn": "2013-07-05",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte am 5. Juli 2013 ein Dekret des Vatikans: Dass José Ignacio Ureta Wilson überlebte und gesund wurde, gilt als Wunder auf die Fürsprache von Álvaro del Portillo. Dieses Wunder war der Weg zu seiner Seligsprechung.",
+          "en": "Pope Francis approved a Vatican decree on 5 July 2013: that José Ignacio Ureta Wilson survived and recovered is recognised as a miracle through the intercession of Álvaro del Portillo. This miracle opened the way to his beatification."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "holysee-press-2013-07-05",
+          "locus": "Promulgazione di Decreti",
+          "excerpt": "il miracolo, attribuito all'intercessione del Venerabile Servo di Dio Alvaro del Portillo y Diez de Sollano",
+          "excerptTranslation": {
+            "de": "das Wunder, zugeschrieben der Fürsprache des ehrwürdigen Dieners Gottes Álvaro del Portillo y Diez de Sollano",
+            "en": "the miracle attributed to the intercession of the Venerable Servant of God Álvaro del Portillo y Diez de Sollano"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "alvaro-del-portillo",
+        "note": "Fürsprecher / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-francesco-maria-speranza",
+    "title": {
+      "de": "Francesco Maria wird gesund (Seligsprechung von Madre Speranza)",
+      "en": "Francesco Maria recovers (beatification of Mother Speranza)"
+    },
+    "summary": {
+      "de": "Der 1998 geborene Francesco Maria vertrug keinerlei Nahrung; die Ärzte gaben ihm kaum Chancen, das erste Lebensjahr zu überleben. Seine Mutter Elena gab ihm Wasser aus dem Heiligtum von Collevalenza; einen Monat später stellten die Ärzte eine unerklärliche Genesung fest. Den Ort der Heilung nennen die Quellen nicht. Am 5. Juli 2013 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "Francesco Maria, born in 1998, could tolerate no food at all; doctors gave him little chance of surviving his first year. His mother Elena gave him water from the shrine of Collevalenza; a month later doctors found an unexplained recovery. The sources do not name the place of the healing. On 5 July 2013 the decree on the miracle was promulgated."
+    },
+    "citations": [
+      {
+        "source": "blitz-2015-madre-speranza",
+        "locus": "Articolo",
+        "excerpt": "era allergico ad ogni tipo di cibo",
+        "excerptTranslation": {
+          "de": "er war gegen jede Art von Nahrung allergisch",
+          "en": "he was allergic to every kind of food"
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "il miracolo, attribuito all'intercessione della Venerabile Serva di Dio Speranza di Gesù",
+        "decidedOn": "2013-07-05",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte am 5. Juli 2013 ein Dekret des Vatikans: Die Heilung von Francesco Maria gilt als Wunder auf die Fürsprache von Madre Speranza. Dieses Wunder war der Weg zu ihrer Seligsprechung.",
+          "en": "Pope Francis approved a Vatican decree on 5 July 2013: the healing of Francesco Maria is recognised as a miracle through the intercession of Mother Speranza. This miracle opened the way to her beatification."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "holysee-press-2013-07-05",
+          "locus": "Promulgazione di Decreti",
+          "excerpt": "il miracolo, attribuito all'intercessione della Venerabile Serva di Dio Speranza di Gesù",
+          "excerptTranslation": {
+            "de": "das Wunder, zugeschrieben der Fürsprache der ehrwürdigen Dienerin Gottes Speranza di Gesù",
+            "en": "the miracle attributed to the intercession of the Venerable Servant of God Speranza di Gesù"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "speranza-di-gesu",
+        "note": "Fürsprecherin / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "rettung-neugeborenes-como-1981",
+    "countryCode": "IT",
+    "location": {
+      "latitude": 45.80819,
+      "longitude": 9.0832,
+      "precision": "locality"
+    },
+    "locationNote": "GeoNames (cities.json 1.1.67): Como",
+    "title": {
+      "de": "Neugeborenes in Como überlebt (Seligsprechung von Giovannina Franchi)",
+      "en": "Newborn survives in Como (beatification of Giovannina Franchi)"
+    },
+    "summary": {
+      "de": "1981 kam im Krankenhaus Valduce in Como ein Mädchen mit schweren Atemproblemen zur Welt und war fünf Stunden lang ohne ausreichend Sauerstoff. Während der Wiederbelebung rief eine Ordensschwester Madre Giovannina Franchi an; die Lebenszeichen des Kindes normalisierten sich, ohne bleibende Schäden am Nervensystem. Am 9. Dezember 2013 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "In 1981 a girl was born at Valduce hospital in Como with severe breathing difficulties and spent five hours in asphyxia. During resuscitation a sister invoked Mother Giovannina Franchi; the child's vital signs returned to normal without neurological damage. On 9 December 2013 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Como (Italien), Krankenhaus Valduce",
+      "en": "Como (Italy), Valduce hospital"
+    },
+    "citations": [
+      {
+        "source": "avvenire-2014-giovannina-franchi",
+        "locus": "Articolo",
+        "excerpt": "Il fatto accadde nel 1981, presso l’Ospedale Valduce di Como, dove, da 150 anni, operano le Suore infermiere.",
+        "excerptTranslation": {
+          "de": "Es geschah 1981 im Krankenhaus Valduce in Como, wo die Krankenschwestern-Ordensfrauen seit 150 Jahren arbeiten.",
+          "en": "It happened in 1981 at Valduce hospital in Como, where the Nursing Sisters have worked for 150 years."
+        }
+      },
+      {
+        "source": "avvenire-2014-giovannina-franchi",
+        "locus": "Articolo",
+        "excerpt": "Una bimba con gravi difficoltà respiratorie alla nascita, dopo cinque ore in stato di asfissia,",
+        "excerptTranslation": {
+          "de": "Ein Mädchen mit schweren Atemproblemen bei der Geburt, nach fünf Stunden im Zustand der Asphyxie,",
+          "en": "A baby girl with severe breathing difficulties at birth, after five hours in a state of asphyxia,"
+        }
+      },
+      {
+        "source": "avvenire-2014-giovannina-franchi",
+        "locus": "Articolo",
+        "excerpt": "senza alcun danno neurologico",
+        "excerptTranslation": {
+          "de": "ohne jeden neurologischen Schaden",
+          "en": "without any neurological damage"
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "il miracolo, attribuito all'intercessione della Venerabile Serva di Dio Giovannina Franchi",
+        "decidedOn": "2013-12-09",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte am 9. Dezember 2013 ein Dekret des Vatikans: Dass das Mädchen in Como überlebte und gesund blieb, gilt als Wunder auf die Fürsprache von Giovannina Franchi. Dieses Wunder war der Weg zu ihrer Seligsprechung.",
+          "en": "Pope Francis approved a Vatican decree on 9 December 2013: that the girl in Como survived unharmed is recognised as a miracle through the intercession of Giovannina Franchi. This miracle opened the way to her beatification."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "holysee-press-2013-12-09",
+          "locus": "Promulgazione di Decreti",
+          "excerpt": "il miracolo, attribuito all'intercessione della Venerabile Serva di Dio Giovannina Franchi, Fondatrice",
+          "excerptTranslation": {
+            "de": "das Wunder, zugeschrieben der Fürsprache der ehrwürdigen Dienerin Gottes Giovannina Franchi, Gründerin",
+            "en": "the miracle attributed to the intercession of the Venerable Servant of God Giovannina Franchi, foundress"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "giovannina-franchi",
+        "note": "Fürsprecherin / intercessor"
+      }
+    ]
   }
 ]
