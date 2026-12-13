@@ -8182,5 +8182,1527 @@
         "note": "Fürsprecherin / intercessor"
       }
     ]
+  },
+  {
+    "key": "rettung-ungeborenes-kottar",
+    "countryCode": "IN",
+    "location": {
+      "latitude": 8.17899,
+      "longitude": 77.43227,
+      "precision": "region"
+    },
+    "locationNote": "Belegt ist nur, dass das Bistum Kottar den Fall untersuchte; Punkt: Nagercoil, Sitz des Bistums (GeoNames, cities.json 1.1.67)",
+    "title": {
+      "de": "Ungeborenes Kind in der 20. Woche wiederbelebt (Heiligsprechung von Devasahayam)",
+      "en": "An unborn child revived in the 20th week (canonisation of Devasahayam)"
+    },
+    "summary": {
+      "de": "Das Dikasterium beschreibt das Wunder als Wiederbelebung eines Ungeborenen in der 20. Schwangerschaftswoche einer indischen Frau. 2015 untersuchte das Bistum Kottar den Fall; 2019 hielt die Ärztekommission die Heilung für medizinisch unerklärlich. Datum und Namen nennt die Quelle nicht. 2020 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "The Dicastery describes the miracle as the revival of an unborn child in the 20th week of an Indian woman’s pregnancy. In 2015 the Diocese of Kottar examined the case; in 2019 the medical board found the healing medically unexplained. The source gives no date or names. In 2020 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Bistum Kottar (Indien)",
+      "en": "Diocese of Kottar (India)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-devasahayam-pillai",
+        "locus": "Miracolo",
+        "excerpt": "la rianimazione di un feto alla 20ma settimana di gravidanza di una signora indiana",
+        "excerptTranslation": {
+          "de": "die Wiederbelebung eines Ungeborenen in der 20. Schwangerschaftswoche einer indischen Frau",
+          "en": "the revival of a foetus in the 20th week of an Indian woman’s pregnancy"
+        }
+      },
+      {
+        "source": "causesanti-devasahayam-pillai",
+        "locus": "Miracolo",
+        "excerpt": "ha riconosciuto la guarigione non spiegabile in base alle attuali conoscenze mediche",
+        "excerptTranslation": {
+          "de": "erkannte die Heilung als nach heutigem medizinischem Wissen nicht erklärbar an",
+          "en": "recognised the healing as not explainable by current medical knowledge"
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "the miracle, attributed to the intercession of Blessed Lazarus, known as Devasahayam, layperson, martyr",
+        "decidedOn": "2020-02-21",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im Februar 2020 ein Dekret des Vatikans: Die Rettung des Ungeborenen gilt als Wunder auf die Fürsprache von Devasahayam. Dieses Wunder war der Weg zu seiner Heiligsprechung.",
+          "en": "Pope Francis approved a Vatican decree in February 2020: the revival of the unborn child is recognised as a miracle through the intercession of Devasahayam. This miracle opened the way to his canonisation."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "holysee-press-en-2020-02-21",
+          "locus": "Miracles",
+          "excerpt": "the miracle, attributed to the intercession of Blessed Lazarus, known as Devasahayam, layperson, martyr",
+          "excerptTranslation": {
+            "de": "das Wunder, zugeschrieben der Fürsprache des seligen Lazarus, genannt Devasahayam, Laie, Märtyrer"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "devasahayam-pillai",
+        "note": "Fürsprecher / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-junge-sepsis-1939-rubatto",
+    "approxDate": "1939-04-08",
+    "title": {
+      "de": "Junge übersteht septischen Schock (Seligsprechung von Maria Francesca Rubatto)",
+      "en": "A boy survives septic shock (beatification of Maria Francesca Rubatto)"
+    },
+    "summary": {
+      "de": "Am 8. April 1939 geriet ein Junge nach einer Mandeloperation mit eitriger Entzündung in einen septischen Schock und wurde auf unerklärliche Weise gesund. Den Ort nennt die Quelle nicht. 1993 wurde das Dekret über das Wunder veröffentlicht; im selben Jahr sprach Papst Johannes Paul II. Maria Francesca Rubatto selig.",
+      "en": "On 8 April 1939 a boy went into septic shock after a tonsillectomy with purulent inflammation and recovered inexplicably. The source does not name the place. In 1993 the decree on the miracle was promulgated; that same year Pope John Paul II beatified Maria Francesca Rubatto."
+    },
+    "citations": [
+      {
+        "source": "causesanti-maria-francesca-di-gesu-rubatto",
+        "locus": "Miracolo",
+        "excerpt": "Il fatto straordinario per la beatificazione si era verificato l'8 aprile 1939.",
+        "excerptTranslation": {
+          "de": "Das außergewöhnliche Ereignis für die Seligsprechung hatte sich am 8. April 1939 zugetragen.",
+          "en": "The extraordinary event for the beatification had taken place on 8 April 1939."
+        }
+      },
+      {
+        "source": "causesanti-maria-francesca-di-gesu-rubatto",
+        "locus": "Miracolo",
+        "excerpt": "shock settico complicante una sepsi post-tonsillectomia per flogosi purulenta.",
+        "excerptTranslation": {
+          "de": "septischer Schock als Folge einer Blutvergiftung nach einer Mandeloperation wegen eitriger Entzündung.",
+          "en": "septic shock complicating sepsis after a tonsillectomy for purulent inflammation."
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "La promulgazione del decreto ebbe luogo il 2 aprile 1993.",
+        "decidedOn": "1993-04-02",
+        "authority": {
+          "de": "Papst Johannes Paul II., Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope John Paul II, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Johannes Paul II. billigte im April 1993 ein Dekret des Vatikans: Die Heilung des Jungen gilt als Wunder auf die Fürsprache von Maria Francesca Rubatto. Dieses Wunder war der Weg zu ihrer Seligsprechung.",
+          "en": "Pope John Paul II approved a Vatican decree in April 1993: the healing of the boy is recognised as a miracle through the intercession of Maria Francesca Rubatto. This miracle opened the way to her beatification."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "causesanti-maria-francesca-di-gesu-rubatto",
+          "locus": "Miracolo",
+          "excerpt": "La promulgazione del decreto ebbe luogo il 2 aprile 1993.",
+          "excerptTranslation": {
+            "de": "Das Dekret wurde am 2. April 1993 veröffentlicht.",
+            "en": "The decree was promulgated on 2 April 1993."
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "maria-francesca-rubatto",
+        "note": "Fürsprecherin / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-colonia-uruguay-2000",
+    "approxDate": "2000-03-24",
+    "countryCode": "UY",
+    "location": {
+      "latitude": -34.46262,
+      "longitude": -57.83976,
+      "precision": "locality"
+    },
+    "locationNote": "GeoNames (cities.json 1.1.67): Colonia del Sacramento",
+    "title": {
+      "de": "Junger Mann übersteht schwere Hirnblutung (Heiligsprechung von Maria Francesca Rubatto)",
+      "en": "A young man survives a severe brain haemorrhage (canonisation of Maria Francesca Rubatto)"
+    },
+    "summary": {
+      "de": "Am 24. März 2000 wurde in Colonia (Uruguay) ein junger Mann mit Schädel-Hirn-Trauma, schwerer Hirnblutung und tiefem Koma gesund. 2019 stellte die Ärztekommission fest, dass unerklärlicherweise keine neurologischen Folgen blieben. 2020 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "On 24 March 2000 in Colonia (Uruguay) a young man with a head injury, severe brain haemorrhage and deep coma recovered. In 2019 the medical board found that, inexplicably, no neurological damage remained. In 2020 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Colonia (Uruguay)",
+      "en": "Colonia (Uruguay)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-maria-francesca-di-gesu-rubatto",
+        "locus": "Miracolo",
+        "excerpt": "Il 24 marzo 2000 a Colonia (Uruguay) si verificò l'inspiegabile guarigione di un giovane.",
+        "excerptTranslation": {
+          "de": "Am 24. März 2000 geschah in Colonia (Uruguay) die unerklärliche Heilung eines jungen Mannes.",
+          "en": "On 24 March 2000 in Colonia (Uruguay) the inexplicable healing of a young man took place."
+        }
+      },
+      {
+        "source": "causesanti-maria-francesca-di-gesu-rubatto",
+        "locus": "Miracolo",
+        "excerpt": "trauma cranio-encefalico con grave emorragia subaracnoidea, coma grave, ipertensione endocranica e danno assonale diffuso.",
+        "excerptTranslation": {
+          "de": "Schädel-Hirn-Trauma mit schwerer Hirnblutung, tiefem Koma, erhöhtem Hirndruck und ausgedehnter Schädigung der Nervenbahnen.",
+          "en": "head injury with severe subarachnoid haemorrhage, deep coma, raised intracranial pressure and diffuse axonal injury."
+        }
+      },
+      {
+        "source": "causesanti-maria-francesca-di-gesu-rubatto",
+        "locus": "Miracolo",
+        "excerpt": "l'inspiegabile assenza di esiti neurologici.",
+        "excerptTranslation": {
+          "de": "das unerklärliche Ausbleiben neurologischer Folgen.",
+          "en": "the inexplicable absence of neurological after-effects."
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "the miracle attributed to the intercession of the Blessed Maria Francesca di Gesù",
+        "decidedOn": "2020-02-21",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im Februar 2020 ein Dekret des Vatikans: Die Heilung des jungen Mannes gilt als Wunder auf die Fürsprache von Maria Francesca Rubatto. Dieses Wunder war der Weg zu ihrer Heiligsprechung.",
+          "en": "Pope Francis approved a Vatican decree in February 2020: the healing of the young man is recognised as a miracle through the intercession of Maria Francesca Rubatto. This miracle opened the way to her canonisation."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "holysee-press-en-2020-02-21",
+          "locus": "Miracles",
+          "excerpt": "the miracle attributed to the intercession of the Blessed Maria Francesca di Gesù",
+          "excerptTranslation": {
+            "de": "das Wunder, zugeschrieben der Fürsprache der seligen Maria Francesca von Jesus"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "maria-francesca-rubatto",
+        "note": "Fürsprecherin / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-junge-campo-grande-acutis",
+    "countryCode": "BR",
+    "location": {
+      "latitude": -20.44278,
+      "longitude": -54.64639,
+      "precision": "region"
+    },
+    "locationNote": "Belegt ist nur, dass die Erzdiözese Campo Grande den Fall untersuchte; Punkt: Campo Grande (GeoNames, cities.json 1.1.67)",
+    "title": {
+      "de": "Junge mit verengtem Zwölffingerdarm geheilt (Seligsprechung von Carlo Acutis)",
+      "en": "A boy with a narrowed duodenum is healed (beatification of Carlo Acutis)"
+    },
+    "summary": {
+      "de": "Ein Junge in Brasilien litt an einer Verengung des Zwölffingerdarms durch eine Fehlbildung der Bauchspeicheldrüse, erbrach ständig und war schwer unterernährt; er wurde gesund. 2018 untersuchte die Erzdiözese Campo Grande den Fall, 2019 hielt die Ärztekommission die Heilung für schnell, vollständig, dauerhaft und wissenschaftlich unerklärlich. 2020 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "A boy in Brazil suffered from a narrowing of the duodenum caused by a malformed pancreas, vomited constantly and was severely malnourished; he recovered. In 2018 the Archdiocese of Campo Grande examined the case, and in 2019 the medical board found the healing rapid, complete, lasting and scientifically unexplainable. In 2020 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Erzbistum Campo Grande (Brasilien)",
+      "en": "Archdiocese of Campo Grande (Brazil)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-carlo-acutis",
+        "locus": "Miracolo",
+        "excerpt": "stenosi duodenale da pancreas anulare incompleto, vomito continuo e malnutrizione grave",
+        "excerptTranslation": {
+          "de": "Verengung des Zwölffingerdarms durch eine unvollständig ringförmige Bauchspeicheldrüse, ständiges Erbrechen und schwere Unterernährung",
+          "en": "duodenal stenosis due to incomplete annular pancreas, continual vomiting and severe malnutrition"
+        }
+      },
+      {
+        "source": "causesanti-carlo-acutis",
+        "locus": "Miracolo",
+        "excerpt": "rapida, completa e duratura, scientificamente inspiegabile",
+        "excerptTranslation": {
+          "de": "schnell, vollständig und dauerhaft, wissenschaftlich unerklärlich",
+          "en": "rapid, complete and lasting, scientifically unexplainable"
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "the miracle attributed to the intercession of the Venerable Servant of God Carlo Acutis, layperson",
+        "decidedOn": "2020-02-21",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im Februar 2020 ein Dekret des Vatikans: Die Heilung des Jungen in Brasilien gilt als Wunder auf die Fürsprache von Carlo Acutis. Dieses Wunder war der Weg zu seiner Seligsprechung.",
+          "en": "Pope Francis approved a Vatican decree in February 2020: the healing of the boy in Brazil is recognised as a miracle through the intercession of Carlo Acutis. This miracle opened the way to his beatification."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "holysee-press-en-2020-02-21",
+          "locus": "Miracles",
+          "excerpt": "the miracle attributed to the intercession of the Venerable Servant of God Carlo Acutis, layperson",
+          "excerptTranslation": {
+            "de": "das Wunder, zugeschrieben der Fürsprache des ehrwürdigen Dieners Gottes Carlo Acutis, Laie"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "carlo-acutis",
+        "note": "Fürsprecher / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-salerno-2016-de-bus",
+    "approxDate": "2016",
+    "countryCode": "IT",
+    "location": {
+      "latitude": 40.67545,
+      "longitude": 14.79328,
+      "precision": "region"
+    },
+    "locationNote": "Belegt ist nur, dass die junge Frau aus Salerno stammte; Punkt: Salerno (GeoNames, cities.json 1.1.67)",
+    "title": {
+      "de": "Junge Frau übersteht Hirnhautentzündung (Heiligsprechung von César de Bus)",
+      "en": "A young woman survives meningitis (canonisation of César de Bus)"
+    },
+    "summary": {
+      "de": "2016 wurde eine junge Frau aus Salerno, die nach einer Hirnblutung an einer Hirnhautentzündung durch den Krankenhauskeim Acinetobacter baumannii litt, schnell, vollständig und dauerhaft gesund; die Heilung gilt als wissenschaftlich nicht erklärbar. 2020 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "In 2016 a young woman from Salerno who, after a brain haemorrhage, had meningitis caused by the hospital germ Acinetobacter baumannii recovered rapidly, completely and lastingly; the healing is considered scientifically unexplainable. In 2020 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Salerno (Italien)",
+      "en": "Salerno (Italy)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-cesar-de-bus",
+        "locus": "Miracolo",
+        "excerpt": "di una giovane di Salerno, avvenuta nel 2016",
+        "excerptTranslation": {
+          "de": "einer jungen Frau aus Salerno, geschehen 2016",
+          "en": "of a young woman from Salerno, which took place in 2016"
+        }
+      },
+      {
+        "source": "causesanti-cesar-de-bus",
+        "locus": "Miracolo",
+        "excerpt": "meningite da Acinetobacter Baumannii in paziente con emorragia cerebrale",
+        "excerptTranslation": {
+          "de": "Hirnhautentzündung durch Acinetobacter baumannii bei einer Patientin mit Hirnblutung",
+          "en": "meningitis from Acinetobacter baumannii in a patient with a brain haemorrhage"
+        }
+      },
+      {
+        "source": "causesanti-cesar-de-bus",
+        "locus": "Miracolo",
+        "excerpt": "la guarigione rapida, completa e duratura, non spiegabile scientificamente",
+        "excerptTranslation": {
+          "de": "die schnelle, vollständige und dauerhafte Heilung, wissenschaftlich nicht erklärbar",
+          "en": "the rapid, complete and lasting healing, not scientifically explainable"
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "the miracle attributed to the intercession of Blessed César de Bus, priest",
+        "decidedOn": "2020-05-26",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im Mai 2020 ein Dekret des Vatikans: Die Heilung der jungen Frau gilt als Wunder auf die Fürsprache von César de Bus. Dieses Wunder war der Weg zu seiner Heiligsprechung.",
+          "en": "Pope Francis approved a Vatican decree in May 2020: the healing of the young woman is recognised as a miracle through the intercession of César de Bus. This miracle opened the way to his canonisation."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "holysee-press-en-2020-05-26",
+          "locus": "Miracles",
+          "excerpt": "the miracle attributed to the intercession of Blessed César de Bus, priest",
+          "excerptTranslation": {
+            "de": "das Wunder, zugeschrieben der Fürsprache des seligen César de Bus, Priester"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "cesar-de-bus",
+        "note": "Fürsprecher / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-neugeborenes-bahia-blanca-1999",
+    "approxDate": "1999-03-06",
+    "countryCode": "AR",
+    "location": {
+      "latitude": -38.7176,
+      "longitude": -62.26545,
+      "precision": "locality"
+    },
+    "locationNote": "GeoNames (cities.json 1.1.67): Bahía Blanca",
+    "title": {
+      "de": "Neugeborenes nach Sturz aus dem Bett gerettet (Seligsprechung von Maria Domenica Mantovani)",
+      "en": "A newborn saved after falling from a bed (beatification of Maria Domenica Mantovani)"
+    },
+    "summary": {
+      "de": "Am 6. März 1999 fiel im Italienischen Krankenhaus von Bahía Blanca (Argentinien) ein neugeborenes Mädchen am Tag nach der Geburt aus dem Bett und lag mit schwerem Schädel-Hirn-Trauma im Koma. Eine Krankenschwester, eine Ordensfrau, rief die Mitgründerin um Hilfe an und berührte den Kopf des Kindes mit einer Reliquienmedaille; das Kind regte sich und wurde in kürzester Zeit ohne Folgen gesund. 2002 wurde das Dekret über das Wunder veröffentlicht; 2003 sprach Papst Johannes Paul II. Maria Domenica Mantovani selig.",
+      "en": "On 6 March 1999 at the Italian Hospital in Bahía Blanca (Argentina) a newborn girl fell from her bed the day after birth and lay in a coma with a severe head injury. A nursing sister invoked the co-foundress and touched the child’s head with a relic medal; the child stirred and recovered within a very short time without after-effects. In 2002 the decree on the miracle was promulgated; in 2003 Pope John Paul II beatified Maria Domenica Mantovani."
+    },
+    "placeName": {
+      "de": "Bahía Blanca (Argentinien)",
+      "en": "Bahía Blanca (Argentina)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-maria-domenica-mantovani",
+        "locus": "Miracolo",
+        "excerpt": "il 6 marzo 1999 si era verificato nell'ospedale italiano di Bahía Blanca in Argentina un evento ritenuto miracoloso",
+        "excerptTranslation": {
+          "de": "am 6. März 1999 hatte sich im Italienischen Krankenhaus von Bahía Blanca in Argentinien ein als Wunder angesehenes Ereignis zugetragen",
+          "en": "on 6 March 1999 an event considered miraculous had taken place in the Italian Hospital of Bahía Blanca in Argentina"
+        }
+      },
+      {
+        "source": "causesanti-maria-domenica-mantovani",
+        "locus": "Miracolo",
+        "excerpt": "una neonata caduta dal letto il giorno dopo la nascita",
+        "excerptTranslation": {
+          "de": "ein neugeborenes Mädchen, das am Tag nach der Geburt aus dem Bett gefallen war",
+          "en": "a newborn girl who fell from the bed the day after birth"
+        }
+      },
+      {
+        "source": "causesanti-maria-domenica-mantovani",
+        "locus": "Miracolo",
+        "excerpt": "un severo trauma cranico encefalico con conseguente stato di coma",
+        "excerptTranslation": {
+          "de": "ein schweres Schädel-Hirn-Trauma mit darauf folgendem Koma",
+          "en": "a severe head injury with resulting coma"
+        }
+      },
+      {
+        "source": "causesanti-maria-domenica-mantovani",
+        "locus": "Miracolo",
+        "excerpt": "fece ricorso all'intercessione della Confondatrice",
+        "excerptTranslation": {
+          "de": "rief die Fürsprache der Mitgründerin an",
+          "en": "had recourse to the intercession of the co-foundress"
+        }
+      },
+      {
+        "source": "causesanti-maria-domenica-mantovani",
+        "locus": "Miracolo",
+        "excerpt": "si scosse e guarì in brevissimo tempo senza alcuna sequela",
+        "excerptTranslation": {
+          "de": "regte sich und wurde in kürzester Zeit ohne jede Folge gesund",
+          "en": "stirred and recovered in a very short time without any after-effects"
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "si giunse felicemente alla promulgazione del Decreto di riconoscimento del miracolo il 5 luglio 2002.",
+        "decidedOn": "2002-07-05",
+        "authority": {
+          "de": "Papst Johannes Paul II., Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope John Paul II, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Johannes Paul II. billigte im Juli 2002 ein Dekret des Vatikans: Die Rettung des Neugeborenen gilt als Wunder auf die Fürsprache von Maria Domenica Mantovani. Dieses Wunder war der Weg zu ihrer Seligsprechung.",
+          "en": "Pope John Paul II approved a Vatican decree in July 2002: the recovery of the newborn is recognised as a miracle through the intercession of Maria Domenica Mantovani. This miracle opened the way to her beatification."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "causesanti-maria-domenica-mantovani",
+          "locus": "Miracolo",
+          "excerpt": "si giunse felicemente alla promulgazione del Decreto di riconoscimento del miracolo il 5 luglio 2002.",
+          "excerptTranslation": {
+            "de": "am 5. Juli 2002 wurde schließlich das Dekret zur Anerkennung des Wunders veröffentlicht.",
+            "en": "on 5 July 2002 the decree recognising the miracle was happily promulgated."
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "maria-domenica-mantovani",
+        "note": "Fürsprecherin / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-maedchen-bahia-blanca-2011",
+    "approxDate": "2011-06",
+    "countryCode": "AR",
+    "location": {
+      "latitude": -38.7176,
+      "longitude": -62.26545,
+      "precision": "locality"
+    },
+    "locationNote": "GeoNames (cities.json 1.1.67): Bahía Blanca",
+    "title": {
+      "de": "Zwölfjährige wird nach Gebet und Reliquie gesund (Heiligsprechung von Maria Domenica Mantovani)",
+      "en": "A twelve-year-old recovers after prayer and a relic (canonisation of Maria Domenica Mantovani)"
+    },
+    "summary": {
+      "de": "Ein zwölfjähriges Mädchen mit einer angeborenen Fehlbildung der Wirbelsäule kam am 28. Mai 2011 wegen einer schweren Durchblutungsstörung als Notfall ins Krankenhaus „Privado del Sur“ in Bahía Blanca. Die behandelnde Ärztin rief Maria Domenica Mantovani an, bald beteten viele mit. Am 10. Juni 2011 wurde der Kranken eine Reliquie aufgelegt; ab dem nächsten Tag besserte sich ihr Zustand, am 12. Juni konnte der Beatmungsschlauch entfernt werden. 2020 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "On 28 May 2011 a twelve-year-old girl born with a spinal malformation was admitted as an emergency to the “Privado del Sur” hospital in Bahía Blanca with a severe circulatory disorder. Her doctor invoked Maria Domenica Mantovani, and soon many joined in prayer. On 10 June 2011 a relic was applied to the patient; from the next day her condition improved, and on 12 June she could be taken off the ventilator. In 2020 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Bahía Blanca (Argentinien)",
+      "en": "Bahía Blanca (Argentina)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-maria-domenica-mantovani",
+        "locus": "Miracolo",
+        "excerpt": "di una bambina di anni dodici",
+        "excerptTranslation": {
+          "de": "eines zwölfjährigen Mädchens",
+          "en": "of a twelve-year-old girl"
+        }
+      },
+      {
+        "source": "causesanti-maria-domenica-mantovani",
+        "locus": "Miracolo",
+        "excerpt": "ospedale “Privado del Sur” a Bahía Blanca",
+        "excerptTranslation": {
+          "de": "Krankenhaus „Privado del Sur“ in Bahía Blanca",
+          "en": "the “Privado del Sur” hospital in Bahía Blanca"
+        }
+      },
+      {
+        "source": "causesanti-maria-domenica-mantovani",
+        "locus": "Miracolo",
+        "excerpt": "La reliquia fu applicata all’inferma il 10 giugno 2011",
+        "excerptTranslation": {
+          "de": "Die Reliquie wurde der Kranken am 10. Juni 2011 aufgelegt",
+          "en": "The relic was applied to the sick girl on 10 June 2011"
+        }
+      },
+      {
+        "source": "causesanti-maria-domenica-mantovani",
+        "locus": "Miracolo",
+        "excerpt": "Dal giorno successivo iniziò il miglioramento, cosicché già il 12 giugno la paziente poté essere estubata",
+        "excerptTranslation": {
+          "de": "Ab dem folgenden Tag begann die Besserung, sodass die Patientin schon am 12. Juni vom Beatmungsschlauch befreit werden konnte",
+          "en": "From the following day the improvement began, so that by 12 June the patient could already be extubated"
+        }
+      },
+      {
+        "source": "causesanti-maria-domenica-mantovani",
+        "locus": "Miracolo",
+        "excerpt": "dichiararono la guarigione completa e duratura, non spiegabile scientificamente",
+        "excerptTranslation": {
+          "de": "erklärten die Heilung für vollständig und dauerhaft, wissenschaftlich nicht erklärbar",
+          "en": "declared the healing complete and lasting, not scientifically explainable"
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "the miracle attributed to the intercession of Blessed María Domenica Mantovani",
+        "decidedOn": "2020-05-26",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im Mai 2020 ein Dekret des Vatikans: Die Heilung des Mädchens gilt als Wunder auf die Fürsprache von Maria Domenica Mantovani. Dieses Wunder war der Weg zu ihrer Heiligsprechung.",
+          "en": "Pope Francis approved a Vatican decree in May 2020: the healing of the girl is recognised as a miracle through the intercession of Maria Domenica Mantovani. This miracle opened the way to her canonisation."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "holysee-press-en-2020-05-26",
+          "locus": "Miracles",
+          "excerpt": "the miracle attributed to the intercession of Blessed María Domenica Mantovani",
+          "excerptTranslation": {
+            "de": "das Wunder, zugeschrieben der Fürsprache der seligen Maria Domenica Mantovani"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "maria-domenica-mantovani",
+        "note": "Fürsprecherin / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-ungeborenes-nashville-2015",
+    "approxDate": "2015-05-15",
+    "countryCode": "US",
+    "location": {
+      "latitude": 36.16589,
+      "longitude": -86.78444,
+      "precision": "locality"
+    },
+    "locationNote": "GeoNames (cities.json 1.1.67): Nashville",
+    "title": {
+      "de": "Ungeborenes Kind übersteht schwere Wassersucht (Seligsprechung von Michael McGivney)",
+      "en": "An unborn child survives severe hydrops (beatification of Michael McGivney)"
+    },
+    "summary": {
+      "de": "Bei einem ungeborenen Jungen in Tennessee (USA) zeigte der Ultraschall eine Trisomie 21, später kam eine schwere Wassersucht hinzu. Die Eltern, der Vater arbeitete für die Kolumbusritter, riefen Michael McGivney um Fürsprache an. Die Heilung am 15. Mai 2015 gilt als schnell, vollständig, dauerhaft und wissenschaftlich unerklärlich. 2020 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "For an unborn boy in Tennessee (USA) an ultrasound showed trisomy 21, and later severe foetal hydrops developed. The parents, the father worked for the Knights of Columbus, invoked the intercession of Michael McGivney. The healing on 15 May 2015 is considered rapid, perfect, lasting and scientifically unexplainable. In 2020 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Nashville, Tennessee (USA)",
+      "en": "Nashville, Tennessee (USA)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-michael-mcgivney",
+        "locus": "Miracolo",
+        "excerpt": "evidenziò che il feto, di sesso maschile, risultava positivo alla Trisomia 21.",
+        "excerptTranslation": {
+          "de": "zeigte, dass das männliche Ungeborene Trisomie 21 hatte.",
+          "en": "showed that the male foetus was positive for trisomy 21."
+        }
+      },
+      {
+        "source": "causesanti-michael-mcgivney",
+        "locus": "Miracolo",
+        "excerpt": "Il padre infatti lavorava presso il Fraterno Ordine dei Cavalieri di Colombo.",
+        "excerptTranslation": {
+          "de": "Der Vater arbeitete nämlich für den brüderlichen Orden der Kolumbusritter.",
+          "en": "The father in fact worked for the fraternal Order of the Knights of Columbus."
+        }
+      },
+      {
+        "source": "causesanti-michael-mcgivney",
+        "locus": "Miracolo",
+        "excerpt": "i coniugi iniziarono piuttosto ad invocare l’intercessione del Venerabile Servo di Dio Michael McGivney.",
+        "excerptTranslation": {
+          "de": "die Eheleute begannen vielmehr, die Fürsprache des ehrwürdigen Dieners Gottes Michael McGivney anzurufen.",
+          "en": "the couple instead began to invoke the intercession of the Venerable Servant of God Michael McGivney."
+        }
+      },
+      {
+        "source": "causesanti-michael-mcgivney",
+        "locus": "Miracolo",
+        "excerpt": "L’evento accadde il 15 maggio 2015 nel Tennessee (Stati Uniti d’America).",
+        "excerptTranslation": {
+          "de": "Das Ereignis geschah am 15. Mai 2015 in Tennessee (USA).",
+          "en": "The event took place on 15 May 2015 in Tennessee (USA)."
+        }
+      },
+      {
+        "source": "causesanti-michael-mcgivney",
+        "locus": "Miracolo",
+        "excerpt": "la guarigione fu veloce, perfetta e costante, nonché inspiegabile secondo le leggi della scienza.",
+        "excerptTranslation": {
+          "de": "die Heilung war schnell, vollkommen und dauerhaft und nach den Gesetzen der Wissenschaft unerklärlich.",
+          "en": "the healing was swift, perfect and lasting, and unexplainable according to the laws of science."
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "the miracle attributed to the intercession of the Venerable Servant of God Michael McGivney",
+        "decidedOn": "2020-05-26",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im Mai 2020 ein Dekret des Vatikans: Die Heilung des ungeborenen Jungen gilt als Wunder auf die Fürsprache von Michael McGivney. Dieses Wunder war der Weg zu seiner Seligsprechung.",
+          "en": "Pope Francis approved a Vatican decree in May 2020: the healing of the unborn boy is recognised as a miracle through the intercession of Michael McGivney. This miracle opened the way to his beatification."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "holysee-press-en-2020-05-26",
+          "locus": "Miracles",
+          "excerpt": "the miracle attributed to the intercession of the Venerable Servant of God Michael McGivney",
+          "excerptTranslation": {
+            "de": "das Wunder, zugeschrieben der Fürsprache des ehrwürdigen Dieners Gottes Michael McGivney"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "michael-mcgivney",
+        "note": "Fürsprecher / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "rettung-maedchen-nizza-2012",
+    "approxDate": "2012",
+    "countryCode": "FR",
+    "location": {
+      "latitude": 43.70313,
+      "longitude": 7.26608,
+      "precision": "locality"
+    },
+    "locationNote": "GeoNames (cities.json 1.1.67): Nice",
+    "title": {
+      "de": "Dreijährige erwacht nach Ersticken (Seligsprechung von Pauline-Marie Jaricot)",
+      "en": "A three-year-old recovers after choking (beatification of Pauline-Marie Jaricot)"
+    },
+    "summary": {
+      "de": "2012 erstickte in Nizza ein etwa dreijähriges Mädchen fast an einem Bissen Essen und lag nach langem Sauerstoffmangel im Gehirn im Koma. Die Ärzte bestätigten später die vollständige Heilung. 2020 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "In 2012 in Nice a girl of about three choked on a piece of food and lay in a coma after prolonged lack of oxygen to the brain. Doctors later confirmed her complete recovery. In 2020 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Nizza (Frankreich)",
+      "en": "Nice (France)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-paolina-maria-jaricot",
+        "locus": "Miracolo",
+        "excerpt": "una bambina di tre anni circa",
+        "excerptTranslation": {
+          "de": "ein etwa dreijähriges Mädchen",
+          "en": "a girl of about three"
+        }
+      },
+      {
+        "source": "causesanti-paolina-maria-jaricot",
+        "locus": "Miracolo",
+        "excerpt": "coma da anossia cerebrale prolungata per ostruzione delle alte vie respiratorie da corpo estraneo alimentare",
+        "excerptTranslation": {
+          "de": "Koma durch langen Sauerstoffmangel im Gehirn, weil ein Bissen Essen die oberen Atemwege verlegte",
+          "en": "coma from prolonged cerebral anoxia due to obstruction of the upper airways by food"
+        }
+      },
+      {
+        "source": "causesanti-paolina-maria-jaricot",
+        "locus": "Miracolo",
+        "excerpt": "L’evento accadde nel 2012 a Nizza (Francia).",
+        "excerptTranslation": {
+          "de": "Das Ereignis geschah 2012 in Nizza (Frankreich).",
+          "en": "The event took place in Nice (France) in 2012."
+        }
+      },
+      {
+        "source": "causesanti-paolina-maria-jaricot",
+        "locus": "Miracolo",
+        "excerpt": "attestarono la completa guarigione della bambina",
+        "excerptTranslation": {
+          "de": "bestätigten die vollständige Heilung des Mädchens",
+          "en": "attested the girl’s complete recovery"
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "the miracle attributed to the intercession of the Venerable Servant of God Pauline-Marie Jaricot",
+        "decidedOn": "2020-05-26",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im Mai 2020 ein Dekret des Vatikans: Die Rettung des Mädchens in Nizza gilt als Wunder auf die Fürsprache von Pauline-Marie Jaricot. Dieses Wunder war der Weg zu ihrer Seligsprechung.",
+          "en": "Pope Francis approved a Vatican decree in May 2020: the recovery of the girl in Nice is recognised as a miracle through the intercession of Pauline-Marie Jaricot. This miracle opened the way to her beatification."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "holysee-press-en-2020-05-26",
+          "locus": "Miracles",
+          "excerpt": "the miracle attributed to the intercession of the Venerable Servant of God Pauline-Marie Jaricot",
+          "excerptTranslation": {
+            "de": "das Wunder, zugeschrieben der Fürsprache der ehrwürdigen Dienerin Gottes Pauline-Marie Jaricot"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "pauline-marie-jaricot",
+        "note": "Fürsprecherin / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-fruehchen-tucuman-2016",
+    "approxDate": "2016-01",
+    "countryCode": "AR",
+    "location": {
+      "latitude": -26.81601,
+      "longitude": -65.21051,
+      "precision": "locality"
+    },
+    "locationNote": "GeoNames (cities.json 1.1.67): San Miguel de Tucumán",
+    "title": {
+      "de": "Frühgeborenes Mädchen von Knocheninfektion geheilt (Seligsprechung von Mamerto Esquiú)",
+      "en": "A premature baby girl is cured of a bone infection (beatification of Mamerto Esquiú)"
+    },
+    "summary": {
+      "de": "Ein am 20. November 2015 zu früh geborenes Mädchen litt an einer akuten, chronisch werdenden Knochenmarkentzündung mit eitriger Gelenkentzündung. Ein Arzt schlug vor, Mamerto Esquiú um Fürsprache anzurufen. Im Januar 2016 wurde sie in San Miguel de Tucumán (Argentinien) schnell, vollständig und dauerhaft gesund. 2020 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "A girl born prematurely on 20 November 2015 suffered from acute osteomyelitis becoming chronic, with septic arthritis. A doctor suggested invoking Mamerto Esquiú. In January 2016 in San Miguel de Tucumán (Argentina) she recovered rapidly, completely and lastingly. In 2020 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "San Miguel de Tucumán (Argentinien)",
+      "en": "San Miguel de Tucumán (Argentina)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-mamerto-esquiu",
+        "locus": "Miracolo",
+        "excerpt": "Nata prematuramente il 20 novembre 2015",
+        "excerptTranslation": {
+          "de": "Am 20. November 2015 zu früh geboren",
+          "en": "Born prematurely on 20 November 2015"
+        }
+      },
+      {
+        "source": "causesanti-mamerto-esquiu",
+        "locus": "Miracolo",
+        "excerpt": "osteomielite acuta con evoluzione cronica ed artrite settica",
+        "excerptTranslation": {
+          "de": "akute Knochenmarkentzündung mit chronischem Verlauf und eitriger Gelenkentzündung",
+          "en": "acute osteomyelitis with chronic course and septic arthritis"
+        }
+      },
+      {
+        "source": "causesanti-mamerto-esquiu",
+        "locus": "Miracolo",
+        "excerpt": "Un medico propose di invocare l’intercessione del Venerabile Servo di Dio",
+        "excerptTranslation": {
+          "de": "Ein Arzt schlug vor, die Fürsprache des ehrwürdigen Dieners Gottes anzurufen",
+          "en": "A doctor proposed invoking the intercession of the Venerable Servant of God"
+        }
+      },
+      {
+        "source": "causesanti-mamerto-esquiu",
+        "locus": "Miracolo",
+        "excerpt": "Il fatto avvenne nella città di San Miguel de Tucumán.",
+        "excerptTranslation": {
+          "de": "Das Ereignis geschah in der Stadt San Miguel de Tucumán.",
+          "en": "The event took place in the city of San Miguel de Tucumán."
+        }
+      },
+      {
+        "source": "causesanti-mamerto-esquiu",
+        "locus": "Miracolo",
+        "excerpt": "L’evento accadde nel gennaio 2016 in Argentina.",
+        "excerptTranslation": {
+          "de": "Das Ereignis geschah im Januar 2016 in Argentinien.",
+          "en": "The event took place in January 2016 in Argentina."
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "the miracle attributed to the intercession of the venerable Servant of God Mamerto Esquiú",
+        "decidedOn": "2020-06-19",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im Juni 2020 ein Dekret des Vatikans: Die Heilung des Mädchens gilt als Wunder auf die Fürsprache von Mamerto Esquiú. Dieses Wunder war der Weg zu seiner Seligsprechung.",
+          "en": "Pope Francis approved a Vatican decree in June 2020: the healing of the girl is recognised as a miracle through the intercession of Mamerto Esquiú. This miracle opened the way to his beatification."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "holysee-press-en-2020-06-19",
+          "locus": "Miracles",
+          "excerpt": "the miracle attributed to the intercession of the venerable Servant of God Mamerto Esquiú",
+          "excerptTranslation": {
+            "de": "das Wunder, zugeschrieben der Fürsprache des ehrwürdigen Dieners Gottes Mamerto Esquiú"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "mamerto-esquiu",
+        "note": "Fürsprecher / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-ungeborenes-brasilien-2014-jordan",
+    "approxDate": "2014-09-08",
+    "countryCode": "BR",
+    "title": {
+      "de": "Mädchen kommt trotz Knochenfehlbildung gesund zur Welt (Seligsprechung von Pater Jordan)",
+      "en": "A girl is born healthy despite a bone malformation (beatification of Father Jordan)"
+    },
+    "summary": {
+      "de": "Bei einem ungeborenen Mädchen in Brasilien wurde eine Fehlbildung der langen Knochen festgestellt. Die Eltern wandten sich sofort an Pater Franziskus Jordan um Fürsprache. Am 8. September 2014 kam das Kind gesund zur Welt und ist seitdem körperlich und geistig voll gesund. Den Ort in Brasilien nennt die Quelle nicht. 2020 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "An unborn girl in Brazil was diagnosed with a malformation of the long bones. The parents turned at once to Father Francis Jordan for his intercession. On 8 September 2014 the child was born healthy and has since been in full physical and neurological health. The source does not name the place in Brazil. In 2020 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Brasilien",
+      "en": "Brazil"
+    },
+    "citations": [
+      {
+        "source": "causesanti-francesco-maria-della-croce-jordan",
+        "locus": "Miracolo",
+        "excerpt": "displasia scheletrica delle ossa lunghe in epoca prenatale",
+        "excerptTranslation": {
+          "de": "Fehlbildung der langen Knochen vor der Geburt",
+          "en": "skeletal dysplasia of the long bones before birth"
+        }
+      },
+      {
+        "source": "causesanti-francesco-maria-della-croce-jordan",
+        "locus": "Miracolo",
+        "excerpt": "si rivolsero immediatamente e spontaneamente alla sua intercessione",
+        "excerptTranslation": {
+          "de": "wandten sich sofort und von sich aus an seine Fürsprache",
+          "en": "turned immediately and spontaneously to his intercession"
+        }
+      },
+      {
+        "source": "causesanti-francesco-maria-della-croce-jordan",
+        "locus": "Miracolo",
+        "excerpt": "nacque sana e da allora, nel pieno possesso delle sue facoltà fisiche e neurologiche",
+        "excerptTranslation": {
+          "de": "kam gesund zur Welt und ist seitdem im vollen Besitz ihrer körperlichen und neurologischen Fähigkeiten",
+          "en": "was born healthy and has since been in full possession of her physical and neurological faculties"
+        }
+      },
+      {
+        "source": "causesanti-francesco-maria-della-croce-jordan",
+        "locus": "Miracolo",
+        "excerpt": "L'evento accadde l’8 settembre 2014 in Brasile.",
+        "excerptTranslation": {
+          "de": "Das Ereignis geschah am 8. September 2014 in Brasilien.",
+          "en": "The event took place on 8 September 2014 in Brazil."
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "the miracle attributed to the intercession of the venerable Servant of God Franziskus Maria of the Cross",
+        "decidedOn": "2020-06-19",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im Juni 2020 ein Dekret des Vatikans: Die gesunde Geburt des Mädchens gilt als Wunder auf die Fürsprache von Pater Franziskus Jordan. Dieses Wunder war der Weg zu seiner Seligsprechung.",
+          "en": "Pope Francis approved a Vatican decree in June 2020: the healthy birth of the girl is recognised as a miracle through the intercession of Father Francis Jordan. This miracle opened the way to his beatification."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "holysee-press-en-2020-06-19",
+          "locus": "Miracles",
+          "excerpt": "the miracle attributed to the intercession of the venerable Servant of God Franziskus Maria of the Cross",
+          "excerptTranslation": {
+            "de": "das Wunder, zugeschrieben der Fürsprache des ehrwürdigen Dieners Gottes Franziskus Maria vom Kreuz"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "franziskus-jordan",
+        "note": "Fürsprecher / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-knie-genua-2004",
+    "approxDate": "2004-12-13",
+    "countryCode": "IT",
+    "location": {
+      "latitude": 44.40478,
+      "longitude": 8.94439,
+      "precision": "locality"
+    },
+    "locationNote": "GeoNames (cities.json 1.1.67): Genoa",
+    "title": {
+      "de": "Ältere Frau über Nacht von Knieschmerzen befreit (Seligsprechung von Maria Antonia Samà)",
+      "en": "An elderly woman freed of knee pain overnight (beatification of Maria Antonia Samà)"
+    },
+    "summary": {
+      "de": "Eine etwa 80-jährige Frau aus Sant’Andrea Jonio, die Maria Antonia Samà als Mädchen gekannt hatte, litt an schmerzhafter Arthrose beider Knie. In der Nacht vom 12. auf den 13. Dezember 2004 rief sie in Genua Samà an und schlief ein; am Morgen waren die Schmerzen verschwunden und sie konnte allein gehen. 2020 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "A woman of about 80 from Sant’Andrea Jonio, who had known Maria Antonia Samà as a girl, suffered from painful arthrosis in both knees. In the night of 12 to 13 December 2004 in Genoa she invoked Samà and fell asleep; in the morning the pain was gone and she could walk on her own. In 2020 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Genua (Italien)",
+      "en": "Genoa (Italy)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-maria-antonia-sama",
+        "locus": "Miracolo",
+        "excerpt": "gonartrosi bilaterale con sintomatologia algico-funzionale.",
+        "excerptTranslation": {
+          "de": "Arthrose beider Knie mit Schmerzen und Bewegungseinschränkung.",
+          "en": "bilateral knee arthrosis with pain and functional impairment."
+        }
+      },
+      {
+        "source": "causesanti-maria-antonia-sama",
+        "locus": "Miracolo",
+        "excerpt": "L'evento accadde nella notte tra il 12 e il 13 dicembre 2004 a Genova (Italia)",
+        "excerptTranslation": {
+          "de": "Das Ereignis geschah in der Nacht vom 12. auf den 13. Dezember 2004 in Genua (Italien)",
+          "en": "The event took place in the night of 12 to 13 December 2004 in Genoa (Italy)"
+        }
+      },
+      {
+        "source": "causesanti-maria-antonia-sama",
+        "locus": "Miracolo",
+        "excerpt": "Dopo l’invocazione si addormentò e al mattino seguente, nell’alzarsi, constatò che erano spariti i dolori",
+        "excerptTranslation": {
+          "de": "Nach der Anrufung schlief sie ein, und als sie am nächsten Morgen aufstand, merkte sie, dass die Schmerzen verschwunden waren",
+          "en": "After the invocation she fell asleep and the next morning, on getting up, found that the pain had gone"
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "the miracle attributed to the intercession of the Venerable Servant of God Maria Antonia Samà, layperson",
+        "decidedOn": "2020-07-10",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im Juli 2020 ein Dekret des Vatikans: Die Heilung der Frau gilt als Wunder auf die Fürsprache von Maria Antonia Samà. Dieses Wunder war der Weg zu ihrer Seligsprechung.",
+          "en": "Pope Francis approved a Vatican decree in July 2020: the healing of the woman is recognised as a miracle through the intercession of Maria Antonia Samà. This miracle opened the way to her beatification."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "holysee-press-en-2020-07-10",
+          "locus": "Miracles",
+          "excerpt": "the miracle attributed to the intercession of the Venerable Servant of God Maria Antonia Samà, layperson",
+          "excerptTranslation": {
+            "de": "das Wunder, zugeschrieben der Fürsprache der ehrwürdigen Dienerin Gottes Maria Antonia Samà, Laiin"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "maria-antonia-sama",
+        "note": "Fürsprecherin / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-ordensmann-pozzuoli-2016",
+    "approxDate": "2016-04-21",
+    "countryCode": "IT",
+    "location": {
+      "latitude": 40.84394,
+      "longitude": 14.0952,
+      "precision": "locality"
+    },
+    "locationNote": "GeoNames (cities.json 1.1.67): Pozzuoli",
+    "title": {
+      "de": "Junger Ordensmann erwacht aus dem Koma (Heiligsprechung von Giustino Maria Russolillo)",
+      "en": "A young religious wakes from a coma (canonisation of Giustino Maria Russolillo)"
+    },
+    "summary": {
+      "de": "Ein junger Ordensmann der Vocationisten lag nach anhaltenden schweren Krampfanfällen im Koma im Krankenhaus von Pozzuoli. Die ganze Gemeinschaft begann eine Gebetskette zum seligen Giustino. Am Morgen des 21. April 2016 öffnete er plötzlich die Augen, sprach und bewegte Arme und Beine. 2020 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "A young Vocationist religious lay in a coma in the hospital of Pozzuoli after prolonged severe seizures. The whole congregation began a chain of prayer to Blessed Giustino. On the morning of 21 April 2016 he suddenly opened his eyes, spoke and moved his limbs. In 2020 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Pozzuoli (Italien)",
+      "en": "Pozzuoli (Italy)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-giustino-maria-russolillo",
+        "locus": "Miracolo",
+        "excerpt": "crisi tonico-cloniche generalizzate e prolungate, stato di male epilettico, coma",
+        "excerptTranslation": {
+          "de": "anhaltende allgemeine Krampfanfälle, epileptischer Dauerzustand, Koma",
+          "en": "prolonged generalised tonic-clonic seizures, status epilepticus, coma"
+        }
+      },
+      {
+        "source": "causesanti-giustino-maria-russolillo",
+        "locus": "Miracolo",
+        "excerpt": "tutta la Congregazione Vocazionista iniziò una catena di preghiere al Beato Giustino.",
+        "excerptTranslation": {
+          "de": "die ganze Kongregation der Vocationisten begann eine Gebetskette zum seligen Giustino.",
+          "en": "the whole Vocationist Congregation began a chain of prayer to Blessed Giustino."
+        }
+      },
+      {
+        "source": "causesanti-giustino-maria-russolillo",
+        "locus": "Miracolo",
+        "excerpt": "improvvisamente aprì gli occhi, parlò, mosse gli arti",
+        "excerptTranslation": {
+          "de": "öffnete plötzlich die Augen, sprach, bewegte Arme und Beine",
+          "en": "suddenly opened his eyes, spoke, moved his limbs"
+        }
+      },
+      {
+        "source": "causesanti-giustino-maria-russolillo",
+        "locus": "Miracolo",
+        "excerpt": "avvenne il 21 aprile 2016 nell’ospedale di Pozzuoli",
+        "excerptTranslation": {
+          "de": "geschah am 21. April 2016 im Krankenhaus von Pozzuoli",
+          "en": "took place on 21 April 2016 in the hospital of Pozzuoli"
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "the miracle attributed to the intercession of Blessed Giustino Maria Russolillo, priest",
+        "decidedOn": "2020-10-27",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im Oktober 2020 ein Dekret des Vatikans: Die Heilung des jungen Ordensmannes gilt als Wunder auf die Fürsprache von Giustino Maria Russolillo. Dieses Wunder war der Weg zu seiner Heiligsprechung.",
+          "en": "Pope Francis approved a Vatican decree in October 2020: the healing of the young religious is recognised as a miracle through the intercession of Giustino Maria Russolillo. This miracle opened the way to his canonisation."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "holysee-press-en-2020-10-27",
+          "locus": "Miracles",
+          "excerpt": "the miracle attributed to the intercession of Blessed Giustino Maria Russolillo, priest",
+          "excerptTranslation": {
+            "de": "das Wunder, zugeschrieben der Fürsprache des seligen Giustino Maria Russolillo, Priester"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "giustino-maria-russolillo",
+        "note": "Fürsprecher / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-pirro-neapel-1881",
+    "approxDate": "1881-10-15",
+    "countryCode": "IT",
+    "location": {
+      "latitude": 40.85216,
+      "longitude": 14.26811,
+      "precision": "locality"
+    },
+    "locationNote": "GeoNames (cities.json 1.1.67): Naples",
+    "title": {
+      "de": "Schwester Maria Cherubina Pirro steht vom Krankenbett auf (Seligsprechung von Maria Lorenza Longo)",
+      "en": "Sister Maria Cherubina Pirro rises from her sickbed (beatification of Maria Lorenza Longo)"
+    },
+    "summary": {
+      "de": "Schwester Maria Cherubina Pirro aus dem Kloster S. Maria in Gerusalemme in Neapel litt an chronischer Lungen- und Rippenfelltuberkulose. Am 15. Oktober 1881 stand sie aus dem Bett auf und ging ohne Hilfe in den Chor. Die Heilung wurde der seligen Maria Lorenza Longo zugeschrieben. 2020 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "Sister Maria Cherubina Pirro of the monastery of S. Maria in Gerusalemme in Naples suffered from chronic pleuro-pulmonary tuberculosis. On 15 October 1881 she got up from her bed and walked to the choir unaided. The healing was attributed to Maria Lorenza Longo. In 2020 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Neapel (Italien)",
+      "en": "Naples (Italy)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-maria-lorenza-requenses-in-longo",
+        "locus": "Miracolo",
+        "excerpt": "Suor Maria Cherubina Pirro, religiosa professa del Monastero di S. Maria in Gerusalemme",
+        "excerptTranslation": {
+          "de": "Schwester Maria Cherubina Pirro, Ordensfrau mit Gelübde im Kloster S. Maria in Gerusalemme",
+          "en": "Sister Maria Cherubina Pirro, professed religious of the monastery of S. Maria in Gerusalemme"
+        }
+      },
+      {
+        "source": "causesanti-maria-lorenza-requenses-in-longo",
+        "locus": "Miracolo",
+        "excerpt": "tubercolosi pleuro-polmonare cronica con evoluzione tisiogena e localizzazione extrapolmonare",
+        "excerptTranslation": {
+          "de": "chronische Tuberkulose von Lunge und Rippenfell mit Schwindsucht und Befall außerhalb der Lunge",
+          "en": "chronic pleuro-pulmonary tuberculosis progressing to consumption, with extrapulmonary spread"
+        }
+      },
+      {
+        "source": "causesanti-maria-lorenza-requenses-in-longo",
+        "locus": "Miracolo",
+        "excerpt": "il 15 ottobre 1881, Suor Maria Cherubina si alzò dal letto e raggiunse il coro senza alcun aiuto.",
+        "excerptTranslation": {
+          "de": "am 15. Oktober 1881 stand Schwester Maria Cherubina aus dem Bett auf und ging ohne jede Hilfe in den Chor.",
+          "en": "on 15 October 1881 Sister Maria Cherubina got up from her bed and reached the choir without any help."
+        }
+      },
+      {
+        "source": "causesanti-maria-lorenza-requenses-in-longo",
+        "locus": "Miracolo",
+        "excerpt": "L’evento accadde nel 1881 a Napoli (Italia).",
+        "excerptTranslation": {
+          "de": "Das Ereignis geschah 1881 in Neapel (Italien).",
+          "en": "The event took place in Naples (Italy) in 1881."
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "the miracle attributed to the intercession of the Venerable Servant of God Maria Lorenza Requenses in Longo",
+        "decidedOn": "2020-10-27",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im Oktober 2020 ein Dekret des Vatikans: Die Heilung von Schwester Maria Cherubina gilt als Wunder auf die Fürsprache von Maria Lorenza Longo. Dieses Wunder war der Weg zu ihrer Seligsprechung.",
+          "en": "Pope Francis approved a Vatican decree in October 2020: the healing of Sister Maria Cherubina is recognised as a miracle through the intercession of Maria Lorenza Longo. This miracle opened the way to her beatification."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "holysee-press-en-2020-10-27",
+          "locus": "Miracles",
+          "excerpt": "the miracle attributed to the intercession of the Venerable Servant of God Maria Lorenza Requenses in Longo",
+          "excerptTranslation": {
+            "de": "das Wunder, zugeschrieben der Fürsprache der ehrwürdigen Dienerin Gottes Maria Lorenza Requenses in Longo"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "maria-lorenza-longo",
+        "note": "Fürsprecherin / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-maedchen-lomza-2010",
+    "approxDate": "2010",
+    "countryCode": "PL",
+    "location": {
+      "latitude": 53.17806,
+      "longitude": 22.05935,
+      "precision": "locality"
+    },
+    "locationNote": "GeoNames (cities.json 1.1.67): Łomża",
+    "title": {
+      "de": "Mädchen überlebt schwere Kopfverletzung durch Schaukel (Seligsprechung von Elżbieta Róża Czacka)",
+      "en": "A girl survives a severe head injury from a swing (beatification of Elżbieta Róża Czacka)"
+    },
+    "summary": {
+      "de": "Im Sommer 2010 löste sich in Łomża (Polen) beim Spielen der Querbalken einer Schaukel und traf ein siebenjähriges Mädchen am Kopf; sie erlitt schwerste Kopf- und Gesichtsverletzungen und lag in tiefem Koma. Ihre Tante, eine Schwester der Gemeinschaft, bat die Mitschwestern um eine Novene zur Gründerin. Am 5. November 2010 wurde das Mädchen in gutem Gesundheitszustand entlassen. 2020 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "In the summer of 2010 in Łomża (Poland) the crossbar of a swing came loose and struck a seven-year-old girl on the head; she suffered very severe head and facial injuries and lay in a deep coma. Her aunt, a sister of the congregation, asked the community to pray a novena to the foundress. On 5 November 2010 the girl was discharged in good health. In 2020 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Łomża (Polen)",
+      "en": "Łomża (Poland)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-elisabetta-czacka-al-secolo-rosa",
+        "locus": "Decreto sul miracolo",
+        "excerpt": "L’evento si verificò a Łomża, in Polonia, nell’estate del 2010, quando ella aveva 7 anni.",
+        "excerptTranslation": {
+          "de": "Das Ereignis geschah im Sommer 2010 in Łomża in Polen, als sie 7 Jahre alt war.",
+          "en": "The event took place in Łomża, Poland, in the summer of 2010, when she was 7."
+        }
+      },
+      {
+        "source": "causesanti-elisabetta-czacka-al-secolo-rosa",
+        "locus": "Decreto sul miracolo",
+        "excerpt": "il palo trasversale dell’altalena, staccatosi, le schiacciò la testa.",
+        "excerptTranslation": {
+          "de": "der Querbalken der Schaukel löste sich und quetschte ihren Kopf.",
+          "en": "the crossbar of the swing came loose and crushed her head."
+        }
+      },
+      {
+        "source": "causesanti-elisabetta-czacka-al-secolo-rosa",
+        "locus": "Decreto sul miracolo",
+        "excerpt": "gravissimo trauma cranioencefalico e facciale, coma profondo.",
+        "excerptTranslation": {
+          "de": "schwerstes Schädel-Hirn- und Gesichtstrauma, tiefes Koma.",
+          "en": "very severe head and facial injury, deep coma."
+        }
+      },
+      {
+        "source": "causesanti-elisabetta-czacka-al-secolo-rosa",
+        "locus": "Decreto sul miracolo",
+        "excerpt": "chiese alla comunità di pregare una novena alla Fondatrice",
+        "excerptTranslation": {
+          "de": "bat die Gemeinschaft, eine Novene zur Gründerin zu beten",
+          "en": "asked the community to pray a novena to the foundress"
+        }
+      },
+      {
+        "source": "causesanti-elisabetta-czacka-al-secolo-rosa",
+        "locus": "Miracolo",
+        "excerpt": "in buone condizioni di salute.",
+        "excerptTranslation": {
+          "de": "in gutem Gesundheitszustand.",
+          "en": "in good health."
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "the miracle attributed to the intercession of the Venerable Servant of God Elżbieta Czacka (née Róża)",
+        "decidedOn": "2020-10-27",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im Oktober 2020 ein Dekret des Vatikans: Die Heilung des Mädchens in Łomża gilt als Wunder auf die Fürsprache von Elżbieta Róża Czacka. Dieses Wunder war der Weg zu ihrer Seligsprechung.",
+          "en": "Pope Francis approved a Vatican decree in October 2020: the healing of the girl in Łomża is recognised as a miracle through the intercession of Elżbieta Róża Czacka. This miracle opened the way to her beatification."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "holysee-press-en-2020-10-27",
+          "locus": "Miracles",
+          "excerpt": "the miracle attributed to the intercession of the Venerable Servant of God Elżbieta Czacka (née Róża)",
+          "excerptTranslation": {
+            "de": "das Wunder, zugeschrieben der Fürsprache der ehrwürdigen Dienerin Gottes Elżbieta Czacka (geborene Róża)"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "elzbieta-roza-czacka",
+        "note": "Fürsprecherin / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "schwangerschaft-catanzaro-2014",
+    "approxDate": "2014",
+    "countryCode": "IT",
+    "location": {
+      "latitude": 38.88247,
+      "longitude": 16.60086,
+      "precision": "locality"
+    },
+    "locationNote": "GeoNames (cities.json 1.1.67): Catanzaro",
+    "title": {
+      "de": "Gefährliche Schwangerschaft endet mit gesundem Kind (Seligsprechung von Nuccia Tolomeo)",
+      "en": "A dangerous pregnancy ends with a healthy baby (beatification of Nuccia Tolomeo)"
+    },
+    "summary": {
+      "de": "2014 zeigte bei einer Frau in Catanzaro der Ultraschall einen Embryo, der sich im Gebärmutterhals eingenistet hatte. Der Krankenhausseelsorger regte an, Nuccia Tolomeo um Fürsprache anzurufen. Später zeigte der Ultraschall das Kind normal in der Gebärmutter; es kam völlig gesund zur Welt. 2020 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "In 2014 an ultrasound of a woman in Catanzaro showed an embryo implanted in the cervical canal. The hospital chaplain suggested invoking Nuccia Tolomeo. Later the ultrasound showed the child developing normally in the womb; it was born perfectly healthy. In 2020 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Catanzaro (Italien)",
+      "en": "Catanzaro (Italy)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-gaetana-v-d-nuccia-tolomeo",
+        "locus": "Miracolo",
+        "excerpt": "un embrione annidato nel canale cervicale dell’utero",
+        "excerptTranslation": {
+          "de": "ein im Gebärmutterhalskanal eingenisteter Embryo",
+          "en": "an embryo implanted in the cervical canal of the uterus"
+        }
+      },
+      {
+        "source": "causesanti-gaetana-v-d-nuccia-tolomeo",
+        "locus": "Miracolo",
+        "excerpt": "L’iniziativa di invocare la Beata fu presa dal cappellano dell’Ospedale",
+        "excerptTranslation": {
+          "de": "Den Anstoß, die Selige anzurufen, gab der Krankenhausseelsorger",
+          "en": "The initiative to invoke the Blessed came from the hospital chaplain"
+        }
+      },
+      {
+        "source": "causesanti-gaetana-v-d-nuccia-tolomeo",
+        "locus": "Miracolo",
+        "excerpt": "un bambino perfettamente sano",
+        "excerptTranslation": {
+          "de": "ein völlig gesundes Kind",
+          "en": "a perfectly healthy child"
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "il miracolo, attribuito all’intercessione della Venerabile Serva di Dio Gaetana Tolomeo, detta Nuccia",
+        "decidedOn": "2020-09-29",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im September 2020 ein Dekret des Vatikans: Die gut ausgegangene Schwangerschaft gilt als Wunder auf die Fürsprache von Nuccia Tolomeo. Dieses Wunder war der Weg zu ihrer Seligsprechung.",
+          "en": "Pope Francis approved a Vatican decree in September 2020: the pregnancy with a happy outcome is recognised as a miracle through the intercession of Nuccia Tolomeo. This miracle opened the way to her beatification."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "holysee-press-2020-09-29",
+          "locus": "Promulgazione di Decreti",
+          "excerpt": "il miracolo, attribuito all’intercessione della Venerabile Serva di Dio Gaetana Tolomeo, detta Nuccia",
+          "excerptTranslation": {
+            "de": "das Wunder, zugeschrieben der Fürsprache der ehrwürdigen Dienerin Gottes Gaetana Tolomeo, genannt Nuccia",
+            "en": "the miracle attributed to the intercession of the Venerable Servant of God Gaetana Tolomeo, known as Nuccia"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "nuccia-tolomeo",
+        "note": "Fürsprecherin / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-di-grigoli-como-1975",
+    "approxDate": "1975",
+    "countryCode": "IT",
+    "location": {
+      "latitude": 45.80819,
+      "longitude": 9.0832,
+      "precision": "locality"
+    },
+    "locationNote": "GeoNames (cities.json 1.1.67): Como",
+    "title": {
+      "de": "Die kleine Raffaella Di Grigoli wird gesund (Seligsprechung von Mario Ciceri)",
+      "en": "Little Raffaella Di Grigoli recovers (beatification of Mario Ciceri)"
+    },
+    "summary": {
+      "de": "1975 lag die kleine Raffaella Di Grigoli, die mit einer angeborenen Darmerweiterung (Megacolon) lebte, schwer krank im Krankenhaus Valduce in Como. Ihre Angehörigen riefen Mario Ciceri um Fürsprache an. Am 4. Februar 1976 wurde sie in gutem Zustand entlassen; die Heilung gilt als wissenschaftlich unerklärlich. 2020 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "In 1975 little Raffaella Di Grigoli, who had a congenital megacolon, lay seriously ill in the Valduce hospital in Como. Her relatives invoked Mario Ciceri. On 4 February 1976 she was discharged in good condition; the healing is considered scientifically unexplainable. In 2020 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Como (Italien)",
+      "en": "Como (Italy)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-mario-ciceri",
+        "locus": "Miracolo",
+        "excerpt": "la piccola Raffaella Di Grigoli",
+        "excerptTranslation": {
+          "de": "die kleine Raffaella Di Grigoli",
+          "en": "little Raffaella Di Grigoli"
+        }
+      },
+      {
+        "source": "causesanti-mario-ciceri",
+        "locus": "Miracolo",
+        "excerpt": "in paziente con megacolon congenito",
+        "excerptTranslation": {
+          "de": "bei einer Patientin mit angeborenem Megacolon",
+          "en": "in a patient with congenital megacolon"
+        }
+      },
+      {
+        "source": "causesanti-mario-ciceri",
+        "locus": "Miracolo",
+        "excerpt": "Ospedale “Valduce” di Como",
+        "excerptTranslation": {
+          "de": "Krankenhaus „Valduce“ in Como",
+          "en": "“Valduce” hospital in Como"
+        }
+      },
+      {
+        "source": "causesanti-mario-ciceri",
+        "locus": "Miracolo",
+        "excerpt": "i parenti presero ad invocare il Venerabile Servo di Dio",
+        "excerptTranslation": {
+          "de": "die Angehörigen begannen, den ehrwürdigen Diener Gottes anzurufen",
+          "en": "the relatives began to invoke the Venerable Servant of God"
+        }
+      },
+      {
+        "source": "causesanti-mario-ciceri",
+        "locus": "Miracolo",
+        "excerpt": "Il 4 febbraio 1976 fu dimessa dall’Ospedale in buone condizioni.",
+        "excerptTranslation": {
+          "de": "Am 4. Februar 1976 wurde sie in gutem Zustand aus dem Krankenhaus entlassen.",
+          "en": "On 4 February 1976 she was discharged from hospital in good condition."
+        }
+      },
+      {
+        "source": "causesanti-mario-ciceri",
+        "locus": "Miracolo",
+        "excerpt": "L’evento accadde nel 1975 a Como (Italia).",
+        "excerptTranslation": {
+          "de": "Das Ereignis geschah 1975 in Como (Italien).",
+          "en": "The event took place in Como (Italy) in 1975."
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "il miracolo, attribuito all’intercessione del Venerabile Servo di Dio Mario Ciceri, Sacerdote diocesano",
+        "decidedOn": "2020-11-23",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im November 2020 ein Dekret des Vatikans: Die Heilung von Raffaella Di Grigoli gilt als Wunder auf die Fürsprache von Mario Ciceri. Dieses Wunder war der Weg zu seiner Seligsprechung.",
+          "en": "Pope Francis approved a Vatican decree in November 2020: the healing of Raffaella Di Grigoli is recognised as a miracle through the intercession of Mario Ciceri. This miracle opened the way to his beatification."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "holysee-press-2020-11-23",
+          "locus": "Promulgazione di Decreti",
+          "excerpt": "il miracolo, attribuito all’intercessione del Venerabile Servo di Dio Mario Ciceri, Sacerdote diocesano",
+          "excerptTranslation": {
+            "de": "das Wunder, zugeschrieben der Fürsprache des ehrwürdigen Dieners Gottes Mario Ciceri, Diözesanpriester",
+            "en": "the miracle attributed to the intercession of the Venerable Servant of God Mario Ciceri, diocesan priest"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "mario-ciceri",
+        "note": "Fürsprecher / intercessor"
+      }
+    ]
   }
 ]

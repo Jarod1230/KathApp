@@ -2252,5 +2252,392 @@
         }
       }
     ]
+  },
+  {
+    "key": "devasahayam-pillai",
+    "deathYear": 1752,
+    "name": {
+      "de": "Hl. Devasahayam (Lazarus) Pillai",
+      "en": "St Devasahayam (Lazarus) Pillai"
+    },
+    "shortBio": {
+      "de": "Indischer Laie und Märtyrer, geboren am 23. April 1712 in Nattalam, getötet am 14. Januar 1752 in Aralvaimozhy. Als Märtyrer seliggesprochen; 2020 erkannte Papst Franziskus ein Wunder auf seine Fürsprache an; am 15. Mai 2022 wurde er heiliggesprochen.",
+      "en": "Indian layman and martyr, born in Nattalam on 23 April 1712, killed in Aralvaimozhy on 14 January 1752. Beatified as a martyr; in 2020 Pope Francis recognised a miracle attributed to his intercession; he was canonised on 15 May 2022."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-en-2020-02-21",
+        "locus": "Miracles"
+      },
+      {
+        "source": "causesanti-devasahayam-pillai",
+        "locus": "Biografia",
+        "excerpt": "nacque il 23 aprile 1712, nel piccolo villaggio di Nattalam",
+        "excerptTranslation": {
+          "de": "wurde am 23. April 1712 im kleinen Dorf Nattalam geboren",
+          "en": "was born on 23 April 1712 in the small village of Nattalam"
+        }
+      }
+    ]
+  },
+  {
+    "key": "maria-francesca-rubatto",
+    "deathYear": 1904,
+    "name": {
+      "de": "Hl. Maria Francesca von Jesus (Anna Maria Rubatto)",
+      "en": "St Maria Francesca of Jesus (Anna Maria Rubatto)"
+    },
+    "shortBio": {
+      "de": "Gründerin der Kapuziner-Terziarschwestern von Loano, geboren am 14. Februar 1844 in Carmagnola (Turin), gestorben am 6. August 1904 in Montevideo (Uruguay). Am 10. Oktober 1993 seliggesprochen; 2020 erkannte Papst Franziskus ein weiteres Wunder an; am 15. Mai 2022 wurde sie heiliggesprochen.",
+      "en": "Foundress of the Capuchin Tertiary Sisters of Loano, born in Carmagnola (Turin) on 14 February 1844, died in Montevideo (Uruguay) on 6 August 1904. Beatified on 10 October 1993; in 2020 Pope Francis recognised a further miracle; she was canonised on 15 May 2022."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-en-2020-02-21",
+        "locus": "Miracles"
+      },
+      {
+        "source": "causesanti-maria-francesca-di-gesu-rubatto",
+        "locus": "Biografia",
+        "excerpt": "nasce a Carmagnola, in provincia di Torino (Piemonte), il 14 febbraio 1844.",
+        "excerptTranslation": {
+          "de": "wird am 14. Februar 1844 in Carmagnola in der Provinz Turin (Piemont) geboren.",
+          "en": "is born in Carmagnola, in the province of Turin (Piedmont), on 14 February 1844."
+        }
+      }
+    ]
+  },
+  {
+    "key": "cesar-de-bus",
+    "deathYear": 1607,
+    "name": {
+      "de": "Hl. César de Bus",
+      "en": "St César de Bus"
+    },
+    "shortBio": {
+      "de": "Französischer Priester, geboren am 3. Februar 1544 in Cavaillon, gestorben am 15. April 1607 in Avignon. Am 27. April 1975 seliggesprochen; 2020 erkannte Papst Franziskus ein weiteres Wunder an; am 15. Mai 2022 wurde er heiliggesprochen.",
+      "en": "French priest, born in Cavaillon on 3 February 1544, died in Avignon on 15 April 1607. Beatified on 27 April 1975; in 2020 Pope Francis recognised a further miracle; he was canonised on 15 May 2022."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-en-2020-05-26",
+        "locus": "Miracles"
+      },
+      {
+        "source": "causesanti-cesar-de-bus",
+        "locus": "Biografia",
+        "excerpt": "San César de Bus nasce il 3 febbraio 1544 in Francia, a Cavaillon",
+        "excerptTranslation": {
+          "de": "Der heilige César de Bus wird am 3. Februar 1544 in Cavaillon in Frankreich geboren",
+          "en": "Saint César de Bus is born on 3 February 1544 in Cavaillon, France"
+        }
+      }
+    ]
+  },
+  {
+    "key": "maria-domenica-mantovani",
+    "deathYear": 1934,
+    "name": {
+      "de": "Hl. Maria Domenica Mantovani",
+      "en": "St Maria Domenica Mantovani"
+    },
+    "shortBio": {
+      "de": "Mitgründerin der Kleinen Schwestern von der Heiligen Familie, geboren am 12. November 1862 in Castelletto di Brenzone (Verona), gestorben am 2. Februar 1934. Am 27. April 2003 auf dem Petersplatz seliggesprochen; 2020 erkannte Papst Franziskus ein weiteres Wunder an; am 15. Mai 2022 wurde sie heiliggesprochen.",
+      "en": "Co-foundress of the Little Sisters of the Holy Family, born in Castelletto di Brenzone (Verona) on 12 November 1862, died on 2 February 1934. Beatified in St Peter’s Square on 27 April 2003; in 2020 Pope Francis recognised a further miracle; she was canonised on 15 May 2022."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-en-2020-05-26",
+        "locus": "Miracles"
+      },
+      {
+        "source": "causesanti-maria-domenica-mantovani",
+        "locus": "Biografia",
+        "excerpt": "nacque a Castelletto di Brenzone (VR) il 12 novembre 1862",
+        "excerptTranslation": {
+          "de": "wurde am 12. November 1862 in Castelletto di Brenzone (Verona) geboren",
+          "en": "was born in Castelletto di Brenzone (Verona) on 12 November 1862"
+        }
+      }
+    ]
+  },
+  {
+    "key": "michael-mcgivney",
+    "deathYear": 1890,
+    "name": {
+      "de": "Sel. Michael McGivney",
+      "en": "Bl. Michael McGivney"
+    },
+    "shortBio": {
+      "de": "Priester aus den USA und Gründer der Kolumbusritter, geboren am 12. August 1852 in Waterbury (Connecticut), gestorben am 14. August 1890 in Thomaston. 2020 erkannte Papst Franziskus ein Wunder auf seine Fürsprache an; am 31. Oktober 2020 wurde er in Hartford seliggesprochen.",
+      "en": "Priest from the United States and founder of the Knights of Columbus, born in Waterbury (Connecticut) on 12 August 1852, died in Thomaston on 14 August 1890. In 2020 Pope Francis recognised a miracle attributed to his intercession; he was beatified in Hartford on 31 October 2020."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-en-2020-05-26",
+        "locus": "Miracles"
+      },
+      {
+        "source": "causesanti-michael-mcgivney",
+        "locus": "Biografia",
+        "excerpt": "Michael Joseph McGivney nacque il 12 agosto del 1852 a Waterbury, nel Connecticut.",
+        "excerptTranslation": {
+          "de": "Michael Joseph McGivney wurde am 12. August 1852 in Waterbury in Connecticut geboren.",
+          "en": "Michael Joseph McGivney was born on 12 August 1852 in Waterbury, Connecticut."
+        }
+      }
+    ]
+  },
+  {
+    "key": "pauline-marie-jaricot",
+    "deathYear": 1862,
+    "name": {
+      "de": "Sel. Pauline-Marie Jaricot",
+      "en": "Bl. Pauline-Marie Jaricot"
+    },
+    "shortBio": {
+      "de": "Französische Laiin, Gründerin des Werks der Glaubensverbreitung und des Lebendigen Rosenkranzes, geboren am 22. Juli 1799 in Lyon, gestorben in Armut am 9. Januar 1862 in Lyon. 2020 erkannte Papst Franziskus ein Wunder auf ihre Fürsprache an; am 22. Mai 2022 wurde sie seliggesprochen.",
+      "en": "French laywoman, foundress of the Work of the Propagation of the Faith and of the Living Rosary, born in Lyon on 22 July 1799, died in poverty in Lyon on 9 January 1862. In 2020 Pope Francis recognised a miracle attributed to her intercession; she was beatified on 22 May 2022."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-en-2020-05-26",
+        "locus": "Miracles"
+      },
+      {
+        "source": "causesanti-paolina-maria-jaricot",
+        "locus": "Biografia",
+        "excerpt": "Fondatrice delle Opere del “Consiglio della Propagazione della Fede” e del “Rosario Vivente”",
+        "excerptTranslation": {
+          "de": "Gründerin der Werke „Rat der Glaubensverbreitung“ und „Lebendiger Rosenkranz“",
+          "en": "Foundress of the works “Council of the Propagation of the Faith” and “Living Rosary”"
+        }
+      },
+      {
+        "source": "causesanti-paolina-maria-jaricot",
+        "locus": "Biografia",
+        "excerpt": "nacque a Lione (Francia) il 22 luglio 1799",
+        "excerptTranslation": {
+          "de": "wurde am 22. Juli 1799 in Lyon (Frankreich) geboren",
+          "en": "was born in Lyon (France) on 22 July 1799"
+        }
+      }
+    ]
+  },
+  {
+    "key": "mamerto-esquiu",
+    "deathYear": 1883,
+    "name": {
+      "de": "Sel. Mamerto Esquiú",
+      "en": "Bl. Mamerto Esquiú"
+    },
+    "shortBio": {
+      "de": "Argentinischer Franziskaner und Bischof von Córdoba, geboren am 11. Mai 1826 in San José de Piedra Blanca, gestorben am 10. Januar 1883 in Posta del Suncho. 2020 erkannte Papst Franziskus ein Wunder auf seine Fürsprache an; am 4. September 2021 wurde er in Catamarca seliggesprochen.",
+      "en": "Argentine Franciscan and Bishop of Córdoba, born in San José de Piedra Blanca on 11 May 1826, died in Posta del Suncho on 10 January 1883. In 2020 Pope Francis recognised a miracle attributed to his intercession; he was beatified in Catamarca on 4 September 2021."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-en-2020-06-19",
+        "locus": "Miracles"
+      },
+      {
+        "source": "causesanti-mamerto-esquiu",
+        "locus": "Biografia",
+        "excerpt": "nacque l’11 maggio 1826 a San Josè de Piedra Blanca (Argentina).",
+        "excerptTranslation": {
+          "de": "wurde am 11. Mai 1826 in San José de Piedra Blanca (Argentinien) geboren.",
+          "en": "was born in San José de Piedra Blanca (Argentina) on 11 May 1826."
+        }
+      }
+    ]
+  },
+  {
+    "key": "franziskus-jordan",
+    "deathYear": 1918,
+    "name": {
+      "de": "Sel. Franziskus Maria vom Kreuz Jordan",
+      "en": "Bl. Franziskus Maria of the Cross Jordan"
+    },
+    "shortBio": {
+      "de": "Deutscher Priester (Johann Baptist Jordan) und Gründer der Salvatorianer, geboren am 16. Juni 1848 in Gurtweil, gestorben am 8. September 1918 in Tafers (Schweiz). 2020 erkannte Papst Franziskus ein Wunder auf seine Fürsprache an; am 15. Mai 2021 wurde er in Rom seliggesprochen.",
+      "en": "German priest (Johann Baptist Jordan) and founder of the Salvatorians, born in Gurtweil on 16 June 1848, died in Tafers (Switzerland) on 8 September 1918. In 2020 Pope Francis recognised a miracle attributed to his intercession; he was beatified in Rome on 15 May 2021."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-en-2020-06-19",
+        "locus": "Miracles"
+      },
+      {
+        "source": "causesanti-francesco-maria-della-croce-jordan",
+        "locus": "Biografia",
+        "excerpt": "nacque il 16 giugno 1848 a Gurtweil (Germania)",
+        "excerptTranslation": {
+          "de": "wurde am 16. Juni 1848 in Gurtweil (Deutschland) geboren",
+          "en": "was born in Gurtweil (Germany) on 16 June 1848"
+        }
+      }
+    ]
+  },
+  {
+    "key": "maria-antonia-sama",
+    "deathYear": 1953,
+    "name": {
+      "de": "Sel. Maria Antonia Samà",
+      "en": "Bl. Maria Antonia Samà"
+    },
+    "shortBio": {
+      "de": "Laiin aus Kalabrien, geboren am 2. März 1875 in Sant’Andrea Jonio (Catanzaro), gestorben dort am 27. Mai 1953. 2020 erkannte Papst Franziskus ein Wunder auf ihre Fürsprache an; am 3. Oktober 2021 wurde sie in Catanzaro seliggesprochen.",
+      "en": "Laywoman from Calabria, born in Sant’Andrea Jonio (Catanzaro) on 2 March 1875, died there on 27 May 1953. In 2020 Pope Francis recognised a miracle attributed to her intercession; she was beatified in Catanzaro on 3 October 2021."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-en-2020-07-10",
+        "locus": "Miracles"
+      },
+      {
+        "source": "causesanti-maria-antonia-sama",
+        "locus": "Biografia",
+        "excerpt": "nacque a Sant’Andrea Jonio (Catanzaro, Italia) il 2 marzo 1875",
+        "excerptTranslation": {
+          "de": "wurde am 2. März 1875 in Sant’Andrea Jonio (Catanzaro, Italien) geboren",
+          "en": "was born in Sant’Andrea Jonio (Catanzaro, Italy) on 2 March 1875"
+        }
+      }
+    ]
+  },
+  {
+    "key": "giustino-maria-russolillo",
+    "deathYear": 1955,
+    "name": {
+      "de": "Hl. Giustino Maria Russolillo",
+      "en": "St Giustino Maria Russolillo"
+    },
+    "shortBio": {
+      "de": "Priester und Gründer der Vocationisten, geboren am 18. Januar 1891 in Pianura (Neapel), gestorben dort am 2. August 1955. Am 7. Mai 2011 seliggesprochen; 2020 erkannte Papst Franziskus ein weiteres Wunder an; am 15. Mai 2022 wurde er heiliggesprochen.",
+      "en": "Priest and founder of the Vocationists, born in Pianura (Naples) on 18 January 1891, died there on 2 August 1955. Beatified on 7 May 2011; in 2020 Pope Francis recognised a further miracle; he was canonised on 15 May 2022."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-en-2020-10-27",
+        "locus": "Miracles"
+      },
+      {
+        "source": "causesanti-giustino-maria-russolillo",
+        "locus": "Biografia",
+        "excerpt": "nacque il 18 gennaio 1891 a Pianura di Napoli",
+        "excerptTranslation": {
+          "de": "wurde am 18. Januar 1891 in Pianura bei Neapel geboren",
+          "en": "was born in Pianura, Naples, on 18 January 1891"
+        }
+      }
+    ]
+  },
+  {
+    "key": "maria-lorenza-longo",
+    "deathYear": 1539,
+    "name": {
+      "de": "Sel. Maria Lorenza Requenses in Longo",
+      "en": "Bl. Maria Lorenza Requenses in Longo"
+    },
+    "shortBio": {
+      "de": "Geboren 1463 in einer Adelsfamilie in Lleida (Spanien), gestorben am 21. Dezember 1539 in Neapel. 2020 erkannte Papst Franziskus ein Wunder auf ihre Fürsprache an; am 9. Oktober 2021 wurde sie seliggesprochen.",
+      "en": "Born in 1463 into a noble family in Lleida (Spain), died in Naples on 21 December 1539. In 2020 Pope Francis recognised a miracle attributed to her intercession; she was beatified on 9 October 2021."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-en-2020-10-27",
+        "locus": "Miracles"
+      },
+      {
+        "source": "causesanti-maria-lorenza-requenses-in-longo",
+        "locus": "Biografia",
+        "excerpt": "nacque a Lleida (Spagna) nel 1463 in una famiglia nobile.",
+        "excerptTranslation": {
+          "de": "wurde 1463 in Lleida (Spanien) in einer Adelsfamilie geboren.",
+          "en": "was born in Lleida (Spain) in 1463 into a noble family."
+        }
+      }
+    ]
+  },
+  {
+    "key": "elzbieta-roza-czacka",
+    "deathYear": 1961,
+    "name": {
+      "de": "Sel. Elżbieta Róża Czacka",
+      "en": "Bl. Elżbieta Róża Czacka"
+    },
+    "shortBio": {
+      "de": "Polnische Ordensgründerin (Franziskanerinnen Dienerinnen des Kreuzes), geboren am 22. Oktober 1876 in Biała Cerkiew, gestorben am 15. Mai 1961 in Laski. 2020 erkannte Papst Franziskus ein Wunder auf ihre Fürsprache an; am 12. September 2021 wurde sie in Warschau seliggesprochen.",
+      "en": "Polish foundress (Franciscan Sisters Servants of the Cross), born in Biała Cerkiew on 22 October 1876, died in Laski on 15 May 1961. In 2020 Pope Francis recognised a miracle attributed to her intercession; she was beatified in Warsaw on 12 September 2021."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-en-2020-10-27",
+        "locus": "Miracles"
+      },
+      {
+        "source": "causesanti-elisabetta-czacka-al-secolo-rosa",
+        "locus": "Biografia",
+        "excerpt": "nacque il 22 ottobre 1876 a Biała Cerkiew, una piccola città ucraino-russa.",
+        "excerptTranslation": {
+          "de": "wurde am 22. Oktober 1876 in Biała Cerkiew geboren, einer kleinen ukrainisch-russischen Stadt.",
+          "en": "was born on 22 October 1876 in Biała Cerkiew, a small Ukrainian-Russian town."
+        }
+      }
+    ]
+  },
+  {
+    "key": "nuccia-tolomeo",
+    "deathYear": 1997,
+    "name": {
+      "de": "Sel. Gaetana (Nuccia) Tolomeo",
+      "en": "Bl. Gaetana (Nuccia) Tolomeo"
+    },
+    "shortBio": {
+      "de": "Laiin aus Catanzaro, geboren dort am 10. April 1936, gestorben dort am 24. Januar 1997. 2020 erkannte Papst Franziskus ein Wunder auf ihre Fürsprache an; am 3. Oktober 2021 wurde sie in Catanzaro seliggesprochen.",
+      "en": "Laywoman from Catanzaro, born there on 10 April 1936, died there on 24 January 1997. In 2020 Pope Francis recognised a miracle attributed to her intercession; she was beatified in Catanzaro on 3 October 2021."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-2020-09-29",
+        "locus": "Promulgazione di Decreti"
+      },
+      {
+        "source": "causesanti-gaetana-v-d-nuccia-tolomeo",
+        "locus": "Biografia",
+        "excerpt": "nacque a Catanzaro il 10 aprile 1936",
+        "excerptTranslation": {
+          "de": "wurde am 10. April 1936 in Catanzaro geboren",
+          "en": "was born in Catanzaro on 10 April 1936"
+        }
+      }
+    ]
+  },
+  {
+    "key": "mario-ciceri",
+    "deathYear": 1945,
+    "name": {
+      "de": "Sel. Mario Ciceri",
+      "en": "Bl. Mario Ciceri"
+    },
+    "shortBio": {
+      "de": "Diözesanpriester, geboren am 8. September 1900 in Veduggio, gestorben am 4. April 1945. 2020 erkannte Papst Franziskus ein Wunder auf seine Fürsprache an; am 30. April 2022 wurde er seliggesprochen.",
+      "en": "Diocesan priest, born in Veduggio on 8 September 1900, died on 4 April 1945. In 2020 Pope Francis recognised a miracle attributed to his intercession; he was beatified on 30 April 2022."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-2020-11-23",
+        "locus": "Promulgazione di Decreti"
+      },
+      {
+        "source": "causesanti-mario-ciceri",
+        "locus": "Biografia",
+        "excerpt": "nacque l’8 settembre 1900 a Veduggio",
+        "excerptTranslation": {
+          "de": "wurde am 8. September 1900 in Veduggio geboren",
+          "en": "was born in Veduggio on 8 September 1900"
+        }
+      }
+    ]
   }
 ]
