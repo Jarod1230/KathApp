@@ -788,5 +788,105 @@
         }
       }
     ]
+  },
+  {
+    "key": "maria-theresia-bonzel",
+    "deathYear": 1905,
+    "name": {
+      "de": "Sel. Maria Theresia Bonzel",
+      "en": "Bl. Maria Theresia Bonzel"
+    },
+    "shortBio": {
+      "de": "Ordensgründerin (geboren als Regina Christine Wilhelmine Bonzel) der Franziskanerinnen von der ewigen Anbetung in Olpe, geboren am 17. September 1830 in Olpe, dort gestorben am 6. Februar 1905. Im März 2013 erkannte Papst Franziskus ein Wunder auf ihre Fürsprache an, den Weg zu ihrer Seligsprechung.",
+      "en": "Foundress (born Regina Christine Wilhelmine Bonzel) of the Sisters of St Francis of Perpetual Adoration in Olpe, born in Olpe on 17 September 1830, died there on 6 February 1905. In March 2013 Pope Francis recognised a miracle attributed to her intercession, opening the way to her beatification."
+    },
+    "citations": [
+      {
+        "source": "radiovaticana-2013-03-28-decrees",
+        "locus": "Decrees",
+        "excerpt": "Born in Olpe on 17 September 1830 and died there on 6 February 1905.",
+        "excerptTranslation": {
+          "de": "Geboren am 17. September 1830 in Olpe, dort gestorben am 6. Februar 1905."
+        }
+      }
+    ]
+  },
+  {
+    "key": "alvaro-del-portillo",
+    "deathYear": 1994,
+    "name": {
+      "de": "Sel. Álvaro del Portillo",
+      "en": "Bl. Álvaro del Portillo"
+    },
+    "shortBio": {
+      "de": "Bischof und erster Prälat des Opus Dei nach dem hl. Josemaría Escrivá, geboren am 11. März 1914 in Madrid, gestorben am 23. März 1994 in Rom. Im Juli 2013 erkannte Papst Franziskus ein Wunder auf seine Fürsprache an, den Weg zu seiner Seligsprechung.",
+      "en": "Bishop and Prelate of Opus Dei, the first successor of St Josemaría Escrivá, born in Madrid on 11 March 1914, died in Rome on 23 March 1994. In July 2013 Pope Francis recognised a miracle attributed to his intercession, opening the way to his beatification."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-2013-07-05",
+        "locus": "Promulgazione di Decreti",
+        "excerpt": "nato a Madrid (Spagna) l'11 marzo 1914 e morto a Roma il 23 marzo 1994",
+        "excerptTranslation": {
+          "de": "geboren am 11. März 1914 in Madrid (Spanien), gestorben am 23. März 1994 in Rom",
+          "en": "born in Madrid (Spain) on 11 March 1914, died in Rome on 23 March 1994"
+        }
+      }
+    ]
+  },
+  {
+    "key": "speranza-di-gesu",
+    "deathYear": 1983,
+    "name": {
+      "de": "Sel. Speranza di Gesù (Madre Speranza)",
+      "en": "Bl. Speranza di Gesù (Mother Speranza)"
+    },
+    "shortBio": {
+      "de": "Ordensgründerin (geboren als María Josefa Alhama Valera) der Mägde und Söhne der barmherzigen Liebe, geboren am 29. September 1893 in Santomera (Spanien), gestorben am 8. Februar 1983 in Collevalenza (Italien), wo ihr Heiligtum liegt. Im Juli 2013 erkannte Papst Franziskus ein Wunder auf ihre Fürsprache an, den Weg zu ihrer Seligsprechung.",
+      "en": "Foundress (born María Josefa Alhama Valera) of the Handmaids and Sons of Merciful Love, born in Santomera (Spain) on 29 September 1893, died on 8 February 1983 in Collevalenza (Italy), where her shrine stands. In July 2013 Pope Francis recognised a miracle attributed to her intercession, opening the way to her beatification."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-2013-07-05",
+        "locus": "Promulgazione di Decreti",
+        "excerpt": "nata a Santomera (Spagna) il 29 settembre 1893 e morta a Collavalenza (Italia) l'8 febbraio 1983",
+        "excerptTranslation": {
+          "de": "geboren am 29. September 1893 in Santomera (Spanien), gestorben am 8. Februar 1983 in Collevalenza (Italien)",
+          "en": "born in Santomera (Spain) on 29 September 1893, died in Collevalenza (Italy) on 8 February 1983"
+        }
+      }
+    ]
+  },
+  {
+    "key": "giovannina-franchi",
+    "deathYear": 1872,
+    "name": {
+      "de": "Sel. Giovannina Franchi",
+      "en": "Bl. Giovannina Franchi"
+    },
+    "shortBio": {
+      "de": "Gründerin der Krankenschwestern von der Schmerzhaften Mutter (Suore Infermiere dell'Addolorata), geboren am 24. Juni 1807 in Como, dort gestorben am 23. Februar 1872. Im Dezember 2013 erkannte Papst Franziskus ein Wunder auf ihre Fürsprache an; 2014 wurde sie im Dom von Como seliggesprochen.",
+      "en": "Foundress of the Nursing Sisters of Our Lady of Sorrows (Suore Infermiere dell'Addolorata), born in Como on 24 June 1807, died there on 23 February 1872. In December 2013 Pope Francis recognised a miracle attributed to her intercession; in 2014 she was beatified in Como Cathedral."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-2013-12-09",
+        "locus": "Promulgazione di Decreti",
+        "excerpt": "nata a Como (Italia) il 24 giugno 1807 ed ivi morta il 23 febbraio 1872",
+        "excerptTranslation": {
+          "de": "geboren am 24. Juni 1807 in Como (Italien), dort gestorben am 23. Februar 1872",
+          "en": "born in Como (Italy) on 24 June 1807, died there on 23 February 1872"
+        }
+      },
+      {
+        "source": "avvenire-2014-giovannina-franchi",
+        "locus": "Articolo",
+        "excerpt": "Domani alle 10, nella Cattedrale di Como, centinaia di fedeli saranno presenti al rito",
+        "excerptTranslation": {
+          "de": "Morgen um 10 Uhr werden im Dom von Como Hunderte Gläubige bei der Feier sein",
+          "en": "Tomorrow at 10 a.m. hundreds of faithful will attend the rite in Como Cathedral"
+        }
+      }
+    ]
   }
 ]

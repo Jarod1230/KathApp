@@ -16,6 +16,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- **Wunder-Dekrete 2013 (Paket 1 der chronologischen Durchsicht).** Neu: Heilung von Luke Burgie in Colorado Springs (Maria Theresia Bonzel), José Ignacio Ureta Wilson in Santiago de Chile (Álvaro del Portillo), Francesco Maria (Madre Speranza) und ein Neugeborenes in Como (Giovannina Franchi), mit den vier Seligen (jetzt 45 Wunder, 30 Heilige, 104 Quellen).
 - **Clemens August von Galen und sein Wunder.** Neu: der selige Clemens August von Galen (aus Dinklage, Bischof von Münster) und die Heilung des 13-jährigen Henrikus Nahak 1995 in Atambua (Timor, Indonesien), Dekret vom 20.12.2004, auf der Karte. Heilige kommen nur noch zusammen mit einem Wunder in den Datensatz; die Prüfung lehnt einen Heiligen ohne veröffentlichtes Wunder ab (jetzt 41 Wunder, 26 Heilige, 98 Quellen).
 - **Alle Belegzitate übersetzt.** Auch die Belegstellen von Wundern und Heiligen und die Liste „Belegt in diesen Einträgen“ auf Quellenseiten zeigen unter fremdsprachigen Zitaten eine „Übersetzung (sinngemäß)“ (79 weitere Zitate). Im kuratierten Import ist die Übersetzung jetzt für jedes Zitat Pflicht.
 - **Zitate im kirchlichen Stand übersetzt (ADR 0012, Nachtrag).** Unter jedem fremdsprachigen Zitat steht eine Übersetzung, gekennzeichnet als „Übersetzung (sinngemäß)“; das Original bleibt maßgeblich. Die Wunderliste zeigt neben dem Stand kein Originalzitat mehr. API: `citation.excerptTranslation`, `determinationTranslation`, nur in der angefragten Sprache.
