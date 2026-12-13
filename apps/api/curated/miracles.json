@@ -12584,5 +12584,329 @@
         "note": "Fürsprecher / intercessor"
       }
     ]
+  },
+  {
+    "key": "heilung-tuberkulose-seriate-1950",
+    "approxDate": "1950",
+    "countryCode": "IT",
+    "location": {
+      "latitude": 45.68532,
+      "longitude": 9.72487,
+      "precision": "locality"
+    },
+    "locationNote": "GeoNames (cities.json 1.1.67): Seriate",
+    "title": {
+      "de": "Ordensschwester in Seriate von Tuberkulose geheilt (Seligsprechung von Maria Ignazia Isacchi)",
+      "en": "A religious sister in Seriate healed of tuberculosis (beatification of Maria Ignazia Isacchi)"
+    },
+    "summary": {
+      "de": "Bei einer Schwester der von Maria Ignazia Isacchi gegründeten Kongregation wurde im Mai 1950 eine Erkrankung „tuberkulöser Art“ festgestellt und durch Röntgenbilder bestätigt; sie kam ins Krankenhaus Bolognini in Seriate. Eine Mitschwester bat die Gründerin mit einer Novene um Fürsprache. Eine Röntgenuntersuchung und der anschließende Arztbesuch ergaben eine vollständige Heilung. 2026 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "In May 1950 a sister of the congregation founded by Maria Ignazia Isacchi was diagnosed with a condition “of a tubercular nature”, confirmed by X-rays; she was admitted to the Bolognini hospital in Seriate. A fellow sister asked the foundress for her intercession with a novena. An X-ray examination and the following medical visit found a complete healing. In 2026 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Seriate (Italien)",
+      "en": "Seriate (Italy)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-maria-ignazia-isacchi-al-secolo-angela-caterina",
+        "locus": "In vista della beatificazione",
+        "excerpt": "Nel maggio del 1950, ad una suora della congregazione",
+        "excerptTranslation": {
+          "de": "Im Mai 1950 [wurde] bei einer Schwester der Kongregation",
+          "en": "In May 1950, in a sister of the congregation"
+        }
+      },
+      {
+        "source": "causesanti-maria-ignazia-isacchi-al-secolo-angela-caterina",
+        "locus": "In vista della beatificazione",
+        "excerpt": "una patologia “di natura tubercolare”, confermata da esami radiografici.",
+        "excerptTranslation": {
+          "de": "eine Erkrankung „tuberkulöser Art“, durch Röntgenuntersuchungen bestätigt.",
+          "en": "a condition “of a tubercular nature”, confirmed by X-ray examinations."
+        }
+      },
+      {
+        "source": "causesanti-maria-ignazia-isacchi-al-secolo-angela-caterina",
+        "locus": "In vista della beatificazione",
+        "excerpt": "fino a quando fu ricoverata all’Ospedale Bolgnini di Seriate.",
+        "excerptTranslation": {
+          "de": "bis sie in das Krankenhaus Bolognini in Seriate aufgenommen wurde.",
+          "en": "until she was admitted to the Bolognini hospital in Seriate."
+        }
+      },
+      {
+        "source": "causesanti-maria-ignazia-isacchi-al-secolo-angela-caterina",
+        "locus": "In vista della beatificazione",
+        "excerpt": "attraverso una novena di preghiere",
+        "excerptTranslation": {
+          "de": "durch eine Novene, neun Tage Gebet",
+          "en": "through a novena of prayers"
+        }
+      },
+      {
+        "source": "causesanti-maria-ignazia-isacchi-al-secolo-angela-caterina",
+        "locus": "In vista della beatificazione",
+        "excerpt": "Un esame radiologico e la successiva visita medica riscontrarono una completa guarigione.",
+        "excerptTranslation": {
+          "de": "Eine Röntgenuntersuchung und der anschließende Arztbesuch stellten eine vollständige Heilung fest.",
+          "en": "An X-ray examination and the subsequent medical visit found a complete healing."
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "the miracle attributed to the intercession of the Venerable Servant of God Maria Ignazio Isacchi",
+        "decidedOn": "2026-01-22",
+        "authority": {
+          "de": "Papst Leo XIV., Dekret des Dikasteriums für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Leo XIV, decree of the Dicastery for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Leo XIV. billigte im Januar 2026 ein Dekret des Vatikans: Die Heilung der Ordensschwester gilt als Wunder auf die Fürsprache von Maria Ignazia Isacchi. Dieses Wunder war der Weg zu ihrer Seligsprechung.",
+          "en": "Pope Leo XIV approved a Vatican decree in January 2026: the healing of the religious sister is recognised as a miracle through the intercession of Maria Ignazia Isacchi. This miracle opened the way to her beatification."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "holysee-press-en-2026-01-22",
+          "locus": "Miracles",
+          "excerpt": "the miracle attributed to the intercession of the Venerable Servant of God Maria Ignazio Isacchi",
+          "excerptTranslation": {
+            "de": "das Wunder, zugeschrieben der Fürsprache der ehrwürdigen Dienerin Gottes Maria Ignazia Isacchi (im Bulletin „Ignazio“ geschrieben)"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "maria-ignazia-isacchi",
+        "note": "Fürsprecherin / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-drusischer-mann-2005-hoyek",
+    "approxDate": "2005-04",
+    "countryCode": "LB",
+    "title": {
+      "de": "Drusischer Mann wacht ohne Schmerzen auf (Seligsprechung von Patriarch Elias Hoyek)",
+      "en": "A Druze man wakes up free of pain (beatification of Patriarch Elias Hoyek)"
+    },
+    "summary": {
+      "de": "Ein Muslim drusischer Herkunft aus Hasbaya (Libanon) litt an einem beidseitigen Wirbelbogendefekt (Spondylolyse), festgestellt per Computertomografie. Er hatte von einem weiß gekleideten Mann mit Stab geträumt, den man später als Patriarch Hoyek erkannte. An einem Morgen im April 2005 wachte er ohne Schmerzen auf und nahm seine gewohnte Arbeit wieder auf. Wo die Heilung geschah, nennt die Quelle nicht. 2026 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "A Muslim man of Druze background from Hasbaya (Lebanon) suffered from a bilateral defect of the vertebral arch (spondylolysis), diagnosed by CT scan. He had dreamed of a man dressed in white with a staff, later identified as Patriarch Hoyek. One morning in April 2005 he woke up free of pain and resumed his usual work. The source does not say where the healing happened. In 2026 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Libanon (Ort nicht genannt)",
+      "en": "Lebanon (place not named)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-elia-hoyek",
+        "locus": "Miracolo",
+        "excerpt": "Il miracolo corrisponde alla guarigione di un musulmano di etnia drusa",
+        "excerptTranslation": {
+          "de": "Das Wunder ist die Heilung eines Muslims drusischer Herkunft",
+          "en": "The miracle is the healing of a Muslim of Druze ethnicity"
+        }
+      },
+      {
+        "source": "causesanti-elia-hoyek",
+        "locus": "Miracolo",
+        "excerpt": "nato ad Hasbaya, in Libano",
+        "excerptTranslation": {
+          "de": "geboren in Hasbaya im Libanon",
+          "en": "born in Hasbaya, in Lebanon"
+        }
+      },
+      {
+        "source": "causesanti-elia-hoyek",
+        "locus": "Miracolo",
+        "excerpt": "Una TAC ha diagnosticato “spondilolisi bilaterale”",
+        "excerptTranslation": {
+          "de": "Eine Computertomografie ergab eine „beidseitige Spondylolyse“",
+          "en": "A CT scan diagnosed “bilateral spondylolysis”"
+        }
+      },
+      {
+        "source": "causesanti-elia-hoyek",
+        "locus": "Miracolo",
+        "excerpt": "sognato un uomo vestito di bianco e con un bastone in mano poi identificato con il Patriarca Hoyek",
+        "excerptTranslation": {
+          "de": "von einem weiß gekleideten Mann mit einem Stab in der Hand geträumt, der später als Patriarch Hoyek erkannt wurde",
+          "en": "dreamed of a man dressed in white with a staff in his hand, later identified as Patriarch Hoyek"
+        }
+      },
+      {
+        "source": "causesanti-elia-hoyek",
+        "locus": "Miracolo",
+        "excerpt": "una mattina dell’aprile 2005 il sanato si svegliò senza alcun dolore",
+        "excerptTranslation": {
+          "de": "an einem Morgen im April 2005 wachte der Geheilte ohne jeden Schmerz auf",
+          "en": "one morning in April 2005 the healed man woke up without any pain"
+        }
+      },
+      {
+        "source": "causesanti-elia-hoyek",
+        "locus": "Miracolo",
+        "excerpt": "La guarigione fu di tale entità che egli riprese la sua attività abituale.",
+        "excerptTranslation": {
+          "de": "Die Heilung war so umfassend, dass er seine gewohnte Tätigkeit wieder aufnahm.",
+          "en": "The healing was so complete that he resumed his usual activity."
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "the miracle attributed to the intercession of the Venerable Servant of God Elias Hoyek, Patriarch of Antioch of the Maronites",
+        "decidedOn": "2026-05-22",
+        "authority": {
+          "de": "Papst Leo XIV., Dekret des Dikasteriums für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Leo XIV, decree of the Dicastery for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Leo XIV. billigte im Mai 2026 ein Dekret des Vatikans: Die Heilung des drusischen Mannes gilt als Wunder auf die Fürsprache von Patriarch Elias Hoyek. Dieses Wunder war der Weg zu seiner Seligsprechung.",
+          "en": "Pope Leo XIV approved a Vatican decree in May 2026: the healing of the Druze man is recognised as a miracle through the intercession of Patriarch Elias Hoyek. This miracle opened the way to his beatification."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "holysee-press-en-2026-05-22",
+          "locus": "Miracles",
+          "excerpt": "the miracle attributed to the intercession of the Venerable Servant of God Elias Hoyek, Patriarch of Antioch of the Maronites",
+          "excerptTranslation": {
+            "de": "das Wunder, zugeschrieben der Fürsprache des ehrwürdigen Dieners Gottes Elias Hoyek, Patriarch von Antiochien der Maroniten"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "elia-hoyek",
+        "note": "Fürsprecher / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-lungenkrebs-messina-2002",
+    "approxDate": "2002-10",
+    "countryCode": "IT",
+    "location": {
+      "latitude": 38.19394,
+      "longitude": 15.55256,
+      "precision": "region"
+    },
+    "locationNote": "Belegt ist die Behandlung im Policlinico von Messina; Punkt: Messina (GeoNames, cities.json 1.1.67)",
+    "title": {
+      "de": "Mann aus Kalabrien erwacht aus dem Koma, Lungenkrebs verschwunden (Seligsprechung von Rosa Staltari)",
+      "en": "A Calabrian man wakes from a coma, lung cancer gone (beatification of Rosa Staltari)"
+    },
+    "summary": {
+      "de": "Giuseppe, geboren im Januar 1925 in Reggio Calabria, lag mit bösartigem Lungenkrebs im Policlinico von Messina. Am 19. Oktober fiel er ins Koma; der Pfarrer rief die Angehörigen auf, um die Fürsprache von Rosa Staltari zu beten. Am folgenden Tag erwachte er aus dem Koma und öffnete die Augen. Spätere Computertomografien zeigten keine Tumorherde in der Lunge mehr. Im November 2026 billigte Papst Leo XIV. das Dekret über das Wunder.",
+      "en": "Giuseppe, born in Reggio Calabria in January 1925, lay in the Policlinico of Messina with malignant lung cancer. On 19 October he fell into a coma; the parish priest urged the family to pray for the intercession of Rosa Staltari. The next day he woke from the coma and opened his eyes. Later CT scans no longer showed any tumour lesions in the lungs. In November 2026 Pope Leo XIV approved the decree on the miracle."
+    },
+    "placeName": {
+      "de": "Messina (Italien)",
+      "en": "Messina (Italy)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-rosa-staltari",
+        "locus": "In vista della beatificazione",
+        "excerpt": "nato nel gennaio del 1925 a Reggio Calabria",
+        "excerptTranslation": {
+          "de": "geboren im Januar 1925 in Reggio Calabria",
+          "en": "born in January 1925 in Reggio Calabria"
+        }
+      },
+      {
+        "source": "causesanti-rosa-staltari",
+        "locus": "In vista della beatificazione",
+        "excerpt": "neoplasia maligna polmonare indifferenziata non a piccole cellule",
+        "excerptTranslation": {
+          "de": "bösartiger, undifferenzierter nicht-kleinzelliger Lungentumor",
+          "en": "undifferentiated non-small-cell malignant lung neoplasm"
+        }
+      },
+      {
+        "source": "causesanti-rosa-staltari",
+        "locus": "In vista della beatificazione",
+        "excerpt": "ricoverato presso il Policlinico di Messina",
+        "excerptTranslation": {
+          "de": "im Policlinico von Messina aufgenommen",
+          "en": "admitted to the Policlinico of Messina"
+        }
+      },
+      {
+        "source": "causesanti-rosa-staltari",
+        "locus": "In vista della beatificazione",
+        "excerpt": "Il 19 ottobre entrò in uno stato comatoso",
+        "excerptTranslation": {
+          "de": "Am 19. Oktober fiel er ins Koma",
+          "en": "On 19 October he fell into a coma"
+        }
+      },
+      {
+        "source": "causesanti-rosa-staltari",
+        "locus": "In vista della beatificazione",
+        "excerpt": "implorando l’intercessione della Venerabile Serva di Dio Rosa Staltari",
+        "excerptTranslation": {
+          "de": "mit der Bitte um die Fürsprache der ehrwürdigen Dienerin Gottes Rosa Staltari",
+          "en": "imploring the intercession of the Venerable Servant of God Rosa Staltari"
+        }
+      },
+      {
+        "source": "causesanti-rosa-staltari",
+        "locus": "In vista della beatificazione",
+        "excerpt": "Il giorno seguente l’infermo si risvegliò dallo stato di coma, aprendo gli occhi",
+        "excerptTranslation": {
+          "de": "Am folgenden Tag erwachte der Kranke aus dem Koma und öffnete die Augen",
+          "en": "The following day the sick man woke from the coma, opening his eyes"
+        }
+      },
+      {
+        "source": "causesanti-rosa-staltari",
+        "locus": "In vista della beatificazione",
+        "excerpt": "esclusero la presenza di lesioni neoplastiche polmonari",
+        "excerptTranslation": {
+          "de": "schlossen Tumorherde in der Lunge aus",
+          "en": "ruled out the presence of neoplastic lung lesions"
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "The healing of a Calabrian man has been deemed miraculous and attributed to her intercession.",
+        "decidedOn": "2026-11-21",
+        "authority": {
+          "de": "Papst Leo XIV., Dekret des Dikasteriums für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Leo XIV, decree of the Dicastery for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Leo XIV. billigte im November 2026 ein Dekret des Vatikans: Die Heilung von Giuseppe gilt als Wunder auf die Fürsprache von Rosa Staltari. Dieses Wunder war der Weg zu ihrer Seligsprechung.",
+          "en": "Pope Leo XIV approved a Vatican decree in November 2026: the healing of Giuseppe is recognised as a miracle through the intercession of Rosa Staltari. This miracle opened the way to her beatification."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "vaticannews-en-2026-11-21-decrees",
+          "locus": "Rosa Staltari",
+          "excerpt": "The healing of a Calabrian man has been deemed miraculous and attributed to her intercession.",
+          "excerptTranslation": {
+            "de": "Die Heilung eines Mannes aus Kalabrien wurde als Wunder anerkannt und ihrer Fürsprache zugeschrieben."
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "rosa-staltari",
+        "note": "Fürsprecherin / intercessor"
+      }
+    ]
   }
 ]

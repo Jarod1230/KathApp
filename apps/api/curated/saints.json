@@ -3458,5 +3458,122 @@
         }
       }
     ]
+  },
+  {
+    "key": "maria-ignazia-isacchi",
+    "deathYear": 1934,
+    "name": {
+      "de": "Sel. Maria Ignazia Isacchi",
+      "en": "Bl. Maria Ignazia Isacchi"
+    },
+    "shortBio": {
+      "de": "Italienische Ordensgründerin (Ursulinen vom Heiligsten Herzen von Asola), geboren am 8. Mai 1857 in Stezzano (Bergamo), gestorben am 19. August 1934 in Seriate. Im Januar 2026 erkannte Papst Leo XIV. ein Wunder auf ihre Fürsprache an, das ihr den Weg zur Seligsprechung öffnete.",
+      "en": "Italian foundress (Ursulines of the Sacred Heart of Asola), born in Stezzano (Bergamo) on 8 May 1857, died in Seriate on 19 August 1934. In January 2026 Pope Leo XIV recognised a miracle attributed to her intercession, opening the way to her beatification."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-en-2026-01-22",
+        "locus": "Miracles"
+      },
+      {
+        "source": "causesanti-maria-ignazia-isacchi-al-secolo-angela-caterina",
+        "locus": "Biografia",
+        "excerpt": "Fondatrice della Congregazione delle Suore Orsoline del Sacro Cuore di Asola",
+        "excerptTranslation": {
+          "de": "Gründerin der Kongregation der Ursulinen vom Heiligsten Herzen von Asola",
+          "en": "Foundress of the Congregation of the Ursuline Sisters of the Sacred Heart of Asola"
+        }
+      },
+      {
+        "source": "causesanti-maria-ignazia-isacchi-al-secolo-angela-caterina",
+        "locus": "Biografia",
+        "excerpt": "8 maggio 1857 a Stezzano (Bergamo, Italia).",
+        "excerptTranslation": {
+          "de": "8. Mai 1857 in Stezzano (Bergamo, Italien).",
+          "en": "8 May 1857 in Stezzano (Bergamo, Italy)."
+        }
+      },
+      {
+        "source": "causesanti-maria-ignazia-isacchi-al-secolo-angela-caterina",
+        "locus": "Biografia",
+        "excerpt": "Morì il 19 agosto 1934 a Seriate (Italia).",
+        "excerptTranslation": {
+          "de": "Sie starb am 19. August 1934 in Seriate (Italien).",
+          "en": "She died in Seriate (Italy) on 19 August 1934."
+        }
+      }
+    ]
+  },
+  {
+    "key": "elia-hoyek",
+    "deathYear": 1931,
+    "name": {
+      "de": "Sel. Elias Hoyek",
+      "en": "Bl. Elias Hoyek"
+    },
+    "shortBio": {
+      "de": "Maronitischer Patriarch von Antiochien und Gründer der Maronitischen Schwestern von der Heiligen Familie, geboren am 4. Dezember 1843 in Helta (Batroun, Libanon), gestorben am 24. Dezember 1931 in der Patriarchenresidenz Bkerké. Im Mai 2026 erkannte Papst Leo XIV. ein Wunder auf seine Fürsprache an, das ihm den Weg zur Seligsprechung öffnete.",
+      "en": "Maronite Patriarch of Antioch and founder of the Maronite Sisters of the Holy Family, born in Helta (Batroun, Lebanon) on 4 December 1843, died in the patriarchal residence of Bkerké on 24 December 1931. In May 2026 Pope Leo XIV recognised a miracle attributed to his intercession, opening the way to his beatification."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-en-2026-05-22",
+        "locus": "Miracles"
+      },
+      {
+        "source": "causesanti-elia-hoyek",
+        "locus": "Biografia",
+        "excerpt": "Elia Hoyek nacque il 4 dicembre 1843 a Helta (Batroun, Libano).",
+        "excerptTranslation": {
+          "de": "Elias Hoyek wurde am 4. Dezember 1843 in Helta (Batroun, Libanon) geboren.",
+          "en": "Elias Hoyek was born in Helta (Batroun, Lebanon) on 4 December 1843."
+        }
+      },
+      {
+        "source": "causesanti-elia-hoyek",
+        "locus": "Biografia",
+        "excerpt": "morì il 24 dicembre 1931 nella residenza patriarcale di Bkerké (Libano)",
+        "excerptTranslation": {
+          "de": "starb am 24. Dezember 1931 in der Patriarchenresidenz Bkerké (Libanon)",
+          "en": "died on 24 December 1931 in the patriarchal residence of Bkerké (Lebanon)"
+        }
+      }
+    ]
+  },
+  {
+    "key": "rosa-staltari",
+    "deathYear": 1974,
+    "name": {
+      "de": "Ehrw. Rosa Staltari",
+      "en": "Ven. Rosa Staltari"
+    },
+    "shortBio": {
+      "de": "Italienische Ordensfrau aus Kalabrien, geboren am 3. Mai 1951 in Antonimina (Reggio Calabria), gestorben plötzlich am 4. Januar 1974 in Palermo im Alter von 22 Jahren. Im November 2026 erkannte Papst Leo XIV. ein Wunder auf ihre Fürsprache an, das den Weg zur Seligsprechung öffnet.",
+      "en": "Italian religious from Calabria, born in Antonimina (Reggio Calabria) on 3 May 1951, died suddenly in Palermo on 4 January 1974 at the age of 22. In November 2026 Pope Leo XIV recognised a miracle attributed to her intercession, opening the way to her beatification."
+    },
+    "citations": [
+      {
+        "source": "vaticannews-en-2026-11-21-decrees",
+        "locus": "Rosa Staltari"
+      },
+      {
+        "source": "causesanti-rosa-staltari",
+        "locus": "Biografia",
+        "excerpt": "Rosa Staltari nacque il 3 maggio 1951 ad Antonimina (Reggio Calabria, Italia)",
+        "excerptTranslation": {
+          "de": "Rosa Staltari wurde am 3. Mai 1951 in Antonimina (Reggio Calabria, Italien) geboren",
+          "en": "Rosa Staltari was born in Antonimina (Reggio Calabria, Italy) on 3 May 1951"
+        }
+      },
+      {
+        "source": "causesanti-rosa-staltari",
+        "locus": "Biografia",
+        "excerpt": "morì improvvisamente a Palermo il 4 gennaio 1974, all'età di 22 anni",
+        "excerptTranslation": {
+          "de": "starb plötzlich am 4. Januar 1974 in Palermo im Alter von 22 Jahren",
+          "en": "died suddenly in Palermo on 4 January 1974, at the age of 22"
+        }
+      }
+    ]
   }
 ]
