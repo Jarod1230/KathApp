@@ -9704,5 +9704,658 @@
         "note": "Fürsprecher / intercessor"
       }
     ]
+  },
+  {
+    "key": "rettung-radfahrerin-prato-1989",
+    "approxDate": "1989-05-05",
+    "countryCode": "IT",
+    "location": {
+      "latitude": 43.8805,
+      "longitude": 11.09699,
+      "precision": "locality"
+    },
+    "locationNote": "GeoNames (cities.json 1.1.67): Prato",
+    "title": {
+      "de": "Radfahrerin überlebt Unfall mit Lastwagen (Seligsprechung von Armida Barelli)",
+      "en": "A cyclist survives being hit by a lorry (beatification of Armida Barelli)"
+    },
+    "summary": {
+      "de": "Am 5. Mai 1989 wurde in Prato eine 65-jährige Frau auf dem Heimweg mit dem Fahrrad von einem Lastwagen erfasst und erlitt schwerste Verletzungen an Kopf, Gesicht, Brust und Bauch. Man rief Armida Barelli um Fürsprache an; in den folgenden Monaten erholte sie sich geistig und körperlich fast vollständig. 2021 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "On 5 May 1989 in Prato a 65-year-old woman cycling home was hit by a lorry and suffered very severe injuries to her head, face, chest and abdomen. Armida Barelli’s intercession was invoked; over the following months she recovered almost completely, mentally and physically. In 2021 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Prato (Italien)",
+      "en": "Prato (Italy)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-armida-barelli",
+        "locus": "Miracolo",
+        "excerpt": "Il 5 maggio 1989, la Signora M., di 65 anni, mentre rientrava a casa in bicicletta, fu investita da un camion.",
+        "excerptTranslation": {
+          "de": "Am 5. Mai 1989 wurde Frau M., 65 Jahre alt, auf dem Heimweg mit dem Fahrrad von einem Lastwagen angefahren.",
+          "en": "On 5 May 1989 Mrs M., aged 65, was hit by a lorry while cycling home."
+        }
+      },
+      {
+        "source": "causesanti-armida-barelli",
+        "locus": "Miracolo",
+        "excerpt": "grave politrauma cranio-encefalico, maxillo-facciale e toraco-addominale",
+        "excerptTranslation": {
+          "de": "schwere Mehrfachverletzung an Kopf und Gehirn, Kiefer und Gesicht, Brust und Bauch",
+          "en": "severe multiple trauma to head and brain, jaw and face, chest and abdomen"
+        }
+      },
+      {
+        "source": "causesanti-armida-barelli",
+        "locus": "Miracolo",
+        "excerpt": "Nei mesi successivi presentò un recupero pressoché completo dello stato cognitivo e motorio.",
+        "excerptTranslation": {
+          "de": "In den folgenden Monaten erholte sie sich geistig und in ihrer Beweglichkeit fast vollständig.",
+          "en": "In the following months she showed an almost complete recovery of cognitive and motor function."
+        }
+      },
+      {
+        "source": "causesanti-armida-barelli",
+        "locus": "Miracolo",
+        "excerpt": "L’evento accadde nel maggio 1989 a Prato (Italia).",
+        "excerptTranslation": {
+          "de": "Das Ereignis geschah im Mai 1989 in Prato (Italien).",
+          "en": "The event took place in Prato (Italy) in May 1989."
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "the miracle attributed to the intercession of the Venerable Servant of God Armida Barelli",
+        "decidedOn": "2021-02-20",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im Februar 2021 ein Dekret des Vatikans: Die Rettung der Radfahrerin gilt als Wunder auf die Fürsprache von Armida Barelli. Dieses Wunder war der Weg zu ihrer Seligsprechung.",
+          "en": "Pope Francis approved a Vatican decree in February 2021: the recovery of the cyclist is recognised as a miracle through the intercession of Armida Barelli. This miracle opened the way to her beatification."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "holysee-press-en-2021-02-20",
+          "locus": "Miracles",
+          "excerpt": "the miracle attributed to the intercession of the Venerable Servant of God Armida Barelli",
+          "excerptTranslation": {
+            "de": "das Wunder, zugeschrieben der Fürsprache der ehrwürdigen Dienerin Gottes Armida Barelli"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "armida-barelli",
+        "note": "Fürsprecherin / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-familienvater-ulm-1985",
+    "approxDate": "1985",
+    "countryCode": "DE",
+    "location": {
+      "latitude": 48.39841,
+      "longitude": 9.99155,
+      "precision": "locality"
+    },
+    "locationNote": "GeoNames (cities.json 1.1.67): Ulm",
+    "title": {
+      "de": "Familienvater in Ulm übersteht schwere Blutvergiftung (Seligsprechung von Johann Philipp Jeningen)",
+      "en": "A father in Ulm survives severe sepsis (beatification of Johann Philipp Jeningen)"
+    },
+    "summary": {
+      "de": "1985 erkrankte in Ulm ein 42-jähriger verheirateter Mann mit zwei Kindern an einer schweren Gallenblasenentzündung mit Blutvergiftung und Lungenentzündung mit Atemversagen. Nach der Anrufung von Johann Philipp Jeningen wurde er schnell, vollständig und dauerhaft gesund und als geheilt entlassen. 2021 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "In 1985 in Ulm a 42-year-old married man with two children fell ill with a severe inflammation of the gallbladder with sepsis and pneumonia with respiratory failure. After Johann Philipp Jeningen was invoked he recovered rapidly, completely and lastingly and was discharged as cured. In 2021 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Ulm (Deutschland)",
+      "en": "Ulm (Germany)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-giovanni-filippo-jeningen",
+        "locus": "Decreto sul miracolo",
+        "excerpt": "di un uomo di 42 anni, sposato e con due figli.",
+        "excerptTranslation": {
+          "de": "eines 42-jährigen Mannes, verheiratet, mit zwei Kindern.",
+          "en": "of a 42-year-old man, married with two children."
+        }
+      },
+      {
+        "source": "causesanti-giovanni-filippo-jeningen",
+        "locus": "Decreto sul miracolo",
+        "excerpt": "colecisti acuta alitiasica flemmonosa, grave sepsi, polmonite con insufficienza ventilatoria",
+        "excerptTranslation": {
+          "de": "akute eitrige Gallenblasenentzündung ohne Steine, schwere Blutvergiftung, Lungenentzündung mit Atemversagen",
+          "en": "acute acalculous phlegmonous cholecystitis, severe sepsis, pneumonia with respiratory failure"
+        }
+      },
+      {
+        "source": "causesanti-giovanni-filippo-jeningen",
+        "locus": "Decreto sul miracolo",
+        "excerpt": "fu dimesso perché considerato guarito.",
+        "excerptTranslation": {
+          "de": "wurde entlassen, weil er als geheilt galt.",
+          "en": "was discharged as he was considered cured."
+        }
+      },
+      {
+        "source": "causesanti-giovanni-filippo-jeningen",
+        "locus": "Miracolo",
+        "excerpt": "L’evento accadde nel 1985 a Ulma (Germania).",
+        "excerptTranslation": {
+          "de": "Das Ereignis geschah 1985 in Ulm (Deutschland).",
+          "en": "The event took place in Ulm (Germany) in 1985."
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "the miracle attributed to the intercession of the venerable Servant of God Johann Philipp Jeningen",
+        "decidedOn": "2021-06-19",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im Juni 2021 ein Dekret des Vatikans: Die Heilung des Familienvaters gilt als Wunder auf die Fürsprache von Johann Philipp Jeningen. Dieses Wunder war der Weg zu seiner Seligsprechung.",
+          "en": "Pope Francis approved a Vatican decree in June 2021: the healing of the father is recognised as a miracle through the intercession of Johann Philipp Jeningen. This miracle opened the way to his beatification."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "holysee-press-en-2021-06-19",
+          "locus": "Miracles",
+          "excerpt": "the miracle attributed to the intercession of the venerable Servant of God Johann Philipp Jeningen",
+          "excerptTranslation": {
+            "de": "das Wunder, zugeschrieben der Fürsprache des ehrwürdigen Dieners Gottes Johann Philipp Jeningen"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "johann-philipp-jeningen",
+        "note": "Fürsprecher / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-maedchen-buenos-aires-2011",
+    "approxDate": "2011-07-23",
+    "countryCode": "AR",
+    "location": {
+      "latitude": -34.61315,
+      "longitude": -58.37723,
+      "precision": "locality"
+    },
+    "locationNote": "GeoNames (cities.json 1.1.67): Buenos Aires",
+    "title": {
+      "de": "Elfjährige übersteht schwere Hirnentzündung (Seligsprechung von Johannes Paul I.)",
+      "en": "An eleven-year-old survives severe brain inflammation (beatification of John Paul I)"
+    },
+    "summary": {
+      "de": "Ein elfjähriges Mädchen aus Paraná (Argentinien) erkrankte an einer schweren akuten Entzündung des Gehirns mit nicht zu stillenden epileptischen Anfällen und septischem Schock und kam auf die Intensivstation in Buenos Aires. Ihre Mutter und der Pfarrer riefen ausschließlich Papst Johannes Paul I. an. Das Dikasterium datiert das Ereignis auf den 23. Juli 2011; das Mädchen wurde körperlich und geistig wieder völlig selbstständig. 2021 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "An eleven-year-old girl from Paraná (Argentina) fell ill with a severe acute inflammation of the brain, uncontrollable epileptic seizures and septic shock and was taken to intensive care in Buenos Aires. Her mother and the parish priest prayed only to Pope John Paul I. The Dicastery dates the event to 23 July 2011; the girl regained full physical and mental independence. In 2021 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Buenos Aires (Argentinien)",
+      "en": "Buenos Aires (Argentina)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-giovanni-paolo-i-albino-luciani",
+        "locus": "Miracolo",
+        "excerpt": "grave encefalopatia infiammatoria acuta, stato di male epilettico refrattario maligno, shock settico",
+        "excerptTranslation": {
+          "de": "schwere akute entzündliche Erkrankung des Gehirns, bösartiger, auf Behandlung nicht ansprechender epileptischer Dauerzustand, septischer Schock",
+          "en": "severe acute inflammatory encephalopathy, malignant refractory status epilepticus, septic shock"
+        }
+      },
+      {
+        "source": "causesanti-giovanni-paolo-i-albino-luciani",
+        "locus": "Miracolo",
+        "excerpt": "Le invocazioni furono rivolte esclusivamente a Papa Luciani.",
+        "excerptTranslation": {
+          "de": "Die Gebete richteten sich ausschließlich an Papst Luciani.",
+          "en": "The prayers were addressed exclusively to Pope Luciani."
+        }
+      },
+      {
+        "source": "causesanti-giovanni-paolo-i-albino-luciani",
+        "locus": "Miracolo",
+        "excerpt": "La bambina riacquistò la completa autonomia fisica e psico-cognitiva-comportamentale.",
+        "excerptTranslation": {
+          "de": "Das Mädchen wurde körperlich, geistig und im Verhalten wieder völlig selbstständig.",
+          "en": "The girl regained complete physical, mental and behavioural independence."
+        }
+      },
+      {
+        "source": "causesanti-giovanni-paolo-i-albino-luciani",
+        "locus": "Miracolo",
+        "excerpt": "L’evento accadde il 23 luglio 2011 a Buenos Aires (Argentina).",
+        "excerptTranslation": {
+          "de": "Das Ereignis geschah am 23. Juli 2011 in Buenos Aires (Argentinien).",
+          "en": "The event took place in Buenos Aires (Argentina) on 23 July 2011."
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "the miracle attributed to the intercession of the Venerable Servant of God John Paul I (Albino Luciani)",
+        "decidedOn": "2021-10-13",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im Oktober 2021 ein Dekret des Vatikans: Die Heilung des Mädchens gilt als Wunder auf die Fürsprache von Papst Johannes Paul I.. Dieses Wunder war der Weg zu seiner Seligsprechung.",
+          "en": "Pope Francis approved a Vatican decree in October 2021: the healing of the girl is recognised as a miracle through the intercession of Pope John Paul I. This miracle opened the way to his beatification."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "holysee-press-en-2021-10-13",
+          "locus": "Miracles",
+          "excerpt": "the miracle attributed to the intercession of the Venerable Servant of God John Paul I (Albino Luciani)",
+          "excerptTranslation": {
+            "de": "das Wunder, zugeschrieben der Fürsprache des ehrwürdigen Dieners Gottes Johannes Paul I. (Albino Luciani)"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "johannes-paul-i",
+        "note": "Fürsprecher / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-rollstuhl-medellin-2004",
+    "approxDate": "2004-04-12",
+    "countryCode": "CO",
+    "location": {
+      "latitude": 6.245,
+      "longitude": -75.57151,
+      "precision": "locality"
+    },
+    "locationNote": "GeoNames (cities.json 1.1.67): Medellín",
+    "title": {
+      "de": "Junger Mann steht aus dem Rollstuhl auf (Seligsprechung von María Berenice Duque Hencker)",
+      "en": "A young man rises from his wheelchair (beatification of María Berenice Duque Hencker)"
+    },
+    "summary": {
+      "de": "Ein 1987 geborener junger Mann litt seit seinem siebten Lebensjahr an einer schweren, fortschreitenden Störung des vegetativen Nervensystems mit Versagen mehrerer Organe und starker Bewegungseinschränkung. Am 12. April 2004 stand er in Medellín (Kolumbien) von selbst aus dem Rollstuhl auf und begann wieder zu gehen. 2021 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "A young man born in 1987 had suffered since the age of seven from a severe, progressive disorder of the autonomic nervous system with multi-organ failure and severe loss of mobility. On 12 April 2004 in Medellín (Colombia) he got up from his wheelchair by himself and began to walk again. In 2021 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Medellín (Kolumbien)",
+      "en": "Medellín (Colombia)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-maria-berenice-duque-hencker",
+        "locus": "Miracolo",
+        "excerpt": "Il giovane, nato nel 1987, all'età di sette anni cominciò a presentare vari disturbi fisici",
+        "excerptTranslation": {
+          "de": "Der junge Mann, geboren 1987, zeigte im Alter von sieben Jahren erste körperliche Beschwerden",
+          "en": "The young man, born in 1987, began to show various physical disorders at the age of seven"
+        }
+      },
+      {
+        "source": "causesanti-maria-berenice-duque-hencker",
+        "locus": "Miracolo",
+        "excerpt": "pandisautonomia grave e progressiva con insufficienza multiorganica e grave limitazione motoria",
+        "excerptTranslation": {
+          "de": "schwere, fortschreitende Störung des gesamten vegetativen Nervensystems mit Mehrorganversagen und starker Bewegungseinschränkung",
+          "en": "severe progressive pandysautonomia with multi-organ failure and severe motor limitation"
+        }
+      },
+      {
+        "source": "causesanti-maria-berenice-duque-hencker",
+        "locus": "Miracolo",
+        "excerpt": "si alzò spontaneamente dalla sedia a rotelle",
+        "excerptTranslation": {
+          "de": "stand von selbst aus dem Rollstuhl auf",
+          "en": "got up from the wheelchair by himself"
+        }
+      },
+      {
+        "source": "causesanti-maria-berenice-duque-hencker",
+        "locus": "Miracolo",
+        "excerpt": "L'evento accadde il 12 aprile 2004 a Medellín (Colombia).",
+        "excerptTranslation": {
+          "de": "Das Ereignis geschah am 12. April 2004 in Medellín (Kolumbien).",
+          "en": "The event took place in Medellín (Colombia) on 12 April 2004."
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "the miracle attributed to the intercession of the Venerable Servant of God María Berenice Duque Hencker",
+        "decidedOn": "2021-10-13",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im Oktober 2021 ein Dekret des Vatikans: Die Heilung des jungen Mannes gilt als Wunder auf die Fürsprache von María Berenice Duque Hencker. Dieses Wunder war der Weg zu ihrer Seligsprechung.",
+          "en": "Pope Francis approved a Vatican decree in October 2021: the healing of the young man is recognised as a miracle through the intercession of María Berenice Duque Hencker. This miracle opened the way to her beatification."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "holysee-press-en-2021-10-13",
+          "locus": "Miracles",
+          "excerpt": "the miracle attributed to the intercession of the Venerable Servant of God María Berenice Duque Hencker",
+          "excerptTranslation": {
+            "de": "das Wunder, zugeschrieben der Fürsprache der ehrwürdigen Dienerin Gottes María Berenice Duque Hencker"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "maria-berenice-duque-hencker",
+        "note": "Fürsprecherin / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-melanom-palm-beach-brandsma",
+    "countryCode": "US",
+    "location": {
+      "latitude": 26.70562,
+      "longitude": -80.03643,
+      "precision": "region"
+    },
+    "locationNote": "Belegt ist nur, dass das Bistum Palm Beach (Florida) den Fall untersuchte; Punkt: Palm Beach (GeoNames, cities.json 1.1.67)",
+    "title": {
+      "de": "Karmelit wird von Hautkrebs mit Metastasen geheilt (Heiligsprechung von Titus Brandsma)",
+      "en": "A Carmelite is cured of metastatic skin cancer (canonisation of Titus Brandsma)"
+    },
+    "summary": {
+      "de": "Ein Priester des Karmelitenordens litt an schwarzem Hautkrebs mit Metastasen in den Lymphknoten und wurde schnell, vollständig und dauerhaft gesund. 2016 und 2017 untersuchte das Bistum Palm Beach in Florida (USA) den Fall. 2021 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "A priest of the Carmelite Order suffered from melanoma with metastases in the lymph nodes and recovered rapidly, completely and lastingly. In 2016 and 2017 the Diocese of Palm Beach in Florida (USA) examined the case. In 2021 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Bistum Palm Beach, Florida (USA)",
+      "en": "Diocese of Palm Beach, Florida (USA)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-tito-brandsma",
+        "locus": "Miracolo",
+        "excerpt": "Si trattò della guarigione di un sacerdote professo dell’Ordine Carmelitano",
+        "excerptTranslation": {
+          "de": "Es ging um die Heilung eines Priesters mit Gelübde im Karmelitenorden",
+          "en": "It concerned the healing of a professed priest of the Carmelite Order"
+        }
+      },
+      {
+        "source": "causesanti-tito-brandsma",
+        "locus": "Miracolo",
+        "excerpt": "melanoma metastatico ai linfonodi",
+        "excerptTranslation": {
+          "de": "schwarzer Hautkrebs mit Metastasen in den Lymphknoten",
+          "en": "melanoma metastasised to the lymph nodes"
+        }
+      },
+      {
+        "source": "causesanti-tito-brandsma",
+        "locus": "Miracolo",
+        "excerpt": "si è svolta nella diocesi di Palm Beach, in Florida",
+        "excerptTranslation": {
+          "de": "fand im Bistum Palm Beach in Florida statt",
+          "en": "took place in the Diocese of Palm Beach, Florida"
+        }
+      },
+      {
+        "source": "causesanti-tito-brandsma",
+        "locus": "Miracolo",
+        "excerpt": "quella guarigione fu rapida, completa e duratura",
+        "excerptTranslation": {
+          "de": "diese Heilung war schnell, vollständig und dauerhaft",
+          "en": "that healing was rapid, complete and lasting"
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "il miracolo attribuito all'intercessione del Beato Tito Brandsma (al secolo: Anno Sjoerd), Sacerdote professo",
+        "decidedOn": "2021-11-25",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im November 2021 ein Dekret des Vatikans: Die Heilung des Karmeliten gilt als Wunder auf die Fürsprache von Titus Brandsma. Dieses Wunder war der Weg zu seiner Heiligsprechung.",
+          "en": "Pope Francis approved a Vatican decree in November 2021: the healing of the Carmelite is recognised as a miracle through the intercession of Titus Brandsma. This miracle opened the way to his canonisation."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "holysee-press-2021-11-25",
+          "locus": "Promulgazione di Decreti",
+          "excerpt": "il miracolo attribuito all'intercessione del Beato Tito Brandsma (al secolo: Anno Sjoerd), Sacerdote professo",
+          "excerptTranslation": {
+            "de": "das Wunder, zugeschrieben der Fürsprache des seligen Titus Brandsma (bürgerlich Anno Sjoerd), Ordenspriester",
+            "en": "the miracle attributed to the intercession of Blessed Titus Brandsma (born Anno Sjoerd), professed priest"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "titus-brandsma",
+        "note": "Fürsprecher / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "ungeborenes-tagbilaran-2015",
+    "approxDate": "2015",
+    "countryCode": "PH",
+    "location": {
+      "latitude": 9.65556,
+      "longitude": 123.85219,
+      "precision": "locality"
+    },
+    "locationNote": "GeoNames (cities.json 1.1.67): Tagbilaran City",
+    "title": {
+      "de": "Wassersucht eines Ungeborenen verschwindet (Heiligsprechung von Marie Rivier)",
+      "en": "Hydrops in an unborn child disappears (canonisation of Marie Rivier)"
+    },
+    "summary": {
+      "de": "2015 wurde in Tagbilaran (Philippinen) bei einem Ungeborenen in der 12. Schwangerschaftswoche eine Wassersucht festgestellt, die danach verschwand. Das Mädchen kam am 6. September 2015 zur Welt. Ärzte hielten die plötzliche, vollständige und dauerhafte Heilung für wissenschaftlich nicht erklärbar. 2021 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "In 2015 in Tagbilaran (Philippines) hydrops was found in an unborn child in the 12th week of pregnancy and then disappeared. The baby girl was born on 6 September 2015. Doctors found the sudden, complete and lasting healing scientifically unexplainable. In 2021 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Tagbilaran (Philippinen)",
+      "en": "Tagbilaran (Philippines)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-marie-rivier",
+        "locus": "Miracolo",
+        "excerpt": "Il miracolo per la Canonizzazione è avvenuto nel 2015 a Tagbilaran, nelle Filippine.",
+        "excerptTranslation": {
+          "de": "Das Wunder für die Heiligsprechung geschah 2015 in Tagbilaran auf den Philippinen.",
+          "en": "The miracle for the canonisation took place in 2015 in Tagbilaran, in the Philippines."
+        }
+      },
+      {
+        "source": "causesanti-marie-rivier",
+        "locus": "Miracolo",
+        "excerpt": "Si tratta della scomparsa dell’idrope di un feto alla dodicesima settimana e quattro giorni di gravidanza.",
+        "excerptTranslation": {
+          "de": "Es handelt sich um das Verschwinden der Wassersucht eines Ungeborenen in der 12. Schwangerschaftswoche und vier Tagen.",
+          "en": "It concerns the disappearance of hydrops in a foetus at twelve weeks and four days of pregnancy."
+        }
+      },
+      {
+        "source": "causesanti-marie-rivier",
+        "locus": "Miracolo",
+        "excerpt": "La neonata è venuta alla luce il 6 settembre 2015.",
+        "excerptTranslation": {
+          "de": "Das Mädchen kam am 6. September 2015 zur Welt.",
+          "en": "The baby girl was born on 6 September 2015."
+        }
+      },
+      {
+        "source": "causesanti-marie-rivier",
+        "locus": "Miracolo",
+        "excerpt": "la repentina, completa e duratura guarigione non è spiegabile secondo le attuali conoscenze scientifiche.",
+        "excerptTranslation": {
+          "de": "die plötzliche, vollständige und dauerhafte Heilung ist nach heutigem wissenschaftlichem Kenntnisstand nicht erklärbar.",
+          "en": "the sudden, complete and lasting healing cannot be explained according to current scientific knowledge."
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "the miracle attributed to the intercession of Blessed Marie Rivier",
+        "decidedOn": "2021-12-13",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im Dezember 2021 ein Dekret des Vatikans: Das Verschwinden der Wassersucht gilt als Wunder auf die Fürsprache von Marie Rivier. Dieses Wunder war der Weg zu ihrer Heiligsprechung.",
+          "en": "Pope Francis approved a Vatican decree in December 2021: the disappearance of the hydrops is recognised as a miracle through the intercession of Marie Rivier. This miracle opened the way to her canonisation."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "holysee-press-en-2021-12-13",
+          "locus": "Miracles",
+          "excerpt": "the miracle attributed to the intercession of Blessed Marie Rivier",
+          "excerptTranslation": {
+            "de": "das Wunder, zugeschrieben der Fürsprache der seligen Marie Rivier"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "marie-rivier",
+        "note": "Fürsprecherin / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "neugeborenes-tharaka-2013",
+    "approxDate": "2013-04-14",
+    "countryCode": "KE",
+    "location": {
+      "latitude": 0.04626,
+      "longitude": 37.65587,
+      "precision": "region"
+    },
+    "locationNote": "Belegt: zwischen Gatunga und Matiri in Tharaka (Meru, Kenia); beide Orte fehlen in GeoNames (cities.json), Punkt: Meru",
+    "title": {
+      "de": "Totgeglaubtes Neugeborenes beginnt zu atmen (Seligsprechung von Maria Carola Cecchin)",
+      "en": "A newborn thought dead begins to breathe (beatification of Maria Carola Cecchin)"
+    },
+    "summary": {
+      "de": "Am 14. April 2013 kam zwischen Gatunga und Matiri in Tharaka (Kenia) ein Junge ohne Herzschlag, Atmung und Nervenreaktionen zur Welt; der Pfleger erklärte ihn nach einer Minute für tot geboren. Eine Ordensschwester rief Maria Carola Cecchin an. 30 Minuten nach der Geburt begann das Kind, Brust, Arme und Beine zu bewegen. 2021 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "On 14 April 2013, between Gatunga and Matiri in Tharaka (Kenya), a boy was born without heartbeat, breathing or neurological response; after one minute the nurse declared him stillborn. A religious sister invoked Maria Carola Cecchin. Thirty minutes after birth the baby began to move his chest and limbs. In 2021 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Tharaka, Meru (Kenia)",
+      "en": "Tharaka, Meru (Kenya)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-maria-carola-cecchin-al-secolo-fiorina",
+        "locus": "Miracolo",
+        "excerpt": "assenza prolungata delle attività vitali (cardiaca, respiratoria, neurologica)",
+        "excerptTranslation": {
+          "de": "anhaltendes Fehlen der Lebenszeichen (Herz, Atmung, Nerven)",
+          "en": "prolonged absence of vital activity (cardiac, respiratory, neurological)"
+        }
+      },
+      {
+        "source": "causesanti-maria-carola-cecchin-al-secolo-fiorina",
+        "locus": "Miracolo",
+        "excerpt": "A distanza di un minuto, l'infermiere lo definì “nato morto”.",
+        "excerptTranslation": {
+          "de": "Nach einer Minute erklärte der Pfleger ihn für „tot geboren“.",
+          "en": "After one minute the nurse declared him “stillborn”."
+        }
+      },
+      {
+        "source": "causesanti-maria-carola-cecchin-al-secolo-fiorina",
+        "locus": "Miracolo",
+        "excerpt": "Fu allora che la suora invocò Maria Carola Cecchin.",
+        "excerptTranslation": {
+          "de": "Da rief die Ordensschwester Maria Carola Cecchin an.",
+          "en": "It was then that the sister invoked Maria Carola Cecchin."
+        }
+      },
+      {
+        "source": "causesanti-maria-carola-cecchin-al-secolo-fiorina",
+        "locus": "Miracolo",
+        "excerpt": "A 30 minuti dalla nascita, il neonato cominciò a presentare movimenti al torace e agli arti",
+        "excerptTranslation": {
+          "de": "30 Minuten nach der Geburt begann das Neugeborene, Brust, Arme und Beine zu bewegen",
+          "en": "Thirty minutes after birth the newborn began to show movements of the chest and limbs"
+        }
+      },
+      {
+        "source": "causesanti-maria-carola-cecchin-al-secolo-fiorina",
+        "locus": "Miracolo",
+        "excerpt": "L'evento accadde nel 2013 tra Gatunga e Matiri, nel Tharaka (Meru, Kenya).",
+        "excerptTranslation": {
+          "de": "Das Ereignis geschah 2013 zwischen Gatunga und Matiri in Tharaka (Meru, Kenia).",
+          "en": "The event took place in 2013 between Gatunga and Matiri, in Tharaka (Meru, Kenya)."
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "the miracle attributed to the intercession of the Venerable Servant of God Maria Carola Cecchin",
+        "decidedOn": "2021-12-13",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im Dezember 2021 ein Dekret des Vatikans: Die Rettung des Neugeborenen gilt als Wunder auf die Fürsprache von Maria Carola Cecchin. Dieses Wunder war der Weg zu ihrer Seligsprechung.",
+          "en": "Pope Francis approved a Vatican decree in December 2021: the recovery of the newborn is recognised as a miracle through the intercession of Maria Carola Cecchin. This miracle opened the way to her beatification."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "holysee-press-en-2021-12-13",
+          "locus": "Miracles",
+          "excerpt": "the miracle attributed to the intercession of the Venerable Servant of God Maria Carola Cecchin",
+          "excerptTranslation": {
+            "de": "das Wunder, zugeschrieben der Fürsprache der ehrwürdigen Dienerin Gottes Maria Carola Cecchin"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "maria-carola-cecchin",
+        "note": "Fürsprecherin / intercessor"
+      }
+    ]
   }
 ]

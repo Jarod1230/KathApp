@@ -264,5 +264,5 @@ describe.skipIf(!hasTestDatabase)('curated import (ADR 0008)', () => {
     expect(list.total).toBe(data.miracles.length);
     const saints = await getJson(`/v1/saints?limit=100`);
     expect(saints.total).toBe(data.saints.length);
-  });
+  }, 60_000); // the full curated dataset grows with every import; 5 s default is too tight
 });

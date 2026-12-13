@@ -3123,5 +3123,185 @@
       "de": "Italienische Seite des Dikasteriums mit Lebenslauf und dem Wunder für die Seligsprechung (Como, 1975).",
       "en": "Italian page of the Dicastery with a biography and the miracle for the beatification (Como, 1975)."
     }
+  },
+  {
+    "key": "holysee-press-en-2021-02-20",
+    "language": "en",
+    "author": "Holy See Press Office",
+    "year": 2021,
+    "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2021/02/20/210220b.html",
+    "title": {
+      "de": "Presseamt des Heiligen Stuhls, 20.02.2021: Dekrete der Kongregation für die Selig- und Heiligsprechungsprozesse",
+      "en": "Holy See Press Office, 20 February 2021: Promulgation of Decrees of the Congregation for the Causes of Saints"
+    },
+    "notes": {
+      "de": "Tagesbulletin (englisch) mit dem Dekret über ein Wunder auf die Fürsprache von Armida Barelli.",
+      "en": "Daily bulletin (English) with the decree on a miracle attributed to the intercession of Armida Barelli."
+    }
+  },
+  {
+    "key": "holysee-press-en-2021-06-19",
+    "language": "en",
+    "author": "Holy See Press Office",
+    "year": 2021,
+    "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2021/06/19/210619b.html",
+    "title": {
+      "de": "Presseamt des Heiligen Stuhls, 19.06.2021: Dekrete der Kongregation für die Selig- und Heiligsprechungsprozesse",
+      "en": "Holy See Press Office, 19 June 2021: Promulgation of decrees of the Congregation for the Causes of Saints"
+    },
+    "notes": {
+      "de": "Tagesbulletin (englisch) mit dem Dekret über ein Wunder auf die Fürsprache von Johann Philipp Jeningen.",
+      "en": "Daily bulletin (English) with the decree on a miracle attributed to the intercession of Johann Philipp Jeningen."
+    }
+  },
+  {
+    "key": "holysee-press-en-2021-10-13",
+    "language": "en",
+    "author": "Holy See Press Office",
+    "year": 2021,
+    "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2021/10/13/211013d.html",
+    "title": {
+      "de": "Presseamt des Heiligen Stuhls, 13.10.2021: Dekrete der Kongregation für die Selig- und Heiligsprechungsprozesse",
+      "en": "Holy See Press Office, 13 October 2021: Promulgation of Decrees of the Congregation for the Causes of Saints"
+    },
+    "notes": {
+      "de": "Tagesbulletin (englisch) mit dem Dekret über ein Wunder auf die Fürsprache von Johannes Paul I. (Albino Luciani) und María Berenice Duque Hencker.",
+      "en": "Daily bulletin (English) with the decree on a miracle attributed to the intercession of John Paul I (Albino Luciani) and María Berenice Duque Hencker."
+    }
+  },
+  {
+    "key": "holysee-press-en-2021-12-13",
+    "language": "en",
+    "author": "Holy See Press Office",
+    "year": 2021,
+    "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2021/12/13/211213c.html",
+    "title": {
+      "de": "Presseamt des Heiligen Stuhls, 13.12.2021: Dekrete der Kongregation für die Selig- und Heiligsprechungsprozesse",
+      "en": "Holy See Press Office, 13 December 2021: Promulgation of Decrees of the Congregation for the Causes of Saints"
+    },
+    "notes": {
+      "de": "Tagesbulletin (englisch) mit dem Dekret über ein Wunder auf die Fürsprache von Marie Rivier und Maria Carola Cecchin.",
+      "en": "Daily bulletin (English) with the decree on a miracle attributed to the intercession of Marie Rivier and Maria Carola Cecchin."
+    }
+  },
+  {
+    "key": "holysee-press-2021-11-25",
+    "language": "it",
+    "author": "Sala Stampa della Santa Sede",
+    "year": 2021,
+    "url": "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2021/11/25/0783/01652.html",
+    "title": {
+      "de": "Presseamt des Heiligen Stuhls, 25.11.2021: Promulgation von Dekreten der Kongregation für die Selig- und Heiligsprechungsprozesse",
+      "en": "Holy See Press Office, 25 November 2021: Promulgation of the Decrees of the Congregation for the Causes of Saints"
+    },
+    "notes": {
+      "de": "Tagesbulletin (italienisch) mit den Dekreten über Wunder auf die Fürsprache von Titus Brandsma und Maria von Jesus (Carolina Santocanale), samt Lebensdaten.",
+      "en": "Daily bulletin (Italian) with the decrees on miracles attributed to the intercession of Titus Brandsma and Maria of Jesus (Carolina Santocanale), with their dates."
+    }
+  },
+  {
+    "key": "causesanti-armida-barelli",
+    "language": "it",
+    "author": "Dicastero delle Cause dei Santi",
+    "year": 2022,
+    "url": "https://www.causesanti.va/it/santi-e-beati/armida-barelli.html",
+    "title": {
+      "de": "Dikasterium für die Selig- und Heiligsprechungsprozesse: Armida Barelli",
+      "en": "Dicastery for the Causes of Saints: Armida Barelli"
+    },
+    "notes": {
+      "de": "Italienische Seite des Dikasteriums mit Lebenslauf und dem Wunder für die Seligsprechung (Prato, 1989).",
+      "en": "Italian page of the Dicastery with a biography and the miracle for the beatification (Prato, 1989)."
+    }
+  },
+  {
+    "key": "causesanti-giovanni-filippo-jeningen",
+    "language": "it",
+    "author": "Dicastero delle Cause dei Santi",
+    "year": 2022,
+    "url": "https://www.causesanti.va/it/santi-e-beati/giovanni-filippo-jeningen.html",
+    "title": {
+      "de": "Dikasterium für die Selig- und Heiligsprechungsprozesse: Johann Philipp Jeningen",
+      "en": "Dicastery for the Causes of Saints: Johann Philipp Jeningen"
+    },
+    "notes": {
+      "de": "Italienische Seite des Dikasteriums mit Lebenslauf und dem Wunder für die Seligsprechung (Ulm, 1985).",
+      "en": "Italian page of the Dicastery with a biography and the miracle for the beatification (Ulm, 1985)."
+    }
+  },
+  {
+    "key": "causesanti-giovanni-paolo-i-albino-luciani",
+    "language": "it",
+    "author": "Dicastero delle Cause dei Santi",
+    "year": 2022,
+    "url": "https://www.causesanti.va/it/santi-e-beati/giovanni-paolo-i-albino-luciani.html",
+    "title": {
+      "de": "Dikasterium für die Selig- und Heiligsprechungsprozesse: Johannes Paul I. (Albino Luciani)",
+      "en": "Dicastery for the Causes of Saints: John Paul I (Albino Luciani)"
+    },
+    "notes": {
+      "de": "Italienische Seite des Dikasteriums mit Lebenslauf und dem Wunder für die Seligsprechung (Buenos Aires, 2011).",
+      "en": "Italian page of the Dicastery with a biography and the miracle for the beatification (Buenos Aires, 2011)."
+    }
+  },
+  {
+    "key": "causesanti-maria-berenice-duque-hencker",
+    "language": "it",
+    "author": "Dicastero delle Cause dei Santi",
+    "year": 2022,
+    "url": "https://www.causesanti.va/it/santi-e-beati/maria-berenice-duque-hencker.html",
+    "title": {
+      "de": "Dikasterium für die Selig- und Heiligsprechungsprozesse: María Berenice Duque Hencker",
+      "en": "Dicastery for the Causes of Saints: María Berenice Duque Hencker"
+    },
+    "notes": {
+      "de": "Italienische Seite des Dikasteriums mit Lebenslauf und dem Wunder für die Seligsprechung (Medellín, 2004).",
+      "en": "Italian page of the Dicastery with a biography and the miracle for the beatification (Medellín, 2004)."
+    }
+  },
+  {
+    "key": "causesanti-tito-brandsma",
+    "language": "it",
+    "author": "Dicastero delle Cause dei Santi",
+    "year": 2022,
+    "url": "https://www.causesanti.va/it/santi-e-beati/tito-brandsma.html",
+    "title": {
+      "de": "Dikasterium für die Selig- und Heiligsprechungsprozesse: Titus Brandsma",
+      "en": "Dicastery for the Causes of Saints: Titus Brandsma"
+    },
+    "notes": {
+      "de": "Italienische Seite des Dikasteriums mit Lebenslauf und dem Wunder für die Heiligsprechung (Bistum Palm Beach, Florida).",
+      "en": "Italian page of the Dicastery with a biography and the miracle for the canonisation (Diocese of Palm Beach, Florida)."
+    }
+  },
+  {
+    "key": "causesanti-marie-rivier",
+    "language": "it",
+    "author": "Dicastero delle Cause dei Santi",
+    "year": 2022,
+    "url": "https://www.causesanti.va/it/santi-e-beati/marie-rivier.html",
+    "title": {
+      "de": "Dikasterium für die Selig- und Heiligsprechungsprozesse: Marie Rivier",
+      "en": "Dicastery for the Causes of Saints: Marie Rivier"
+    },
+    "notes": {
+      "de": "Italienische Seite des Dikasteriums mit Lebenslauf und den Wundern für Selig- und Heiligsprechung (Tagbilaran, 2015).",
+      "en": "Italian page of the Dicastery with a biography and the miracles for beatification and canonisation (Tagbilaran, 2015)."
+    }
+  },
+  {
+    "key": "causesanti-maria-carola-cecchin-al-secolo-fiorina",
+    "language": "it",
+    "author": "Dicastero delle Cause dei Santi",
+    "year": 2022,
+    "url": "https://www.causesanti.va/it/santi-e-beati/maria-carola-cecchin-al-secolo-fiorina.html",
+    "title": {
+      "de": "Dikasterium für die Selig- und Heiligsprechungsprozesse: Maria Carola Cecchin",
+      "en": "Dicastery for the Causes of Saints: Maria Carola Cecchin"
+    },
+    "notes": {
+      "de": "Italienische Seite des Dikasteriums mit Lebenslauf und dem Wunder für die Seligsprechung (Tharaka, Kenia, 2013).",
+      "en": "Italian page of the Dicastery with a biography and the miracle for the beatification (Tharaka, Kenya, 2013)."
+    }
   }
 ]
