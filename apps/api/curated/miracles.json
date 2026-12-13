@@ -2657,6 +2657,7 @@
   },
   {
     "key": "heilung-nahak-1995",
+    "approxDate": "1995",
     "countryCode": "ID",
     "location": {
       "latitude": -9.10611,
@@ -2737,6 +2738,7 @@
   },
   {
     "key": "heilung-burgie-1999",
+    "approxDate": "1999",
     "countryCode": "US",
     "location": {
       "latitude": 38.83388,
@@ -2800,6 +2802,7 @@
   },
   {
     "key": "heilung-ureta-wilson-2003",
+    "approxDate": "2003",
     "countryCode": "CL",
     "location": {
       "latitude": -33.45694,
@@ -2928,6 +2931,7 @@
   },
   {
     "key": "rettung-neugeborenes-como-1981",
+    "approxDate": "1981",
     "countryCode": "IT",
     "location": {
       "latitude": 45.80819,
@@ -3011,6 +3015,7 @@
   },
   {
     "key": "heilung-vallarino-1866",
+    "approxDate": "1866",
     "countryCode": "IT",
     "location": {
       "latitude": 44.40478,
@@ -3085,6 +3090,7 @@
   },
   {
     "key": "heilung-marco-bolognesi-1994",
+    "approxDate": "1993/94",
     "countryCode": "IT",
     "location": {
       "latitude": 45.40797,
@@ -3177,6 +3183,7 @@
   },
   {
     "key": "geburt-andhra-pradesh-2001",
+    "approxDate": "2001",
     "countryCode": "IN",
     "title": {
       "de": "Mutter und Kind überleben eine Geburt (Heiligsprechung von Giovanni Antonio Farina)",
@@ -3245,6 +3252,7 @@
   },
   {
     "key": "heilung-kottarathil-2009",
+    "approxDate": "2009",
     "countryCode": "IN",
     "title": {
       "de": "Maria Jose Kottarathil wird gesund (Heiligsprechung von Kuriakose Elias Chavara)",
@@ -3299,6 +3307,7 @@
   },
   {
     "key": "bewahrung-maurer-longobardi-1938",
+    "approxDate": "1938",
     "countryCode": "IT",
     "location": {
       "latitude": 39.21059,
@@ -3364,6 +3373,7 @@
   },
   {
     "key": "heilung-neugeborenes-durazzano-1994",
+    "approxDate": "1994-06-12",
     "countryCode": "IT",
     "location": {
       "latitude": 41.06286,
@@ -3447,6 +3457,7 @@
   },
   {
     "key": "heilung-kind-modena-1949",
+    "approxDate": "1949",
     "countryCode": "IT",
     "location": {
       "latitude": 44.64783,
@@ -3521,6 +3532,7 @@
   },
   {
     "key": "heilung-usa-2001-paul-vi",
+    "approxDate": "2001",
     "countryCode": "US",
     "title": {
       "de": "Heilung in den USA (Seligsprechung von Paul VI.)",
@@ -3588,6 +3600,7 @@
   },
   {
     "key": "heilung-labenne-1939",
+    "approxDate": "1939-11",
     "countryCode": "FR",
     "location": {
       "latitude": 43.59302,
@@ -3671,6 +3684,7 @@
   },
   {
     "key": "taufwasser-nipepe-1989",
+    "approxDate": "1989-01",
     "countryCode": "MZ",
     "title": {
       "de": "Taufwasser reicht für 270 Eingeschlossene (Seligsprechung von Irene Stefani)",
@@ -3742,6 +3756,670 @@
     "saints": [
       {
         "saint": "irene-stefani",
+        "note": "Fürsprecherin / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "schwangerschaft-neapel-brando",
+    "countryCode": "IT",
+    "location": {
+      "latitude": 40.85216,
+      "longitude": 14.26811,
+      "precision": "region"
+    },
+    "locationNote": "Belegt ist nur, dass das Kirchengericht in Neapel tagte; Punkt: Neapel (GeoNames, cities.json 1.1.67)",
+    "title": {
+      "de": "Eine aussichtslose Schwangerschaft geht gut aus (Heiligsprechung von Maria Cristina Brando)",
+      "en": "A hopeless pregnancy ends well (canonisation of Maria Cristina Brando)"
+    },
+    "summary": {
+      "de": "Das Dikasterium beschreibt den Fall als eine Schwangerschaft, die nach menschlichem Ermessen nicht glücklich enden konnte und doch gut ausgetragen wurde. 2011 untersuchte ein Kirchengericht in Neapel den Fall; die Ärztekommission hielt ihn 2013 für unerklärlich. Namen und weitere Einzelheiten nennt die Quelle nicht. 2014 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "The Dicastery describes the case as a pregnancy that by human reckoning could not end happily and yet was carried to term. In 2011 a church tribunal in Naples examined the case; in 2013 the medical board found it unexplained. The source gives no names or further details. In 2014 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Neapel (Italien)",
+      "en": "Naples (Italy)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-maria-cristina-brando",
+        "locus": "Miracolo",
+        "excerpt": "il 14 aprile 2011 è stato costituito un tribunale a Napoli per l'indagine canonica su un presunto miracolo",
+        "excerptTranslation": {
+          "de": "am 14. April 2011 wurde in Neapel ein Gericht für die kirchliche Untersuchung eines vermuteten Wunders eingesetzt",
+          "en": "on 14 April 2011 a tribunal was set up in Naples for the canonical inquiry into an alleged miracle"
+        }
+      },
+      {
+        "source": "causesanti-maria-cristina-brando",
+        "locus": "Miracolo",
+        "excerpt": "riguardante l'insperabile caso di gravidanza felicemente portata a termine.",
+        "excerptTranslation": {
+          "de": "betreffend den aussichtslosen Fall einer Schwangerschaft, die glücklich ausgetragen wurde.",
+          "en": "concerning the hopeless case of a pregnancy happily carried to term."
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "il miracolo attribuito all'intercessione della Beata Maria Cristina dell'Immacolata Concezione",
+        "decidedOn": "2014-09-17",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im September 2014 ein Dekret des Vatikans: Die gut ausgetragene Schwangerschaft gilt als Wunder auf die Fürsprache von Maria Cristina Brando. Dieses Wunder war der Weg zu ihrer Heiligsprechung.",
+          "en": "Pope Francis approved a Vatican decree in September 2014: the pregnancy carried to term is recognised as a miracle through the intercession of Maria Cristina Brando. This miracle opened the way to her canonisation."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "holysee-press-2014-09-17",
+          "locus": "Promulgazione di Decreti",
+          "excerpt": "il miracolo attribuito all'intercessione della Beata Maria Cristina dell'Immacolata Concezione",
+          "excerptTranslation": {
+            "de": "das Wunder, zugeschrieben der Fürsprache der seligen Maria Cristina von der Unbefleckten Empfängnis",
+            "en": "the miracle attributed to the intercession of Blessed Maria Cristina of the Immaculate Conception"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "maria-cristina-brando",
+        "note": "Fürsprecherin / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-ordensschwester-livorno-1926",
+    "approxDate": "1926",
+    "countryCode": "IT",
+    "location": {
+      "latitude": 43.54427,
+      "longitude": 10.32615,
+      "precision": "locality"
+    },
+    "locationNote": "GeoNames (cities.json 1.1.67): Livorno",
+    "title": {
+      "de": "Ordensschwester in Livorno wird gesund (Seligsprechung von Pio Alberto Del Corona)",
+      "en": "A religious sister in Livorno recovers (beatification of Pio Alberto Del Corona)"
+    },
+    "summary": {
+      "de": "1926 litt eine junge Ordensschwester in Livorno an einer Gallenblasenentzündung mit Gallensteinen und starken Bauchschmerzen. Sie kniete vor einem Bild von Pio Alberto Del Corona nieder und bat um Hilfe; Ärzte bestätigten später ihre vollständige Heilung. 2014 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "In 1926 a young religious sister in Livorno suffered from gallstone inflammation of the gallbladder with severe abdominal pain. She knelt before an image of Pio Alberto Del Corona and asked for help; doctors later confirmed her complete recovery. In 2014 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Livorno (Italien)",
+      "en": "Livorno (Italy)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-pio-alberto-del-corona",
+        "locus": "Miracolo",
+        "excerpt": "L’evento si verificò nel 1926 a Livorno.",
+        "excerptTranslation": {
+          "de": "Das Ereignis geschah 1926 in Livorno.",
+          "en": "The event took place in 1926 in Livorno."
+        }
+      },
+      {
+        "source": "causesanti-pio-alberto-del-corona",
+        "locus": "Miracolo",
+        "excerpt": "Le venne diagnosticata una colecistite calcolosa",
+        "excerptTranslation": {
+          "de": "Bei ihr wurde eine Gallenblasenentzündung mit Gallensteinen festgestellt",
+          "en": "She was diagnosed with calculous cholecystitis"
+        }
+      },
+      {
+        "source": "causesanti-pio-alberto-del-corona",
+        "locus": "Miracolo",
+        "excerpt": "inginocchiandosi davanti alla sua immagine",
+        "excerptTranslation": {
+          "de": "indem sie vor seinem Bild niederkniete",
+          "en": "kneeling before his image"
+        }
+      },
+      {
+        "source": "causesanti-pio-alberto-del-corona",
+        "locus": "Miracolo",
+        "excerpt": "confermarono la perfetta guarigione della religiosa.",
+        "excerptTranslation": {
+          "de": "bestätigten die vollständige Heilung der Ordensfrau.",
+          "en": "confirmed the complete recovery of the religious sister."
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "il miracolo attribuito all'intercessione del Venerabile Servo di Dio Pio Alberto del Corona",
+        "decidedOn": "2014-09-17",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im September 2014 ein Dekret des Vatikans: Die Heilung der Ordensschwester in Livorno gilt als Wunder auf die Fürsprache von Pio Alberto Del Corona. Dieses Wunder war der Weg zu seiner Seligsprechung.",
+          "en": "Pope Francis approved a Vatican decree in September 2014: the healing of the religious sister in Livorno is recognised as a miracle through the intercession of Pio Alberto Del Corona. This miracle opened the way to his beatification."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "holysee-press-2014-09-17",
+          "locus": "Promulgazione di Decreti",
+          "excerpt": "il miracolo attribuito all'intercessione del Venerabile Servo di Dio Pio Alberto del Corona",
+          "excerptTranslation": {
+            "de": "das Wunder, zugeschrieben der Fürsprache des ehrwürdigen Dieners Gottes Pio Alberto Del Corona",
+            "en": "the miracle attributed to the intercession of the Venerable Servant of God Pio Alberto Del Corona"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "pio-alberto-del-corona",
+        "note": "Fürsprecher / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-boucher-1991",
+    "approxDate": "1991",
+    "countryCode": "CA",
+    "location": {
+      "latitude": 48.44879,
+      "longitude": -68.52396,
+      "precision": "region"
+    },
+    "locationNote": "Belegt ist nur, dass Ärzte in Rimouski die Diagnose stellten; Punkt: Rimouski (GeoNames, cities.json 1.1.67)",
+    "title": {
+      "de": "Michel Boucher wird von Krebs geheilt (Seligsprechung von Marie-Élisabeth Turgeon)",
+      "en": "Michel Boucher is cured of cancer (beatification of Marie-Élisabeth Turgeon)"
+    },
+    "summary": {
+      "de": "1991 stellten Ärzte in Rimouski (Québec) bei Michel Boucher, einem 38-jährigen Vater von drei Kindern, eine seltene, meist unheilbare Krebserkrankung fest und gaben ihm zwei Monate bis ein Jahr. Er wurde auf unerklärliche Weise ganz gesund. 2014 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "In 1991 doctors in Rimouski (Quebec) diagnosed Michel Boucher, a 38-year-old father of three, with a rare, usually incurable cancer and gave him two months to a year. He made an unexplained, complete recovery. In 2014 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Rimouski (Québec, Kanada)",
+      "en": "Rimouski (Quebec, Canada)"
+    },
+    "citations": [
+      {
+        "source": "catholicregister-2014-turgeon",
+        "locus": "Article",
+        "excerpt": "diagnosed with a rare, usually incurable cancer",
+        "excerptTranslation": {
+          "de": "Diagnose einer seltenen, meist unheilbaren Krebserkrankung"
+        }
+      },
+      {
+        "source": "catholicregister-2014-turgeon",
+        "locus": "Article",
+        "excerpt": "two months to a year to live by doctors in Rimouski",
+        "excerptTranslation": {
+          "de": "von Ärzten in Rimouski zwei Monate bis ein Jahr Lebenszeit gegeben"
+        }
+      },
+      {
+        "source": "catholicregister-2014-turgeon",
+        "locus": "Article",
+        "excerpt": "total remission",
+        "excerptTranslation": {
+          "de": "vollständige Rückbildung der Krankheit"
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "il miracolo attribuito all'intercessione della Venerabile Serva di Dio Maria Elisabetta Turgeon",
+        "decidedOn": "2014-09-17",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im September 2014 ein Dekret des Vatikans: Die Heilung von Michel Boucher gilt als Wunder auf die Fürsprache von Marie-Élisabeth Turgeon. Dieses Wunder war der Weg zu ihrer Seligsprechung.",
+          "en": "Pope Francis approved a Vatican decree in September 2014: the healing of Michel Boucher is recognised as a miracle through the intercession of Marie-Élisabeth Turgeon. This miracle opened the way to her beatification."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "holysee-press-2014-09-17",
+          "locus": "Promulgazione di Decreti",
+          "excerpt": "il miracolo attribuito all'intercessione della Venerabile Serva di Dio Maria Elisabetta Turgeon",
+          "excerptTranslation": {
+            "de": "das Wunder, zugeschrieben der Fürsprache der ehrwürdigen Dienerin Gottes Marie-Élisabeth Turgeon",
+            "en": "the miracle attributed to the intercession of the Venerable Servant of God Marie-Élisabeth Turgeon"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "marie-elisabeth-turgeon",
+        "note": "Fürsprecherin / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-barcelona-1995",
+    "approxDate": "1995-02",
+    "countryCode": "ES",
+    "location": {
+      "latitude": 41.38879,
+      "longitude": 2.15899,
+      "precision": "locality"
+    },
+    "locationNote": "GeoNames (cities.json 1.1.67): Barcelona",
+    "title": {
+      "de": "Junge Afrikanerin in Barcelona wird gesund (Seligsprechung von Jeanne-Émilie de Villeneuve)",
+      "en": "A young African woman in Barcelona recovers (beatification of Jeanne-Émilie de Villeneuve)"
+    },
+    "summary": {
+      "de": "Im Februar 1995 wurde eine junge Afrikanerin, die in Barcelona im Krankenhaus lag, von einer akuten Bauchfellentzündung geheilt; gebetet wurde um die Fürsprache von Jeanne-Émilie de Villeneuve. Die Ärztekommission hielt die Heilung 2006 einstimmig für wissenschaftlich unerklärlich. Am 17. Dezember 2007 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "In February 1995 a young African woman in hospital in Barcelona was cured of acute peritonitis through the intercession of Jeanne-Émilie de Villeneuve. In 2006 the medical board unanimously found the healing scientifically unexplained. On 17 December 2007 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Barcelona (Spanien)",
+      "en": "Barcelona (Spain)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-jeanne-emilie-de-villeneuve",
+        "locus": "Miracolo",
+        "excerpt": "Nel mese di febbraio del 1995, una giovane africana, ricoverata in ospedale a Barcellona, Spagna,",
+        "excerptTranslation": {
+          "de": "Im Februar 1995 lag eine junge Afrikanerin in Barcelona, Spanien, im Krankenhaus,",
+          "en": "In February 1995 a young African woman was in hospital in Barcelona, Spain,"
+        }
+      },
+      {
+        "source": "causesanti-jeanne-emilie-de-villeneuve",
+        "locus": "Miracolo",
+        "excerpt": "fu guarita da una peritonite acuta per l’intercessione della Serva di Dio.",
+        "excerptTranslation": {
+          "de": "sie wurde auf die Fürsprache der Dienerin Gottes von einer akuten Bauchfellentzündung geheilt.",
+          "en": "she was cured of acute peritonitis through the intercession of the Servant of God."
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "Il decreto sul miracolo è stato promulgato dalla Congregazione delle Cause dei Santi il 17 dicembre 2007.",
+        "decidedOn": "2007-12-17",
+        "authority": {
+          "de": "Papst Benedikt XVI., Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Benedict XVI, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Benedikt XVI. billigte im Dezember 2007 ein Dekret des Vatikans: Die Heilung der jungen Frau in Barcelona gilt als Wunder auf die Fürsprache von Jeanne-Émilie de Villeneuve. Dieses Wunder war der Weg zu ihrer Seligsprechung.",
+          "en": "Pope Benedict XVI approved a Vatican decree in December 2007: the healing of the young woman in Barcelona is recognised as a miracle through the intercession of Jeanne-Émilie de Villeneuve. This miracle opened the way to her beatification."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "causesanti-jeanne-emilie-de-villeneuve",
+          "locus": "Miracolo",
+          "excerpt": "Il decreto sul miracolo è stato promulgato dalla Congregazione delle Cause dei Santi il 17 dicembre 2007.",
+          "excerptTranslation": {
+            "de": "Das Dekret über das Wunder wurde am 17. Dezember 2007 von der Kongregation für die Selig- und Heiligsprechungsprozesse veröffentlicht.",
+            "en": "The decree on the miracle was promulgated by the Congregation for the Causes of Saints on 17 December 2007."
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "jeanne-emilie-de-villeneuve",
+        "note": "Fürsprecherin / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-maedchen-petrolina-stromschlag",
+    "countryCode": "BR",
+    "location": {
+      "latitude": -9.39861,
+      "longitude": -40.50083,
+      "precision": "region"
+    },
+    "locationNote": "Belegt ist nur das Bistum Petrolina; Punkt: Petrolina (GeoNames, cities.json 1.1.67)",
+    "title": {
+      "de": "Mädchen überlebt Stromschlag (Heiligsprechung von Jeanne-Émilie de Villeneuve)",
+      "en": "A girl survives an electric shock (canonisation of Jeanne-Émilie de Villeneuve)"
+    },
+    "summary": {
+      "de": "Im Bistum Petrolina (Pernambuco, Brasilien) erlitt ein Mädchen einen Stromschlag mit langem Herz- und Atemstillstand. Es wurde gesund, ohne die zu erwartenden Hirnschäden. Die Ärztekommission fand 2014 dafür keine Erklärung. Das Jahr des Unfalls nennt die Quelle nicht. 2014 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "In the Diocese of Petrolina (Pernambuco, Brazil) a girl suffered an electric shock with prolonged cardiac and respiratory arrest. She recovered without the brain damage that would have been expected. In 2014 the medical board found no explanation. The source does not give the year of the accident. In 2014 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Bistum Petrolina (Brasilien)",
+      "en": "Diocese of Petrolina (Brazil)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-jeanne-emilie-de-villeneuve",
+        "locus": "Miracolo",
+        "excerpt": "la guarigione, attribuita alla Beata, è avvenuta a favore di una bambina che aveva subito una folgorazione.",
+        "excerptTranslation": {
+          "de": "die der Seligen zugeschriebene Heilung betraf ein Mädchen, das einen Stromschlag erlitten hatte.",
+          "en": "the healing attributed to the Blessed concerned a girl who had suffered an electric shock."
+        }
+      },
+      {
+        "source": "causesanti-jeanne-emilie-de-villeneuve",
+        "locus": "Miracolo",
+        "excerpt": "L’Inchiesta diocesana super miro, ebbe luogo nella Diocesi di Petrolina dal 13 settembre 2011 al 12 giugno 2012.",
+        "excerptTranslation": {
+          "de": "Die bischöfliche Untersuchung über das Wunder fand vom 13. September 2011 bis 12. Juni 2012 im Bistum Petrolina statt.",
+          "en": "The diocesan inquiry into the miracle took place in the Diocese of Petrolina from 13 September 2011 to 12 June 2012."
+        }
+      },
+      {
+        "source": "causesanti-jeanne-emilie-de-villeneuve",
+        "locus": "Miracolo",
+        "excerpt": "arresto cardio-respiratorio prolungato da elettrocuzione",
+        "excerptTranslation": {
+          "de": "langer Herz- und Atemstillstand durch Stromschlag",
+          "en": "prolonged cardiac and respiratory arrest caused by electrocution"
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "il miracolo, attribuito all'intercessione della Beata Giovanna Emilia De Villeneuve",
+        "decidedOn": "2014-12-06",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im Dezember 2014 ein Dekret des Vatikans: Die Heilung des Mädchens in Petrolina gilt als Wunder auf die Fürsprache von Jeanne-Émilie de Villeneuve. Dieses Wunder war der Weg zu ihrer Heiligsprechung.",
+          "en": "Pope Francis approved a Vatican decree in December 2014: the healing of the girl in Petrolina is recognised as a miracle through the intercession of Jeanne-Émilie de Villeneuve. This miracle opened the way to her canonisation."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "holysee-press-2014-12-06",
+          "locus": "Promulgazione di Decreti",
+          "excerpt": "il miracolo, attribuito all'intercessione della Beata Giovanna Emilia De Villeneuve",
+          "excerptTranslation": {
+            "de": "das Wunder, zugeschrieben der Fürsprache der seligen Jeanne-Émilie de Villeneuve",
+            "en": "the miracle attributed to the intercession of Blessed Jeanne-Émilie de Villeneuve"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "jeanne-emilie-de-villeneuve",
+        "note": "Fürsprecherin / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "bewahrung-jugendliche-brunnen-ghattas",
+    "title": {
+      "de": "Jugendliche überstehen Sturz in einen Brunnen (Seligsprechung von Marie-Alphonsine Danil Ghattas)",
+      "en": "Young people survive a fall into a well (beatification of Marie-Alphonsine Danil Ghattas)"
+    },
+    "summary": {
+      "de": "Mehrere junge Leute fielen in einen Brunnen mit verseuchtem Wasser und blieben völlig unversehrt. 2004/05 untersuchte das Lateinische Patriarchat von Jerusalem den Fall. Ort und Jahr des Unfalls nennt die Quelle nicht. Am 3. Juli 2009 erkannte Papst Benedikt XVI. das Wunder an.",
+      "en": "Several young people fell into a well of contaminated water and remained completely unharmed. In 2004/05 the Latin Patriarchate of Jerusalem examined the case. The source does not give the place or year of the accident. On 3 July 2009 Pope Benedict XVI recognised the miracle."
+    },
+    "citations": [
+      {
+        "source": "causesanti-marie-alphonsine-danil-ghattas",
+        "locus": "Miracolo",
+        "excerpt": "riguardava la perfetta incolumità di alcuni giovani caduti in un pozzo inquinante.",
+        "excerptTranslation": {
+          "de": "betraf die völlige Unversehrtheit einiger junger Leute, die in einen verseuchten Brunnen gefallen waren.",
+          "en": "concerned the complete safety of some young people who had fallen into a contaminated well."
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "il 3 luglio del 2009, riconobbe che il caso in esame era stato",
+        "decidedOn": "2009-07-03",
+        "authority": {
+          "de": "Papst Benedikt XVI., Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Benedict XVI, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Benedikt XVI. billigte im Juli 2009 ein Dekret des Vatikans: Die Bewahrung der jungen Leute im Brunnen gilt als Wunder auf die Fürsprache von Marie-Alphonsine Danil Ghattas. Dieses Wunder war der Weg zu ihrer Seligsprechung.",
+          "en": "Pope Benedict XVI approved a Vatican decree in July 2009: the preservation of the young people in the well is recognised as a miracle through the intercession of Marie-Alphonsine Danil Ghattas. This miracle opened the way to her beatification."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "causesanti-marie-alphonsine-danil-ghattas",
+          "locus": "Miracolo",
+          "excerpt": "il 3 luglio del 2009, riconobbe che il caso in esame era stato",
+          "excerptTranslation": {
+            "de": "erkannte am 3. Juli 2009 an, dass der untersuchte Fall ein echtes Wunder war",
+            "en": "recognised on 3 July 2009 that the case under examination had been a true miracle"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "marie-alphonsine-danil-ghattas",
+        "note": "Fürsprecherin / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "rettung-stromschlag-ghattas",
+    "title": {
+      "de": "Mann übersteht Hochspannungsunfall (Heiligsprechung von Marie-Alphonsine Danil Ghattas)",
+      "en": "A man survives a high-voltage accident (canonisation of Marie-Alphonsine Danil Ghattas)"
+    },
+    "summary": {
+      "de": "Ein erwachsener Mann geriet an eine Hochspannungsleitung mit 24.000 Volt. Er kam schnell, vollständig und dauerhaft wieder zu Bewusstsein, ohne Schäden an den Nerven. 2012/13 untersuchte das Lateinische Patriarchat von Jerusalem den Fall. Den Ort nennt die Quelle nicht. 2014 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "An adult man was struck by a 24,000-volt power line. He regained consciousness quickly, completely and lastingly, without nerve damage. In 2012/13 the Latin Patriarchate of Jerusalem examined the case. The source does not name the place. In 2014 the decree on the miracle was promulgated."
+    },
+    "citations": [
+      {
+        "source": "causesanti-marie-alphonsine-danil-ghattas",
+        "locus": "Miracolo",
+        "excerpt": "dello stato di coscienza da parte di un uomo adulto",
+        "excerptTranslation": {
+          "de": "des Bewusstseins durch einen erwachsenen Mann",
+          "en": "of consciousness by an adult man"
+        }
+      },
+      {
+        "source": "causesanti-marie-alphonsine-danil-ghattas",
+        "locus": "Miracolo",
+        "excerpt": "folgorazione di una linea elettrica ad alta tensione (24.000 Volt)",
+        "excerptTranslation": {
+          "de": "Stromschlag durch eine Hochspannungsleitung (24.000 Volt)",
+          "en": "electrocution by a high-voltage power line (24,000 volts)"
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "il miracolo, attribuito all'intercessione della Beata Maria Alfonsina Danil Ghattas",
+        "decidedOn": "2014-12-06",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im Dezember 2014 ein Dekret des Vatikans: Die Rettung des Mannes nach dem Stromschlag gilt als Wunder auf die Fürsprache von Marie-Alphonsine Danil Ghattas. Dieses Wunder war der Weg zu ihrer Heiligsprechung.",
+          "en": "Pope Francis approved a Vatican decree in December 2014: the rescue of the man after the electric shock is recognised as a miracle through the intercession of Marie-Alphonsine Danil Ghattas. This miracle opened the way to her canonisation."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "holysee-press-2014-12-06",
+          "locus": "Promulgazione di Decreti",
+          "excerpt": "il miracolo, attribuito all'intercessione della Beata Maria Alfonsina Danil Ghattas",
+          "excerptTranslation": {
+            "de": "das Wunder, zugeschrieben der Fürsprache der seligen Marie-Alphonsine Danil Ghattas",
+            "en": "the miracle attributed to the intercession of Blessed Marie-Alphonsine Danil Ghattas"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "marie-alphonsine-danil-ghattas",
+        "note": "Fürsprecherin / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-maedchen-schefamar-1929",
+    "approxDate": "1929-12-20",
+    "countryCode": "IL",
+    "location": {
+      "latitude": 32.80583,
+      "longitude": 35.16895,
+      "precision": "locality"
+    },
+    "locationNote": "GeoNames (cities.json 1.1.67): Shefar‘am",
+    "title": {
+      "de": "Dreijähriges Mädchen in Schefa-Amr wird gesund (Seligsprechung von Mariam Baouardy)",
+      "en": "A three-year-old girl in Shefa-Amr recovers (beatification of Mariam Baouardy)"
+    },
+    "summary": {
+      "de": "Am 20. Dezember 1929 wurde in Schefa-Amr (Schefamar) bei Nazareth ein Mädchen von drei Jahren und acht Monaten geheilt. Die Krankheit nennt die Quelle nicht. Am 9. Juli 1983 bestätigte Papst Johannes Paul II. das Wunder durch ein Dekret.",
+      "en": "On 20 December 1929 a girl aged three years and eight months was healed in Shefa-Amr (Shefamar) near Nazareth. The source does not name the illness. On 9 July 1983 Pope John Paul II confirmed the miracle by decree."
+    },
+    "placeName": {
+      "de": "Schefa-Amr bei Nazareth (heute Israel)",
+      "en": "Shefa-Amr near Nazareth (today Israel)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-maria-di-gesu-crocifisso-baouardy",
+        "locus": "Miracolo",
+        "excerpt": "presunta guarigione miracolosa di una bambina di tre anni e otto mesi",
+        "excerptTranslation": {
+          "de": "vermutete wunderbare Heilung eines Mädchens von drei Jahren und acht Monaten",
+          "en": "alleged miraculous healing of a girl aged three years and eight months"
+        }
+      },
+      {
+        "source": "causesanti-maria-di-gesu-crocifisso-baouardy",
+        "locus": "Miracolo",
+        "excerpt": "il 20 dicembre 1929, a Schefamar, presso Nazareth",
+        "excerptTranslation": {
+          "de": "am 20. Dezember 1929 in Schefamar bei Nazareth",
+          "en": "on 20 December 1929 in Shefamar near Nazareth"
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "per Decretum Nostrum die IX mensis Iulii anno MCMLXXXIII sancita",
+        "decidedOn": "1983-07-09",
+        "authority": {
+          "de": "Papst Johannes Paul II., Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope John Paul II, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Johannes Paul II. billigte im Juli 1983 ein Dekret des Vatikans: Die Heilung des Mädchens in Schefa-Amr gilt als Wunder auf die Fürsprache von Mariam Baouardy. Dieses Wunder war der Weg zu ihrer Seligsprechung.",
+          "en": "Pope John Paul II approved a Vatican decree in July 1983: the healing of the girl in Shefa-Amr is recognised as a miracle through the intercession of Mariam Baouardy. This miracle opened the way to her beatification."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "causesanti-maria-di-gesu-crocifisso-baouardy",
+          "locus": "Litterae Apostolicae",
+          "excerpt": "per Decretum Nostrum die IX mensis Iulii anno MCMLXXXIII sancita",
+          "excerptTranslation": {
+            "de": "bestätigt durch Unser Dekret vom 9. Juli 1983",
+            "en": "confirmed by Our decree of 9 July 1983"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "maria-baouardy",
+        "note": "Fürsprecherin / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-neugeborenes-augusta-2009",
+    "approxDate": "2009-04",
+    "countryCode": "IT",
+    "location": {
+      "latitude": 37.24065,
+      "longitude": 15.22121,
+      "precision": "region"
+    },
+    "locationNote": "Geburtsort des Kindes; behandelt wurde es in Catania und Taormina. Punkt: Augusta (GeoNames, cities.json 1.1.67)",
+    "title": {
+      "de": "Neugeborenes mit schwerem Herzfehler wird gesund (Heiligsprechung von Mariam Baouardy)",
+      "en": "A newborn with a severe heart defect recovers (canonisation of Mariam Baouardy)"
+    },
+    "summary": {
+      "de": "Ein am 17. April 2009 in Augusta (Sizilien) geborenes Kind kam mit einem schweren angeborenen Fehler der Lungenvenen zur Welt und wurde in Catania und Taormina behandelt. Es wurde gesund; 2014 hielt die Ärztekommission den Verlauf für unerklärlich. 2014 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "A child born in Augusta (Sicily) on 17 April 2009 had a severe congenital defect of the pulmonary veins and was treated in Catania and Taormina. The child recovered; in 2014 the medical board found the outcome unexplained. In 2014 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Augusta (Sizilien, Italien)",
+      "en": "Augusta (Sicily, Italy)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-maria-di-gesu-crocifisso-baouardy",
+        "locus": "Miracolo",
+        "excerpt": "ritorno venoso polmonare anomalo totale sottodiaframmatico ostruito",
+        "excerptTranslation": {
+          "de": "totale, unterhalb des Zwerchfells verlaufende, verengte Fehleinmündung der Lungenvenen",
+          "en": "obstructed infradiaphragmatic total anomalous pulmonary venous return"
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "il miracolo, attribuito all'intercessione della Beata Maria di Gesù Crocifisso (al secolo: Maria Baouardy)",
+        "decidedOn": "2014-12-06",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im Dezember 2014 ein Dekret des Vatikans: Die Heilung des Neugeborenen aus Augusta gilt als Wunder auf die Fürsprache von Mariam Baouardy. Dieses Wunder war der Weg zu ihrer Heiligsprechung.",
+          "en": "Pope Francis approved a Vatican decree in December 2014: the healing of the newborn from Augusta is recognised as a miracle through the intercession of Mariam Baouardy. This miracle opened the way to her canonisation."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "holysee-press-2014-12-06",
+          "locus": "Promulgazione di Decreti",
+          "excerpt": "il miracolo, attribuito all'intercessione della Beata Maria di Gesù Crocifisso (al secolo: Maria Baouardy)",
+          "excerptTranslation": {
+            "de": "das Wunder, zugeschrieben der Fürsprache der seligen Maria von Jesus dem Gekreuzigten (bürgerlich: Mariam Baouardy)",
+            "en": "the miracle attributed to the intercession of Blessed Mary of Jesus Crucified (born Mariam Baouardy)"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "maria-baouardy",
         "note": "Fürsprecherin / intercessor"
       }
     ]
