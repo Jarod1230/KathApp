@@ -1122,5 +1122,140 @@
         }
       }
     ]
+  },
+  {
+    "key": "maria-cristina-brando",
+    "deathYear": 1906,
+    "name": {
+      "de": "Hl. Maria Cristina Brando",
+      "en": "St Maria Cristina Brando"
+    },
+    "shortBio": {
+      "de": "Ordensgründerin (geboren als Adelaide Brando) der Schwestern Sühneopfer Jesu im Allerheiligsten Sakrament, geboren am 1. Mai 1856 in Neapel, gestorben am 20. Januar 1906 in Casoria. 2003 seliggesprochen; 2014 erkannte Papst Franziskus ein zweites Wunder an; am 17. Mai 2015 wurde sie heiliggesprochen.",
+      "en": "Foundress (born Adelaide Brando) of the Sisters Expiatory Victims of Jesus in the Blessed Sacrament, born in Naples on 1 May 1856, died in Casoria on 20 January 1906. Beatified in 2003; in 2014 Pope Francis recognised a second miracle; she was canonised on 17 May 2015."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-2014-09-17",
+        "locus": "Promulgazione di Decreti"
+      },
+      {
+        "source": "causesanti-maria-cristina-brando",
+        "locus": "Biografia",
+        "excerpt": "Morì il 20 gennaio 1906",
+        "excerptTranslation": {
+          "de": "Sie starb am 20. Januar 1906",
+          "en": "She died on 20 January 1906"
+        }
+      }
+    ]
+  },
+  {
+    "key": "pio-alberto-del-corona",
+    "deathYear": 1912,
+    "name": {
+      "de": "Sel. Pio Alberto Del Corona",
+      "en": "Bl. Pio Alberto Del Corona"
+    },
+    "shortBio": {
+      "de": "Dominikaner, Bischof von San Miniato und Gründer der Dominikanerinnen vom Heiligen Geist, geboren am 5. Juli 1837 in Livorno, gestorben am 15. August 1912 in Florenz. 2014 erkannte Papst Franziskus ein Wunder auf seine Fürsprache an; am 19. September 2015 wurde er seliggesprochen.",
+      "en": "Dominican, Bishop of San Miniato and founder of the Dominican Sisters of the Holy Spirit, born in Livorno on 5 July 1837, died in Florence on 15 August 1912. In 2014 Pope Francis recognised a miracle attributed to his intercession; he was beatified on 19 September 2015."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-2014-09-17",
+        "locus": "Promulgazione di Decreti"
+      },
+      {
+        "source": "causesanti-pio-alberto-del-corona",
+        "locus": "Biografia",
+        "excerpt": "nacque a Livorno, in Toscana, il 5 luglio 1837.",
+        "excerptTranslation": {
+          "de": "wurde am 5. Juli 1837 in Livorno in der Toskana geboren.",
+          "en": "was born in Livorno, Tuscany, on 5 July 1837."
+        }
+      }
+    ]
+  },
+  {
+    "key": "marie-elisabeth-turgeon",
+    "deathYear": 1881,
+    "name": {
+      "de": "Sel. Marie-Élisabeth Turgeon",
+      "en": "Bl. Marie-Élisabeth Turgeon"
+    },
+    "shortBio": {
+      "de": "Gründerin der Schwestern Unserer Lieben Frau vom Heiligen Rosenkranz in Rimouski (Kanada), geboren am 7. Februar 1840 in Beaumont, gestorben am 17. August 1881 in Rimouski. 2014 erkannte Papst Franziskus ein Wunder auf ihre Fürsprache an; am 26. April 2015 wurde sie seliggesprochen.",
+      "en": "Foundress of the Sisters of Our Lady of the Holy Rosary in Rimouski (Canada), born in Beaumont on 7 February 1840, died in Rimouski on 17 August 1881. In 2014 Pope Francis recognised a miracle attributed to her intercession; she was beatified on 26 April 2015."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-2014-09-17",
+        "locus": "Promulgazione di Decreti"
+      }
+    ]
+  },
+  {
+    "key": "jeanne-emilie-de-villeneuve",
+    "deathYear": 1854,
+    "name": {
+      "de": "Hl. Jeanne-Émilie de Villeneuve",
+      "en": "St Jeanne-Émilie de Villeneuve"
+    },
+    "shortBio": {
+      "de": "Gründerin der Schwestern von der Unbefleckten Empfängnis von Castres, geboren am 9. März 1811 in Toulouse, gestorben am 2. Oktober 1854 in Castres. Nach ihrer Seligsprechung erkannte Papst Franziskus 2014 ein zweites Wunder an; am 17. Mai 2015 wurde sie heiliggesprochen.",
+      "en": "Foundress of the Sisters of the Immaculate Conception of Castres, born in Toulouse on 9 March 1811, died in Castres on 2 October 1854. After her beatification, Pope Francis recognised a second miracle in 2014; she was canonised on 17 May 2015."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-2014-12-06",
+        "locus": "Promulgazione di Decreti"
+      },
+      {
+        "source": "causesanti-jeanne-emilie-de-villeneuve",
+        "locus": "Biografia",
+        "excerpt": "nacque in Francia, a Tolosa, il 9 marzo 1811.",
+        "excerptTranslation": {
+          "de": "wurde am 9. März 1811 in Toulouse in Frankreich geboren.",
+          "en": "was born in Toulouse, France, on 9 March 1811."
+        }
+      }
+    ]
+  },
+  {
+    "key": "marie-alphonsine-danil-ghattas",
+    "deathYear": 1927,
+    "name": {
+      "de": "Hl. Marie-Alphonsine Danil Ghattas",
+      "en": "St Marie-Alphonsine Danil Ghattas"
+    },
+    "shortBio": {
+      "de": "Palästinensische Ordensfrau und Gründerin der Rosenkranzschwestern von Jerusalem, geboren am 4. Oktober 1843 in Jerusalem, gestorben am 25. März 1927 in Ain Karem. Nach ihrer Seligsprechung erkannte Papst Franziskus 2014 ein zweites Wunder an; am 17. Mai 2015 wurde sie heiliggesprochen.",
+      "en": "Palestinian religious sister and foundress of the Rosary Sisters of Jerusalem, born in Jerusalem on 4 October 1843, died in Ain Karem on 25 March 1927. After her beatification, Pope Francis recognised a second miracle in 2014; she was canonised on 17 May 2015."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-2014-12-06",
+        "locus": "Promulgazione di Decreti"
+      }
+    ]
+  },
+  {
+    "key": "maria-baouardy",
+    "deathYear": 1878,
+    "name": {
+      "de": "Hl. Maria von Jesus dem Gekreuzigten (Mariam Baouardy)",
+      "en": "St Mary of Jesus Crucified (Mariam Baouardy)"
+    },
+    "shortBio": {
+      "de": "Unbeschuhte Karmelitin aus Galiläa, geboren am 5. Januar 1846 in Abellin bei Nazareth, gestorben am 26. August 1878 im Karmel von Bethlehem. 1983 seliggesprochen; 2014 erkannte Papst Franziskus ein zweites Wunder an; am 17. Mai 2015 wurde sie heiliggesprochen.",
+      "en": "Discalced Carmelite nun from Galilee, born in Abellin near Nazareth on 5 January 1846, died in the Carmel of Bethlehem on 26 August 1878. Beatified in 1983; in 2014 Pope Francis recognised a second miracle; she was canonised on 17 May 2015."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-2014-12-06",
+        "locus": "Promulgazione di Decreti"
+      }
+    ]
   }
 ]

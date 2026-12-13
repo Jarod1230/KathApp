@@ -1773,5 +1773,125 @@
       "de": "Italienische Seite des Dikasteriums mit Lebenslauf und dem Wunder für die Seligsprechung (Taufwasser in Nipepe, Mosambik, 1989).",
       "en": "Italian page of the Dicastery with a biography and the miracle for the beatification (baptismal water in Nipepe, Mozambique, 1989)."
     }
+  },
+  {
+    "key": "holysee-press-2014-09-17",
+    "language": "it",
+    "author": "Sala Stampa della Santa Sede",
+    "year": 2014,
+    "url": "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2014/09/17/0640/01431.html",
+    "title": {
+      "de": "Presseamt des Heiligen Stuhls, 17.09.2014: Promulgation von Dekreten der Kongregation für die Selig- und Heiligsprechungsprozesse",
+      "en": "Holy See Press Office, 17 September 2014: Promulgation of the Decrees of the Congregation for the Causes of Saints"
+    },
+    "notes": {
+      "de": "Tagesbulletin (italienisch) mit den Dekreten über Wunder auf die Fürsprache von Maria Cristina Brando, Pio Alberto Del Corona und Marie-Élisabeth Turgeon, samt Lebensdaten.",
+      "en": "Daily bulletin (Italian) with the decrees on miracles attributed to the intercession of Maria Cristina Brando, Pio Alberto Del Corona and Marie-Élisabeth Turgeon, with their dates."
+    }
+  },
+  {
+    "key": "holysee-press-2014-12-06",
+    "language": "it",
+    "author": "Sala Stampa della Santa Sede",
+    "year": 2014,
+    "url": "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2014/12/07/0931/02006.html",
+    "title": {
+      "de": "Presseamt des Heiligen Stuhls, 07.12.2014 (Audienz vom 6. Dezember): Promulgation von Dekreten der Kongregation für die Selig- und Heiligsprechungsprozesse",
+      "en": "Holy See Press Office, 7 December 2014 (audience of 6 December): Promulgation of the Decrees of the Congregation for the Causes of Saints"
+    },
+    "notes": {
+      "de": "Tagesbulletin (italienisch) mit den Dekreten über Wunder auf die Fürsprache von Jeanne-Émilie de Villeneuve, Marie-Alphonsine Danil Ghattas und Maria von Jesus dem Gekreuzigten (Mariam Baouardy), samt Lebensdaten.",
+      "en": "Daily bulletin (Italian) with the decrees on miracles attributed to the intercession of Jeanne-Émilie de Villeneuve, Marie-Alphonsine Danil Ghattas and Mary of Jesus Crucified (Mariam Baouardy), with their dates."
+    }
+  },
+  {
+    "key": "catholicregister-2014-turgeon",
+    "language": "en",
+    "author": "The Catholic Register",
+    "year": 2014,
+    "url": "https://catholicregister.org/item/18848-sr-turgeon-one-step-closer-to-sainthood",
+    "title": {
+      "de": "The Catholic Register, 2014: Schwester Turgeon einen Schritt näher an der Heiligsprechung",
+      "en": "The Catholic Register, 2014: Sr Turgeon one step closer to sainthood"
+    },
+    "notes": {
+      "de": "Kanadische katholische Wochenzeitung; Bericht über das Wunder (Heilung von Michel Boucher) nach dem Dekret von 2014.",
+      "en": "Canadian Catholic weekly; report on the miracle (healing of Michel Boucher) after the 2014 decree."
+    }
+  },
+  {
+    "key": "causesanti-maria-cristina-brando",
+    "language": "it",
+    "author": "Dicastero delle Cause dei Santi",
+    "year": 2015,
+    "url": "https://www.causesanti.va/it/santi-e-beati/maria-cristina-brando.html",
+    "title": {
+      "de": "Dikasterium für die Selig- und Heiligsprechungsprozesse: Maria Cristina Brando",
+      "en": "Dicastery for the Causes of Saints: Maria Cristina Brando"
+    },
+    "notes": {
+      "de": "Italienische Seite des Dikasteriums mit Lebenslauf und den Wundern für Selig- und Heiligsprechung (Schwangerschaft in Neapel).",
+      "en": "Italian page of the Dicastery with a biography and the miracles for beatification and canonisation (a pregnancy in Naples)."
+    }
+  },
+  {
+    "key": "causesanti-pio-alberto-del-corona",
+    "language": "it",
+    "author": "Dicastero delle Cause dei Santi",
+    "year": 2015,
+    "url": "https://www.causesanti.va/it/santi-e-beati/pio-alberto-del-corona.html",
+    "title": {
+      "de": "Dikasterium für die Selig- und Heiligsprechungsprozesse: Pio Alberto Del Corona",
+      "en": "Dicastery for the Causes of Saints: Pio Alberto Del Corona"
+    },
+    "notes": {
+      "de": "Italienische Seite des Dikasteriums mit Lebenslauf und dem Wunder für die Seligsprechung (Heilung einer Ordensschwester in Livorno, 1926).",
+      "en": "Italian page of the Dicastery with a biography and the miracle for the beatification (healing of a religious sister in Livorno, 1926)."
+    }
+  },
+  {
+    "key": "causesanti-jeanne-emilie-de-villeneuve",
+    "language": "it",
+    "author": "Dicastero delle Cause dei Santi",
+    "year": 2015,
+    "url": "https://www.causesanti.va/it/santi-e-beati/jeanne-emilie-de-villeneuve.html",
+    "title": {
+      "de": "Dikasterium für die Selig- und Heiligsprechungsprozesse: Jeanne-Émilie de Villeneuve",
+      "en": "Dicastery for the Causes of Saints: Jeanne-Émilie de Villeneuve"
+    },
+    "notes": {
+      "de": "Italienische Seite des Dikasteriums mit Lebenslauf und den Wundern für Selig- und Heiligsprechung (Barcelona 1995, Petrolina).",
+      "en": "Italian page of the Dicastery with a biography and the miracles for beatification and canonisation (Barcelona 1995, Petrolina)."
+    }
+  },
+  {
+    "key": "causesanti-marie-alphonsine-danil-ghattas",
+    "language": "it",
+    "author": "Dicastero delle Cause dei Santi",
+    "year": 2015,
+    "url": "https://www.causesanti.va/it/santi-e-beati/marie-alphonsine-danil-ghattas.html",
+    "title": {
+      "de": "Dikasterium für die Selig- und Heiligsprechungsprozesse: Marie-Alphonsine Danil Ghattas",
+      "en": "Dicastery for the Causes of Saints: Marie-Alphonsine Danil Ghattas"
+    },
+    "notes": {
+      "de": "Italienische Seite des Dikasteriums mit Lebenslauf und den Wundern für Selig- und Heiligsprechung.",
+      "en": "Italian page of the Dicastery with a biography and the miracles for beatification and canonisation."
+    }
+  },
+  {
+    "key": "causesanti-maria-di-gesu-crocifisso-baouardy",
+    "language": "it",
+    "author": "Dicastero delle Cause dei Santi",
+    "year": 2015,
+    "url": "https://www.causesanti.va/it/santi-e-beati/maria-di-gesu-crocifisso-baouardy.html",
+    "title": {
+      "de": "Dikasterium für die Selig- und Heiligsprechungsprozesse: Maria von Jesus dem Gekreuzigten (Mariam Baouardy)",
+      "en": "Dicastery for the Causes of Saints: Mary of Jesus Crucified (Mariam Baouardy)"
+    },
+    "notes": {
+      "de": "Italienische Seite des Dikasteriums mit Lebenslauf und den Wundern für Selig- und Heiligsprechung (Schefamar 1929, Augusta 2009).",
+      "en": "Italian page of the Dicastery with a biography and the miracles for beatification and canonisation (Shefa-Amr 1929, Augusta 2009)."
+    }
   }
 ]
