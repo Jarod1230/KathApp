@@ -1982,5 +1982,275 @@
         }
       }
     ]
+  },
+  {
+    "key": "maria-emilia-riquelme-y-zayas",
+    "deathYear": 1940,
+    "name": {
+      "de": "Sel. María Emilia Riquelme y Zayas",
+      "en": "Bl. María Emilia Riquelme y Zayas"
+    },
+    "shortBio": {
+      "de": "Gründerin der Missionsschwestern vom Allerheiligsten Sakrament und der Unbefleckten Maria, geboren am 5. August 1847 in Granada, gestorben am 10. Dezember 1940 in Granada. 2019 erkannte Papst Franziskus ein Wunder auf ihre Fürsprache an; am 9. November 2019 wurde sie seliggesprochen.",
+      "en": "Foundress of the Missionary Sisters of the Most Blessed Sacrament and Mary Immaculate, born in Granada on 5 August 1847, died in Granada on 10 December 1940. In 2019 Pope Francis recognised a miracle attributed to her intercession; she was beatified on 9 November 2019."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-en-2019-03-19",
+        "locus": "Miracles"
+      },
+      {
+        "source": "causesanti-maria-emilia-riquelme-y-zayas",
+        "locus": "Biografia",
+        "excerpt": "nacque a Granada il 5 agosto 1847",
+        "excerptTranslation": {
+          "de": "wurde am 5. August 1847 in Granada geboren",
+          "en": "was born in Granada on 5 August 1847"
+        }
+      }
+    ]
+  },
+  {
+    "key": "donizetti-tavares-de-lima",
+    "deathYear": 1961,
+    "name": {
+      "de": "Sel. Donizetti Tavares de Lima",
+      "en": "Bl. Donizetti Tavares de Lima"
+    },
+    "shortBio": {
+      "de": "Brasilianischer Diözesanpriester, geboren am 3. Januar 1882 in Cássia (Minas Gerais), gestorben am 16. Juni 1961 in Tambaú. 2019 erkannte Papst Franziskus ein Wunder auf seine Fürsprache an; am 23. November 2019 wurde er seliggesprochen.",
+      "en": "Brazilian diocesan priest, born in Cássia (Minas Gerais) on 3 January 1882, died in Tambaú on 16 June 1961. In 2019 Pope Francis recognised a miracle attributed to his intercession; he was beatified on 23 November 2019."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-en-2019-04-06",
+        "locus": "Miracles"
+      },
+      {
+        "source": "causesanti-donizetti-tavares-de-lima",
+        "locus": "Biografia",
+        "excerpt": "nacque a Cássia (Minas Gerais, Brasile) il 3 gennaio 1882.",
+        "excerptTranslation": {
+          "de": "wurde am 3. Januar 1882 in Cássia (Minas Gerais, Brasilien) geboren.",
+          "en": "was born in Cássia (Minas Gerais, Brazil) on 3 January 1882."
+        }
+      }
+    ]
+  },
+  {
+    "key": "lucia-ripamonti",
+    "deathYear": 1954,
+    "name": {
+      "de": "Sel. Lucia von der Unbefleckten (Maria Ripamonti)",
+      "en": "Bl. Lucia of the Immaculate (Maria Ripamonti)"
+    },
+    "shortBio": {
+      "de": "Ordensfrau der Mägde der Liebe (Ancelle della Carità), geboren am 26. Mai 1909 in Acquate (Lecco), gestorben am 4. Juli 1954 in Brescia. 2019 erkannte Papst Franziskus ein Wunder auf ihre Fürsprache an; am 23. Oktober 2021 wurde sie in Brescia seliggesprochen.",
+      "en": "Religious sister of the Handmaids of Charity (Ancelle della Carità), born in Acquate (Lecco) on 26 May 1909, died in Brescia on 4 July 1954. In 2019 Pope Francis recognised a miracle attributed to her intercession; she was beatified in Brescia on 23 October 2021."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-2019-05-14",
+        "locus": "Miracles"
+      },
+      {
+        "source": "causesanti-lucia-dell-immacolata",
+        "locus": "Biografia",
+        "excerpt": "nacque ad Acquate (Lecco, Italia) il 26 maggio 1909.",
+        "excerptTranslation": {
+          "de": "wurde am 26. Mai 1909 in Acquate (Lecco, Italien) geboren.",
+          "en": "was born in Acquate (Lecco, Italy) on 26 May 1909."
+        }
+      }
+    ]
+  },
+  {
+    "key": "stefan-wyszynski",
+    "deathYear": 1981,
+    "name": {
+      "de": "Sel. Stefan Wyszyński",
+      "en": "Bl. Stefan Wyszyński"
+    },
+    "shortBio": {
+      "de": "Polnischer Kardinal, Erzbischof von Gnesen und Warschau, geboren am 3. August 1901 in Zuzela, gestorben am 28. Mai 1981 in Warschau. 2019 erkannte Papst Franziskus ein Wunder auf seine Fürsprache an; am 12. September 2021 wurde er seliggesprochen.",
+      "en": "Polish cardinal, Archbishop of Gniezno and Warsaw, born in Zuzela on 3 August 1901, died in Warsaw on 28 May 1981. In 2019 Pope Francis recognised a miracle attributed to his intercession; he was beatified on 12 September 2021."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-en-2019-10-02",
+        "locus": "Miracles"
+      },
+      {
+        "source": "causesanti-stefan-wyszynski",
+        "locus": "Biografia",
+        "excerpt": "Morì il 28 maggio 1981 a Varsavia (Polonia).",
+        "excerptTranslation": {
+          "de": "Er starb am 28. Mai 1981 in Warschau (Polen).",
+          "en": "He died in Warsaw (Poland) on 28 May 1981."
+        }
+      }
+    ]
+  },
+  {
+    "key": "francesco-mottola",
+    "deathYear": 1969,
+    "name": {
+      "de": "Sel. Francesco Mottola",
+      "en": "Bl. Francesco Mottola"
+    },
+    "shortBio": {
+      "de": "Diözesanpriester und Gründer des Säkularinstituts der Oblaten vom Heiligsten Herzen, geboren am 3. Januar 1901 in Tropea, gestorben am 29. Juni 1969 in Tropea. 2019 erkannte Papst Franziskus ein Wunder auf seine Fürsprache an; am 10. Oktober 2021 wurde er seliggesprochen.",
+      "en": "Diocesan priest and founder of the Secular Institute of the Oblates of the Sacred Heart, born in Tropea on 3 January 1901, died in Tropea on 29 June 1969. In 2019 Pope Francis recognised a miracle attributed to his intercession; he was beatified on 10 October 2021."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-en-2019-10-02",
+        "locus": "Miracles"
+      },
+      {
+        "source": "causesanti-francesco-mottola",
+        "locus": "Biografia",
+        "excerpt": "Nato a Tropea (Catanzaro) il 3 gennaio 1901",
+        "excerptTranslation": {
+          "de": "Geboren am 3. Januar 1901 in Tropea (Catanzaro)",
+          "en": "Born in Tropea (Catanzaro) on 3 January 1901"
+        }
+      }
+    ]
+  },
+  {
+    "key": "sandra-sabattini",
+    "deathYear": 1984,
+    "name": {
+      "de": "Sel. Sandra Sabattini",
+      "en": "Bl. Sandra Sabattini"
+    },
+    "shortBio": {
+      "de": "Junge Laiin aus Italien, geboren am 19. August 1961 in Riccione, gestorben am 2. Mai 1984 in Bologna. 2019 erkannte Papst Franziskus ein Wunder auf ihre Fürsprache an; am 24. Oktober 2021 wurde sie in Rimini seliggesprochen.",
+      "en": "Young Italian laywoman, born in Riccione on 19 August 1961, died in Bologna on 2 May 1984. In 2019 Pope Francis recognised a miracle attributed to her intercession; she was beatified in Rimini on 24 October 2021."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-en-2019-10-02",
+        "locus": "Miracles"
+      },
+      {
+        "source": "causesanti-sandra-sabattini",
+        "locus": "Biografia",
+        "excerpt": "nacque il 19 agosto 1961 a Riccione (Italia)",
+        "excerptTranslation": {
+          "de": "wurde am 19. August 1961 in Riccione (Italien) geboren",
+          "en": "was born in Riccione (Italy) on 19 August 1961"
+        }
+      }
+    ]
+  },
+  {
+    "key": "luigi-maria-palazzolo",
+    "deathYear": 1886,
+    "name": {
+      "de": "Hl. Luigi Maria Palazzolo",
+      "en": "St Luigi Maria Palazzolo"
+    },
+    "shortBio": {
+      "de": "Priester und Gründer der Schwestern der Armen (Suore delle Poverelle), geboren am 10. Dezember 1827 in Bergamo, gestorben am 15. Juni 1886 in Bergamo. Am 19. März 1963 seliggesprochen; 2019 erkannte Papst Franziskus ein weiteres Wunder an; am 15. Mai 2022 wurde er heiliggesprochen.",
+      "en": "Priest and founder of the Sisters of the Poor (Suore delle Poverelle), born in Bergamo on 10 December 1827, died in Bergamo on 15 June 1886. Beatified on 19 March 1963; in 2019 Pope Francis recognised a further miracle; he was canonised on 15 May 2022."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-en-2019-11-28",
+        "locus": "Miracles"
+      },
+      {
+        "source": "causesanti-luigi-maria-palazzolo",
+        "locus": "Biografia",
+        "excerpt": "nacque il 10 dicembre 1827 a Bergamo",
+        "excerptTranslation": {
+          "de": "wurde am 10. Dezember 1827 in Bergamo geboren",
+          "en": "was born in Bergamo on 10 December 1827"
+        }
+      }
+    ]
+  },
+  {
+    "key": "olinto-marella",
+    "deathYear": 1969,
+    "name": {
+      "de": "Sel. Olinto Marella",
+      "en": "Bl. Olinto Marella"
+    },
+    "shortBio": {
+      "de": "Diözesanpriester, geboren am 14. Juni 1882 in Pellestrina (Lagune von Venedig), gestorben am 6. September 1969 in San Lazzaro di Savena bei Bologna. 2019 erkannte Papst Franziskus ein Wunder auf seine Fürsprache an; am 4. Oktober 2020 wurde er seliggesprochen.",
+      "en": "Diocesan priest, born in Pellestrina (Venetian lagoon) on 14 June 1882, died in San Lazzaro di Savena near Bologna on 6 September 1969. In 2019 Pope Francis recognised a miracle attributed to his intercession; he was beatified on 4 October 2020."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-en-2019-11-28",
+        "locus": "Miracles"
+      },
+      {
+        "source": "causesanti-olinto-marella",
+        "locus": "Biografia",
+        "excerpt": "Olinto Marella nacque a Pellestrina, piccola isola della laguna veneta, il 14 giugno 1882.",
+        "excerptTranslation": {
+          "de": "Olinto Marella wurde am 14. Juni 1882 in Pellestrina geboren, einer kleinen Insel in der Lagune von Venedig.",
+          "en": "Olinto Marella was born on 14 June 1882 in Pellestrina, a small island in the Venetian lagoon."
+        }
+      }
+    ]
+  },
+  {
+    "key": "giuseppe-ambrosoli",
+    "deathYear": 1987,
+    "name": {
+      "de": "Sel. Giuseppe Ambrosoli",
+      "en": "Bl. Giuseppe Ambrosoli"
+    },
+    "shortBio": {
+      "de": "Priester der Comboni-Missionare vom Herzen Jesu, geboren am 25. Juli 1923 in Ronago bei Como, gestorben am 27. März 1987 in Lira (Uganda). 2019 erkannte Papst Franziskus ein Wunder auf seine Fürsprache an; am 20. November 2022 wurde er seliggesprochen.",
+      "en": "Priest of the Comboni Missionaries of the Heart of Jesus, born in Ronago near Como on 25 July 1923, died in Lira (Uganda) on 27 March 1987. In 2019 Pope Francis recognised a miracle attributed to his intercession; he was beatified on 20 November 2022."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-en-2019-11-28",
+        "locus": "Miracles"
+      },
+      {
+        "source": "causesanti-giuseppe-ambrosoli",
+        "locus": "Biografia",
+        "excerpt": "nacque a Ronago, presso Como il 25 luglio 1923",
+        "excerptTranslation": {
+          "de": "wurde am 25. Juli 1923 in Ronago bei Como geboren",
+          "en": "was born in Ronago near Como on 25 July 1923"
+        }
+      }
+    ]
+  },
+  {
+    "key": "maria-luigia-velotti",
+    "deathYear": 1886,
+    "name": {
+      "de": "Sel. Maria Luigia vom Allerheiligsten Sakrament (Maria Velotti)",
+      "en": "Bl. Maria Luigia of the Blessed Sacrament (Maria Velotti)"
+    },
+    "shortBio": {
+      "de": "Gründerin der Franziskanerinnen Anbeterinnen vom Heiligen Kreuz, geboren am 16. November 1826 in Soccavo (Neapel), gestorben am 3. September 1886 in Casoria. 2019 erkannte Papst Franziskus ein Wunder auf ihre Fürsprache an; am 26. September 2020 wurde sie in Neapel seliggesprochen.",
+      "en": "Foundress of the Franciscan Adorers of the Holy Cross, born in Soccavo (Naples) on 16 November 1826, died in Casoria on 3 September 1886. In 2019 Pope Francis recognised a miracle attributed to her intercession; she was beatified in Naples on 26 September 2020."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-en-2019-12-11",
+        "locus": "Miracles"
+      },
+      {
+        "source": "causesanti-maria-luigia-del-santissimo-sacramento",
+        "locus": "Biografia",
+        "excerpt": "nacque il 16 novembre 1826 nel quartiere di Napoli che viene chiamato “Soccavo”",
+        "excerptTranslation": {
+          "de": "wurde am 16. November 1826 im Neapler Stadtteil „Soccavo“ geboren",
+          "en": "was born on 16 November 1826 in the district of Naples called “Soccavo”"
+        }
+      }
+    ]
   }
 ]

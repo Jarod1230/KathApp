@@ -1320,8 +1320,8 @@
       "en": "Holy See Press Office, 14 May 2019: Promulgation of the Decrees of the Congregation for the Causes of Saints"
     },
     "notes": {
-      "de": "Tagesbulletin vom 14.05.2019 mit dem Dekret über das Wunder auf die Fürsprache von Dulce Lopes Pontes (Irmã Dulce), samt Lebensdaten.",
-      "en": "Daily bulletin of 14 May 2019 with the decree on the miracle attributed to the intercession of Dulce Lopes Pontes (Sister Dulce), including her dates."
+      "de": "Tagesbulletin vom 14.05.2019 mit den Dekreten über Wunder auf die Fürsprache von Dulce Lopes Pontes (Irmã Dulce) und Lucia von der Unbefleckten (Maria Ripamonti), samt Lebensdaten.",
+      "en": "Daily bulletin of 14 May 2019 with the decrees on miracles attributed to the intercession of Dulce Lopes Pontes (Sister Dulce) and Lucia of the Immaculate (Maria Ripamonti), including their dates."
     }
   },
   {
@@ -2567,6 +2567,231 @@
     "notes": {
       "de": "Italienische Seite des Dikasteriums mit Lebenslauf und dem Wunder für die Seligsprechung (Genua, 1986).",
       "en": "Italian page of the Dicastery with a biography and the miracle for the beatification (Genoa, 1986)."
+    }
+  },
+  {
+    "key": "holysee-press-en-2019-03-19",
+    "language": "en",
+    "author": "Holy See Press Office",
+    "year": 2019,
+    "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2019/03/19/190319c.html",
+    "title": {
+      "de": "Presseamt des Heiligen Stuhls, 19.03.2019: Dekrete der Kongregation für die Selig- und Heiligsprechungsprozesse",
+      "en": "Holy See Press Office, 19 March 2019: Promulgation of Decrees of the Congregation for the Causes of Saints"
+    },
+    "notes": {
+      "de": "Tagesbulletin (englisch) mit dem Dekret über ein Wunder auf die Fürsprache von María Emilia Riquelme y Zayas.",
+      "en": "Daily bulletin (English) with the decree on a miracle attributed to the intercession of María Emilia Riquelme y Zayas."
+    }
+  },
+  {
+    "key": "holysee-press-en-2019-04-06",
+    "language": "en",
+    "author": "Holy See Press Office",
+    "year": 2019,
+    "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2019/04/08/190408a.html",
+    "title": {
+      "de": "Presseamt des Heiligen Stuhls, 08.04.2019 (Audienz vom 6. April): Dekrete der Kongregation für die Selig- und Heiligsprechungsprozesse",
+      "en": "Holy See Press Office, 8 April 2019 (audience of 6 April): Promulgation of Decrees of the Congregation for the Causes of Saints"
+    },
+    "notes": {
+      "de": "Tagesbulletin (englisch) mit dem Dekret über ein Wunder auf die Fürsprache von Donizetti Tavares de Lima.",
+      "en": "Daily bulletin (English) with the decree on a miracle attributed to the intercession of Donizetti Tavares de Lima."
+    }
+  },
+  {
+    "key": "holysee-press-en-2019-10-02",
+    "language": "en",
+    "author": "Holy See Press Office",
+    "year": 2019,
+    "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2019/10/03/191003a.html",
+    "title": {
+      "de": "Presseamt des Heiligen Stuhls, 03.10.2019 (Audienz vom 2. Oktober): Dekrete der Kongregation für die Selig- und Heiligsprechungsprozesse",
+      "en": "Holy See Press Office, 3 October 2019 (audience of 2 October): Promulgation of Decrees of the Congregation for the Causes of Saints"
+    },
+    "notes": {
+      "de": "Tagesbulletin (englisch) mit dem Dekret über ein Wunder auf die Fürsprache von Stefan Wyszyński, Francesco Mottola und Sandra Sabattini.",
+      "en": "Daily bulletin (English) with the decree on a miracle attributed to the intercession of Stefan Wyszyński, Francesco Mottola and Sandra Sabattini."
+    }
+  },
+  {
+    "key": "holysee-press-en-2019-11-28",
+    "language": "en",
+    "author": "Holy See Press Office",
+    "year": 2019,
+    "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2019/11/29/191129a.html",
+    "title": {
+      "de": "Presseamt des Heiligen Stuhls, 29.11.2019 (Audienz vom 28. November): Dekrete der Kongregation für die Selig- und Heiligsprechungsprozesse",
+      "en": "Holy See Press Office, 29 November 2019 (audience of 28 November): Promulgation of Decrees of the Congregation for the Causes of Saints"
+    },
+    "notes": {
+      "de": "Tagesbulletin (englisch) mit dem Dekret über ein Wunder auf die Fürsprache von Luigi Maria Palazzolo, Olinto Marella und Giuseppe Ambrosoli.",
+      "en": "Daily bulletin (English) with the decree on a miracle attributed to the intercession of Luigi Maria Palazzolo, Olinto Marella and Giuseppe Ambrosoli."
+    }
+  },
+  {
+    "key": "holysee-press-en-2019-12-11",
+    "language": "en",
+    "author": "Holy See Press Office",
+    "year": 2019,
+    "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2019/12/12/191212a.html",
+    "title": {
+      "de": "Presseamt des Heiligen Stuhls, 12.12.2019 (Audienz vom 11. Dezember): Dekrete der Kongregation für die Selig- und Heiligsprechungsprozesse",
+      "en": "Holy See Press Office, 12 December 2019 (audience of 11 December): Promulgation of decrees of the Congregation for the Causes of Saints"
+    },
+    "notes": {
+      "de": "Tagesbulletin (englisch) mit dem Dekret über ein Wunder auf die Fürsprache von Maria Luigia vom Allerheiligsten Sakrament (Maria Velotti).",
+      "en": "Daily bulletin (English) with the decree on a miracle attributed to the intercession of Maria Luigia of the Blessed Sacrament (Maria Velotti)."
+    }
+  },
+  {
+    "key": "causesanti-maria-emilia-riquelme-y-zayas",
+    "language": "it",
+    "author": "Dicastero delle Cause dei Santi",
+    "year": 2019,
+    "url": "https://www.causesanti.va/it/santi-e-beati/maria-emilia-riquelme-y-zayas.html",
+    "title": {
+      "de": "Dikasterium für die Selig- und Heiligsprechungsprozesse: María Emilia Riquelme y Zayas",
+      "en": "Dicastery for the Causes of Saints: María Emilia Riquelme y Zayas"
+    },
+    "notes": {
+      "de": "Italienische Seite des Dikasteriums mit Lebenslauf und dem Wunder für die Seligsprechung (Medellín, 2003).",
+      "en": "Italian page of the Dicastery with a biography and the miracle for the beatification (Medellín, 2003)."
+    }
+  },
+  {
+    "key": "causesanti-donizetti-tavares-de-lima",
+    "language": "it",
+    "author": "Dicastero delle Cause dei Santi",
+    "year": 2019,
+    "url": "https://www.causesanti.va/it/santi-e-beati/donizetti-tavares-de-lima.html",
+    "title": {
+      "de": "Dikasterium für die Selig- und Heiligsprechungsprozesse: Donizetti Tavares de Lima",
+      "en": "Dicastery for the Causes of Saints: Donizetti Tavares de Lima"
+    },
+    "notes": {
+      "de": "Italienische Seite des Dikasteriums mit Lebenslauf und dem Wunder für die Seligsprechung (2006).",
+      "en": "Italian page of the Dicastery with a biography and the miracle for the beatification (2006)."
+    }
+  },
+  {
+    "key": "causesanti-lucia-dell-immacolata",
+    "language": "it",
+    "author": "Dicastero delle Cause dei Santi",
+    "year": 2021,
+    "url": "https://www.causesanti.va/it/santi-e-beati/lucia-dell-immacolata.html",
+    "title": {
+      "de": "Dikasterium für die Selig- und Heiligsprechungsprozesse: Lucia von der Unbefleckten (Maria Ripamonti)",
+      "en": "Dicastery for the Causes of Saints: Lucia of the Immaculate (Maria Ripamonti)"
+    },
+    "notes": {
+      "de": "Italienische Seite des Dikasteriums mit Lebenslauf und dem Wunder für die Seligsprechung (Bozen, 1967).",
+      "en": "Italian page of the Dicastery with a biography and the miracle for the beatification (Bolzano, 1967)."
+    }
+  },
+  {
+    "key": "causesanti-stefan-wyszynski",
+    "language": "it",
+    "author": "Dicastero delle Cause dei Santi",
+    "year": 2021,
+    "url": "https://www.causesanti.va/it/santi-e-beati/stefan-wyszynski.html",
+    "title": {
+      "de": "Dikasterium für die Selig- und Heiligsprechungsprozesse: Stefan Wyszyński",
+      "en": "Dicastery for the Causes of Saints: Stefan Wyszyński"
+    },
+    "notes": {
+      "de": "Italienische Seite des Dikasteriums mit Lebenslauf und dem Wunder für die Seligsprechung (Stettin, 1989).",
+      "en": "Italian page of the Dicastery with a biography and the miracle for the beatification (Szczecin, 1989)."
+    }
+  },
+  {
+    "key": "causesanti-francesco-mottola",
+    "language": "it",
+    "author": "Dicastero delle Cause dei Santi",
+    "year": 2021,
+    "url": "https://www.causesanti.va/it/santi-e-beati/francesco-mottola.html",
+    "title": {
+      "de": "Dikasterium für die Selig- und Heiligsprechungsprozesse: Francesco Mottola",
+      "en": "Dicastery for the Causes of Saints: Francesco Mottola"
+    },
+    "notes": {
+      "de": "Italienische Seite des Dikasteriums mit Lebenslauf und dem Wunder für die Seligsprechung (Tropea, 2010).",
+      "en": "Italian page of the Dicastery with a biography and the miracle for the beatification (Tropea, 2010)."
+    }
+  },
+  {
+    "key": "causesanti-sandra-sabattini",
+    "language": "it",
+    "author": "Dicastero delle Cause dei Santi",
+    "year": 2021,
+    "url": "https://www.causesanti.va/it/santi-e-beati/sandra-sabattini.html",
+    "title": {
+      "de": "Dikasterium für die Selig- und Heiligsprechungsprozesse: Sandra Sabattini",
+      "en": "Dicastery for the Causes of Saints: Sandra Sabattini"
+    },
+    "notes": {
+      "de": "Italienische Seite des Dikasteriums mit Lebenslauf und dem Wunder für die Seligsprechung (Rimini, 2007).",
+      "en": "Italian page of the Dicastery with a biography and the miracle for the beatification (Rimini, 2007)."
+    }
+  },
+  {
+    "key": "causesanti-luigi-maria-palazzolo",
+    "language": "it",
+    "author": "Dicastero delle Cause dei Santi",
+    "year": 2022,
+    "url": "https://www.causesanti.va/it/santi-e-beati/luigi-maria-palazzolo.html",
+    "title": {
+      "de": "Dikasterium für die Selig- und Heiligsprechungsprozesse: Luigi Maria Palazzolo",
+      "en": "Dicastery for the Causes of Saints: Luigi Maria Palazzolo"
+    },
+    "notes": {
+      "de": "Italienische Seite des Dikasteriums mit Lebenslauf und dem Wunder für die Heiligsprechung (2016).",
+      "en": "Italian page of the Dicastery with a biography and the miracle for the canonisation (2016)."
+    }
+  },
+  {
+    "key": "causesanti-olinto-marella",
+    "language": "it",
+    "author": "Dicastero delle Cause dei Santi",
+    "year": 2020,
+    "url": "https://www.causesanti.va/it/santi-e-beati/olinto-marella.html",
+    "title": {
+      "de": "Dikasterium für die Selig- und Heiligsprechungsprozesse: Olinto Marella",
+      "en": "Dicastery for the Causes of Saints: Olinto Marella"
+    },
+    "notes": {
+      "de": "Italienische Seite des Dikasteriums mit Lebenslauf und dem Wunder für die Seligsprechung (Bologna, 1985).",
+      "en": "Italian page of the Dicastery with a biography and the miracle for the beatification (Bologna, 1985)."
+    }
+  },
+  {
+    "key": "causesanti-giuseppe-ambrosoli",
+    "language": "it",
+    "author": "Dicastero delle Cause dei Santi",
+    "year": 2022,
+    "url": "https://www.causesanti.va/it/santi-e-beati/giuseppe-ambrosoli.html",
+    "title": {
+      "de": "Dikasterium für die Selig- und Heiligsprechungsprozesse: Giuseppe Ambrosoli",
+      "en": "Dicastery for the Causes of Saints: Giuseppe Ambrosoli"
+    },
+    "notes": {
+      "de": "Italienische Seite des Dikasteriums mit Lebenslauf und dem Wunder für die Seligsprechung (Matany, Uganda, 2008).",
+      "en": "Italian page of the Dicastery with a biography and the miracle for the beatification (Matany, Uganda, 2008)."
+    }
+  },
+  {
+    "key": "causesanti-maria-luigia-del-santissimo-sacramento",
+    "language": "it",
+    "author": "Dicastero delle Cause dei Santi",
+    "year": 2020,
+    "url": "https://www.causesanti.va/it/santi-e-beati/maria-luigia-del-santissimo-sacramento.html",
+    "title": {
+      "de": "Dikasterium für die Selig- und Heiligsprechungsprozesse: Maria Luigia vom Allerheiligsten Sakrament (Maria Velotti)",
+      "en": "Dicastery for the Causes of Saints: Maria Luigia of the Blessed Sacrament (Maria Velotti)"
+    },
+    "notes": {
+      "de": "Italienische Seite des Dikasteriums mit Lebenslauf und dem Wunder für die Seligsprechung (Casoria, 1926).",
+      "en": "Italian page of the Dicastery with a biography and the miracle for the beatification (Casoria, 1926)."
     }
   }
 ]
