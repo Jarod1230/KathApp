@@ -1626,5 +1626,131 @@
         }
       }
     ]
+  },
+  {
+    "key": "angelo-da-acri",
+    "deathYear": 1739,
+    "name": {
+      "de": "Hl. Angelo da Acri",
+      "en": "St Angelo of Acri"
+    },
+    "shortBio": {
+      "de": "Kapuzinerpriester (geboren als Luca Antonio Falcone), geboren am 19. Oktober 1669 in Acri (Cosenza), gestorben am 30. Oktober 1739 in Acri. 1825 billigte Papst Leo XII. Wunder für seine Seligsprechung; 2017 erkannte Papst Franziskus ein weiteres an; am 15. Oktober 2017 wurde er heiliggesprochen.",
+      "en": "Capuchin priest (born Luca Antonio Falcone), born in Acri (Cosenza) on 19 October 1669, died in Acri on 30 October 1739. In 1825 Pope Leo XII approved miracles for his beatification; in 2017 Pope Francis recognised a further one; he was canonised on 15 October 2017."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-en-2017-03-23",
+        "locus": "Miracles"
+      },
+      {
+        "source": "causesanti-angelo-da-acri",
+        "locus": "Biografia",
+        "excerpt": "nacque ad Acri (Cosenza) il 19 ottobre 1669",
+        "excerptTranslation": {
+          "de": "wurde am 19. Oktober 1669 in Acri (Cosenza) geboren",
+          "en": "was born in Acri (Cosenza) on 19 October 1669"
+        }
+      }
+    ]
+  },
+  {
+    "key": "solanus-casey",
+    "deathYear": 1957,
+    "name": {
+      "de": "Sel. Solanus Casey",
+      "en": "Bl. Solanus Casey"
+    },
+    "shortBio": {
+      "de": "Kapuziner in den USA (geboren als Bernard Casey), geboren am 25. November 1870 in Prescott (Wisconsin), gestorben am 31. Juli 1957. 2017 erkannte Papst Franziskus ein Wunder auf seine Fürsprache an; am 18. November 2017 wurde er in Detroit seliggesprochen.",
+      "en": "Capuchin friar in the United States (born Bernard Casey), born in Prescott (Wisconsin) on 25 November 1870, died on 31 July 1957. In 2017 Pope Francis recognised a miracle attributed to his intercession; he was beatified in Detroit on 18 November 2017."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-en-2017-05-04",
+        "locus": "Miracles"
+      }
+    ]
+  },
+  {
+    "key": "hanna-chrzanowska",
+    "deathYear": 1973,
+    "name": {
+      "de": "Sel. Hanna Chrzanowska",
+      "en": "Bl. Hanna Chrzanowska"
+    },
+    "shortBio": {
+      "de": "Polnische Krankenschwester und Laiin, geboren am 7. Oktober 1902 in Warschau, gestorben am 29. April 1973 in Krakau. 2017 erkannte Papst Franziskus ein Wunder auf ihre Fürsprache an; am 28. April 2018 wurde sie seliggesprochen.",
+      "en": "Polish nurse and laywoman, born in Warsaw on 7 October 1902, died in Kraków on 29 April 1973. In 2017 Pope Francis recognised a miracle attributed to her intercession; she was beatified on 28 April 2018."
+    },
+    "citations": [
+      {
+        "source": "radiovaticana-2017-07-07-decrees",
+        "locus": "Article"
+      },
+      {
+        "source": "causesanti-hanna-chrzanowska",
+        "locus": "Biografia",
+        "excerpt": "morì a Cracovia (Polonia) il 29 aprile 1973",
+        "excerptTranslation": {
+          "de": "starb am 29. April 1973 in Krakau (Polen)",
+          "en": "died in Kraków (Poland) on 29 April 1973"
+        }
+      }
+    ]
+  },
+  {
+    "key": "john-sullivan",
+    "deathYear": 1933,
+    "name": {
+      "de": "Sel. John Sullivan",
+      "en": "Bl. John Sullivan"
+    },
+    "shortBio": {
+      "de": "Irischer Jesuit, geboren am 8. Mai 1861 in Dublin, gestorben am 19. Februar 1933 in Dublin. 2016 erkannte Papst Franziskus ein Wunder auf seine Fürsprache an; am 13. Mai 2017 wurde er in Dublin seliggesprochen.",
+      "en": "Irish Jesuit, born in Dublin on 8 May 1861, died in Dublin on 19 February 1933. In 2016 Pope Francis recognised a miracle attributed to his intercession; he was beatified in Dublin on 13 May 2017."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-en-2016-04-26",
+        "locus": "Miracles"
+      },
+      {
+        "source": "causesanti-john-sullivan",
+        "locus": "Biografia",
+        "excerpt": "John Sullivan nacque a Dublino l'8 maggio 1861.",
+        "excerptTranslation": {
+          "de": "John Sullivan wurde am 8. Mai 1861 in Dublin geboren.",
+          "en": "John Sullivan was born in Dublin on 8 May 1861."
+        }
+      }
+    ]
+  },
+  {
+    "key": "carmen-rendiles",
+    "deathYear": 1977,
+    "name": {
+      "de": "Hl. Carmen Rendiles",
+      "en": "St Carmen Rendiles"
+    },
+    "shortBio": {
+      "de": "Venezolanische Ordensfrau und Gründerin der Dienerinnen Jesu von Venezuela, geboren am 11. August 1903 in Caracas, gestorben am 9. Mai 1977. Am 16. Juni 2018 in Caracas seliggesprochen; nach einem zweiten anerkannten Wunder am 19. Oktober 2025 heiliggesprochen.",
+      "en": "Venezuelan religious sister and foundress of the Servants of Jesus of Venezuela, born in Caracas on 11 August 1903, died on 9 May 1977. Beatified in Caracas on 16 June 2018; after a second recognised miracle she was canonised on 19 October 2025."
+    },
+    "citations": [
+      {
+        "source": "vaticannews-2017-12-18-decrees",
+        "locus": "Article"
+      },
+      {
+        "source": "causesanti-carmen-rendiles-martinez",
+        "locus": "Biografia",
+        "excerpt": "nacque a Caracas, in Venezuela, l'11 agosto 1903",
+        "excerptTranslation": {
+          "de": "wurde am 11. August 1903 in Caracas in Venezuela geboren",
+          "en": "was born in Caracas, Venezuela, on 11 August 1903"
+        }
+      }
+    ]
   }
 ]

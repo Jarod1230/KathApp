@@ -2238,5 +2238,155 @@
       "de": "Italienische Seite des Dikasteriums mit Lebenslauf und den Wundern für Selig- und Heiligsprechung.",
       "en": "Italian page of the Dicastery with a biography and the miracles for beatification and canonisation."
     }
+  },
+  {
+    "key": "holysee-press-en-2017-03-23",
+    "language": "en",
+    "author": "Holy See Press Office",
+    "year": 2017,
+    "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2017/03/23/170323d.html",
+    "title": {
+      "de": "Presseamt des Heiligen Stuhls, 23.03.2017: Dekrete der Kongregation für die Selig- und Heiligsprechungsprozesse",
+      "en": "Holy See Press Office, 23 March 2017: Promulgation of Decrees of the Congregation for the Causes of Saints"
+    },
+    "notes": {
+      "de": "Tagesbulletin (englisch) mit dem Dekret über ein Wunder auf die Fürsprache von Angelo da Acri (und den Seherkindern von Fátima).",
+      "en": "Daily bulletin (English) with the decree on a miracle attributed to the intercession of Angelo da Acri (and the Fátima children)."
+    }
+  },
+  {
+    "key": "holysee-press-en-2017-05-04",
+    "language": "en",
+    "author": "Holy See Press Office",
+    "year": 2017,
+    "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2017/05/04/170504b.html",
+    "title": {
+      "de": "Presseamt des Heiligen Stuhls, 04.05.2017: Dekrete der Kongregation für die Selig- und Heiligsprechungsprozesse",
+      "en": "Holy See Press Office, 4 May 2017: Promulgation of Decrees of the Congregation for the Causes of Saints"
+    },
+    "notes": {
+      "de": "Tagesbulletin (englisch) mit dem Dekret über ein Wunder auf die Fürsprache von Solanus Casey und weiteren.",
+      "en": "Daily bulletin (English) with the decree on a miracle attributed to the intercession of Solanus Casey and others."
+    }
+  },
+  {
+    "key": "radiovaticana-2017-07-07-decrees",
+    "language": "en",
+    "author": "Radio Vaticana",
+    "year": 2017,
+    "url": "https://www.archivioradiovaticana.va/storico/2017/07/07/pope_francis_approves_decrees_for_miracles,_martyrdom/en-1323750",
+    "title": {
+      "de": "Radio Vatikan, 07.07.2017: Papst Franziskus billigt Dekrete über Wunder und Martyrium",
+      "en": "Vatican Radio, 7 July 2017: Pope Francis approves decrees for miracles, martyrdom"
+    },
+    "notes": {
+      "de": "Meldung mit dem Wunderdekret für Hanna Chrzanowska samt Lebensdaten.",
+      "en": "Report with the miracle decree for Hanna Chrzanowska, with her dates."
+    }
+  },
+  {
+    "key": "vaticannews-2017-12-18-decrees",
+    "language": "en",
+    "author": "Vatican News",
+    "year": 2017,
+    "url": "https://www.vaticannews.va/en/church/news/2017-12/pope-francis-decrees-causes-of-saints-.html",
+    "title": {
+      "de": "Vatican News, Dezember 2017: Papst bringt 27 Kandidaten der Heiligsprechung näher",
+      "en": "Vatican News, December 2017: Pope takes 27 candidates a step closer to sainthood"
+    },
+    "notes": {
+      "de": "Meldung über die Dekrete vom 18. Dezember 2017, u. a. das Wunder auf die Fürsprache von Carmen Rendiles.",
+      "en": "Report on the decrees of 18 December 2017, including the miracle attributed to Carmen Rendiles."
+    }
+  },
+  {
+    "key": "detroitcatholic-2017-medina-zarate",
+    "language": "en",
+    "author": "Detroit Catholic",
+    "year": 2017,
+    "url": "https://detroitcatholic.com/news/the-scales-began-to-fall-woman-recounts-miracle-that-led-to-beatification",
+    "title": {
+      "de": "Detroit Catholic, 2017: „Die Schuppen begannen abzufallen“ – Frau erzählt vom Wunder, das zur Seligsprechung führte",
+      "en": "Detroit Catholic, 2017: \"The scales began to fall\": woman recounts miracle that led to beatification"
+    },
+    "notes": {
+      "de": "Zeitung des Erzbistums Detroit; Bericht von Paula Medina Zarate über ihre Heilung am Grab von Solanus Casey.",
+      "en": "Newspaper of the Archdiocese of Detroit; account by Paula Medina Zarate of her healing at the tomb of Solanus Casey."
+    }
+  },
+  {
+    "key": "causesanti-angelo-da-acri",
+    "language": "it",
+    "author": "Dicastero delle Cause dei Santi",
+    "year": 2017,
+    "url": "https://www.causesanti.va/it/santi-e-beati/angelo-da-acri.html",
+    "title": {
+      "de": "Dikasterium für die Selig- und Heiligsprechungsprozesse: Angelo da Acri",
+      "en": "Dicastery for the Causes of Saints: Angelo da Acri"
+    },
+    "notes": {
+      "de": "Italienische Seite des Dikasteriums mit Lebenslauf und den Wundern für Selig- und Heiligsprechung.",
+      "en": "Italian page of the Dicastery with a biography and the miracles for beatification and canonisation."
+    }
+  },
+  {
+    "key": "causesanti-solanus-casey",
+    "language": "it",
+    "author": "Dicastero delle Cause dei Santi",
+    "year": 2017,
+    "url": "https://www.causesanti.va/it/santi-e-beati/solanus-casey.html",
+    "title": {
+      "de": "Dikasterium für die Selig- und Heiligsprechungsprozesse: Solanus Casey",
+      "en": "Dicastery for the Causes of Saints: Solanus Casey"
+    },
+    "notes": {
+      "de": "Italienische Seite des Dikasteriums mit Lebenslauf und der Seligsprechung in Detroit.",
+      "en": "Italian page of the Dicastery with a biography and the beatification in Detroit."
+    }
+  },
+  {
+    "key": "causesanti-hanna-chrzanowska",
+    "language": "it",
+    "author": "Dicastero delle Cause dei Santi",
+    "year": 2018,
+    "url": "https://www.causesanti.va/it/santi-e-beati/hanna-chrzanowska.html",
+    "title": {
+      "de": "Dikasterium für die Selig- und Heiligsprechungsprozesse: Hanna Chrzanowska",
+      "en": "Dicastery for the Causes of Saints: Hanna Chrzanowska"
+    },
+    "notes": {
+      "de": "Italienische Seite des Dikasteriums mit Lebenslauf und dem Wunder für die Seligsprechung (Krakau, 2001).",
+      "en": "Italian page of the Dicastery with a biography and the miracle for the beatification (Kraków, 2001)."
+    }
+  },
+  {
+    "key": "causesanti-john-sullivan",
+    "language": "it",
+    "author": "Dicastero delle Cause dei Santi",
+    "year": 2017,
+    "url": "https://www.causesanti.va/it/santi-e-beati/john-sullivan.html",
+    "title": {
+      "de": "Dikasterium für die Selig- und Heiligsprechungsprozesse: John Sullivan",
+      "en": "Dicastery for the Causes of Saints: John Sullivan"
+    },
+    "notes": {
+      "de": "Italienische Seite des Dikasteriums mit Lebenslauf und dem Wunder für die Seligsprechung (Dublin, 1954).",
+      "en": "Italian page of the Dicastery with a biography and the miracle for the beatification (Dublin, 1954)."
+    }
+  },
+  {
+    "key": "causesanti-carmen-rendiles-martinez",
+    "language": "it",
+    "author": "Dicastero delle Cause dei Santi",
+    "year": 2025,
+    "url": "https://www.causesanti.va/it/santi-e-beati/carmen-rendiles-martinez.html",
+    "title": {
+      "de": "Dikasterium für die Selig- und Heiligsprechungsprozesse: Carmen Rendiles",
+      "en": "Dicastery for the Causes of Saints: Carmen Rendiles"
+    },
+    "notes": {
+      "de": "Italienische Seite des Dikasteriums mit Lebenslauf und den Wundern für Selig- und Heiligsprechung (Caracas 2003 und 2018).",
+      "en": "Italian page of the Dicastery with a biography and the miracles for beatification and canonisation (Caracas 2003 and 2018)."
+    }
   }
 ]

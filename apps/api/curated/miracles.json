@@ -5972,5 +5972,520 @@
         "note": "Fürsprecher / intercessor"
       }
     ]
+  },
+  {
+    "key": "heilung-junger-mann-cosenza-2010",
+    "approxDate": "2010-03",
+    "countryCode": "IT",
+    "location": {
+      "latitude": 39.2989,
+      "longitude": 16.25307,
+      "precision": "region"
+    },
+    "locationNote": "Belegt ist nur, dass die Untersuchung an der Erzdiözese Cosenza-Bisignano stattfand; Punkt: Cosenza (GeoNames, cities.json 1.1.67)",
+    "title": {
+      "de": "Junger Mann übersteht schwerste Verletzungen (Heiligsprechung von Angelo da Acri)",
+      "en": "A young man survives severe injuries (canonisation of Angelo of Acri)"
+    },
+    "summary": {
+      "de": "Im März 2010 wurde ein junger Mann mit vielfachen schweren Verletzungen, darunter einer Schädel-Hirn-Verletzung mit Prellungen und Rissen im Gehirn, wieder gesund. Die Erzdiözese Cosenza-Bisignano untersuchte den Fall. Name und Unfallort nennt die Quelle nicht. Im März 2017 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "In March 2010 a young man with multiple severe injuries, including a head injury with contusions and lacerations of the brain, recovered. The Archdiocese of Cosenza-Bisignano examined the case. The source gives neither name nor place of the accident. In March 2017 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Erzdiözese Cosenza-Bisignano (Italien)",
+      "en": "Archdiocese of Cosenza-Bisignano (Italy)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-angelo-da-acri",
+        "locus": "Miracolo",
+        "excerpt": "la asserita guarigione miracolosa di un giovane",
+        "excerptTranslation": {
+          "de": "die vermutete wunderbare Heilung eines jungen Mannes",
+          "en": "the alleged miraculous healing of a young man"
+        }
+      },
+      {
+        "source": "causesanti-angelo-da-acri",
+        "locus": "Miracolo",
+        "excerpt": "politrauma; trauma cranico con focolai lacero contusivi",
+        "excerptTranslation": {
+          "de": "Mehrfachverletzung; Schädel-Hirn-Trauma mit Riss- und Quetschherden",
+          "en": "polytrauma; head injury with lacerated and contused foci"
+        }
+      },
+      {
+        "source": "causesanti-angelo-da-acri",
+        "locus": "Miracolo",
+        "excerpt": "marzo del 2010",
+        "excerptTranslation": {
+          "de": "März 2010",
+          "en": "March 2010"
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "Blessed Angelo da Acri (né Luca Antonio Falcone), professed priest of the Order of Friars Minor Capuchin",
+        "decidedOn": "2017-03-23",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im März 2017 ein Dekret des Vatikans: Die Heilung des jungen Mannes gilt als Wunder auf die Fürsprache von Angelo da Acri. Dieses Wunder war der Weg zu seiner Heiligsprechung.",
+          "en": "Pope Francis approved a Vatican decree in March 2017: the healing of the young man is recognised as a miracle through the intercession of Angelo of Acri. This miracle opened the way to his canonisation."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "holysee-press-en-2017-03-23",
+          "locus": "Miracles",
+          "excerpt": "Blessed Angelo da Acri (né Luca Antonio Falcone), professed priest of the Order of Friars Minor Capuchin",
+          "excerptTranslation": {
+            "de": "der selige Angelo da Acri (bürgerlich Luca Antonio Falcone), Priester des Kapuzinerordens"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "angelo-da-acri",
+        "note": "Fürsprecher / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-medina-zarate-2012",
+    "approxDate": "2012-09",
+    "countryCode": "US",
+    "location": {
+      "latitude": 42.33143,
+      "longitude": -83.04575,
+      "precision": "locality"
+    },
+    "locationNote": "GeoNames (cities.json 1.1.67): Detroit",
+    "title": {
+      "de": "Paula Medina Zarate wird von Hautkrankheit geheilt (Seligsprechung von Solanus Casey)",
+      "en": "Paula Medina Zarate is healed of a skin disease (beatification of Solanus Casey)"
+    },
+    "summary": {
+      "de": "Die Lehrerin Paula Medina Zarate aus Panama litt an einer erblichen Hautkrankheit (Ichthyosis vulgaris), bei der ihre Haut schuppte und blutete. Im September 2012 betete sie am Grab von Solanus Casey in Detroit; danach fielen die Schuppen ab, ohne zu bluten. 2017 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "The teacher Paula Medina Zarate from Panama suffered from a hereditary skin disease (ichthyosis vulgaris) that made her skin scale and bleed. In September 2012 she prayed at the tomb of Solanus Casey in Detroit; afterwards the scales fell off without bleeding. In 2017 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Solanus Casey Center, Detroit (USA)",
+      "en": "Solanus Casey Center, Detroit (USA)"
+    },
+    "citations": [
+      {
+        "source": "detroitcatholic-2017-medina-zarate",
+        "locus": "Article",
+        "excerpt": "all the while dealing with ichthyosis vulgaris, a disease that caused her skin to turn into scales and bleed.",
+        "excerptTranslation": {
+          "de": "und kämpfte die ganze Zeit mit Ichthyosis vulgaris, einer Krankheit, durch die ihre Haut schuppig wurde und blutete."
+        }
+      },
+      {
+        "source": "detroitcatholic-2017-medina-zarate",
+        "locus": "Article",
+        "excerpt": "Paula, now 62, was making her first trip to Detroit and the Solanus Casey Center in September 2012.",
+        "excerptTranslation": {
+          "de": "Paula, heute 62, reiste im September 2012 zum ersten Mal nach Detroit und zum Solanus Casey Center."
+        }
+      },
+      {
+        "source": "detroitcatholic-2017-medina-zarate",
+        "locus": "Article",
+        "excerpt": "I touched my skin, and the scales began to fall off, with no blood.",
+        "excerptTranslation": {
+          "de": "Ich berührte meine Haut, und die Schuppen begannen abzufallen, ohne Blut."
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "Francis Solano Casey",
+        "decidedOn": "2017-05-04",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im Mai 2017 ein Dekret des Vatikans: Die Heilung von Paula Medina Zarate gilt als Wunder auf die Fürsprache von Solanus Casey. Dieses Wunder war der Weg zu seiner Seligsprechung.",
+          "en": "Pope Francis approved a Vatican decree in May 2017: the healing of Paula Medina Zarate is recognised as a miracle through the intercession of Solanus Casey. This miracle opened the way to his beatification."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "holysee-press-en-2017-05-04",
+          "locus": "Miracles",
+          "excerpt": "Francis Solano Casey",
+          "excerptTranslation": {
+            "de": "Francis Solanus Casey"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "solanus-casey",
+        "note": "Fürsprecher / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-frau-krakau-2001",
+    "approxDate": "2001",
+    "countryCode": "PL",
+    "location": {
+      "latitude": 50.06143,
+      "longitude": 19.93658,
+      "precision": "locality"
+    },
+    "locationNote": "GeoNames (cities.json 1.1.67): Kraków",
+    "title": {
+      "de": "Frau nach Hirnblutung und Lähmung gesund (Seligsprechung von Hanna Chrzanowska)",
+      "en": "A woman recovers from a brain haemorrhage and paralysis (beatification of Hanna Chrzanowska)"
+    },
+    "summary": {
+      "de": "Eine Frau litt seit 1965, als sie gut dreißig war, an Beschwerden wie Bluthochdruck, Migräne und Bewusstlosigkeit; später wurde eine Gefäßfehlbildung im Gehirn gefunden, und nach einem Schlaganfall war sie links gelähmt. Sie lag in der neurologischen Klinik in Krakau und wurde 2001 gesund. Die Ärztekommission hielt die Heilung für schnell, vollständig, dauerhaft und unerklärlich. 2017 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "From 1965, when she was just over thirty, a woman suffered from complaints such as high blood pressure, migraine and loss of consciousness; later a vascular malformation was found in her brain, and after a stroke she was paralysed on the left side. She was in the neurological clinic in Kraków and recovered in 2001. The medical board found the healing rapid, complete, lasting and unexplained. In 2017 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Krakau (Polen)",
+      "en": "Kraków (Poland)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-hanna-chrzanowska",
+        "locus": "Miracolo",
+        "excerpt": "la signora, all'epoca poco più che trentenne, iniziò a risentire di una serie di disturbi",
+        "excerptTranslation": {
+          "de": "die Frau, damals gut dreißig Jahre alt, begann an einer Reihe von Beschwerden zu leiden",
+          "en": "the lady, then just over thirty, began to suffer from a series of disorders"
+        }
+      },
+      {
+        "source": "causesanti-hanna-chrzanowska",
+        "locus": "Miracolo",
+        "excerpt": "L'anno seguente, poi, la donna rimase paralizzata agli arti sinistri, tanto il superiore quanto l'inferiore",
+        "excerptTranslation": {
+          "de": "Im folgenden Jahr war die Frau dann am linken Arm und Bein gelähmt",
+          "en": "The following year the woman was paralysed in her left limbs, both arm and leg"
+        }
+      },
+      {
+        "source": "causesanti-hanna-chrzanowska",
+        "locus": "Miracolo",
+        "excerpt": "Venne ricoverata nella clinica neurologica di Cracovia, dove fu sottoposta a cure e a costante osservazione",
+        "excerptTranslation": {
+          "de": "Sie wurde in die neurologische Klinik in Krakau aufgenommen, wo sie behandelt und ständig beobachtet wurde",
+          "en": "She was admitted to the neurological clinic in Kraków, where she was treated and kept under constant observation"
+        }
+      },
+      {
+        "source": "causesanti-hanna-chrzanowska",
+        "locus": "Miracolo",
+        "excerpt": "la guarigione fu rapida, completa e duratura, inspiegabile alla luce delle attuali conoscenze mediche",
+        "excerptTranslation": {
+          "de": "die Heilung war schnell, vollständig und dauerhaft, nach heutigem medizinischem Wissen unerklärlich",
+          "en": "the healing was rapid, complete and lasting, unexplainable in the light of current medical knowledge"
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "the miracle, attributed to the intercession of the Venerable Servant of God Anna Chrzanowska, Lay woman;",
+        "decidedOn": "2017-07-07",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im Juli 2017 ein Dekret des Vatikans: Die Heilung der Frau in Krakau gilt als Wunder auf die Fürsprache von Hanna Chrzanowska. Dieses Wunder war der Weg zu ihrer Seligsprechung.",
+          "en": "Pope Francis approved a Vatican decree in July 2017: the healing of the woman in Kraków is recognised as a miracle through the intercession of Hanna Chrzanowska. This miracle opened the way to her beatification."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "radiovaticana-2017-07-07-decrees",
+          "locus": "Article",
+          "excerpt": "the miracle, attributed to the intercession of the Venerable Servant of God Anna Chrzanowska, Lay woman;",
+          "excerptTranslation": {
+            "de": "das Wunder, zugeschrieben der Fürsprache der ehrwürdigen Dienerin Gottes Anna Chrzanowska, Laiin;"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "hanna-chrzanowska",
+        "note": "Fürsprecherin / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-kropf-dublin-1954",
+    "approxDate": "1954-04-18",
+    "countryCode": "IE",
+    "location": {
+      "latitude": 53.33306,
+      "longitude": -6.24889,
+      "precision": "locality"
+    },
+    "locationNote": "GeoNames (cities.json 1.1.67): Dublin",
+    "title": {
+      "de": "Ältere Frau in Dublin wird gesund (Seligsprechung von John Sullivan)",
+      "en": "An elderly woman in Dublin recovers (beatification of John Sullivan)"
+    },
+    "summary": {
+      "de": "Eine bis dahin gesunde Frau bemerkte mit 81 Jahren eine Schwellung der Schilddrüse am Hals, die so zunahm, dass sie zu ersticken drohte. Sie betete in Novenen zu John Sullivan. Als sie am Ostermorgen, dem 18. April 1954, in Dublin aufwachte, war die Schwellung verschwunden. Die Ärztekommission hielt die Heilung für schnell, vollständig, dauerhaft und unerklärlich. 2016 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "A woman who had been healthy all her life noticed, at the age of 81, a swelling of the thyroid in her neck that grew until she was in danger of suffocating. She prayed novenas to John Sullivan. When she woke in Dublin on Easter morning, 18 April 1954, the swelling was gone. The medical board found the healing rapid, complete, lasting and unexplained. In 2016 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Dublin (Irland)",
+      "en": "Dublin (Ireland)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-john-sullivan",
+        "locus": "Miracolo",
+        "excerpt": "L'evento si verificò a Dublino nel 1954.",
+        "excerptTranslation": {
+          "de": "Das Ereignis geschah 1954 in Dublin.",
+          "en": "The event took place in Dublin in 1954."
+        }
+      },
+      {
+        "source": "causesanti-john-sullivan",
+        "locus": "Miracolo",
+        "excerpt": "avvertì un gonfiore al collo nella zona tiroidea.",
+        "excerptTranslation": {
+          "de": "bemerkte eine Schwellung am Hals im Bereich der Schilddrüse.",
+          "en": "noticed a swelling in her neck in the thyroid area."
+        }
+      },
+      {
+        "source": "causesanti-john-sullivan",
+        "locus": "Miracolo",
+        "excerpt": "svegliandosi la mattina di Pasqua (18 aprile 1954)",
+        "excerptTranslation": {
+          "de": "als sie am Ostermorgen (18. April 1954) aufwachte",
+          "en": "waking on Easter morning (18 April 1954)"
+        }
+      },
+      {
+        "source": "causesanti-john-sullivan",
+        "locus": "Miracolo",
+        "excerpt": "la guarigione fu rapida, completa e duratura, inspiegabile alla luce delle attuali conoscenze mediche.",
+        "excerptTranslation": {
+          "de": "die Heilung war schnell, vollständig und dauerhaft, nach heutigem medizinischem Wissen unerklärlich.",
+          "en": "the healing was rapid, complete and lasting, unexplainable in the light of current medical knowledge."
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "Venerable Servant of God John Sullivan",
+        "decidedOn": "2016-04-26",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im April 2016 ein Dekret des Vatikans: Die Heilung der Frau in Dublin gilt als Wunder auf die Fürsprache von John Sullivan. Dieses Wunder war der Weg zu seiner Seligsprechung.",
+          "en": "Pope Francis approved a Vatican decree in April 2016: the healing of the woman in Dublin is recognised as a miracle through the intercession of John Sullivan. This miracle opened the way to his beatification."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "holysee-press-en-2016-04-26",
+          "locus": "Miracles",
+          "excerpt": "Venerable Servant of God John Sullivan",
+          "excerptTranslation": {
+            "de": "der ehrwürdige Diener Gottes John Sullivan"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "john-sullivan",
+        "note": "Fürsprecher / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-hand-caracas-2003",
+    "approxDate": "2003-07-18",
+    "countryCode": "VE",
+    "location": {
+      "latitude": 10.48801,
+      "longitude": -66.87919,
+      "precision": "locality"
+    },
+    "locationNote": "GeoNames (cities.json 1.1.67): Caracas",
+    "title": {
+      "de": "Frau nach Stromschlag an der Hand gesund (Seligsprechung von Carmen Rendiles)",
+      "en": "A woman recovers after an electric shock to her hand (beatification of Carmen Rendiles)"
+    },
+    "summary": {
+      "de": "Eine Frau litt nach einem Stromschlag an der rechten Hand an einem schweren chronischen Schmerzsyndrom. Am 18. Juli 2003 wurde sie in Caracas geheilt; die Ärztekommission hielt die Heilung 2016 für wissenschaftlich unerklärlich. Im Dezember 2017 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "After an electric shock to her right hand, a woman suffered from a severe chronic pain syndrome. On 18 July 2003 in Caracas she was healed; in 2016 the medical board found the healing scientifically unexplained. In December 2017 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Caracas (Venezuela)",
+      "en": "Caracas (Venezuela)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-carmen-rendiles-martinez",
+        "locus": "Miracolo",
+        "excerpt": "una signora affetta da \"sindrome dolorosa regionale complessa secondaria a folgorazione della mano destra\"",
+        "excerptTranslation": {
+          "de": "eine Frau mit „komplexem regionalem Schmerzsyndrom nach einem Stromschlag an der rechten Hand“",
+          "en": "a lady suffering from \"complex regional pain syndrome secondary to electrocution of the right hand\""
+        }
+      },
+      {
+        "source": "causesanti-carmen-rendiles-martinez",
+        "locus": "Miracolo",
+        "excerpt": "la guarigione accaduta il 18 luglio 2003 a Caracas (Venezuela)",
+        "excerptTranslation": {
+          "de": "die Heilung, die am 18. Juli 2003 in Caracas (Venezuela) geschah",
+          "en": "the healing that occurred on 18 July 2003 in Caracas (Venezuela)"
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "Papa Francesco autorizzò la Congregazione delle Cause dei Santi a promulgare il relativo Decreto il 18 dicembre 2017.",
+        "decidedOn": "2017-12-18",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im Dezember 2017 ein Dekret des Vatikans: Die Heilung der Frau gilt als Wunder auf die Fürsprache von Carmen Rendiles. Dieses Wunder war der Weg zu ihrer Seligsprechung.",
+          "en": "Pope Francis approved a Vatican decree in December 2017: the healing of the woman is recognised as a miracle through the intercession of Carmen Rendiles. This miracle opened the way to her beatification."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "causesanti-carmen-rendiles-martinez",
+          "locus": "Miracolo",
+          "excerpt": "Papa Francesco autorizzò la Congregazione delle Cause dei Santi a promulgare il relativo Decreto il 18 dicembre 2017.",
+          "excerptTranslation": {
+            "de": "Papst Franziskus ermächtigte die Kongregation für die Selig- und Heiligsprechungsprozesse am 18. Dezember 2017, das Dekret dazu zu veröffentlichen.",
+            "en": "Pope Francis authorised the Congregation for the Causes of Saints to promulgate the related decree on 18 December 2017."
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "carmen-rendiles",
+        "note": "Fürsprecherin / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-fabiola-de-abreu-2018",
+    "approxDate": "2018-09",
+    "countryCode": "VE",
+    "location": {
+      "latitude": 10.48801,
+      "longitude": -66.87919,
+      "precision": "locality"
+    },
+    "locationNote": "GeoNames (cities.json 1.1.67): Caracas",
+    "title": {
+      "de": "Fabiola de Abreu erwacht aus dem Wachkoma (Heiligsprechung von Carmen Rendiles)",
+      "en": "Fabiola de Abreu wakes from a vegetative state (canonisation of Carmen Rendiles)"
+    },
+    "summary": {
+      "de": "Die junge Fabiola de Abreu Obadia lag 2018 in Caracas mit einem Wasserkopf (Verschluss in drei Hirnkammern) in einem anhaltenden Wachkoma. Plötzlich, am 19. September 2018, begann sie wieder selbst zu essen. Die Ärztekommission hielt ihr Überleben 2024 für wissenschaftlich unerklärlich. Mit Dekret vom 28. März 2025 wurde das Wunder anerkannt.",
+      "en": "In 2018 in Caracas the young Fabiola de Abreu Obadia lay in a persistent vegetative state with obstructive hydrocephalus in three brain ventricles. Suddenly, on 19 September 2018, she began to eat by herself again. In 2024 the medical board found her survival scientifically unexplained. By decree of 28 March 2025 the miracle was recognised."
+    },
+    "placeName": {
+      "de": "Caracas (Venezuela)",
+      "en": "Caracas (Venezuela)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-carmen-rendiles-martinez",
+        "locus": "Miracolo",
+        "excerpt": "la presunta guarigione miracolosa della giovane Fabiola de Abreu Obadia",
+        "excerptTranslation": {
+          "de": "die vermutete wunderbare Heilung der jungen Fabiola de Abreu Obadia",
+          "en": "the alleged miraculous healing of the young Fabiola de Abreu Obadia"
+        }
+      },
+      {
+        "source": "causesanti-carmen-rendiles-martinez",
+        "locus": "Miracolo",
+        "excerpt": "avvenuta nel 2018 a Caracas (Venezuela)",
+        "excerptTranslation": {
+          "de": "geschehen 2018 in Caracas (Venezuela)",
+          "en": "which occurred in 2018 in Caracas (Venezuela)"
+        }
+      },
+      {
+        "source": "causesanti-carmen-rendiles-martinez",
+        "locus": "Miracolo",
+        "excerpt": "Repentinamente, il 19 settembre 2018, Fabiola iniziò a mangiare da sola",
+        "excerptTranslation": {
+          "de": "Plötzlich, am 19. September 2018, begann Fabiola selbst zu essen",
+          "en": "Suddenly, on 19 September 2018, Fabiola began to eat by herself"
+        }
+      },
+      {
+        "source": "causesanti-carmen-rendiles-martinez",
+        "locus": "Miracolo",
+        "excerpt": "idrocefalo ostruttivo triventricolare",
+        "excerptTranslation": {
+          "de": "Verschluss-Wasserkopf in drei Hirnkammern",
+          "en": "triventricular obstructive hydrocephalus"
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "Consta il miracolo, compiuto da Dio per intercessione della Beata María Carmen Rendiles Martínez.",
+        "decidedOn": "2025-03-28",
+        "authority": {
+          "de": "Dikasterium für die Selig- und Heiligsprechungsprozesse, Dekret",
+          "en": "Dicastery for the Causes of Saints, decree"
+        },
+        "explanation": {
+          "de": "Ein Dekret des Vatikans vom 28. März 2025 stellt fest: Die Heilung von Fabiola de Abreu gilt als Wunder auf die Fürsprache von Carmen Rendiles. Dieses Wunder war der Weg zu ihrer Heiligsprechung.",
+          "en": "A Vatican decree of 28 March 2025 states that the healing of Fabiola de Abreu is recognised as a miracle through the intercession of Carmen Rendiles. This miracle opened the way to her canonisation."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "causesanti-carmen-rendiles-martinez",
+          "locus": "Decreto",
+          "excerpt": "Consta il miracolo, compiuto da Dio per intercessione della Beata María Carmen Rendiles Martínez.",
+          "excerptTranslation": {
+            "de": "Das Wunder steht fest, von Gott gewirkt auf die Fürsprache der seligen María Carmen Rendiles Martínez.",
+            "en": "The miracle is established, worked by God through the intercession of Blessed María Carmen Rendiles Martínez."
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "carmen-rendiles",
+        "note": "Fürsprecherin / intercessor"
+      }
+    ]
   }
 ]
