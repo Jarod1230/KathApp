@@ -16,6 +16,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- Kuratierte Inhalte: Wunder-Dekrete 2019 (Riquelme, Donizetti, Lucia Ripamonti, Wyszyński, Mottola, Sabattini, Palazzolo, Marella, Ambrosoli, Velotti) – jetzt 110 Wunder, 83 Heilige, 187 Quellen.
 - **Wunder-Dekrete 2018 (Paket 7).** Zehn Wunder mit neun neuen Heiligen und Seligen, darunter Maria Katharina Kasper aus Dernbach (mit ihrem Seligsprechungswunder von 1945), Nunzio Sulprizio, Guadalupe Ortiz de Landázuri und Benedetta Bianchi Porro. Jetzt 100 Wunder, 73 Heilige, 172 Quellen.
 - **Wunder-Dekrete 2017 (Paket 6).** Sechs Wunder mit fünf neuen Heiligen und Seligen (Angelo da Acri, Solanus Casey, Hanna Chrzanowska, John Sullivan, Carmen Rendiles samt ihrem Heiligsprechungswunder von 2025). Übersprungen, weil das Wunder nicht beschrieben ist: Arsenio da Trigolo, Clara Fey, Catalina de María Rodríguez, Adèle de Trenquelléon, Tiburcio Arnáiz, Leopoldina Naudet; Giovanni Battista Fouque nicht auffindbar. Jetzt 90 Wunder, 64 Heilige, 160 Quellen.
 - **Wunder-Dekrete 2016 (Paket 5).** Elf Wunder mit sieben neuen Heiligen und Seligen (Stanisław Papczyński, Manuel González García, Ludovico Pavoni, Alfonso Maria Fusco, Salomon Leclercq, Louis-Antoine-Rose Ormières, Faustino Míguez), bei Heiligsprechungen auch das frühere Seligsprechungswunder, soweit beschrieben. Jetzt 84 Wunder, 59 Heilige, 150 Quellen.
