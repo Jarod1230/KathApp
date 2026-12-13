@@ -11217,5 +11217,863 @@
         "note": "Fürsprecher / intercessor"
       }
     ]
+  },
+  {
+    "key": "neugeborenes-saint-jean-1986-paradis",
+    "approxDate": "1986-10",
+    "countryCode": "CA",
+    "location": {
+      "latitude": 45.30713,
+      "longitude": -73.26259,
+      "precision": "region"
+    },
+    "locationNote": "Laut Dikasterium wurde das Kind im Hôpital du Haut-Richelieu in Saint-Jean-sur-Richelieu geboren; Untersuchung im Bistum Montréal. Punkt: Saint-Jean-sur-Richelieu (GeoNames, cities.json 1.1.67)",
+    "title": {
+      "de": "Neugeborenes übersteht langen Sauerstoffmangel (Heiligsprechung von Marie-Léonie Paradis)",
+      "en": "A newborn survives prolonged lack of oxygen (canonisation of Marie-Léonie Paradis)"
+    },
+    "summary": {
+      "de": "Ein im Oktober 1986 in Saint-Jean-sur-Richelieu (Kanada) geborenes Mädchen litt nach langem Sauerstoffmangel bei der Geburt an Mehrorganversagen und einer Hirnschädigung. Angerufen wurde allein Marie-Léonie Paradis; die Heilung gilt als schnell, vollständig und dauerhaft. 2016 untersuchte das Bistum Montréal den Fall. 2024 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "A girl born in October 1986 in Saint-Jean-sur-Richelieu (Canada) suffered multi-organ failure and brain damage after prolonged lack of oxygen at birth. Only Marie-Léonie Paradis was invoked; the healing is considered rapid, complete and lasting. In 2016 the Diocese of Montréal examined the case. In 2024 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Saint-Jean-sur-Richelieu (Kanada)",
+      "en": "Saint-Jean-sur-Richelieu (Canada)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-marie-leonie-paradis",
+        "locus": "Miracolo",
+        "excerpt": "la asserita guarigione miracolosa di una neonata",
+        "excerptTranslation": {
+          "de": "die als Wunder geltend gemachte Heilung eines neugeborenen Mädchens",
+          "en": "the alleged miraculous healing of a newborn girl"
+        }
+      },
+      {
+        "source": "causesanti-marie-leonie-paradis",
+        "locus": "Miracolo",
+        "excerpt": "prolungata asfissia perinatale con insufficienza multiorgano ed encefalopatia",
+        "excerptTranslation": {
+          "de": "langer Sauerstoffmangel bei der Geburt mit Mehrorganversagen und Hirnschädigung",
+          "en": "prolonged perinatal asphyxia with multi-organ failure and encephalopathy"
+        }
+      },
+      {
+        "source": "causesanti-marie-leonie-paradis",
+        "locus": "Miracolo",
+        "excerpt": "l’invocazione è stata dunque univoca",
+        "excerptTranslation": {
+          "de": "die Anrufung richtete sich also allein an sie",
+          "en": "the invocation was therefore to her alone"
+        }
+      },
+      {
+        "source": "causesanti-marie-leonie-paradis",
+        "locus": "Miracolo",
+        "excerpt": "guarigione rapida, completa e duratura",
+        "excerptTranslation": {
+          "de": "schnelle, vollständige und dauerhafte Heilung",
+          "en": "rapid, complete and lasting healing"
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "The miracle attributed to the intercession of Blessed Marie-Léonie Paradis",
+        "decidedOn": "2024-01-24",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im Januar 2024 ein Dekret des Vatikans: Die Heilung des Neugeborenen gilt als Wunder auf die Fürsprache von Marie-Léonie Paradis. Dieses Wunder war der Weg zu ihrer Heiligsprechung.",
+          "en": "Pope Francis approved a Vatican decree in January 2024: the healing of the newborn is recognised as a miracle through the intercession of Marie-Léonie Paradis. This miracle opened the way to her canonisation."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "holysee-press-en-2024-01-24",
+          "locus": "Miracles",
+          "excerpt": "The miracle attributed to the intercession of Blessed Marie-Léonie Paradis",
+          "excerptTranslation": {
+            "de": "das Wunder, zugeschrieben der Fürsprache der seligen Marie-Léonie Paradis"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "marie-leonie-paradis",
+        "note": "Fürsprecherin / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-rosette-ehden-2013",
+    "approxDate": "2013-09-07",
+    "countryCode": "LB",
+    "location": {
+      "latitude": 34.39739,
+      "longitude": 35.89493,
+      "precision": "region"
+    },
+    "locationNote": "Ehden fehlt in GeoNames (cities.json); Punkt: Zgharta, Nachbarstadt von Ehden",
+    "title": {
+      "de": "Gelähmte Frau steht in Ehden auf (Seligsprechung von Patriarch Douayhy)",
+      "en": "A paralysed woman stands up in Ehden (beatification of Patriarch Douayhy)"
+    },
+    "summary": {
+      "de": "Rosette, geboren 1958, verheiratet und Mutter von drei Kindern, litt an schwerer rheumatischer Polyarthritis. Am 7. September 2013 brachten Angehörige sie in verzweifeltem Zustand nach Ehden (Libanon), wo man um die Fürsprache des Patriarchen betete. Danach stand sie zum Staunen der Anwesenden auf und ging allein. 2024 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "Rosette, born in 1958, married with three children, suffered from severe rheumatoid polyarthritis. On 7 September 2013 her relatives brought her in a desperate state to Ehden (Lebanon), where prayers were offered for the Patriarch’s intercession. Afterwards, to everyone’s astonishment, she stood up and walked on her own. In 2024 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Ehden (Libanon)",
+      "en": "Ehden (Lebanon)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-stefano-douayhy",
+        "locus": "Miracolo",
+        "excerpt": "poliartrite reumatica, sieronegativa",
+        "excerptTranslation": {
+          "de": "seronegative rheumatische Polyarthritis",
+          "en": "seronegative rheumatoid polyarthritis"
+        }
+      },
+      {
+        "source": "causesanti-stefano-douayhy",
+        "locus": "Miracolo",
+        "excerpt": "Il 7 settembre 2013, viste le sue condizioni disperate, fu portata dai parenti a Ehden",
+        "excerptTranslation": {
+          "de": "Am 7. September 2013 brachten ihre Angehörigen sie wegen ihres verzweifelten Zustands nach Ehden",
+          "en": "On 7 September 2013, given her desperate condition, her relatives took her to Ehden"
+        }
+      },
+      {
+        "source": "causesanti-stefano-douayhy",
+        "locus": "Miracolo",
+        "excerpt": "Qui, furono elevate preghiere perché il Patriarca intercedesse per la sua guarigione.",
+        "excerptTranslation": {
+          "de": "Hier wurde gebetet, damit der Patriarch für ihre Heilung Fürsprache einlege.",
+          "en": "Here prayers were offered that the Patriarch might intercede for her healing."
+        }
+      },
+      {
+        "source": "causesanti-stefano-douayhy",
+        "locus": "Miracolo",
+        "excerpt": "Dopo le invocazioni, tra lo stupore dei presenti, riuscì ad alzarsi e a camminare autonomamente",
+        "excerptTranslation": {
+          "de": "Nach den Gebeten konnte sie zum Staunen der Anwesenden aufstehen und allein gehen",
+          "en": "After the invocations, to the amazement of those present, she was able to stand up and walk on her own"
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "the miracle attributed to the intercession of the Venerable Servant of God Estephan El Douaihy",
+        "decidedOn": "2024-03-14",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im März 2024 ein Dekret des Vatikans: Die Heilung von Rosette gilt als Wunder auf die Fürsprache von Patriarch Stefano Douayhy. Dieses Wunder war der Weg zu seiner Seligsprechung.",
+          "en": "Pope Francis approved a Vatican decree in March 2024: the healing of Rosette is recognised as a miracle through the intercession of Patriarch Stephen Douayhy. This miracle opened the way to his beatification."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "holysee-press-en-2024-03-14",
+          "locus": "Miracles",
+          "excerpt": "the miracle attributed to the intercession of the Venerable Servant of God Estephan El Douaihy",
+          "excerptTranslation": {
+            "de": "das Wunder, zugeschrieben der Fürsprache des ehrwürdigen Dieners Gottes Estephan El Douaihy"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "stefano-douayhy",
+        "note": "Fürsprecher / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-ordensschwester-sevilla-2018",
+    "approxDate": "2018-04",
+    "countryCode": "ES",
+    "location": {
+      "latitude": 37.38283,
+      "longitude": -5.97317,
+      "precision": "locality"
+    },
+    "locationNote": "GeoNames (cities.json 1.1.67): Sevilla",
+    "title": {
+      "de": "Ordensschwester übersteht Lungenembolie (Seligsprechung von José Torres Padilla)",
+      "en": "A religious sister survives a pulmonary embolism (beatification of José Torres Padilla)"
+    },
+    "summary": {
+      "de": "Eine Schwester der Gesellschaft des Kreuzes spürte am 3. März 2018 starke Brustschmerzen; festgestellt wurde eine massive beidseitige Lungenembolie mit Lungeninfarkt. In der Nacht vom 12. auf den 13. April 2018 wurde sie in Sevilla geheilt; die Heilung gilt als sofortig, vollkommen und bleibend. 2024 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "On 3 March 2018 a sister of the Company of the Cross felt severe chest pain; a massive bilateral pulmonary embolism with pulmonary infarction was diagnosed. In the night of 12 to 13 April 2018 in Seville she was healed; the healing is considered instantaneous, perfect and permanent. In 2024 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Sevilla (Spanien)",
+      "en": "Seville (Spain)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-jose-torres-padilla",
+        "locus": "Miracolo",
+        "excerpt": "la presunta guarigione miracolosa di una suora della Compagnia della Croce",
+        "excerptTranslation": {
+          "de": "die vermutete wundersame Heilung einer Schwester der Gesellschaft des Kreuzes",
+          "en": "the alleged miraculous healing of a sister of the Company of the Cross"
+        }
+      },
+      {
+        "source": "causesanti-jose-torres-padilla",
+        "locus": "Miracolo",
+        "excerpt": "tromboembolismo polmonare bilaterale massivo, infarto polmonare",
+        "excerptTranslation": {
+          "de": "massive beidseitige Lungenembolie, Lungeninfarkt",
+          "en": "massive bilateral pulmonary thromboembolism, pulmonary infarction"
+        }
+      },
+      {
+        "source": "causesanti-jose-torres-padilla",
+        "locus": "Miracolo",
+        "excerpt": "L'evento si è svolto a Siviglia nel 2018.",
+        "excerptTranslation": {
+          "de": "Das Ereignis fand 2018 in Sevilla statt.",
+          "en": "The event took place in Seville in 2018."
+        }
+      },
+      {
+        "source": "causesanti-jose-torres-padilla",
+        "locus": "Miracolo",
+        "excerpt": "guarigione istantanea, perfetta e permanente",
+        "excerptTranslation": {
+          "de": "sofortige, vollkommene und bleibende Heilung",
+          "en": "instantaneous, perfect and permanent healing"
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "the miracle attributed to the intercession of the Venerable Servant of God José Torres Padilla",
+        "decidedOn": "2024-03-14",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im März 2024 ein Dekret des Vatikans: Die Heilung der Ordensschwester gilt als Wunder auf die Fürsprache von José Torres Padilla. Dieses Wunder war der Weg zu seiner Seligsprechung.",
+          "en": "Pope Francis approved a Vatican decree in March 2024: the healing of the religious sister is recognised as a miracle through the intercession of José Torres Padilla. This miracle opened the way to his beatification."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "holysee-press-en-2024-03-14",
+          "locus": "Miracles",
+          "excerpt": "the miracle attributed to the intercession of the Venerable Servant of God José Torres Padilla",
+          "excerptTranslation": {
+            "de": "das Wunder, zugeschrieben der Fürsprache des ehrwürdigen Dieners Gottes José Torres Padilla"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "jose-torres-padilla",
+        "note": "Fürsprecher / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-auge-jacquemond-chambery-1910",
+    "approxDate": "1910-11-02",
+    "countryCode": "FR",
+    "location": {
+      "latitude": 45.56628,
+      "longitude": 5.92079,
+      "precision": "locality"
+    },
+    "locationNote": "GeoNames (cities.json 1.1.67): Chambéry",
+    "title": {
+      "de": "Waisenjunge René Jacquemond behält sein Auge (Seligsprechung von Camille Costa de Beauregard)",
+      "en": "Orphan boy René Jacquemond keeps his eye (beatification of Camille Costa de Beauregard)"
+    },
+    "summary": {
+      "de": "Am 26. September 1910 verletzte sich René Jacquemond, ein Junge aus dem Waisenhaus „Bocage“ in Chambéry, das Camille Costa de Beauregard gegründet hatte, mit einer Klettfrucht das rechte Auge an Hornhaut und Bindehaut. Man legte ein Taschentuch des verstorbenen Priesters auf das entzündete Auge; am 2. November 1910 war das Auge ohne Entzündungszeichen geheilt. 2024 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "On 26 September 1910 René Jacquemond, a boy from the “Bocage” orphanage in Chambéry founded by Camille Costa de Beauregard, injured the cornea and conjunctiva of his right eye on a burdock burr. A handkerchief belonging to the deceased priest was placed on the inflamed eye; by 2 November 1910 the eye had healed without any sign of inflammation. In 2024 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Chambéry (Frankreich)",
+      "en": "Chambéry (France)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-camille-costa-de-beauregard",
+        "locus": "Decreto sul miracolo",
+        "excerpt": "Il caso storico in esame riguarda René Jacquemond",
+        "excerptTranslation": {
+          "de": "Der untersuchte historische Fall betrifft René Jacquemond",
+          "en": "The historical case under examination concerns René Jacquemond"
+        }
+      },
+      {
+        "source": "causesanti-camille-costa-de-beauregard",
+        "locus": "Decreto sul miracolo",
+        "excerpt": "trauma oculare da frutto di Bardana con lesione della cornea e ferita della congiuntiva",
+        "excerptTranslation": {
+          "de": "Augenverletzung durch eine Klettfrucht mit Schädigung der Hornhaut und Wunde der Bindehaut",
+          "en": "eye injury from a burdock burr with damage to the cornea and a wound of the conjunctiva"
+        }
+      },
+      {
+        "source": "causesanti-camille-costa-de-beauregard",
+        "locus": "Decreto sul miracolo",
+        "excerpt": "Il 26 settembre 1910, René, insieme ai compagni dell'Orfanotrofio",
+        "excerptTranslation": {
+          "de": "Am 26. September 1910 [war] René mit den Kameraden aus dem Waisenhaus",
+          "en": "On 26 September 1910 René, together with his companions from the orphanage"
+        }
+      },
+      {
+        "source": "causesanti-camille-costa-de-beauregard",
+        "locus": "Decreto sul miracolo",
+        "excerpt": "applicò sull'occhio destro di René, ancora molto infiammato, un fazzoletto appartenente al Venerabile Servo di Dio",
+        "excerptTranslation": {
+          "de": "legte auf Renés noch stark entzündetes rechtes Auge ein Taschentuch, das dem ehrwürdigen Diener Gottes gehört hatte",
+          "en": "placed on René’s still very inflamed right eye a handkerchief belonging to the Venerable Servant of God"
+        }
+      },
+      {
+        "source": "causesanti-camille-costa-de-beauregard",
+        "locus": "Decreto sul miracolo",
+        "excerpt": "constatò la guarigione dell'occhio destro, senza più alcun segno di infiammazione",
+        "excerptTranslation": {
+          "de": "stellte die Heilung des rechten Auges fest, ohne jedes Zeichen einer Entzündung",
+          "en": "found the right eye healed, with no further sign of inflammation"
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "the miracle attributed to the intercession of the Venerable Servant of God Camille Costa de Beauregard",
+        "decidedOn": "2024-03-14",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im März 2024 ein Dekret des Vatikans: Die Heilung von Renés Auge gilt als Wunder auf die Fürsprache von Camille Costa de Beauregard. Dieses Wunder war der Weg zu seiner Seligsprechung.",
+          "en": "Pope Francis approved a Vatican decree in March 2024: the healing of René’s eye is recognised as a miracle through the intercession of Camille Costa de Beauregard. This miracle opened the way to his beatification."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "holysee-press-en-2024-03-14",
+          "locus": "Miracles",
+          "excerpt": "the miracle attributed to the intercession of the Venerable Servant of God Camille Costa de Beauregard",
+          "excerptTranslation": {
+            "de": "das Wunder, zugeschrieben der Fürsprache des ehrwürdigen Dieners Gottes Camille Costa de Beauregard"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "camille-costa-de-beauregard",
+        "note": "Fürsprecher / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "sturz-baum-uberlandia-2010",
+    "approxDate": "2010-04-05",
+    "countryCode": "BR",
+    "location": {
+      "latitude": -18.91861,
+      "longitude": -48.27722,
+      "precision": "locality"
+    },
+    "locationNote": "GeoNames (cities.json 1.1.67): Uberlândia",
+    "title": {
+      "de": "Mann übersteht Sturz aus sechs Metern (Heiligsprechung von Elena Guerra)",
+      "en": "A man survives a six-metre fall (canonisation of Elena Guerra)"
+    },
+    "summary": {
+      "de": "Am 5. April 2010 stürzte ein Mann in Brasilien beim Baumschneiden aus etwa sechs Metern Höhe und erlitt schwere Verletzungen an Gehirn und Wirbelsäule. Er kam in die Notaufnahme des Krankenhauses von Uberlândia. Man rief die selige Elena Guerra um seine Heilung an, und die Ärzte stellten eine Besserung seines neurologischen Zustands fest. 2024 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "On 5 April 2010 a man in Brazil fell about six metres while pruning a tree and suffered severe injuries to his brain and spine. He was taken to the emergency department of the hospital in Uberlândia. Blessed Elena Guerra was invoked for his healing, and the doctors observed an improvement in his neurological condition. In 2024 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Uberlândia (Brasilien)",
+      "en": "Uberlândia (Brazil)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-elena-guerra",
+        "locus": "Miracolo",
+        "excerpt": "Il 5 aprile, mentre stava potando un albero, l’uomo cadde improvvisamente da un’altezza di circa sei metri.",
+        "excerptTranslation": {
+          "de": "Am 5. April stürzte der Mann beim Baumschneiden plötzlich aus etwa sechs Metern Höhe.",
+          "en": "On 5 April, while pruning a tree, the man suddenly fell from a height of about six metres."
+        }
+      },
+      {
+        "source": "causesanti-elena-guerra",
+        "locus": "Miracolo",
+        "excerpt": "Politrauma (trauma cerebrale e trauma della colonna vertebrale sacrale)",
+        "excerptTranslation": {
+          "de": "Mehrfachverletzung (Hirnverletzung und Verletzung der Wirbelsäule im Kreuzbeinbereich)",
+          "en": "Polytrauma (brain injury and injury to the sacral spine)"
+        }
+      },
+      {
+        "source": "causesanti-elena-guerra",
+        "locus": "Miracolo",
+        "excerpt": "Trasportato al Pronto Soccorso dell’Ospedale di Uberlândia",
+        "excerptTranslation": {
+          "de": "In die Notaufnahme des Krankenhauses von Uberlândia gebracht",
+          "en": "Taken to the emergency department of the hospital of Uberlândia"
+        }
+      },
+      {
+        "source": "causesanti-elena-guerra",
+        "locus": "Miracolo",
+        "excerpt": "venne invocata la Beata Elena Guerra per la guarigione dell’uomo",
+        "excerptTranslation": {
+          "de": "die selige Elena Guerra wurde um die Heilung des Mannes angerufen",
+          "en": "Blessed Elena Guerra was invoked for the man’s healing"
+        }
+      },
+      {
+        "source": "causesanti-elena-guerra",
+        "locus": "Miracolo",
+        "excerpt": "L’evento si verificò nel 2010.",
+        "excerptTranslation": {
+          "de": "Das Ereignis geschah 2010.",
+          "en": "The event took place in 2010."
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "the miracle attributed to the intercession of Blessed Elena Guerra",
+        "decidedOn": "2024-04-13",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im April 2024 ein Dekret des Vatikans: Die Heilung des Mannes gilt als Wunder auf die Fürsprache von Elena Guerra. Dieses Wunder war der Weg zu ihrer Heiligsprechung.",
+          "en": "Pope Francis approved a Vatican decree in April 2024: the healing of the man is recognised as a miracle through the intercession of Elena Guerra. This miracle opened the way to her canonisation."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "holysee-press-en-2024-04-13",
+          "locus": "Miracles",
+          "excerpt": "the miracle attributed to the intercession of Blessed Elena Guerra",
+          "excerptTranslation": {
+            "de": "das Wunder, zugeschrieben der Fürsprache der seligen Elena Guerra"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "elena-guerra",
+        "note": "Fürsprecherin / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-missionarin-kenia-allamano",
+    "countryCode": "KE",
+    "location": {
+      "latitude": -0.42013,
+      "longitude": 36.94759,
+      "precision": "region"
+    },
+    "locationNote": "Belegt ist nur, dass die Kurie von Nyeri (Kenia) den Fall 1975 untersuchte; Punkt: Nyeri (GeoNames, cities.json 1.1.67)",
+    "title": {
+      "de": "Laienmissionarin übersteht akute Leberentzündung (Seligsprechung von Giuseppe Allamano)",
+      "en": "A lay missionary survives fulminant hepatitis (beatification of Giuseppe Allamano)"
+    },
+    "summary": {
+      "de": "Eine Laienmissionarin litt an einer akuten, sehr schnell verlaufenden Virushepatitis und wurde gesund. 1975 untersuchte die Kurie von Nyeri in Kenia den Fall, 1989 hielt die Ärztekommission die Heilung für wissenschaftlich unerklärlich. Am 10. Juli 1990 wurde das Dekret über das Wunder veröffentlicht; im Oktober 1990 sprach Papst Johannes Paul II. Giuseppe Allamano selig.",
+      "en": "A lay missionary suffered from acute fulminant viral hepatitis and recovered. In 1975 the curia of Nyeri in Kenya examined the case; in 1989 the medical board found the healing scientifically unexplainable. On 10 July 1990 the decree on the miracle was promulgated; in October 1990 Pope John Paul II beatified Giuseppe Allamano."
+    },
+    "placeName": {
+      "de": "Bistum Nyeri (Kenia)",
+      "en": "Diocese of Nyeri (Kenya)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-giuseppe-allamano",
+        "locus": "Miracolo",
+        "excerpt": "epatite virale acuta a decorso fulminante",
+        "excerptTranslation": {
+          "de": "akute Virushepatitis mit sehr schnellem, schwerem Verlauf",
+          "en": "acute viral hepatitis with fulminant course"
+        }
+      },
+      {
+        "source": "causesanti-giuseppe-allamano",
+        "locus": "Miracolo",
+        "excerpt": "fu istruito, nel 1975, presso la Curia Diocesana di Nyeri nel Kenya",
+        "excerptTranslation": {
+          "de": "wurde 1975 an der Diözesankurie von Nyeri in Kenia geführt",
+          "en": "was conducted in 1975 at the diocesan curia of Nyeri in Kenya"
+        }
+      },
+      {
+        "source": "causesanti-giuseppe-allamano",
+        "locus": "Miracolo",
+        "excerpt": "ritenne la guarigione scientificamente inspiegabile",
+        "excerptTranslation": {
+          "de": "hielt die Heilung für wissenschaftlich unerklärlich",
+          "en": "considered the healing scientifically unexplainable"
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "Il 10 luglio 1990 fu promulgato il Decreto sul miracolo",
+        "decidedOn": "1990-07-10",
+        "authority": {
+          "de": "Papst Johannes Paul II., Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope John Paul II, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Johannes Paul II. billigte im Juli 1990 ein Dekret des Vatikans: Die Heilung der Laienmissionarin gilt als Wunder auf die Fürsprache von Giuseppe Allamano. Dieses Wunder war der Weg zu seiner Seligsprechung.",
+          "en": "Pope John Paul II approved a Vatican decree in July 1990: the healing of the lay missionary is recognised as a miracle through the intercession of Giuseppe Allamano. This miracle opened the way to his beatification."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "causesanti-giuseppe-allamano",
+          "locus": "Miracolo",
+          "excerpt": "Il 10 luglio 1990 fu promulgato il Decreto sul miracolo",
+          "excerptTranslation": {
+            "de": "Am 10. Juli 1990 wurde das Dekret über das Wunder veröffentlicht",
+            "en": "On 10 July 1990 the decree on the miracle was promulgated"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "giuseppe-allamano",
+        "note": "Fürsprecher / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "jaguar-angriff-roraima-1996",
+    "approxDate": "1996-02-07",
+    "countryCode": "BR",
+    "location": {
+      "latitude": 2.81972,
+      "longitude": -60.67333,
+      "precision": "region"
+    },
+    "locationNote": "Belegt ist nur, dass die Kurie von Roraima den Fall untersuchte; Punkt: Boa Vista, Hauptstadt von Roraima (GeoNames, cities.json 1.1.67)",
+    "title": {
+      "de": "Indigener Mann überlebt Jaguarangriff (Heiligsprechung von Giuseppe Allamano)",
+      "en": "An Indigenous man survives a jaguar attack (canonisation of Giuseppe Allamano)"
+    },
+    "summary": {
+      "de": "Am 7. Februar 1996 wurde ein indigener Mann aus dem Amazonasgebiet in Brasilien von einem Jaguar angegriffen, der ihm mit einem Prankenhieb den Schädel brach. Missionare beteten unablässig zum seligen Allamano. Am 8. Mai kehrte der Mann vollständig geheilt in sein Dorf zurück. 2021 untersuchte das Bistum Roraima den Fall. 2024 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "On 7 February 1996 an Indigenous man from the Amazon region of Brazil was attacked by a jaguar that fractured his skull with a blow of its paw. Missionaries prayed unceasingly to Blessed Allamano. On 8 May the man returned to his village completely healed. In 2021 the Diocese of Roraima examined the case. In 2024 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Roraima (Brasilien)",
+      "en": "Roraima (Brazil)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-giuseppe-allamano",
+        "locus": "Miracolo",
+        "excerpt": "la presunta guarigione miracolosa di un indigeno brasiliano della foresta amazzonica",
+        "excerptTranslation": {
+          "de": "die vermutete wundersame Heilung eines indigenen Brasilianers aus dem Amazonaswald",
+          "en": "the alleged miraculous healing of an Indigenous Brazilian from the Amazon forest"
+        }
+      },
+      {
+        "source": "causesanti-giuseppe-allamano",
+        "locus": "Miracolo",
+        "excerpt": "il 7 febbraio 1996 fu assalito da un giaguaro",
+        "excerptTranslation": {
+          "de": "wurde am 7. Februar 1996 von einem Jaguar angegriffen",
+          "en": "on 7 February 1996 was attacked by a jaguar"
+        }
+      },
+      {
+        "source": "causesanti-giuseppe-allamano",
+        "locus": "Miracolo",
+        "excerpt": "Con una zampata l’animale gli fratturò la scatola cranica",
+        "excerptTranslation": {
+          "de": "Mit einem Prankenhieb brach ihm das Tier den Schädel",
+          "en": "With a blow of its paw the animal fractured his skull"
+        }
+      },
+      {
+        "source": "causesanti-giuseppe-allamano",
+        "locus": "Miracolo",
+        "excerpt": "incessantemente invocarono il Beato Allamano",
+        "excerptTranslation": {
+          "de": "riefen unablässig den seligen Allamano an",
+          "en": "unceasingly invoked Blessed Allamano"
+        }
+      },
+      {
+        "source": "causesanti-giuseppe-allamano",
+        "locus": "Miracolo",
+        "excerpt": "Rientrò nel suo villaggio l’8 maggio completamente guarito",
+        "excerptTranslation": {
+          "de": "Am 8. Mai kehrte er vollständig geheilt in sein Dorf zurück",
+          "en": "He returned to his village on 8 May completely healed"
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "the miracle attributed to the intercession of Blessed Giuseppe Allamano, priest and founder",
+        "decidedOn": "2024-05-23",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im Mai 2024 ein Dekret des Vatikans: Die Heilung nach dem Jaguarangriff gilt als Wunder auf die Fürsprache von Giuseppe Allamano. Dieses Wunder war der Weg zu seiner Heiligsprechung.",
+          "en": "Pope Francis approved a Vatican decree in May 2024: the healing after the jaguar attack is recognised as a miracle through the intercession of Giuseppe Allamano. This miracle opened the way to his canonisation."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "holysee-press-2024-05-23",
+          "locus": "Miracles",
+          "excerpt": "the miracle attributed to the intercession of Blessed Giuseppe Allamano, priest and founder",
+          "excerptTranslation": {
+            "de": "das Wunder, zugeschrieben der Fürsprache des seligen Giuseppe Allamano, Priester und Gründer"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "giuseppe-allamano",
+        "note": "Fürsprecher / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-cardarelli-neapel-2015",
+    "approxDate": "2015-01-16",
+    "countryCode": "IT",
+    "location": {
+      "latitude": 40.85216,
+      "longitude": 14.26811,
+      "precision": "locality"
+    },
+    "locationNote": "GeoNames (cities.json 1.1.67): Naples",
+    "title": {
+      "de": "Mann übersteht schwere Blutarmut (Seligsprechung von Giovanni Merlini)",
+      "en": "A man survives severe anaemia (beatification of Giovanni Merlini)"
+    },
+    "summary": {
+      "de": "Ein 69-jähriger Mann lag mit schwerer Blutarmut als Folge einer blutverdünnenden Behandlung im Krankenhaus „A. Cardarelli“ in Neapel. Die Familie bat Giovanni Merlini um Fürsprache. Ab dem 16. Januar 2015 wendete sich der Verlauf plötzlich und unerklärlich zum Guten; am 26. Januar 2015 wurde er entlassen. 2024 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "A 69-year-old man lay in the “A. Cardarelli” hospital in Naples with severe anaemia caused by anticoagulant treatment. The family asked Giovanni Merlini for his intercession. From 16 January 2015 the course turned suddenly and inexplicably for the better; on 26 January 2015 he was discharged. In 2024 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Neapel (Italien)",
+      "en": "Naples (Italy)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-giovanni-merlini",
+        "locus": "Decreto sul miracolo",
+        "excerpt": "un uomo di 69 anni di età",
+        "excerptTranslation": {
+          "de": "ein 69-jähriger Mann",
+          "en": "a man 69 years of age"
+        }
+      },
+      {
+        "source": "causesanti-giovanni-merlini",
+        "locus": "Decreto sul miracolo",
+        "excerpt": "grave anemizzazione plurifattoriale secondaria a trattamento anticoagulante",
+        "excerptTranslation": {
+          "de": "schwere Blutarmut aus mehreren Ursachen als Folge einer blutverdünnenden Behandlung",
+          "en": "severe multifactorial anaemia secondary to anticoagulant treatment"
+        }
+      },
+      {
+        "source": "causesanti-giovanni-merlini",
+        "locus": "Decreto sul miracolo",
+        "excerpt": "i familiari cominciarono a chiedere l'intercessione del Venerabile Servo di Dio Giovanni Merlini",
+        "excerptTranslation": {
+          "de": "die Angehörigen begannen, den ehrwürdigen Diener Gottes Giovanni Merlini um Fürsprache zu bitten",
+          "en": "the family began to ask for the intercession of the Venerable Servant of God Giovanni Merlini"
+        }
+      },
+      {
+        "source": "causesanti-giovanni-merlini",
+        "locus": "Decreto sul miracolo",
+        "excerpt": "si ebbe un improvviso e inspiegabile viraggio favorevole del decorso clinico",
+        "excerptTranslation": {
+          "de": "es kam zu einer plötzlichen, unerklärlichen Wende zum Guten im Krankheitsverlauf",
+          "en": "there was a sudden and inexplicable favourable turn in the clinical course"
+        }
+      },
+      {
+        "source": "causesanti-giovanni-merlini",
+        "locus": "Decreto sul miracolo",
+        "excerpt": "Il paziente venne dimesso il 26 gennaio 2015.",
+        "excerptTranslation": {
+          "de": "Der Patient wurde am 26. Januar 2015 entlassen.",
+          "en": "The patient was discharged on 26 January 2015."
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "the miracle attributed to the intercession of the Venerable Servant of God Giovanni Merlini, priest and moderator general",
+        "decidedOn": "2024-05-23",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im Mai 2024 ein Dekret des Vatikans: Die Heilung des Mannes in Neapel gilt als Wunder auf die Fürsprache von Giovanni Merlini. Dieses Wunder war der Weg zu seiner Seligsprechung.",
+          "en": "Pope Francis approved a Vatican decree in May 2024: the healing of the man in Naples is recognised as a miracle through the intercession of Giovanni Merlini. This miracle opened the way to his beatification."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "holysee-press-2024-05-23",
+          "locus": "Miracles",
+          "excerpt": "the miracle attributed to the intercession of the Venerable Servant of God Giovanni Merlini, priest and moderator general",
+          "excerptTranslation": {
+            "de": "das Wunder, zugeschrieben der Fürsprache des ehrwürdigen Dieners Gottes Giovanni Merlini, Priester und Generalmoderator"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "giovanni-merlini",
+        "note": "Fürsprecher / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-juwa-ecuador-2015",
+    "approxDate": "2015",
+    "countryCode": "EC",
+    "title": {
+      "de": "Juwa Juank Kankua Bosco erwacht aus dem Wachkoma (Heiligsprechung von Maria Troncatti)",
+      "en": "Juwa Juank Kankua Bosco wakes from a vegetative state (canonisation of Maria Troncatti)"
+    },
+    "summary": {
+      "de": "Juwa Juank Kankua Bosco erlitt in Ecuador eine offene Schädel-Hirn-Verletzung mit Trümmerbruch des Schädels und fiel in ein tiefes Koma, das in ein Wachkoma überging. Sein Schwager und seine Schwester riefen die selige Maria Troncatti an; Ende März oder Anfang April 2015 träumte er von einer weiß gekleideten Frau. Die Ärztekommission hielt die Heilung für schnell, vollständig, dauerhaft und wissenschaftlich unerklärlich. Den Ort in Ecuador nennt die Quelle nicht. 2024 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "In Ecuador Juwa Juank Kankua Bosco suffered an open head injury with a comminuted skull fracture and fell into a deep coma that turned into a vegetative state. His brother-in-law and his sister invoked Blessed Maria Troncatti; at the end of March or beginning of April 2015 he dreamed of a woman dressed in white. The medical board found the healing rapid, complete, lasting and scientifically unexplainable. The source does not name the place in Ecuador. In 2024 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Ecuador",
+      "en": "Ecuador"
+    },
+    "citations": [
+      {
+        "source": "causesanti-maria-troncatti",
+        "locus": "Miracolo",
+        "excerpt": "trauma cranio-encefalico aperto con frattura comminuta della teca cranica",
+        "excerptTranslation": {
+          "de": "offene Schädel-Hirn-Verletzung mit Trümmerbruch der Schädeldecke",
+          "en": "open head injury with comminuted fracture of the skull"
+        }
+      },
+      {
+        "source": "causesanti-maria-troncatti",
+        "locus": "Miracolo",
+        "excerpt": "coma grave evoluto in stato vegetativo di tipo 2",
+        "excerptTranslation": {
+          "de": "tiefes Koma, das in ein Wachkoma überging",
+          "en": "deep coma progressing to a vegetative state"
+        }
+      },
+      {
+        "source": "causesanti-maria-troncatti",
+        "locus": "Miracolo",
+        "excerpt": "Allora il cognato, assieme a sua sorella, cominciò a invocare la Beata Maria Troncatti.",
+        "excerptTranslation": {
+          "de": "Da begann sein Schwager zusammen mit seiner Schwester, die selige Maria Troncatti anzurufen.",
+          "en": "Then his brother-in-law, together with his sister, began to invoke Blessed Maria Troncatti."
+        }
+      },
+      {
+        "source": "causesanti-maria-troncatti",
+        "locus": "Miracolo",
+        "excerpt": "Tra la fine di marzo e l'inizio di aprile 2015, il sig. Juwa sognò una donna vestita di bianco",
+        "excerptTranslation": {
+          "de": "Ende März oder Anfang April 2015 träumte Herr Juwa von einer weiß gekleideten Frau",
+          "en": "Between the end of March and the beginning of April 2015 Mr Juwa dreamed of a woman dressed in white"
+        }
+      },
+      {
+        "source": "causesanti-maria-troncatti",
+        "locus": "Miracolo",
+        "excerpt": "L'evento avvenne in Ecuador nel 2015.",
+        "excerptTranslation": {
+          "de": "Das Ereignis geschah 2015 in Ecuador.",
+          "en": "The event took place in Ecuador in 2015."
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "the miracle attributed to the intercession of Blessed Maria Troncatti",
+        "decidedOn": "2024-11-25",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im November 2024 ein Dekret des Vatikans: Die Heilung von Juwa Juank Kankua Bosco gilt als Wunder auf die Fürsprache von Maria Troncatti. Dieses Wunder war der Weg zu ihrer Heiligsprechung.",
+          "en": "Pope Francis approved a Vatican decree in November 2024: the healing of Juwa Juank Kankua Bosco is recognised as a miracle through the intercession of Maria Troncatti. This miracle opened the way to her canonisation."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "holysee-press-2024-11-25",
+          "locus": "Miracles",
+          "excerpt": "the miracle attributed to the intercession of Blessed Maria Troncatti",
+          "excerptTranslation": {
+            "de": "das Wunder, zugeschrieben der Fürsprache der seligen Maria Troncatti"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "maria-troncatti",
+        "note": "Fürsprecherin / intercessor"
+      }
+    ]
   }
 ]

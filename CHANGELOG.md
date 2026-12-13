@@ -16,6 +16,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- Kuratierte Inhalte: Wunder-Dekrete 2024 (Paradis, Douayhy, Torres Padilla, Costa de Beauregard, Elena Guerra, Allamano mit beiden Wundern, Merlini, Troncatti) – jetzt 152 Wunder, 120 Heilige, 249 Quellen.
 - Kuratierte Inhalte: Wunder-Dekrete 2022 und 2023 (Panas, Zatti, Barrecheguren, Jacinto Vera, Elisa Martinez, Mama Antula, Pironio, Moisés Lira) – jetzt 143 Wunder, 112 Heilige, 238 Quellen.
 - Kuratierte Inhalte: Wunder-Dekrete 2021 (Barelli, Jeningen, Johannes Paul I., Duque Hencker, Titus Brandsma, Marie Rivier, Cecchin) – jetzt 134 Wunder, 104 Heilige, 221 Quellen.
 - Kuratierte Inhalte: Wunder-Dekrete 2020 (Devasahayam, Rubatto, Carlo Acutis Seligsprechung, de Bus, Mantovani, McGivney, Jaricot, Esquiú, Pater Jordan, Samà, Russolillo, Requenses in Longo, Czacka, Tolomeo, Ciceri) – jetzt 127 Wunder, 97 Heilige, 209 Quellen.
