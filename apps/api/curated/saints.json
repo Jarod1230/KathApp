@@ -888,5 +888,239 @@
         }
       }
     ]
+  },
+  {
+    "key": "maria-cristina-di-savoia",
+    "deathYear": 1836,
+    "name": {
+      "de": "Sel. Maria Cristina von Savoyen",
+      "en": "Bl. Maria Cristina of Savoy"
+    },
+    "shortBio": {
+      "de": "Königin beider Sizilien, geboren am 14. November 1812 in Cagliari, gestorben am 31. Januar 1836 in Neapel. 2013 erkannte Papst Franziskus ein Wunder auf ihre Fürsprache an, den Weg zu ihrer Seligsprechung.",
+      "en": "Queen of the Two Sicilies, born in Cagliari on 14 November 1812, died in Naples on 31 January 1836. In 2013 Pope Francis recognised a miracle attributed to her intercession, opening the way to her beatification."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-2013-05-03",
+        "locus": "Promulgazione di Decreti",
+        "excerpt": "nata il 14 novembre 1812 a Cagliari (Italia) e morta il 31 gennaio 1836 a Napoli (Italia)",
+        "excerptTranslation": {
+          "de": "geboren am 14. November 1812 in Cagliari (Italien), gestorben am 31. Januar 1836 in Neapel (Italien)",
+          "en": "born in Cagliari (Italy) on 14 November 1812, died in Naples (Italy) on 31 January 1836"
+        }
+      }
+    ]
+  },
+  {
+    "key": "maria-bolognesi",
+    "deathYear": 1980,
+    "name": {
+      "de": "Sel. Maria Bolognesi",
+      "en": "Bl. Maria Bolognesi"
+    },
+    "shortBio": {
+      "de": "Laiin, geboren am 21. Oktober 1924 in Bosaro, gestorben am 30. Juni 1980 in Rovigo. 2013 erkannte Papst Franziskus ein Wunder auf ihre Fürsprache an, den Weg zu ihrer Seligsprechung.",
+      "en": "Laywoman, born in Bosaro on 21 October 1924, died in Rovigo on 30 June 1980. In 2013 Pope Francis recognised a miracle attributed to her intercession, opening the way to her beatification."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-2013-05-03",
+        "locus": "Promulgazione di Decreti",
+        "excerpt": "nata il 21 ottobre 1924 a Bosaro (Italia) e morta il 30 giugno 1980 a Rovigo (Italia)",
+        "excerptTranslation": {
+          "de": "geboren am 21. Oktober 1924 in Bosaro (Italien), gestorben am 30. Juni 1980 in Rovigo (Italien)",
+          "en": "born in Bosaro (Italy) on 21 October 1924, died in Rovigo (Italy) on 30 June 1980"
+        }
+      }
+    ]
+  },
+  {
+    "key": "giovanni-antonio-farina",
+    "deathYear": 1888,
+    "name": {
+      "de": "Hl. Giovanni Antonio Farina",
+      "en": "St Giovanni Antonio Farina"
+    },
+    "shortBio": {
+      "de": "Bischof von Vicenza und Gründer der Lehrschwestern von der hl. Dorothea, geboren am 11. Januar 1803 in Gambellara (Vicenza), gestorben am 4. März 1888 in Vicenza. 2001 seliggesprochen; 2014 erkannte Papst Franziskus ein zweites Wunder an, den Weg zu seiner Heiligsprechung.",
+      "en": "Bishop of Vicenza and founder of the Teaching Sisters of St Dorothy, born in Gambellara (Vicenza) on 11 January 1803, died in Vicenza on 4 March 1888. Beatified in 2001; in 2014 Pope Francis recognised a second miracle, opening the way to his canonisation."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-2014-04-03",
+        "locus": "Promulgazione di Decreti",
+        "excerpt": "nato a Gambellara (Vicenza, Italia) l'11 gennaio 1803 e morto a Vicenza (Italia) il 4 marzo 1888",
+        "excerptTranslation": {
+          "de": "geboren am 11. Januar 1803 in Gambellara (Vicenza, Italien), gestorben am 4. März 1888 in Vicenza (Italien)",
+          "en": "born in Gambellara (Vicenza, Italy) on 11 January 1803, died in Vicenza (Italy) on 4 March 1888"
+        }
+      },
+      {
+        "source": "causesanti-giovanni-antonio-farina",
+        "locus": "Biografia",
+        "excerpt": "Il 4 novembre 2001, in Piazza San Pietro a Roma, il Santo Padre Giovanni Paolo II lo proclamò Beato.",
+        "excerptTranslation": {
+          "de": "Am 4. November 2001 sprach ihn Papst Johannes Paul II. auf dem Petersplatz in Rom selig.",
+          "en": "On 4 November 2001 Pope John Paul II declared him Blessed in St Peter's Square in Rome."
+        }
+      }
+    ]
+  },
+  {
+    "key": "kuriakose-elias-chavara",
+    "deathYear": 1871,
+    "name": {
+      "de": "Hl. Kuriakose Elias Chavara",
+      "en": "St Kuriakose Elias Chavara"
+    },
+    "shortBio": {
+      "de": "Ordenspriester und Gründer der Karmeliten der Unbefleckten Jungfrau Maria in Kerala, geboren am 10. Februar 1805 in Kainakary, gestorben am 3. Januar 1871 in Koonammavu. 2014 erkannte Papst Franziskus ein Wunder auf seine Fürsprache an, den Weg zu seiner Heiligsprechung.",
+      "en": "Religious priest and founder of the Carmelites of Mary Immaculate in Kerala, born in Kainakary on 10 February 1805, died in Koonammavu on 3 January 1871. In 2014 Pope Francis recognised a miracle attributed to his intercession, opening the way to his canonisation."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-2014-04-03",
+        "locus": "Promulgazione di Decreti",
+        "excerpt": "nato a Kainakary (Kerala, India) il 10 febbraio 1805 e morto a Koonammavu (Kerala, India) il 3 gennaio 1871",
+        "excerptTranslation": {
+          "de": "geboren am 10. Februar 1805 in Kainakary (Kerala, Indien), gestorben am 3. Januar 1871 in Koonammavu (Kerala, Indien)",
+          "en": "born in Kainakary (Kerala, India) on 10 February 1805, died in Koonammavu (Kerala, India) on 3 January 1871"
+        }
+      }
+    ]
+  },
+  {
+    "key": "nicola-da-longobardi",
+    "deathYear": 1709,
+    "name": {
+      "de": "Hl. Nicola da Longobardi",
+      "en": "St Nicola da Longobardi"
+    },
+    "shortBio": {
+      "de": "Oblate des Minimenordens, geboren am 6. Januar 1650 in Longobardi (Cosenza), gestorben am 3. Februar 1709 in Rom. 2014 erkannte Papst Franziskus ein Wunder auf seine Fürsprache an, den Weg zu seiner Heiligsprechung.",
+      "en": "Oblate of the Order of Minims, born in Longobardi (Cosenza) on 6 January 1650, died in Rome on 3 February 1709. In 2014 Pope Francis recognised a miracle attributed to his intercession, opening the way to his canonisation."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-2014-04-03",
+        "locus": "Promulgazione di Decreti",
+        "excerpt": "nato a Longobardi (Cosenza, Italia) il 6 gennaio 1650 e morto a Roma (Italia) il 3 febbraio 1709",
+        "excerptTranslation": {
+          "de": "geboren am 6. Januar 1650 in Longobardi (Cosenza, Italien), gestorben am 3. Februar 1709 in Rom (Italien)",
+          "en": "born in Longobardi (Cosenza, Italy) on 6 January 1650, died in Rome (Italy) on 3 February 1709"
+        }
+      }
+    ]
+  },
+  {
+    "key": "ludovico-da-casoria",
+    "deathYear": 1885,
+    "name": {
+      "de": "Hl. Ludovico da Casoria",
+      "en": "St Ludovico da Casoria"
+    },
+    "shortBio": {
+      "de": "Franziskaner (geboren als Arcangelo Palmentieri) und Gründer der Franziskanerinnen Elisabethinerinnen, geboren am 11. März 1814 in Casoria, gestorben am 30. März 1885 in Neapel. 2014 erkannte Papst Franziskus ein Wunder auf seine Fürsprache an, den Weg zu seiner Heiligsprechung.",
+      "en": "Franciscan friar (born Arcangelo Palmentieri) and founder of the Franciscan Elizabethan Sisters, born in Casoria on 11 March 1814, died in Naples on 30 March 1885. In 2014 Pope Francis recognised a miracle attributed to his intercession, opening the way to his canonisation."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-2014-04-16",
+        "locus": "Promulgazione di Decreti",
+        "excerpt": "nato a Casoria (Italia) l'11 marzo 1814 e morto a Napoli (Italia) il 30 marzo 1885",
+        "excerptTranslation": {
+          "de": "geboren am 11. März 1814 in Casoria (Italien), gestorben am 30. März 1885 in Neapel (Italien)",
+          "en": "born in Casoria (Italy) on 11 March 1814, died in Naples (Italy) on 30 March 1885"
+        }
+      }
+    ]
+  },
+  {
+    "key": "amato-ronconi",
+    "deathYear": 1292,
+    "name": {
+      "de": "Hl. Amato Ronconi",
+      "en": "St Amato Ronconi"
+    },
+    "shortBio": {
+      "de": "Laie im Dritten Orden des hl. Franziskus und Gründer eines Pilgerhospizes in Saludecio, geboren um 1226 in Saludecio, gestorben um 1292 in Rimini. 2014 erkannte Papst Franziskus ein Wunder auf seine Fürsprache an, den Weg zu seiner Heiligsprechung.",
+      "en": "Lay member of the Third Order of St Francis and founder of a pilgrims' hospice in Saludecio, born around 1226 in Saludecio, died around 1292 in Rimini. In 2014 Pope Francis recognised a miracle attributed to his intercession, opening the way to his canonisation."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-2014-04-16",
+        "locus": "Promulgazione di Decreti",
+        "excerpt": "nato a Saludecio (Italia) nel 1226 circa e morto a Rimini (Italia) nel 1292 circa",
+        "excerptTranslation": {
+          "de": "geboren um 1226 in Saludecio (Italien), gestorben um 1292 in Rimini (Italien)",
+          "en": "born around 1226 in Saludecio (Italy), died around 1292 in Rimini (Italy)"
+        }
+      }
+    ]
+  },
+  {
+    "key": "louis-edouard-cestac",
+    "deathYear": 1868,
+    "name": {
+      "de": "Sel. Louis-Édouard Cestac",
+      "en": "Bl. Louis-Édouard Cestac"
+    },
+    "shortBio": {
+      "de": "Priester und Gründer der Dienerinnen Mariens, geboren am 6. Januar 1801 in Bayonne, gestorben am 27. März 1868 in Anglet. 2014 erkannte Papst Franziskus ein Wunder auf seine Fürsprache an; am 31. Mai 2015 wurde er in Bayonne seliggesprochen.",
+      "en": "Priest and founder of the Servants of Mary, born in Bayonne on 6 January 1801, died in Anglet on 27 March 1868. In 2014 Pope Francis recognised a miracle attributed to his intercession; he was beatified in Bayonne on 31 May 2015."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-2014-06-13",
+        "locus": "Promulgazione di Decreti",
+        "excerpt": "nato a Bayonne (Francia) il 6 gennaio 1801 e morto ad Anglet (Francia) il 27 marzo 1868",
+        "excerptTranslation": {
+          "de": "geboren am 6. Januar 1801 in Bayonne (Frankreich), gestorben am 27. März 1868 in Anglet (Frankreich)",
+          "en": "born in Bayonne (France) on 6 January 1801, died in Anglet (France) on 27 March 1868"
+        }
+      },
+      {
+        "source": "causesanti-louis-edouard-cestac",
+        "locus": "Biografia",
+        "excerpt": "Oggi a Bayonne, in Francia, viene proclamato Beato il sacerdote Louis-Edouard Cestac",
+        "excerptTranslation": {
+          "de": "Heute wird in Bayonne in Frankreich der Priester Louis-Edouard Cestac seliggesprochen",
+          "en": "Today in Bayonne, France, the priest Louis-Edouard Cestac is proclaimed Blessed"
+        }
+      }
+    ]
+  },
+  {
+    "key": "irene-stefani",
+    "deathYear": 1930,
+    "name": {
+      "de": "Sel. Irene Stefani",
+      "en": "Bl. Irene Stefani"
+    },
+    "shortBio": {
+      "de": "Consolata-Missionsschwester, geboren am 22. August 1891 in Anfo (Brescia), gestorben am 31. Oktober 1930 in Gikondi (Kenia). 2014 erkannte Papst Franziskus ein Wunder auf ihre Fürsprache an; am 23. Mai 2015 wurde sie seliggesprochen.",
+      "en": "Consolata Missionary Sister, born in Anfo (Brescia) on 22 August 1891, died in Gikondi (Kenya) on 31 October 1930. In 2014 Pope Francis recognised a miracle attributed to her intercession; she was beatified on 23 May 2015."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-2014-06-13",
+        "locus": "Promulgazione di Decreti",
+        "excerpt": "nata ad Anfo (Italia) il 22 agosto 1891 e morta a Gekondi (Kenya) il 31 ottobre 1930",
+        "excerptTranslation": {
+          "de": "geboren am 22. August 1891 in Anfo (Italien), gestorben am 31. Oktober 1930 in Gikondi (Kenia)",
+          "en": "born in Anfo (Italy) on 22 August 1891, died in Gikondi (Kenya) on 31 October 1930"
+        }
+      },
+      {
+        "source": "causesanti-irene-stefani",
+        "locus": "Biografia",
+        "excerpt": "23 maggio 2015",
+        "excerptTranslation": {
+          "de": "23. Mai 2015",
+          "en": "23 May 2015"
+        }
+      }
+    ]
   }
 ]

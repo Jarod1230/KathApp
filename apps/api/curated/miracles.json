@@ -1384,7 +1384,7 @@
           "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
         },
         "explanation": {
-          "de": "Papst Franziskus billigte am 6. März 2018 ein Dekret des Vatikans: Die Heilung des ungeborenen Kindes gilt als Wunder auf die Fürsprache des seligen Papstes Paul VI.. Dieses Wunder war der Weg zur Heiligsprechung Pauls VI..",
+          "de": "Papst Franziskus billigte am 6. März 2018 ein Dekret des Vatikans: Die Heilung des ungeborenen Kindes gilt als Wunder auf die Fürsprache des seligen Papstes Paul VI. Dieses Wunder war der Weg zur Heiligsprechung Pauls VI..",
           "en": "Pope Francis approved a Vatican decree on 6 March 2018: The healing of the unborn child is recognised as a miracle through the intercession of Blessed Pope Paul VI. This miracle opened the way to the canonisation of Paul VI."
         },
         "authorityLevel": "holy_see",
@@ -3005,6 +3005,743 @@
     "saints": [
       {
         "saint": "giovannina-franchi",
+        "note": "Fürsprecherin / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-vallarino-1866",
+    "countryCode": "IT",
+    "location": {
+      "latitude": 44.40478,
+      "longitude": 8.94439,
+      "precision": "region"
+    },
+    "locationNote": "Belegt ist nur die Diözese Genua; Punkt: Genua (GeoNames, cities.json 1.1.67)",
+    "title": {
+      "de": "Maria Vallarino wird gesund (Seligsprechung von Maria Cristina von Savoyen)",
+      "en": "Maria Vallarino recovers (beatification of Maria Cristina of Savoy)"
+    },
+    "summary": {
+      "de": "1866 stellten zwei Ärzte aus Genua bei Maria Vallarino einen bösartigen Brusttumor fest; eine Operation lehnte sie ab. Sie rief Maria Cristina von Savoyen an und nahm ein kleines Stück von deren Kleidung als Reliquie zu sich. Die Krankheit ging zurück, und ihr Arzt stellte bald die vollständige Heilung fest. 2013 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "In 1866 two doctors from Genoa found a malignant breast tumour in Maria Vallarino; she refused surgery. She invoked Maria Cristina of Savoy and swallowed a small piece of her clothing as a relic. The illness receded, and her doctor soon confirmed a complete cure. In 2013 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Diözese Genua (Italien)",
+      "en": "Diocese of Genoa (Italy)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-maria-cristina-di-savoia",
+        "locus": "Miracolo",
+        "excerpt": "avvenuta nella Diocesi di Genova nell'anno 1866",
+        "excerptTranslation": {
+          "de": "geschehen in der Diözese Genua im Jahr 1866",
+          "en": "which occurred in the Diocese of Genoa in 1866"
+        }
+      },
+      {
+        "source": "causesanti-maria-cristina-di-savoia",
+        "locus": "Miracolo",
+        "excerpt": "posero la diagnosi di tumore maligno scirroso al secondo stadio alla mammella destra",
+        "excerptTranslation": {
+          "de": "stellten die Diagnose eines bösartigen, harten Tumors im zweiten Stadium in der rechten Brust",
+          "en": "diagnosed a malignant scirrhous tumour at the second stage in the right breast"
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "il miracolo, attribuito all'intercessione della Venerabile Serva di Dio Maria Cristina di Savoia",
+        "decidedOn": "2013-05-03",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im Mai 2013 ein Dekret des Vatikans: Die Heilung von Maria Vallarino gilt als Wunder auf die Fürsprache von Maria Cristina von Savoyen. Dieses Wunder war der Weg zu ihrer Seligsprechung.",
+          "en": "Pope Francis approved a Vatican decree in May 2013: the healing of Maria Vallarino is recognised as a miracle through the intercession of Maria Cristina of Savoy. This miracle opened the way to her beatification."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "holysee-press-2013-05-03",
+          "locus": "Promulgazione di Decreti",
+          "excerpt": "il miracolo, attribuito all'intercessione della Venerabile Serva di Dio Maria Cristina di Savoia",
+          "excerptTranslation": {
+            "de": "das Wunder, zugeschrieben der Fürsprache der ehrwürdigen Dienerin Gottes Maria Cristina von Savoyen",
+            "en": "the miracle attributed to the intercession of the Venerable Servant of God Maria Cristina of Savoy"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "maria-cristina-di-savoia",
+        "note": "Fürsprecherin / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-marco-bolognesi-1994",
+    "countryCode": "IT",
+    "location": {
+      "latitude": 45.40797,
+      "longitude": 11.88586,
+      "precision": "region"
+    },
+    "locationNote": "Belegt ist nur, dass die diözesane Untersuchung in Padua stattfand; Punkt: Padua (GeoNames, cities.json 1.1.67)",
+    "title": {
+      "de": "Der kleine Marco wird gesund (Seligsprechung von Maria Bolognesi)",
+      "en": "Little Marco recovers (beatification of Maria Bolognesi)"
+    },
+    "summary": {
+      "de": "Im Winter 1993/94 entwickelte der gut zweijährige Marco nach der Behandlung einer leichten Grippe eine lebensgefährliche Hautreaktion (Lyell-Syndrom). Sein Herz blieb stehen und schlug erst nach zwei Stunden unerwartet wieder. Seine Großmutter betete zu Maria Bolognesi; das Kind wurde wieder gesund. 2013 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "In the winter of 1993/94, Marco, aged just over two, developed a life-threatening skin reaction (Lyell's syndrome) after treatment for a mild flu. His heart stopped and only unexpectedly began beating again after two hours. His grandmother prayed to Maria Bolognesi; the child recovered. In 2013 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Diözese Padua (Italien)",
+      "en": "Diocese of Padua (Italy)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-maria-bolognesi",
+        "locus": "Miracolo",
+        "excerpt": "sviluppò una gravissima reazione nota come “necrolisi tossica di Lyell”",
+        "excerptTranslation": {
+          "de": "entwickelte eine sehr schwere Reaktion, bekannt als „toxische epidermale Nekrolyse (Lyell-Syndrom)“",
+          "en": "developed a very severe reaction known as \"Lyell's toxic epidermal necrolysis\""
+        }
+      },
+      {
+        "source": "causesanti-maria-bolognesi",
+        "locus": "Miracolo",
+        "excerpt": "dopo due ore, il cuore riprese inaspettatamente a battere.",
+        "excerptTranslation": {
+          "de": "nach zwei Stunden begann das Herz unerwartet wieder zu schlagen.",
+          "en": "after two hours the heart unexpectedly began to beat again."
+        }
+      },
+      {
+        "source": "causesanti-maria-bolognesi",
+        "locus": "Miracolo",
+        "excerpt": "la nonna paterna decise di pregare per chiedere la guarigione del nipote.",
+        "excerptTranslation": {
+          "de": "die Großmutter väterlicherseits beschloss, um die Heilung ihres Enkels zu beten.",
+          "en": "the paternal grandmother decided to pray for her grandson's healing."
+        }
+      },
+      {
+        "source": "causesanti-maria-bolognesi",
+        "locus": "Miracolo",
+        "excerpt": "presso la Curia ecclesiastica di Padova",
+        "excerptTranslation": {
+          "de": "bei der kirchlichen Kurie in Padua",
+          "en": "at the ecclesiastical curia of Padua"
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "il miracolo, attribuito all'intercessione della Venerabile Serva di Dio Maria Bolognesi",
+        "decidedOn": "2013-05-03",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im Mai 2013 ein Dekret des Vatikans: Die Heilung des kleinen Marco gilt als Wunder auf die Fürsprache von Maria Bolognesi. Dieses Wunder war der Weg zu ihrer Seligsprechung.",
+          "en": "Pope Francis approved a Vatican decree in May 2013: the healing of little Marco is recognised as a miracle through the intercession of Maria Bolognesi. This miracle opened the way to her beatification."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "holysee-press-2013-05-03",
+          "locus": "Promulgazione di Decreti",
+          "excerpt": "il miracolo, attribuito all'intercessione della Venerabile Serva di Dio Maria Bolognesi",
+          "excerptTranslation": {
+            "de": "das Wunder, zugeschrieben der Fürsprache der ehrwürdigen Dienerin Gottes Maria Bolognesi",
+            "en": "the miracle attributed to the intercession of the Venerable Servant of God Maria Bolognesi"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "maria-bolognesi",
+        "note": "Fürsprecherin / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "geburt-andhra-pradesh-2001",
+    "countryCode": "IN",
+    "title": {
+      "de": "Mutter und Kind überleben eine Geburt (Heiligsprechung von Giovanni Antonio Farina)",
+      "en": "Mother and child survive a birth (canonisation of Giovanni Antonio Farina)"
+    },
+    "summary": {
+      "de": "2001 kam in Andhra Pradesh (Südindien) ein Kind zur Welt, dessen Mutter an Hepatitis B litt und bei der Geburt in Gefahr war. Die Ärztekommission des Vatikans hielt den Verlauf für wissenschaftlich unerklärlich. Den genauen Ort nennt die Quelle nicht. 2014 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "In 2001 a child was born in Andhra Pradesh (South India) to a mother suffering from hepatitis B whose life was at risk during the birth. The Vatican's medical board found the outcome scientifically unexplained. The source does not name the exact place. In 2014 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Andhra Pradesh (Indien)",
+      "en": "Andhra Pradesh (India)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-giovanni-antonio-farina",
+        "locus": "Miracolo",
+        "excerpt": "un asserito parto miracoloso avvenuto in Andhra Pradesh, Sud India",
+        "excerptTranslation": {
+          "de": "eine als Wunder bezeichnete Geburt in Andhra Pradesh, Südindien",
+          "en": "an alleged miraculous birth in Andhra Pradesh, South India"
+        }
+      },
+      {
+        "source": "causesanti-giovanni-antonio-farina",
+        "locus": "Miracolo",
+        "excerpt": "Si tratta di una puerpera affetta da epatite B,",
+        "excerptTranslation": {
+          "de": "Es handelt sich um eine Gebärende mit Hepatitis B,",
+          "en": "It concerns a woman in childbirth suffering from hepatitis B,"
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "il miracolo, attribuito all'intercessione del Beato Giovanni Antonio Farina",
+        "decidedOn": "2014-04-03",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im April 2014 ein Dekret des Vatikans: Die gut verlaufene Geburt in Andhra Pradesh gilt als Wunder auf die Fürsprache von Giovanni Antonio Farina. Dieses Wunder war der Weg zu seiner Heiligsprechung.",
+          "en": "Pope Francis approved a Vatican decree in April 2014: the safe birth in Andhra Pradesh is recognised as a miracle through the intercession of Giovanni Antonio Farina. This miracle opened the way to his canonisation."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "holysee-press-2014-04-03",
+          "locus": "Promulgazione di Decreti",
+          "excerpt": "il miracolo, attribuito all'intercessione del Beato Giovanni Antonio Farina",
+          "excerptTranslation": {
+            "de": "das Wunder, zugeschrieben der Fürsprache des seligen Giovanni Antonio Farina",
+            "en": "the miracle attributed to the intercession of Blessed Giovanni Antonio Farina"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "giovanni-antonio-farina",
+        "note": "Fürsprecher / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-kottarathil-2009",
+    "countryCode": "IN",
+    "title": {
+      "de": "Maria Jose Kottarathil wird gesund (Heiligsprechung von Kuriakose Elias Chavara)",
+      "en": "Maria Jose Kottarathil recovers (canonisation of Kuriakose Elias Chavara)"
+    },
+    "summary": {
+      "de": "2009 wurde das schielende Auge des Mädchens Maria Jose Kottarathil plötzlich, vollständig und dauerhaft geheilt. Den Ort nennt die Quelle nicht. 2014 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "In 2009 the squinting eye of a young girl, Maria Jose Kottarathil, was cured instantly, completely and lastingly. The source does not name the place. In 2014 the decree on the miracle was promulgated."
+    },
+    "citations": [
+      {
+        "source": "indcatholicnews-2014-chavara",
+        "locus": "Article",
+        "excerpt": "the instantaneous, total and stable cure of the squint eye of a young girl, Maria Jose Kottarathil in 2009",
+        "excerptTranslation": {
+          "de": "die plötzliche, vollständige und dauerhafte Heilung des schielenden Auges eines jungen Mädchens, Maria Jose Kottarathil, im Jahr 2009"
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "il miracolo, attribuito all'intercessione del Beato Ciriaco Elia Chavara",
+        "decidedOn": "2014-04-03",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im April 2014 ein Dekret des Vatikans: Die Heilung von Maria Jose Kottarathil gilt als Wunder auf die Fürsprache von Kuriakose Elias Chavara. Dieses Wunder war der Weg zu seiner Heiligsprechung.",
+          "en": "Pope Francis approved a Vatican decree in April 2014: the healing of Maria Jose Kottarathil is recognised as a miracle through the intercession of Kuriakose Elias Chavara. This miracle opened the way to his canonisation."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "holysee-press-2014-04-03",
+          "locus": "Promulgazione di Decreti",
+          "excerpt": "il miracolo, attribuito all'intercessione del Beato Ciriaco Elia Chavara",
+          "excerptTranslation": {
+            "de": "das Wunder, zugeschrieben der Fürsprache des seligen Kuriakose Elias Chavara",
+            "en": "the miracle attributed to the intercession of Blessed Kuriakose Elias Chavara"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "kuriakose-elias-chavara",
+        "note": "Fürsprecher / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "bewahrung-maurer-longobardi-1938",
+    "countryCode": "IT",
+    "location": {
+      "latitude": 39.21059,
+      "longitude": 16.07464,
+      "precision": "locality"
+    },
+    "locationNote": "GeoNames (cities.json 1.1.67): Longobardi",
+    "title": {
+      "de": "Maurer übersteht Sturz vom Gerüst (Heiligsprechung von Nicola da Longobardi)",
+      "en": "Mason survives a fall from scaffolding (canonisation of Nicola da Longobardi)"
+    },
+    "summary": {
+      "de": "1938 stürzte ein junger Maurer aus Longobardi (Kalabrien) von einem sehr hohen Gerüst und blieb unverletzt, nachdem Nicola da Longobardi, ein Sohn seines Ortes, angerufen worden war. 2014 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "In 1938 a young mason from Longobardi (Calabria) fell from very high scaffolding and was unhurt after Nicola da Longobardi, a son of his town, had been invoked. In 2014 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Longobardi (Kalabrien, Italien)",
+      "en": "Longobardi (Calabria, Italy)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-nicola-da-longobardi",
+        "locus": "Miracolo",
+        "excerpt": "un giovane muratore di Longobardi, caduto da un’impalcatura molto alta e illeso per l’invocazione al Beato",
+        "excerptTranslation": {
+          "de": "ein junger Maurer aus Longobardi, der von einem sehr hohen Gerüst stürzte und durch die Anrufung des Seligen unverletzt blieb",
+          "en": "a young mason from Longobardi who fell from very high scaffolding and was unhurt through invoking the Blessed"
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "il miracolo, attribuito all'intercessione del Beato Nicola da Longobardi",
+        "decidedOn": "2014-04-03",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im April 2014 ein Dekret des Vatikans: Die Bewahrung des Maurers in Longobardi gilt als Wunder auf die Fürsprache von Nicola da Longobardi. Dieses Wunder war der Weg zu seiner Heiligsprechung.",
+          "en": "Pope Francis approved a Vatican decree in April 2014: the preservation of the mason in Longobardi is recognised as a miracle through the intercession of Nicola da Longobardi. This miracle opened the way to his canonisation."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "holysee-press-2014-04-03",
+          "locus": "Promulgazione di Decreti",
+          "excerpt": "il miracolo, attribuito all'intercessione del Beato Nicola da Longobardi",
+          "excerptTranslation": {
+            "de": "das Wunder, zugeschrieben der Fürsprache des seligen Nicola da Longobardi",
+            "en": "the miracle attributed to the intercession of Blessed Nicola da Longobardi"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "nicola-da-longobardi",
+        "note": "Fürsprecher / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-neugeborenes-durazzano-1994",
+    "countryCode": "IT",
+    "location": {
+      "latitude": 41.06286,
+      "longitude": 14.44947,
+      "precision": "locality"
+    },
+    "locationNote": "GeoNames (cities.json 1.1.67): Durazzano",
+    "title": {
+      "de": "Knie eines Neugeborenen wird gesund (Heiligsprechung von Ludovico da Casoria)",
+      "en": "A newborn's knee is healed (canonisation of Ludovico da Casoria)"
+    },
+    "summary": {
+      "de": "Ein Mädchen aus Durazzano (Benevento) kam am 1. Juni 1994 mit einer schweren angeborenen Fehlbildung des rechten Knies zur Welt. Seine Tante, eine Elisabethinerin, legte eine Reliquie von Ludovico da Casoria auf das Knie. Am 12. Juni 1994 nahm das Knie plötzlich und von selbst seine normale Stellung ein. 2014 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "A girl from Durazzano (Benevento) was born on 1 June 1994 with a severe congenital malformation of the right knee. Her aunt, an Elizabethan sister, placed a relic of Ludovico da Casoria on the knee. On 12 June 1994 the knee suddenly and spontaneously took on its normal position. In 2014 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Durazzano (Benevento, Italien)",
+      "en": "Durazzano (Benevento, Italy)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-ludovico-da-casoria",
+        "locus": "Miracolo",
+        "excerpt": "avvenuta il 12 giugno 1994 a Durazzano (Benevento) di una neonata",
+        "excerptTranslation": {
+          "de": "geschehen am 12. Juni 1994 in Durazzano (Benevento) bei einem neugeborenen Mädchen",
+          "en": "which occurred on 12 June 1994 in Durazzano (Benevento) in a newborn girl"
+        }
+      },
+      {
+        "source": "causesanti-ludovico-da-casoria",
+        "locus": "Miracolo",
+        "excerpt": "affetta da grave malformazione congenita al ginocchio destro",
+        "excerptTranslation": {
+          "de": "mit einer schweren angeborenen Fehlbildung des rechten Knies",
+          "en": "suffering from a severe congenital malformation of the right knee"
+        }
+      },
+      {
+        "source": "causesanti-ludovico-da-casoria",
+        "locus": "Miracolo",
+        "excerpt": "spontaneamente e in maniera istantanea il ginocchio aveva assunto la normale postura",
+        "excerptTranslation": {
+          "de": "von selbst und augenblicklich hatte das Knie seine normale Stellung eingenommen",
+          "en": "spontaneously and instantly the knee had taken on its normal position"
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "il miracolo, attribuito all'intercessione del Beato Ludovico da Casoria",
+        "decidedOn": "2014-04-16",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im April 2014 ein Dekret des Vatikans: Die Heilung des Mädchens aus Durazzano gilt als Wunder auf die Fürsprache von Ludovico da Casoria. Dieses Wunder war der Weg zu seiner Heiligsprechung.",
+          "en": "Pope Francis approved a Vatican decree in April 2014: the healing of the girl from Durazzano is recognised as a miracle through the intercession of Ludovico da Casoria. This miracle opened the way to his canonisation."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "holysee-press-2014-04-16",
+          "locus": "Promulgazione di Decreti",
+          "excerpt": "il miracolo, attribuito all'intercessione del Beato Ludovico da Casoria",
+          "excerptTranslation": {
+            "de": "das Wunder, zugeschrieben der Fürsprache des seligen Ludovico da Casoria",
+            "en": "the miracle attributed to the intercession of Blessed Ludovico da Casoria"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "ludovico-da-casoria",
+        "note": "Fürsprecher / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-kind-modena-1949",
+    "countryCode": "IT",
+    "location": {
+      "latitude": 44.64783,
+      "longitude": 10.92539,
+      "precision": "locality"
+    },
+    "locationNote": "GeoNames (cities.json 1.1.67): Modena",
+    "title": {
+      "de": "Kind in Modena wird gesund (Heiligsprechung von Amato Ronconi)",
+      "en": "A child in Modena recovers (canonisation of Amato Ronconi)"
+    },
+    "summary": {
+      "de": "1949 hatte ein Kind in Modena einen großen angeborenen Leistenbruch mit Wasseransammlung. Kurz nachdem es gesegnete Wäsche aus dem Heiligtum in Saludecio getragen hatte, war der Bruch verschwunden; Hausarzt und Chirurg bestätigten das. 2014 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "In 1949 a child in Modena had a large congenital inguinal hernia with hydrocele. Shortly after wearing blessed underwear from the shrine in Saludecio, the hernia was gone; the family doctor and the surgeon confirmed it. In 2014 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Modena (Italien)",
+      "en": "Modena (Italy)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-amato-ronconi",
+        "locus": "Miracolo",
+        "excerpt": "avvenuta a Modena nel 1949",
+        "excerptTranslation": {
+          "de": "geschehen in Modena im Jahr 1949",
+          "en": "which occurred in Modena in 1949"
+        }
+      },
+      {
+        "source": "causesanti-amato-ronconi",
+        "locus": "Miracolo",
+        "excerpt": "voluminosa ernia inguino-scrotale congenita a sinistra, complicata da idrocele",
+        "excerptTranslation": {
+          "de": "großer angeborener Leisten-Hodensack-Bruch links, mit Wasserbruch",
+          "en": "large congenital left inguinal-scrotal hernia complicated by hydrocele"
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "il miracolo, attribuito all'intercessione del Beato Amato Ronconi",
+        "decidedOn": "2014-04-16",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im April 2014 ein Dekret des Vatikans: Die Heilung des Kindes in Modena gilt als Wunder auf die Fürsprache von Amato Ronconi. Dieses Wunder war der Weg zu seiner Heiligsprechung.",
+          "en": "Pope Francis approved a Vatican decree in April 2014: the healing of the child in Modena is recognised as a miracle through the intercession of Amato Ronconi. This miracle opened the way to his canonisation."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "holysee-press-2014-04-16",
+          "locus": "Promulgazione di Decreti",
+          "excerpt": "il miracolo, attribuito all'intercessione del Beato Amato Ronconi",
+          "excerptTranslation": {
+            "de": "das Wunder, zugeschrieben der Fürsprache des seligen Amato Ronconi",
+            "en": "the miracle attributed to the intercession of Blessed Amato Ronconi"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "amato-ronconi",
+        "note": "Fürsprecher / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-usa-2001-paul-vi",
+    "countryCode": "US",
+    "title": {
+      "de": "Heilung in den USA (Seligsprechung von Paul VI.)",
+      "en": "A healing in the United States (beatification of Paul VI)"
+    },
+    "summary": {
+      "de": "Der Vatikan nennt für die Seligsprechung Pauls VI. eine Heilung, die sich 2001 in den Vereinigten Staaten ereignete und die die Ärztekommission am 12. Dezember 2013 für wissenschaftlich unerklärlich hielt. Name, Krankheit und genauer Ort werden nicht genannt. Am 9. Mai 2014 billigte Papst Franziskus das Dekret.",
+      "en": "For the beatification of Paul VI, the Vatican cites a healing that took place in the United States in 2001 and that its medical board found scientifically unexplained on 12 December 2013. Name, illness and exact place are not given. On 9 May 2014 Pope Francis approved the decree."
+    },
+    "placeName": {
+      "de": "Vereinigte Staaten",
+      "en": "United States"
+    },
+    "citations": [
+      {
+        "source": "causesanti-paolo-vi",
+        "locus": "Miracolo",
+        "excerpt": "un'asserita guarigione miracolosa, avvenuta negli Stati Uniti nel 2001, che la Consulta Medica del Dicastero",
+        "excerptTranslation": {
+          "de": "eine als Wunder bezeichnete Heilung, die 2001 in den Vereinigten Staaten geschah und die die Ärztekommission des Dikasteriums",
+          "en": "an alleged miraculous healing which took place in the United States in 2001 and which the Dicastery's medical board"
+        }
+      },
+      {
+        "source": "causesanti-paolo-vi",
+        "locus": "Miracolo",
+        "excerpt": "autorizzò la Congregazione delle Cause dei Santi a promulgare il relativo decreto il 9 maggio 2014",
+        "excerptTranslation": {
+          "de": "ermächtigte die Kongregation für die Selig- und Heiligsprechungsprozesse am 9. Mai 2014, das Dekret zu veröffentlichen",
+          "en": "authorised the Congregation for the Causes of Saints to promulgate the decree on 9 May 2014"
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "a miracle attributed to the intercession of his predecessor",
+        "decidedOn": "2014-05-09",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte am 9. Mai 2014 ein Dekret des Vatikans: Die Heilung in den USA gilt als Wunder auf die Fürsprache von Paul VI. Dieses Wunder war der Weg zu seiner Seligsprechung.",
+          "en": "Pope Francis approved a Vatican decree on 9 May 2014: the healing in the United States is recognised as a miracle through the intercession of Paul VI. This miracle opened the way to his beatification."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "radiovaticana-2014-05-10-paul-vi",
+          "locus": "Promulgazione di Decreti",
+          "excerpt": "a miracle attributed to the intercession of his predecessor",
+          "excerptTranslation": {
+            "de": "ein Wunder, das der Fürsprache seines Vorgängers zugeschrieben wird"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "paul-vi",
+        "note": "Fürsprecher / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-labenne-1939",
+    "countryCode": "FR",
+    "location": {
+      "latitude": 43.59302,
+      "longitude": -1.42686,
+      "precision": "region"
+    },
+    "locationNote": "Belegt ist „in einem Wald bei Labenne“; Punkt: Labenne (GeoNames, cities.json 1.1.67)",
+    "title": {
+      "de": "Brandige Wunde eines 89-Jährigen heilt (Seligsprechung von Louis-Édouard Cestac)",
+      "en": "An 89-year-old's gangrenous wound heals (beatification of Louis-Édouard Cestac)"
+    },
+    "summary": {
+      "de": "Im November 1939 verletzte sich ein 89-jähriger Mann bei der Arbeit in einem Wald bei Labenne schwer am linken Unterschenkel; die Wunde wurde brandig, die Ärzte rechneten mit dem Schlimmsten. Sein Sohn, ein Priester, bat Louis-Édouard Cestac um Fürsprache. In der Nacht vom 11. auf den 12. November erwachte der Mann aus dem Koma, und die Wunde heilte zur Überraschung des Personals. 2014 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "In November 1939 an 89-year-old man badly injured his left lower leg while working in a forest near Labenne; the wound turned gangrenous and doctors feared the worst. His son, a priest, asked for the intercession of Louis-Édouard Cestac. In the night of 11 to 12 November the man came out of his coma and the wound healed, to the surprise of the medical staff. In 2014 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "bei Labenne (Landes, Frankreich)",
+      "en": "near Labenne (Landes, France)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-louis-edouard-cestac",
+        "locus": "Miracolo",
+        "excerpt": "mentre lavorava in un bosco presso Labenne, urtò contro il pomello di una pompa",
+        "excerptTranslation": {
+          "de": "während er in einem Wald bei Labenne arbeitete, stieß er gegen den Griff einer Pumpe",
+          "en": "while working in a forest near Labenne he struck the handle of a pump"
+        }
+      },
+      {
+        "source": "causesanti-louis-edouard-cestac",
+        "locus": "Miracolo",
+        "excerpt": "Nella notte tra l’11 e il 12 novembre 1939",
+        "excerptTranslation": {
+          "de": "In der Nacht vom 11. auf den 12. November 1939",
+          "en": "In the night between 11 and 12 November 1939"
+        }
+      },
+      {
+        "source": "causesanti-louis-edouard-cestac",
+        "locus": "Miracolo",
+        "excerpt": "L’anziano signore era guarito improvvisamente, con grande sorpresa del personale sanitario",
+        "excerptTranslation": {
+          "de": "Der alte Herr war plötzlich geheilt, zur großen Überraschung des Pflegepersonals",
+          "en": "The elderly man was suddenly healed, to the great surprise of the medical staff"
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "il miracolo, attribuito all'intercessione del Venerabile Servo di Dio Ludovico-Eduardo Cestac",
+        "decidedOn": "2014-06-13",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im Juni 2014 ein Dekret des Vatikans: Die Heilung des Mannes bei Labenne gilt als Wunder auf die Fürsprache von Louis-Édouard Cestac. Dieses Wunder war der Weg zu seiner Seligsprechung.",
+          "en": "Pope Francis approved a Vatican decree in June 2014: the healing of the man near Labenne is recognised as a miracle through the intercession of Louis-Édouard Cestac. This miracle opened the way to his beatification."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "holysee-press-2014-06-13",
+          "locus": "Promulgazione di Decreti",
+          "excerpt": "il miracolo, attribuito all'intercessione del Venerabile Servo di Dio Ludovico-Eduardo Cestac",
+          "excerptTranslation": {
+            "de": "das Wunder, zugeschrieben der Fürsprache des ehrwürdigen Dieners Gottes Louis-Édouard Cestac",
+            "en": "the miracle attributed to the intercession of the Venerable Servant of God Louis-Édouard Cestac"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "louis-edouard-cestac",
+        "note": "Fürsprecher / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "taufwasser-nipepe-1989",
+    "countryCode": "MZ",
+    "title": {
+      "de": "Taufwasser reicht für 270 Eingeschlossene (Seligsprechung von Irene Stefani)",
+      "en": "Baptismal water suffices for 270 trapped people (beatification of Irene Stefani)"
+    },
+    "summary": {
+      "de": "Am 10. Januar 1989, während des Bürgerkriegs in Mosambik, wurden in der Kirche von Nipepe rund 270 Menschen dreieinhalb Tage lang eingeschlossen. Ein Missionar bat Irene Stefani um Fürsprache; das Wasser im Taufbecken, das für so viele nicht gereicht hätte, nahm nicht ab. Koordinaten für Nipepe liegen nicht vor. 2014 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "On 10 January 1989, during the civil war in Mozambique, about 270 people were trapped in the church of Nipepe for three and a half days. A missionary asked Irene Stefani to intercede; the water in the baptismal font, which would not have sufficed for so many, did not run out. No coordinates for Nipepe are available. In 2014 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Nipepe (Mosambik)",
+      "en": "Nipepe (Mozambique)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-irene-stefani",
+        "locus": "Miracolo",
+        "excerpt": "Il 10 gennaio 1989 nel villaggio di Nipepe, durante la celebrazione della Messa delle 6 del mattino,",
+        "excerptTranslation": {
+          "de": "Am 10. Januar 1989 im Dorf Nipepe, während der Messe um 6 Uhr morgens,",
+          "en": "On 10 January 1989 in the village of Nipepe, during the 6 a.m. Mass,"
+        }
+      },
+      {
+        "source": "causesanti-irene-stefani",
+        "locus": "Miracolo",
+        "excerpt": "segregati e costipati nella chiesa per tre giorni e mezzo.",
+        "excerptTranslation": {
+          "de": "dreieinhalb Tage lang in der Kirche eingeschlossen und zusammengepfercht.",
+          "en": "shut in and crammed into the church for three and a half days."
+        }
+      },
+      {
+        "source": "causesanti-irene-stefani",
+        "locus": "Miracolo",
+        "excerpt": "l'acqua, del fonte battesimale non accennava minimamente a diminuire.",
+        "excerptTranslation": {
+          "de": "das Wasser des Taufbeckens nahm nicht im Geringsten ab.",
+          "en": "the water of the baptismal font showed not the slightest sign of decreasing."
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "il miracolo, attribuito all'intercessione della Venerabile Serva di Dio Irene Stefani",
+        "decidedOn": "2014-06-13",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im Juni 2014 ein Dekret des Vatikans: Dass das Taufwasser in Nipepe nicht ausging, gilt als Wunder auf die Fürsprache von Irene Stefani. Dieses Wunder war der Weg zu ihrer Seligsprechung.",
+          "en": "Pope Francis approved a Vatican decree in June 2014: that the baptismal water in Nipepe did not run out is recognised as a miracle through the intercession of Irene Stefani. This miracle opened the way to her beatification."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "holysee-press-2014-06-13",
+          "locus": "Promulgazione di Decreti",
+          "excerpt": "il miracolo, attribuito all'intercessione della Venerabile Serva di Dio Irene Stefani",
+          "excerptTranslation": {
+            "de": "das Wunder, zugeschrieben der Fürsprache der ehrwürdigen Dienerin Gottes Irene Stefani",
+            "en": "the miracle attributed to the intercession of the Venerable Servant of God Irene Stefani"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "irene-stefani",
         "note": "Fürsprecherin / intercessor"
       }
     ]
