@@ -5185,5 +5185,792 @@
         "note": "Fürsprecherin / intercessor"
       }
     ]
+  },
+  {
+    "key": "schwangerschaft-polen-papczynski",
+    "countryCode": "PL",
+    "title": {
+      "de": "Eine verloren geglaubte Schwangerschaft geht weiter (Seligsprechung von Stanisław Papczyński)",
+      "en": "A pregnancy thought lost continues (beatification of Stanisław Papczyński)"
+    },
+    "summary": {
+      "de": "Bei einer Frau in Polen war die Schwangerschaft nach Ultraschallbefund bereits abgebrochen; unerwartet ging sie weiter, und das Kind kam normal zur Welt. Ort und Jahr nennt die Quelle nicht. Am 16. Dezember 2006 erkannte Papst Benedikt XVI. das Wunder an.",
+      "en": "In a woman in Poland the pregnancy had, according to ultrasound, already ended; unexpectedly it continued and the child was born normally. The source gives neither place nor year. On 16 December 2006 Pope Benedict XVI recognised the miracle."
+    },
+    "placeName": {
+      "de": "Polen",
+      "en": "Poland"
+    },
+    "citations": [
+      {
+        "source": "causesanti-stanislao-di-gesu-maria",
+        "locus": "Miracolo",
+        "excerpt": "la ripresa inaspettata della gravidanza di una donna polacca",
+        "excerptTranslation": {
+          "de": "die unerwartete Fortsetzung der Schwangerschaft einer polnischen Frau",
+          "en": "the unexpected resumption of the pregnancy of a Polish woman"
+        }
+      },
+      {
+        "source": "causesanti-stanislao-di-gesu-maria",
+        "locus": "Miracolo",
+        "excerpt": "ecograficamente documentato",
+        "excerptTranslation": {
+          "de": "per Ultraschall belegt",
+          "en": "documented by ultrasound"
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "il 16 dicembre 2006, il Papa riconosceva il miracolo.",
+        "decidedOn": "2006-12-16",
+        "authority": {
+          "de": "Papst Benedikt XVI., Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Benedict XVI, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Benedikt XVI. billigte im Dezember 2006 ein Dekret des Vatikans: Die Fortsetzung der Schwangerschaft gilt als Wunder auf die Fürsprache von Stanisław Papczyński. Dieses Wunder war der Weg zu seiner Seligsprechung.",
+          "en": "Pope Benedict XVI approved a Vatican decree in December 2006: the continuation of the pregnancy is recognised as a miracle through the intercession of Stanisław Papczyński. This miracle opened the way to his beatification."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "causesanti-stanislao-di-gesu-maria",
+          "locus": "Miracolo",
+          "excerpt": "il 16 dicembre 2006, il Papa riconosceva il miracolo.",
+          "excerptTranslation": {
+            "de": "am 16. Dezember 2006 erkannte der Papst das Wunder an.",
+            "en": "on 16 December 2006 the Pope recognised the miracle."
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "stanislaw-papczynski",
+        "note": "Fürsprecher / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-lungenentzuendung-elk",
+    "countryCode": "PL",
+    "location": {
+      "latitude": 53.82824,
+      "longitude": 22.36469,
+      "precision": "region"
+    },
+    "locationNote": "Belegt ist nur das Bistum Ełk; Punkt: Ełk (GeoNames, cities.json 1.1.67)",
+    "title": {
+      "de": "Heilung von schwerer Lungenentzündung (Heiligsprechung von Stanisław Papczyński)",
+      "en": "Healing from severe pneumonia (canonisation of Stanisław Papczyński)"
+    },
+    "summary": {
+      "de": "Ein Mensch im Bistum Ełk (Polen) litt an einer beidseitigen Lungenentzündung durch Pneumokokken mit akutem Lungenversagen (ARDS) und wurde gesund. 2012 bis 2014 untersuchte das Bistum den Fall. Name und Jahr nennt die Quelle nicht. Im Januar 2016 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "A person in the Diocese of Ełk (Poland) suffered from bilateral pneumococcal pneumonia with acute respiratory distress syndrome (ARDS) and recovered. From 2012 to 2014 the diocese examined the case. The source gives neither name nor year. In January 2016 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Bistum Ełk (Polen)",
+      "en": "Diocese of Ełk (Poland)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-stanislao-di-gesu-maria",
+        "locus": "Miracolo",
+        "excerpt": "polmonite bilaterale da Streptococco Pneumoniae, complicata da ARDS",
+        "excerptTranslation": {
+          "de": "beidseitige Lungenentzündung durch Streptococcus pneumoniae, kompliziert durch ARDS",
+          "en": "bilateral pneumonia caused by Streptococcus pneumoniae, complicated by ARDS"
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "a miracle, attributed to the intercession of Blessed Stanislaus of Jesus and Mary Papczyński",
+        "decidedOn": "2016-01-21",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im Januar 2016 ein Dekret des Vatikans: Die Heilung von der Lungenentzündung gilt als Wunder auf die Fürsprache von Stanisław Papczyński. Dieses Wunder war der Weg zu seiner Heiligsprechung.",
+          "en": "Pope Francis approved a Vatican decree in January 2016: the healing from pneumonia is recognised as a miracle through the intercession of Stanisław Papczyński. This miracle opened the way to his canonisation."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "radiovaticana-2016-01-22-decrees",
+          "locus": "Article",
+          "excerpt": "a miracle, attributed to the intercession of Blessed Stanislaus of Jesus and Mary Papczyński",
+          "excerptTranslation": {
+            "de": "ein Wunder, zugeschrieben der Fürsprache des seligen Stanislaus von Jesus und Maria Papczyński"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "stanislaw-papczynski",
+        "note": "Fürsprecher / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-bauchfell-tuberkulose-1953",
+    "approxDate": "1953-12",
+    "countryCode": "ES",
+    "location": {
+      "latitude": 42.00955,
+      "longitude": -4.52406,
+      "precision": "region"
+    },
+    "locationNote": "Belegt ist nur, dass das Verfahren in Palencia geführt wurde; Punkt: Palencia (GeoNames, cities.json 1.1.67)",
+    "title": {
+      "de": "Frau von Bauchfell-Tuberkulose geheilt (Seligsprechung von Manuel González García)",
+      "en": "A woman is cured of tuberculous peritonitis (beatification of Manuel González García)"
+    },
+    "summary": {
+      "de": "Im Dezember 1953 wurde eine Frau auf wunderbare Weise von einer Bauchfell-Tuberkulose geheilt. Das Verfahren über das Wunder wurde 1997 in Palencia geführt. Am 20. Dezember 1999 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "In December 1953 a woman was miraculously cured of tuberculous peritonitis. The inquiry into the miracle was conducted in Palencia in 1997. On 20 December 1999 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Palencia (Spanien)",
+      "en": "Palencia (Spain)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-manuel-gonzalez-garcia",
+        "locus": "Miracolo",
+        "excerpt": "prodigiosa guarigione di una donna da «peritonite tubercolare»",
+        "excerptTranslation": {
+          "de": "wunderbare Heilung einer Frau von „Bauchfell-Tuberkulose“",
+          "en": "prodigious healing of a woman from \"tuberculous peritonitis\""
+        }
+      },
+      {
+        "source": "causesanti-manuel-gonzalez-garcia",
+        "locus": "Miracolo",
+        "excerpt": "avvenuta nel dicembre del 1953",
+        "excerptTranslation": {
+          "de": "geschehen im Dezember 1953",
+          "en": "which occurred in December 1953"
+        }
+      },
+      {
+        "source": "causesanti-manuel-gonzalez-garcia",
+        "locus": "Miracolo",
+        "excerpt": "istruito a Palencia nel 1997",
+        "excerptTranslation": {
+          "de": "1997 in Palencia geführt",
+          "en": "conducted in Palencia in 1997"
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "Il 20 dicembre 1999 fu promulgato il Decreto sul miracolo.",
+        "decidedOn": "1999-12-20",
+        "authority": {
+          "de": "Papst Johannes Paul II., Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope John Paul II, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Johannes Paul II. billigte im Dezember 1999 ein Dekret des Vatikans: Die Heilung der Frau gilt als Wunder auf die Fürsprache von Manuel González García. Dieses Wunder war der Weg zu seiner Seligsprechung.",
+          "en": "Pope John Paul II approved a Vatican decree in December 1999: the healing of the woman is recognised as a miracle through the intercession of Manuel González García. This miracle opened the way to his beatification."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "causesanti-manuel-gonzalez-garcia",
+          "locus": "Miracolo",
+          "excerpt": "Il 20 dicembre 1999 fu promulgato il Decreto sul miracolo.",
+          "excerptTranslation": {
+            "de": "Am 20. Dezember 1999 wurde das Dekret über das Wunder veröffentlicht.",
+            "en": "On 20 December 1999 the decree on the miracle was promulgated."
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "manuel-gonzalez-garcia",
+        "note": "Fürsprecher / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-lymphom-madrid-2008",
+    "approxDate": "2008",
+    "countryCode": "ES",
+    "location": {
+      "latitude": 40.4165,
+      "longitude": -3.70256,
+      "precision": "locality"
+    },
+    "locationNote": "GeoNames (cities.json 1.1.67): Madrid",
+    "title": {
+      "de": "Heilung von Lymphdrüsenkrebs in Madrid (Heiligsprechung von Manuel González García)",
+      "en": "Healing from lymphoma in Madrid (canonisation of Manuel González García)"
+    },
+    "summary": {
+      "de": "2008 wurde in Madrid ein Mensch von einem Non-Hodgkin-Lymphom (einer Form von Lymphdrüsenkrebs) geheilt. Name und Einzelheiten nennt die Quelle nicht. Im März 2016 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "In 2008 a person in Madrid was cured of a non-Hodgkin lymphoma (a form of lymph-node cancer). The source gives no name or further details. In March 2016 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Madrid (Spanien)",
+      "en": "Madrid (Spain)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-manuel-gonzalez-garcia",
+        "locus": "Miracolo",
+        "excerpt": "linfoma non-Hodgkin (LNH), plasmoblastico, con restrizione IgA lambda, monoclonale",
+        "excerptTranslation": {
+          "de": "plasmoblastisches Non-Hodgkin-Lymphom mit monoklonaler IgA-Lambda-Restriktion",
+          "en": "plasmablastic non-Hodgkin lymphoma with monoclonal IgA lambda restriction"
+        }
+      },
+      {
+        "source": "causesanti-manuel-gonzalez-garcia",
+        "locus": "Miracolo",
+        "excerpt": "avvenuta a Madrid nell'anno 2008",
+        "excerptTranslation": {
+          "de": "geschehen in Madrid im Jahr 2008",
+          "en": "which occurred in Madrid in 2008"
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "Blessed Manuel González García",
+        "decidedOn": "2016-03-03",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im März 2016 ein Dekret des Vatikans: Die Heilung vom Lymphom gilt als Wunder auf die Fürsprache von Manuel González García. Dieses Wunder war der Weg zu seiner Heiligsprechung.",
+          "en": "Pope Francis approved a Vatican decree in March 2016: the healing from lymphoma is recognised as a miracle through the intercession of Manuel González García. This miracle opened the way to his canonisation."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "holysee-press-en-2016-03-03",
+          "locus": "Miracles",
+          "excerpt": "Blessed Manuel González García",
+          "excerptTranslation": {
+            "de": "der selige Manuel González García"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "manuel-gonzalez-garcia",
+        "note": "Fürsprecher / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-maria-stevani",
+    "title": {
+      "de": "Maria Stevani wird gesund (Seligsprechung von Ludovico Pavoni)",
+      "en": "Maria Stevani recovers (beatification of Ludovico Pavoni)"
+    },
+    "summary": {
+      "de": "Die junge Frau Maria Stevani wurde von einer schweren Salmonelleninfektion mit Gallenblasen-Komplikationen und Hirnhautentzündung geheilt. 2001 hielt die Ärztekommission die Heilung einstimmig für wissenschaftlich unerklärlich. Ort und Jahr der Heilung nennt die Quelle nicht. Am 20. Dezember 2001 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "The young woman Maria Stevani was cured of a severe salmonella infection with gallbladder complications and meningitis. In 2001 the medical board unanimously found the healing scientifically unexplained. The source gives neither the place nor the year of the healing. On 20 December 2001 the decree on the miracle was promulgated."
+    },
+    "citations": [
+      {
+        "source": "causesanti-lodovico-pavoni",
+        "locus": "Miracolo",
+        "excerpt": "salmonellosi maggiore con complicazioni colecistiche e meningite",
+        "excerptTranslation": {
+          "de": "schwere Salmonellose mit Gallenblasen-Komplikationen und Hirnhautentzündung",
+          "en": "major salmonellosis with gallbladder complications and meningitis"
+        }
+      },
+      {
+        "source": "causesanti-lodovico-pavoni",
+        "locus": "Litterae Apostolicae",
+        "excerpt": "Mariae Stevani",
+        "excerptTranslation": {
+          "de": "Maria Stevani",
+          "en": "Maria Stevani"
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "il 20 dello stesso mese, promulgò il decreto sul miracolo",
+        "decidedOn": "2001-12-20",
+        "authority": {
+          "de": "Papst Johannes Paul II., Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope John Paul II, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Johannes Paul II. billigte im Dezember 2001 ein Dekret des Vatikans: Die Heilung von Maria Stevani gilt als Wunder auf die Fürsprache von Ludovico Pavoni. Dieses Wunder war der Weg zu seiner Seligsprechung.",
+          "en": "Pope John Paul II approved a Vatican decree in December 2001: the healing of Maria Stevani is recognised as a miracle through the intercession of Ludovico Pavoni. This miracle opened the way to his beatification."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "causesanti-lodovico-pavoni",
+          "locus": "Miracolo",
+          "excerpt": "il 20 dello stesso mese, promulgò il decreto sul miracolo",
+          "excerptTranslation": {
+            "de": "am 20. desselben Monats veröffentlichte er das Dekret über das Wunder",
+            "en": "on the 20th of the same month he promulgated the decree on the miracle"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "ludovico-pavoni",
+        "note": "Fürsprecher / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-mann-sao-paulo-pavoni",
+    "countryCode": "BR",
+    "location": {
+      "latitude": -23.5475,
+      "longitude": -46.63611,
+      "precision": "region"
+    },
+    "locationNote": "Belegt ist nur, dass die Untersuchung an der Erzdiözese São Paulo stattfand; Punkt: São Paulo (GeoNames, cities.json 1.1.67)",
+    "title": {
+      "de": "Mann übersteht Schlaganfall und Lungenversagen (Heiligsprechung von Ludovico Pavoni)",
+      "en": "A man survives a stroke and respiratory failure (canonisation of Ludovico Pavoni)"
+    },
+    "summary": {
+      "de": "Ein Mann erlitt nach einer Operation einen akuten Schlaganfall, dazu eine beidseitige Lungenentzündung mit akutem Lungenversagen und ein Nierenversagen; er wurde gesund. 2012/13 untersuchte die Erzdiözese São Paulo (Brasilien) den Fall; die Ärztekommission hielt die Heilung 2016 für wissenschaftlich unerklärlich. Im Mai 2016 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "After an operation a man suffered an acute stroke, bilateral pneumonia with acute respiratory failure and kidney failure; he recovered. In 2012/13 the Archdiocese of São Paulo (Brazil) examined the case; in 2016 the medical board found the healing scientifically unexplained. In May 2016 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Erzdiözese São Paulo (Brasilien)",
+      "en": "Archdiocese of São Paulo (Brazil)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-lodovico-pavoni",
+        "locus": "Miracolo",
+        "excerpt": "accidente cerebrovascolare acuto postoperatorio",
+        "excerptTranslation": {
+          "de": "akuter Schlaganfall nach einer Operation",
+          "en": "acute postoperative stroke"
+        }
+      },
+      {
+        "source": "causesanti-lodovico-pavoni",
+        "locus": "Miracolo",
+        "excerpt": "polmonite bilaterale “ab ingestis” complicata da insufficienza respiratoria acuta",
+        "excerptTranslation": {
+          "de": "beidseitige Aspirationspneumonie mit akutem Lungenversagen",
+          "en": "bilateral aspiration pneumonia complicated by acute respiratory failure"
+        }
+      },
+      {
+        "source": "causesanti-lodovico-pavoni",
+        "locus": "Miracolo",
+        "excerpt": "insufficienza renale",
+        "excerptTranslation": {
+          "de": "Nierenversagen",
+          "en": "kidney failure"
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "Blessed Ludovico Pavoni, Italian priest and founder of the Congregation of the Sons of Mary Immaculate (1784-1849);",
+        "decidedOn": "2016-05-09",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im Mai 2016 ein Dekret des Vatikans: Die Heilung des Mannes gilt als Wunder auf die Fürsprache von Ludovico Pavoni. Dieses Wunder war der Weg zu seiner Heiligsprechung.",
+          "en": "Pope Francis approved a Vatican decree in May 2016: the healing of the man is recognised as a miracle through the intercession of Ludovico Pavoni. This miracle opened the way to his canonisation."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "holysee-press-en-2016-05-09",
+          "locus": "Miracles",
+          "excerpt": "Blessed Ludovico Pavoni, Italian priest and founder of the Congregation of the Sons of Mary Immaculate (1784-1849);",
+          "excerptTranslation": {
+            "de": "der selige Ludovico Pavoni, italienischer Priester und Gründer der Kongregation der Söhne Mariä Immaculata (1784–1849);"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "ludovico-pavoni",
+        "note": "Fürsprecher / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-kind-malaria-ndola-1998",
+    "approxDate": "1998-02-03",
+    "countryCode": "ZM",
+    "location": {
+      "latitude": -12.95867,
+      "longitude": 28.63659,
+      "precision": "region"
+    },
+    "locationNote": "Belegt ist nur das Bistum Ndola; Punkt: Ndola (GeoNames, cities.json 1.1.67)",
+    "title": {
+      "de": "Kind übersteht Hirn-Malaria (Seligsprechung von Alfonso Maria Fusco)",
+      "en": "A child survives cerebral malaria (beatification of Alfonso Maria Fusco)"
+    },
+    "summary": {
+      "de": "In der Nacht vom 2. auf den 3. Februar 1998 wurde im Bistum Ndola (Sambia) ein Kind von Hirn-Malaria mit langem Koma und schweren Krampfanfällen geheilt. Das Bistum untersuchte den Fall 1999. Am 1. Juli 2000 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "In the night of 2 to 3 February 1998, in the Diocese of Ndola (Zambia), a child was healed of cerebral malaria with a prolonged coma and severe seizures. The diocese examined the case in 1999. On 1 July 2000 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Bistum Ndola (Sambia)",
+      "en": "Diocese of Ndola (Zambia)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-alfonso-maria-fusco",
+        "locus": "Miracolo",
+        "excerpt": "malaria cerebrale infantile, con coma prolungato e stato di male epilettico",
+        "excerptTranslation": {
+          "de": "kindliche Hirn-Malaria mit langem Koma und anhaltenden Krampfanfällen",
+          "en": "childhood cerebral malaria with prolonged coma and status epilepticus"
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "Il 1° luglio 2000 venne promulgato il Decreto sul miracolo.",
+        "decidedOn": "2000-07-01",
+        "authority": {
+          "de": "Papst Johannes Paul II., Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope John Paul II, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Johannes Paul II. billigte im Juli 2000 ein Dekret des Vatikans: Die Heilung des Kindes gilt als Wunder auf die Fürsprache von Alfonso Maria Fusco. Dieses Wunder war der Weg zu seiner Seligsprechung.",
+          "en": "Pope John Paul II approved a Vatican decree in July 2000: the healing of the child is recognised as a miracle through the intercession of Alfonso Maria Fusco. This miracle opened the way to his beatification."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "causesanti-alfonso-maria-fusco",
+          "locus": "Miracolo",
+          "excerpt": "Il 1° luglio 2000 venne promulgato il Decreto sul miracolo.",
+          "excerptTranslation": {
+            "de": "Am 1. Juli 2000 wurde das Dekret über das Wunder veröffentlicht.",
+            "en": "On 1 July 2000 the decree on the miracle was promulgated."
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "alfonso-maria-fusco",
+        "note": "Fürsprecher / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-ordensschwester-rom-2009",
+    "approxDate": "2009-10-25",
+    "countryCode": "IT",
+    "location": {
+      "latitude": 41.89193,
+      "longitude": 12.51133,
+      "precision": "locality"
+    },
+    "locationNote": "GeoNames (cities.json 1.1.67): Rome",
+    "title": {
+      "de": "Ordensschwester übersteht Hirnblutung (Heiligsprechung von Alfonso Maria Fusco)",
+      "en": "A religious sister survives a brain haemorrhage (canonisation of Alfonso Maria Fusco)"
+    },
+    "summary": {
+      "de": "Am 25. Oktober 2009 erlitt in Rom eine Schwester vom hl. Johannes dem Täufer eine schwere Hirnblutung mit Wasserkopf, nachdem Aneurysmen geplatzt waren. Sie wurde gesund. Das Bistum Rom untersuchte den Fall 2013/14. Im April 2016 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "On 25 October 2009 in Rome a Sister of St John the Baptist suffered a severe brain haemorrhage with hydrocephalus after aneurysms had ruptured. She recovered. The Diocese of Rome examined the case in 2013/14. In April 2016 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Rom (Italien)",
+      "en": "Rome (Italy)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-alfonso-maria-fusco",
+        "locus": "Miracolo",
+        "excerpt": "emorragia sub-aracnoidea con inondazione tetraventricolare e idrocefalo",
+        "excerptTranslation": {
+          "de": "Subarachnoidalblutung mit Einblutung in alle vier Hirnkammern und Wasserkopf",
+          "en": "subarachnoid haemorrhage with tetraventricular flooding and hydrocephalus"
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "Blessed Alfonso Maria Fusco",
+        "decidedOn": "2016-04-26",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im April 2016 ein Dekret des Vatikans: Die Heilung der Ordensschwester gilt als Wunder auf die Fürsprache von Alfonso Maria Fusco. Dieses Wunder war der Weg zu seiner Heiligsprechung.",
+          "en": "Pope Francis approved a Vatican decree in April 2016: the healing of the religious sister is recognised as a miracle through the intercession of Alfonso Maria Fusco. This miracle opened the way to his canonisation."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "holysee-press-en-2016-04-26",
+          "locus": "Miracles",
+          "excerpt": "Blessed Alfonso Maria Fusco",
+          "excerptTranslation": {
+            "de": "der selige Alfonso Maria Fusco"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "alfonso-maria-fusco",
+        "note": "Fürsprecher / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-maedchen-caracas-biss",
+    "countryCode": "VE",
+    "location": {
+      "latitude": 10.48801,
+      "longitude": -66.87919,
+      "precision": "region"
+    },
+    "locationNote": "Belegt ist nur die Notaufnahme einer Klinik in Caracas; Punkt: Caracas (GeoNames, cities.json 1.1.67)",
+    "title": {
+      "de": "Mädchen behält sein Bein (Heiligsprechung von Salomon Leclercq)",
+      "en": "A girl keeps her leg (canonisation of Salomon Leclercq)"
+    },
+    "summary": {
+      "de": "Ein fünfjähriges Mädchen aus Venezuela wurde von einem zunächst unbekannten Tier in den linken Fuß gebissen. Die Durchblutung verschlechterte sich, eine Amputation des Beins wurde vorbereitet. Dann normalisierten sich die Werte, und das Bein musste nicht abgenommen werden. Behandelt wurde es in einer Klinik in Caracas; das Jahr nennt die Quelle nicht. Im Mai 2016 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "A five-year-old girl from Venezuela was bitten on the left foot by an animal that was at first unidentified. Her circulation worsened, and an amputation of the leg was prepared. Then her values returned to normal and the leg did not have to be amputated. She was treated in a clinic in Caracas; the source does not give the year. In May 2016 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Caracas (Venezuela)",
+      "en": "Caracas (Venezuela)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-salomone-leclercq",
+        "locus": "Miracolo",
+        "excerpt": "una bambina di cinque anni del Venezuela",
+        "excerptTranslation": {
+          "de": "ein fünfjähriges Mädchen aus Venezuela",
+          "en": "a five-year-old girl from Venezuela"
+        }
+      },
+      {
+        "source": "causesanti-salomone-leclercq",
+        "locus": "Miracolo",
+        "excerpt": "i valori ritornarono normali e non ci fu necessità di amputazione.",
+        "excerptTranslation": {
+          "de": "die Werte wurden wieder normal, und eine Amputation war nicht nötig.",
+          "en": "the values returned to normal and there was no need for amputation."
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "Blessed Salomon Leclerq (né Guillaume-Nicolas-Louis)",
+        "decidedOn": "2016-05-09",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im Mai 2016 ein Dekret des Vatikans: Die Rettung des Beins gilt als Wunder auf die Fürsprache von Salomon Leclercq. Dieses Wunder war der Weg zu seiner Heiligsprechung.",
+          "en": "Pope Francis approved a Vatican decree in May 2016: the saving of the leg is recognised as a miracle through the intercession of Salomon Leclercq. This miracle opened the way to his canonisation."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "holysee-press-en-2016-05-09",
+          "locus": "Miracles",
+          "excerpt": "Blessed Salomon Leclerq (né Guillaume-Nicolas-Louis)",
+          "excerptTranslation": {
+            "de": "der selige Salomon Leclercq (bürgerlich Guillaume-Nicolas-Louis)"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "salomon-leclercq",
+        "note": "Fürsprecher / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-jenara-sanchez-madrid-2002",
+    "approxDate": "2002-12-29",
+    "countryCode": "ES",
+    "location": {
+      "latitude": 40.4165,
+      "longitude": -3.70256,
+      "precision": "locality"
+    },
+    "locationNote": "GeoNames (cities.json 1.1.67): Madrid",
+    "title": {
+      "de": "Schwester Jenara Sánchez del Río wird gesund (Seligsprechung von Louis-Antoine-Rose Ormières)",
+      "en": "Sister Jenara Sánchez del Río recovers (beatification of Louis-Antoine-Rose Ormières)"
+    },
+    "summary": {
+      "de": "Schwester Jenara Sánchez del Río hatte einen bösartigen Tumor am Gaumen; die Wunde nach der Operation vom 22. November 2002 heilte nicht. Am 29. Dezember 2002 trat in Madrid die Heilung ein. Im Juli 2016 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "Sister Jenara Sánchez del Río had a malignant tumour of the palate; the wound from her operation on 22 November 2002 did not heal. On 29 December 2002 in Madrid the healing occurred. In July 2016 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Madrid (Spanien)",
+      "en": "Madrid (Spain)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-luis-antonio-rosa-ormieres",
+        "locus": "Miracolo",
+        "excerpt": "carcinoma mucoepidermoide del palato di grado 3",
+        "excerptTranslation": {
+          "de": "mukoepidermoides Karzinom des Gaumens, Grad 3",
+          "en": "grade 3 mucoepidermoid carcinoma of the palate"
+        }
+      },
+      {
+        "source": "causesanti-luis-antonio-rosa-ormieres",
+        "locus": "Miracolo",
+        "excerpt": "L'evento accadde il 29 dicembre 2002 a Madrid (Spagna).",
+        "excerptTranslation": {
+          "de": "Das Ereignis geschah am 29. Dezember 2002 in Madrid (Spanien).",
+          "en": "The event occurred on 29 December 2002 in Madrid (Spain)."
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "Venerable Servant of God Louis-Antoine Rose Ormières",
+        "decidedOn": "2016-07-08",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im Juli 2016 ein Dekret des Vatikans: Die Heilung von Schwester Jenara gilt als Wunder auf die Fürsprache von Louis-Antoine-Rose Ormières. Dieses Wunder war der Weg zu seiner Seligsprechung.",
+          "en": "Pope Francis approved a Vatican decree in July 2016: the healing of Sister Jenara is recognised as a miracle through the intercession of Louis-Antoine-Rose Ormières. This miracle opened the way to his beatification."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "holysee-press-en-2016-07-08",
+          "locus": "Miracle",
+          "excerpt": "Venerable Servant of God Louis-Antoine Rose Ormières",
+          "excerptTranslation": {
+            "de": "der ehrwürdige Diener Gottes Louis-Antoine-Rose Ormières"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "louis-antoine-ormieres",
+        "note": "Fürsprecher / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-frau-santiago-2003",
+    "approxDate": "2003",
+    "countryCode": "CL",
+    "location": {
+      "latitude": -33.45694,
+      "longitude": -70.64827,
+      "precision": "region"
+    },
+    "locationNote": "Belegt ist nur, dass die Untersuchung an der Kurie von Santiago de Chile stattfand; Punkt: Santiago (GeoNames, cities.json 1.1.67)",
+    "title": {
+      "de": "Heilung einer Frau in Chile (Heiligsprechung von Faustino Míguez)",
+      "en": "A woman in Chile is healed (canonisation of Faustino Míguez)"
+    },
+    "summary": {
+      "de": "2003 wurde eine Frau geheilt; die Kurie von Santiago de Chile untersuchte den Fall 2008/09, die Ärztekommission hielt die Heilung 2015 für unerklärlich. Name und Krankheit nennt die Quelle nicht. Im Dezember 2016 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "In 2003 a woman was healed; the curia of Santiago de Chile examined the case in 2008/09, and in 2015 the medical board found the healing unexplained. The source gives neither name nor illness. In December 2016 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Santiago de Chile (Chile)",
+      "en": "Santiago de Chile (Chile)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-faustino-miguez",
+        "locus": "Miracolo",
+        "excerpt": "il Decreto sul miracolo, avvenuto nell'anno 2003, per intercessione del Beato Faustino Míguez.",
+        "excerptTranslation": {
+          "de": "das Dekret über das Wunder, geschehen im Jahr 2003, auf die Fürsprache des seligen Faustino Míguez.",
+          "en": "the decree on the miracle, which occurred in 2003, through the intercession of Blessed Faustino Míguez."
+        }
+      },
+      {
+        "source": "causesanti-faustino-miguez",
+        "locus": "Miracolo",
+        "excerpt": "presso la Curia di Santiago del Cile si svolge l'Inchiesta diocesana",
+        "excerptTranslation": {
+          "de": "an der Kurie von Santiago de Chile findet die bischöfliche Untersuchung statt",
+          "en": "the diocesan inquiry takes place at the curia of Santiago de Chile"
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "Blessed Faustino Miguez, Spanish professed priest of the Order of Poor Clerics Regular",
+        "decidedOn": "2016-12-21",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im Dezember 2016 ein Dekret des Vatikans: Die Heilung der Frau gilt als Wunder auf die Fürsprache von Faustino Míguez. Dieses Wunder war der Weg zu seiner Heiligsprechung.",
+          "en": "Pope Francis approved a Vatican decree in December 2016: the healing of the woman is recognised as a miracle through the intercession of Faustino Míguez. This miracle opened the way to his canonisation."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "holysee-press-en-2016-12-21",
+          "locus": "Miracles",
+          "excerpt": "Blessed Faustino Miguez, Spanish professed priest of the Order of Poor Clerics Regular",
+          "excerptTranslation": {
+            "de": "der selige Faustino Míguez, spanischer Ordenspriester der Piaristen (Orden der Armen Regularkleriker)"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "faustino-miguez",
+        "note": "Fürsprecher / intercessor"
+      }
+    ]
   }
 ]

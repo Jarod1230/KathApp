@@ -1437,5 +1437,194 @@
         }
       }
     ]
+  },
+  {
+    "key": "stanislaw-papczynski",
+    "deathYear": 1701,
+    "name": {
+      "de": "Hl. Stanisław Papczyński",
+      "en": "St Stanisław Papczyński"
+    },
+    "shortBio": {
+      "de": "Polnischer Ordensgründer der Marianer von der Unbefleckten Empfängnis, geboren am 18. Mai 1631 in Podegrodzie, gestorben am 17. September 1701 in Góra Kalwaria. 2006 wurde ein erstes Wunder anerkannt; 2016 erkannte Papst Franziskus ein zweites an; im Juni 2016 wurde er heiliggesprochen.",
+      "en": "Polish founder of the Marian Fathers of the Immaculate Conception, born in Podegrodzie on 18 May 1631, died in Góra Kalwaria on 17 September 1701. A first miracle was recognised in 2006; in 2016 Pope Francis recognised a second; he was canonised in June 2016."
+    },
+    "citations": [
+      {
+        "source": "radiovaticana-2016-01-22-decrees",
+        "locus": "Article"
+      },
+      {
+        "source": "causesanti-stanislao-di-gesu-maria",
+        "locus": "Biografia",
+        "excerpt": "nacque il 18 maggio 1631 a Podegrodzie",
+        "excerptTranslation": {
+          "de": "wurde am 18. Mai 1631 in Podegrodzie geboren",
+          "en": "was born in Podegrodzie on 18 May 1631"
+        }
+      }
+    ]
+  },
+  {
+    "key": "manuel-gonzalez-garcia",
+    "deathYear": 1940,
+    "name": {
+      "de": "Hl. Manuel González García",
+      "en": "St Manuel González García"
+    },
+    "shortBio": {
+      "de": "Bischof von Palencia und Gründer der Eucharistischen Missionarinnen von Nazareth, geboren am 25. Februar 1877 in Sevilla, gestorben am 4. Januar 1940. 1999 wurde ein erstes Wunder anerkannt; 2016 erkannte Papst Franziskus ein zweites an; im Oktober 2016 wurde er heiliggesprochen.",
+      "en": "Bishop of Palencia and founder of the Eucharistic Missionaries of Nazareth, born in Seville on 25 February 1877, died on 4 January 1940. A first miracle was recognised in 1999; in 2016 Pope Francis recognised a second; he was canonised in October 2016."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-en-2016-03-03",
+        "locus": "Miracles"
+      },
+      {
+        "source": "causesanti-manuel-gonzalez-garcia",
+        "locus": "Biografia",
+        "excerpt": "nacque a Siviglia (Spagna) il 25 febbraio 1877",
+        "excerptTranslation": {
+          "de": "wurde am 25. Februar 1877 in Sevilla (Spanien) geboren",
+          "en": "was born in Seville (Spain) on 25 February 1877"
+        }
+      }
+    ]
+  },
+  {
+    "key": "ludovico-pavoni",
+    "deathYear": 1849,
+    "name": {
+      "de": "Hl. Ludovico Pavoni",
+      "en": "St Ludovico Pavoni"
+    },
+    "shortBio": {
+      "de": "Priester und Gründer der Söhne Mariä Immaculata, geboren am 11. September 1784 in Brescia, gestorben am 1. April 1849. Am 14. April 2002 seliggesprochen; 2016 erkannte Papst Franziskus ein zweites Wunder an; im Oktober 2016 wurde er heiliggesprochen.",
+      "en": "Priest and founder of the Sons of Mary Immaculate, born in Brescia on 11 September 1784, died on 1 April 1849. Beatified on 14 April 2002; in 2016 Pope Francis recognised a second miracle; he was canonised in October 2016."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-en-2016-05-09",
+        "locus": "Miracles"
+      },
+      {
+        "source": "causesanti-lodovico-pavoni",
+        "locus": "Biografia",
+        "excerpt": "Lodovico Pavoni nacque a Brescia l'11 settembre 1784",
+        "excerptTranslation": {
+          "de": "Ludovico Pavoni wurde am 11. September 1784 in Brescia geboren",
+          "en": "Ludovico Pavoni was born in Brescia on 11 September 1784"
+        }
+      }
+    ]
+  },
+  {
+    "key": "alfonso-maria-fusco",
+    "deathYear": 1910,
+    "name": {
+      "de": "Hl. Alfonso Maria Fusco",
+      "en": "St Alfonso Maria Fusco"
+    },
+    "shortBio": {
+      "de": "Diözesanpriester und Gründer der Schwestern vom hl. Johannes dem Täufer, geboren am 23. März 1839 in Angri, gestorben am 6. Februar 1910 in Angri. 2000 wurde ein erstes Wunder anerkannt; 2016 erkannte Papst Franziskus ein zweites an; im Oktober 2016 wurde er heiliggesprochen.",
+      "en": "Diocesan priest and founder of the Sisters of St John the Baptist, born in Angri on 23 March 1839, died in Angri on 6 February 1910. A first miracle was recognised in 2000; in 2016 Pope Francis recognised a second; he was canonised in October 2016."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-en-2016-04-26",
+        "locus": "Miracles"
+      },
+      {
+        "source": "causesanti-alfonso-maria-fusco",
+        "locus": "Biografia",
+        "excerpt": "si spense piamente, così com'era vissuto, il 6 febbraio 1910, ad Angri",
+        "excerptTranslation": {
+          "de": "starb fromm, wie er gelebt hatte, am 6. Februar 1910 in Angri",
+          "en": "died piously, as he had lived, on 6 February 1910 in Angri"
+        }
+      }
+    ]
+  },
+  {
+    "key": "salomon-leclercq",
+    "deathYear": 1792,
+    "name": {
+      "de": "Hl. Salomon Leclercq",
+      "en": "St Salomon Leclercq"
+    },
+    "shortBio": {
+      "de": "Bruder der Schulbrüder (De La Salle), geboren am 14. November 1745 in Boulogne-sur-Mer, am 2. September 1792 in Paris getötet. 1926 als Märtyrer seliggesprochen; 2016 erkannte Papst Franziskus ein Wunder auf seine Fürsprache an; im Oktober 2016 wurde er heiliggesprochen.",
+      "en": "Brother of the Christian Schools (De La Salle), born in Boulogne-sur-Mer on 14 November 1745, killed in Paris on 2 September 1792. Beatified as a martyr in 1926; in 2016 Pope Francis recognised a miracle attributed to his intercession; he was canonised in October 2016."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-en-2016-05-09",
+        "locus": "Miracles"
+      },
+      {
+        "source": "causesanti-salomone-leclercq",
+        "locus": "Biografia",
+        "excerpt": "Era il 2 settembre 1792.",
+        "excerptTranslation": {
+          "de": "Es war der 2. September 1792.",
+          "en": "It was 2 September 1792."
+        }
+      }
+    ]
+  },
+  {
+    "key": "louis-antoine-ormieres",
+    "deathYear": 1890,
+    "name": {
+      "de": "Sel. Louis-Antoine-Rose Ormières",
+      "en": "Bl. Louis-Antoine-Rose Ormières"
+    },
+    "shortBio": {
+      "de": "Französischer Priester und Gründer der Schwestern vom Schutzengel, geboren am 14. Juli 1809 in Quillan (Bistum Carcassonne), gestorben am 16. Januar 1890. 2016 erkannte Papst Franziskus ein Wunder auf seine Fürsprache an; am 22. April 2017 wurde er seliggesprochen.",
+      "en": "French priest and founder of the Sisters of the Guardian Angel, born in Quillan (Diocese of Carcassonne) on 14 July 1809, died on 16 January 1890. In 2016 Pope Francis recognised a miracle attributed to his intercession; he was beatified on 22 April 2017."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-en-2016-07-08",
+        "locus": "Miracle"
+      },
+      {
+        "source": "causesanti-luis-antonio-rosa-ormieres",
+        "locus": "Biografia",
+        "excerpt": "nasce a Quillán, nella diocesi di Carcassonne, il 14 luglio del 1809.",
+        "excerptTranslation": {
+          "de": "wird am 14. Juli 1809 in Quillan im Bistum Carcassonne geboren.",
+          "en": "is born in Quillan, in the Diocese of Carcassonne, on 14 July 1809."
+        }
+      }
+    ]
+  },
+  {
+    "key": "faustino-miguez",
+    "deathYear": 1925,
+    "name": {
+      "de": "Hl. Faustino Míguez",
+      "en": "St Faustino Míguez"
+    },
+    "shortBio": {
+      "de": "Spanischer Piarist und Gründer der Calasanzianischen Schwestern, Töchter der Göttlichen Hirtin, geboren am 25. März 1831, gestorben am 8. März 1925 in Getafe. Am 25. Oktober 1998 seliggesprochen; 2016 erkannte Papst Franziskus ein zweites Wunder an; am 15. Oktober 2017 wurde er heiliggesprochen.",
+      "en": "Spanish Piarist and founder of the Calasanzian Sisters, Daughters of the Divine Shepherdess, born on 25 March 1831, died in Getafe on 8 March 1925. Beatified on 25 October 1998; in 2016 Pope Francis recognised a second miracle; he was canonised on 15 October 2017."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-en-2016-12-21",
+        "locus": "Miracles"
+      },
+      {
+        "source": "causesanti-faustino-miguez",
+        "locus": "Biografia",
+        "excerpt": "Il P. Faustino morì l'8 marzo 1925, all'età di 94 anni a Getafe",
+        "excerptTranslation": {
+          "de": "Pater Faustino starb am 8. März 1925 im Alter von 94 Jahren in Getafe",
+          "en": "Father Faustino died in Getafe on 8 March 1925, aged 94"
+        }
+      }
+    ]
   }
 ]
