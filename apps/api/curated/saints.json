@@ -3314,5 +3314,149 @@
         }
       }
     ]
+  },
+  {
+    "key": "vincenza-maria-poloni",
+    "deathYear": 1855,
+    "name": {
+      "de": "Hl. Vincenza Maria Poloni",
+      "en": "St Vincenza Maria Poloni"
+    },
+    "shortBio": {
+      "de": "Italienische Ordensgründerin (Institut der Schwestern der Barmherzigkeit), geboren am 26. Januar 1802 in Verona, gestorben am 11. November 1855. Am 21. September 2008 seliggesprochen; 2025 erkannte Papst Franziskus ein weiteres Wunder an; am 19. Oktober 2025 wurde sie heiliggesprochen.",
+      "en": "Italian foundress (Institute of the Sisters of Mercy), born in Verona on 26 January 1802, died on 11 November 1855. Beatified on 21 September 2008; in 2025 Pope Francis recognised a further miracle; she was canonised on 19 October 2025."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-en-2025-01-27",
+        "locus": "Miracles"
+      },
+      {
+        "source": "causesanti-vincenza-maria-poloni",
+        "locus": "Biografia",
+        "excerpt": "Luigia Francesca Maria Poloni nacque a Verona il 26 gennaio 1802",
+        "excerptTranslation": {
+          "de": "Luigia Francesca Maria Poloni wurde am 26. Januar 1802 in Verona geboren",
+          "en": "Luigia Francesca Maria Poloni was born in Verona on 26 January 1802"
+        }
+      },
+      {
+        "source": "causesanti-vincenza-maria-poloni",
+        "locus": "Biografia",
+        "excerpt": "Morì l’11 novembre 1855",
+        "excerptTranslation": {
+          "de": "Sie starb am 11. November 1855",
+          "en": "She died on 11 November 1855"
+        }
+      }
+    ]
+  },
+  {
+    "key": "carmelo-de-palma",
+    "deathYear": 1961,
+    "name": {
+      "de": "Sel. Carmelo De Palma",
+      "en": "Bl. Carmelo De Palma"
+    },
+    "shortBio": {
+      "de": "Italienischer Diözesanpriester in Bari, geboren dort am 27. Januar 1876, gestorben dort am 24. August 1961. 2025 erkannte Papst Franziskus ein Wunder auf seine Fürsprache an, das ihm den Weg zur Seligsprechung öffnete.",
+      "en": "Italian diocesan priest in Bari, born there on 27 January 1876, died there on 24 August 1961. In 2025 Pope Francis recognised a miracle attributed to his intercession, opening the way to his beatification."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-en-2025-03-28",
+        "locus": "Miracles"
+      },
+      {
+        "source": "causesanti-carmelo-de-palma",
+        "locus": "Biografia",
+        "excerpt": "nacque il 27 gennaio 1876 a Bari (Italia)",
+        "excerptTranslation": {
+          "de": "wurde am 27. Januar 1876 in Bari (Italien) geboren",
+          "en": "was born in Bari (Italy) on 27 January 1876"
+        }
+      },
+      {
+        "source": "causesanti-carmelo-de-palma",
+        "locus": "Biografia",
+        "excerpt": "Morì a Bari il 24 agosto 1961",
+        "excerptTranslation": {
+          "de": "Er starb am 24. August 1961 in Bari",
+          "en": "He died in Bari on 24 August 1961"
+        }
+      }
+    ]
+  },
+  {
+    "key": "salvador-valera-parra",
+    "deathYear": 1889,
+    "name": {
+      "de": "Sel. Salvador Valera Parra",
+      "en": "Bl. Salvador Valera Parra"
+    },
+    "shortBio": {
+      "de": "Spanischer Diözesanpriester, Erzpriester und Pfarrer von Huércal-Overa (Almería), geboren dort am 27. Februar 1816, gestorben dort am 15. März 1889. 2025 erkannte Papst Leo XIV. ein Wunder auf seine Fürsprache an, das ihm den Weg zur Seligsprechung öffnete.",
+      "en": "Spanish diocesan priest, archpriest and parish priest of Huércal-Overa (Almería), born there on 27 February 1816, died there on 15 March 1889. In 2025 Pope Leo XIV recognised a miracle attributed to his intercession, opening the way to his beatification."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-en-2025-06-20",
+        "locus": "Miracles"
+      },
+      {
+        "source": "causesanti-salvador-valera-parra",
+        "locus": "Biografia",
+        "excerpt": "nacque a Huércal-Overa (Almería, Spagna) il 27 febbraio 1816",
+        "excerptTranslation": {
+          "de": "wurde am 27. Februar 1816 in Huércal-Overa (Almería, Spanien) geboren",
+          "en": "was born in Huércal-Overa (Almería, Spain) on 27 February 1816"
+        }
+      },
+      {
+        "source": "causesanti-salvador-valera-parra",
+        "locus": "Biografia",
+        "excerpt": "Morì il 15 marzo 1889 a Huércal-Overa (Spagna)",
+        "excerptTranslation": {
+          "de": "Er starb am 15. März 1889 in Huércal-Overa (Spanien)",
+          "en": "He died in Huércal-Overa (Spain) on 15 March 1889"
+        }
+      }
+    ]
+  },
+  {
+    "key": "enrique-shaw",
+    "deathYear": 1962,
+    "name": {
+      "de": "Ehrw. Enrique Shaw",
+      "en": "Ven. Enrique Shaw"
+    },
+    "shortBio": {
+      "de": "Argentinischer Laie, Familienvater und Unternehmer, geboren am 26. Februar 1921 in Paris, gestorben am 27. August 1962 in Buenos Aires. Im Dezember 2025 erkannte Papst Leo XIV. ein Wunder auf seine Fürsprache an, das den Weg zur Seligsprechung öffnet.",
+      "en": "Argentine layman, father and businessman, born in Paris on 26 February 1921, died in Buenos Aires on 27 August 1962. In December 2025 Pope Leo XIV recognised a miracle attributed to his intercession, opening the way to his beatification."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-en-2025-12-18",
+        "locus": "Miracles"
+      },
+      {
+        "source": "causesanti-enrique-shaw",
+        "locus": "Biografia",
+        "excerpt": "nacque a Parigi (Francia) il 26 febbraio 1921",
+        "excerptTranslation": {
+          "de": "wurde am 26. Februar 1921 in Paris (Frankreich) geboren",
+          "en": "was born in Paris (France) on 26 February 1921"
+        }
+      },
+      {
+        "source": "causesanti-enrique-shaw",
+        "locus": "Biografia",
+        "excerpt": "Morì il 27 agosto 1962 a Buenos Aires, all'età di 41 anni.",
+        "excerptTranslation": {
+          "de": "Er starb am 27. August 1962 in Buenos Aires im Alter von 41 Jahren.",
+          "en": "He died in Buenos Aires on 27 August 1962, at the age of 41."
+        }
+      }
+    ]
   }
 ]
