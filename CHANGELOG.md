@@ -16,6 +16,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- Kuratierte Inhalte: Wunder-Dekrete 2021 (Barelli, Jeningen, Johannes Paul I., Duque Hencker, Titus Brandsma, Marie Rivier, Cecchin) – jetzt 134 Wunder, 104 Heilige, 221 Quellen.
 - Kuratierte Inhalte: Wunder-Dekrete 2020 (Devasahayam, Rubatto, Carlo Acutis Seligsprechung, de Bus, Mantovani, McGivney, Jaricot, Esquiú, Pater Jordan, Samà, Russolillo, Requenses in Longo, Czacka, Tolomeo, Ciceri) – jetzt 127 Wunder, 97 Heilige, 209 Quellen.
 - Kuratierte Inhalte: Wunder-Dekrete 2019 (Riquelme, Donizetti, Lucia Ripamonti, Wyszyński, Mottola, Sabattini, Palazzolo, Marella, Ambrosoli, Velotti) – jetzt 110 Wunder, 83 Heilige, 187 Quellen.
 - **Wunder-Dekrete 2018 (Paket 7).** Zehn Wunder mit neun neuen Heiligen und Seligen, darunter Maria Katharina Kasper aus Dernbach (mit ihrem Seligsprechungswunder von 1945), Nunzio Sulprizio, Guadalupe Ortiz de Landázuri und Benedetta Bianchi Porro. Jetzt 100 Wunder, 73 Heilige, 172 Quellen.
