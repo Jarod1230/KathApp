@@ -10357,5 +10357,865 @@
         "note": "Fürsprecherin / intercessor"
       }
     ]
+  },
+  {
+    "key": "neugeborenes-ancona-1985",
+    "approxDate": "1985-12",
+    "countryCode": "IT",
+    "location": {
+      "latitude": 43.60717,
+      "longitude": 13.5103,
+      "precision": "locality"
+    },
+    "locationNote": "GeoNames (cities.json 1.1.67): Ancona",
+    "title": {
+      "de": "Neugeborenes mit Hirnblutung wird gesund (Seligsprechung von Maria Costanza Panas)",
+      "en": "A newborn with a brain haemorrhage recovers (beatification of Maria Costanza Panas)"
+    },
+    "summary": {
+      "de": "Ein im November 1985 geborenes Mädchen litt an schwerer Blutarmut vor und nach der Geburt, einer Hirnblutung und Versagen mehrerer Organe. Ihre Großeltern, die Maria Costanza Panas gekannt hatten, baten um ihre Fürsprache, die Klarissen von Fabriano beteten mit. Die Heilung, die sich 1985 in Ancona ereignete, gilt als schnell, vollständig, dauerhaft und medizinisch unerklärlich. 2022 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "A girl born in November 1985 suffered from severe anaemia before and after birth, a brain haemorrhage and multi-organ failure. Her grandparents, who had known Maria Costanza Panas, asked for her intercession, and the Poor Clares of Fabriano joined in prayer. The healing, which took place in Ancona in 1985, is considered rapid, complete, lasting and medically unexplained. In 2022 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Ancona (Italien)",
+      "en": "Ancona (Italy)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-maria-costanza-panas-al-secolo-agnese-pacifica",
+        "locus": "Miracolo",
+        "excerpt": "grave sofferenza fetale da anemia feto-natale ed emorragia cerebrale; insufficienza multiorgano",
+        "excerptTranslation": {
+          "de": "schwere Not des Kindes durch Blutarmut vor und nach der Geburt und Hirnblutung; Mehrorganversagen",
+          "en": "severe foetal distress from foeto-neonatal anaemia and brain haemorrhage; multi-organ failure"
+        }
+      },
+      {
+        "source": "causesanti-maria-costanza-panas-al-secolo-agnese-pacifica",
+        "locus": "Miracolo",
+        "excerpt": "Sussiste il nesso causale tra l’invocazione e l’inattesa guarigione.",
+        "excerptTranslation": {
+          "de": "Zwischen der Anrufung und der unerwarteten Heilung besteht ein ursächlicher Zusammenhang.",
+          "en": "There is a causal link between the invocation and the unexpected healing."
+        }
+      },
+      {
+        "source": "causesanti-maria-costanza-panas-al-secolo-agnese-pacifica",
+        "locus": "Miracolo",
+        "excerpt": "L’evento accadde nel 1985 ad Ancona (Italia).",
+        "excerptTranslation": {
+          "de": "Das Ereignis geschah 1985 in Ancona (Italien).",
+          "en": "The event took place in Ancona (Italy) in 1985."
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "the miracle attributed to the intercession of the Venerable Servant of God Maria Costanza Panas",
+        "decidedOn": "2022-02-18",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im Februar 2022 ein Dekret des Vatikans: Die Heilung des Neugeborenen gilt als Wunder auf die Fürsprache von Maria Costanza Panas. Dieses Wunder war der Weg zu ihrer Seligsprechung.",
+          "en": "Pope Francis approved a Vatican decree in February 2022: the healing of the newborn is recognised as a miracle through the intercession of Maria Costanza Panas. This miracle opened the way to her beatification."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "holysee-press-en-2022-02-18",
+          "locus": "Miracles",
+          "excerpt": "the miracle attributed to the intercession of the Venerable Servant of God Maria Costanza Panas",
+          "excerptTranslation": {
+            "de": "das Wunder, zugeschrieben der Fürsprache der ehrwürdigen Dienerin Gottes Maria Costanza Panas"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "maria-costanza-panas",
+        "note": "Fürsprecherin / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-salesianer-1980-zatti",
+    "approxDate": "1980-04-18",
+    "countryCode": "AR",
+    "location": {
+      "latitude": -34.61315,
+      "longitude": -58.37723,
+      "precision": "region"
+    },
+    "locationNote": "Belegt ist nur, dass die Kurie von Buenos Aires den Fall untersuchte; Punkt: Buenos Aires (GeoNames, cities.json 1.1.67)",
+    "title": {
+      "de": "Junger Salesianer übersteht schwere Infektion (Seligsprechung von Artemide Zatti)",
+      "en": "A young Salesian survives a severe infection (beatification of Artemide Zatti)"
+    },
+    "summary": {
+      "de": "Am 18. April 1980 wurde ein junger Salesianer, der nach einem eitrigen Blinddarm schwere Infektionen erlitten hatte, unerwartet und unerklärlich gesund. Die kirchliche Untersuchung fand in Buenos Aires statt. 2001 wurde das Dekret über das Wunder veröffentlicht; 2002 sprach Papst Johannes Paul II. Artemide Zatti selig.",
+      "en": "On 18 April 1980 a young Salesian who had suffered severe infections after a purulent appendicitis recovered unexpectedly and inexplicably. The church inquiry took place in Buenos Aires. In 2001 the decree on the miracle was promulgated; in 2002 Pope John Paul II beatified Artemide Zatti."
+    },
+    "placeName": {
+      "de": "Erzbistum Buenos Aires (Argentinien)",
+      "en": "Archdiocese of Buenos Aires (Argentina)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-artemide-zatti",
+        "locus": "Miracolo",
+        "excerpt": "la guarigione, inattesa ed inspiegabile, di un giovane salesiano",
+        "excerptTranslation": {
+          "de": "die unerwartete und unerklärliche Heilung eines jungen Salesianers",
+          "en": "the unexpected and inexplicable healing of a young Salesian"
+        }
+      },
+      {
+        "source": "causesanti-artemide-zatti",
+        "locus": "Miracolo",
+        "excerpt": "gravi complicazioni infettive conseguenti ad appendicite purulenta",
+        "excerptTranslation": {
+          "de": "schwere Infektionen als Folge einer eitrigen Blinddarmentzündung",
+          "en": "severe infectious complications following purulent appendicitis"
+        }
+      },
+      {
+        "source": "causesanti-artemide-zatti",
+        "locus": "Miracolo",
+        "excerpt": "Il fatto straordinario presentato per la sua Beatificazione si verificò il 18 aprile 1980.",
+        "excerptTranslation": {
+          "de": "Das außergewöhnliche Ereignis für seine Seligsprechung geschah am 18. April 1980.",
+          "en": "The extraordinary event presented for his beatification took place on 18 April 1980."
+        }
+      },
+      {
+        "source": "causesanti-artemide-zatti",
+        "locus": "Miracolo",
+        "excerpt": "L'Inchiesta diocesana sul miracolo si svolse presso la Curia ecclesiastica di Buenos Aires",
+        "excerptTranslation": {
+          "de": "Die diözesane Untersuchung des Wunders fand an der Kurie von Buenos Aires statt",
+          "en": "The diocesan inquiry into the miracle took place at the ecclesiastical curia of Buenos Aires"
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "La promulgazione del Decreto sul miracolo ebbe luogo il 24 aprile 2001.",
+        "decidedOn": "2001-04-24",
+        "authority": {
+          "de": "Papst Johannes Paul II., Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope John Paul II, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Johannes Paul II. billigte im April 2001 ein Dekret des Vatikans: Die Heilung des jungen Salesianers gilt als Wunder auf die Fürsprache von Artemide Zatti. Dieses Wunder war der Weg zu seiner Seligsprechung.",
+          "en": "Pope John Paul II approved a Vatican decree in April 2001: the healing of the young Salesian is recognised as a miracle through the intercession of Artemide Zatti. This miracle opened the way to his beatification."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "causesanti-artemide-zatti",
+          "locus": "Miracolo",
+          "excerpt": "La promulgazione del Decreto sul miracolo ebbe luogo il 24 aprile 2001.",
+          "excerptTranslation": {
+            "de": "Das Dekret über das Wunder wurde am 24. April 2001 veröffentlicht.",
+            "en": "The decree on the miracle was promulgated on 24 April 2001."
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "artemide-zatti",
+        "note": "Fürsprecher / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-schlaganfall-philippinen-2016",
+    "approxDate": "2016-08",
+    "countryCode": "PH",
+    "title": {
+      "de": "Mann übersteht schweren Schlaganfall (Heiligsprechung von Artemide Zatti)",
+      "en": "A man survives a severe stroke (canonisation of Artemide Zatti)"
+    },
+    "summary": {
+      "de": "Im August 2016 wurde auf den Philippinen ein Mann nach einem Schlaganfall im Kleinhirn mit großer Blutung schnell, vollständig und dauerhaft gesund. Den genauen Ort nennt die Quelle nicht. 2022 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "In August 2016 in the Philippines a man recovered rapidly, completely and lastingly after a cerebellar stroke with extensive bleeding. The source does not give the exact place. In 2022 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Philippinen",
+      "en": "Philippines"
+    },
+    "citations": [
+      {
+        "source": "causesanti-artemide-zatti",
+        "locus": "Miracolo",
+        "excerpt": "ictus ischemico cerebellare destro, complicato da voluminosa lesione emorragica",
+        "excerptTranslation": {
+          "de": "Schlaganfall in der rechten Kleinhirnhälfte, kompliziert durch eine große Blutung",
+          "en": "right cerebellar ischaemic stroke complicated by a large haemorrhagic lesion"
+        }
+      },
+      {
+        "source": "causesanti-artemide-zatti",
+        "locus": "Miracolo",
+        "excerpt": "avvenuta nelle Filippine nell'agosto del 2016",
+        "excerptTranslation": {
+          "de": "geschehen im August 2016 auf den Philippinen",
+          "en": "which took place in the Philippines in August 2016"
+        }
+      },
+      {
+        "source": "causesanti-artemide-zatti",
+        "locus": "Miracolo",
+        "excerpt": "il Santo Padre Francesco ha infine autorizzato la promulgazione del Decreto super miraculo il 9 aprile 2022",
+        "excerptTranslation": {
+          "de": "Papst Franziskus genehmigte schließlich am 9. April 2022 die Veröffentlichung des Dekrets über das Wunder",
+          "en": "Pope Francis finally authorised the promulgation of the decree on the miracle on 9 April 2022"
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "il miracolo attribuito all’intercessione del Beato Artemide Zatti, Laico professo",
+        "decidedOn": "2022-04-09",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im April 2022 ein Dekret des Vatikans: Die Heilung des Mannes gilt als Wunder auf die Fürsprache von Artemide Zatti. Dieses Wunder war der Weg zu seiner Heiligsprechung.",
+          "en": "Pope Francis approved a Vatican decree in April 2022: the healing of the man is recognised as a miracle through the intercession of Artemide Zatti. This miracle opened the way to his canonisation."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "holysee-press-2022-04-09",
+          "locus": "Promulgazione di Decreti",
+          "excerpt": "il miracolo attribuito all’intercessione del Beato Artemide Zatti, Laico professo",
+          "excerptTranslation": {
+            "de": "das Wunder, zugeschrieben der Fürsprache des seligen Artemide Zatti, Ordensbruder",
+            "en": "the miracle attributed to the intercession of Blessed Artemide Zatti, professed lay brother"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "artemide-zatti",
+        "note": "Fürsprecher / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-maedchen-alicante-2014",
+    "approxDate": "2014-03",
+    "countryCode": "ES",
+    "location": {
+      "latitude": 38.34517,
+      "longitude": -0.48149,
+      "precision": "locality"
+    },
+    "locationNote": "GeoNames (cities.json 1.1.67): Alicante",
+    "title": {
+      "de": "Zweijährige übersteht toxisches Schocksyndrom (Seligsprechung von Conchita Barrecheguren)",
+      "en": "A two-year-old survives toxic shock syndrome (beatification of Conchita Barrecheguren)"
+    },
+    "summary": {
+      "de": "Ein zweijähriges Mädchen bekam am 28. Februar 2014 Grippesymptome; am 4. März wurde im Universitätskrankenhaus Alicante ein toxisches Schocksyndrom durch Streptokokken mit Versagen mehrerer Organe festgestellt. Ab dem 5. März riefen Schwestern Conchita Barrecheguren an. Am 25. März wurde das Kind von der Beatmung genommen, am 14. April 2014 entlassen. 2022 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "On 28 February 2014 a two-year-old girl developed flu symptoms; on 4 March at the University General Hospital of Alicante she was diagnosed with streptococcal toxic shock syndrome with multi-organ failure. From 5 March sisters invoked Conchita Barrecheguren. On 25 March the child was taken off the ventilator and on 14 April 2014 she was discharged. In 2022 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Alicante (Spanien)",
+      "en": "Alicante (Spain)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-maria-de-la-concepcion-barrecheguren-y-garcia",
+        "locus": "Miracolo",
+        "excerpt": "La bambina, all'età di 2 anni, il 28 febbraio 2014 accusò sintomi influenzali.",
+        "excerptTranslation": {
+          "de": "Das Mädchen, 2 Jahre alt, bekam am 28. Februar 2014 Grippesymptome.",
+          "en": "The girl, aged 2, developed flu symptoms on 28 February 2014."
+        }
+      },
+      {
+        "source": "causesanti-maria-de-la-concepcion-barrecheguren-y-garcia",
+        "locus": "Miracolo",
+        "excerpt": "shock tossico da Streptococco A con insufficienza multiorganica",
+        "excerptTranslation": {
+          "de": "toxischer Schock durch Streptokokken der Gruppe A mit Mehrorganversagen",
+          "en": "toxic shock from group A streptococcus with multi-organ failure"
+        }
+      },
+      {
+        "source": "causesanti-maria-de-la-concepcion-barrecheguren-y-garcia",
+        "locus": "Miracolo",
+        "excerpt": "Condotta all'Ospedale Generale Universitario di Alicante",
+        "excerptTranslation": {
+          "de": "Ins Allgemeine Universitätskrankenhaus von Alicante gebracht",
+          "en": "Taken to the University General Hospital of Alicante"
+        }
+      },
+      {
+        "source": "causesanti-maria-de-la-concepcion-barrecheguren-y-garcia",
+        "locus": "Miracolo",
+        "excerpt": "le sorelle che iniziarono ad invocarla il 5 marzo 2014",
+        "excerptTranslation": {
+          "de": "die Schwestern, die am 5. März 2014 begannen, sie anzurufen",
+          "en": "the sisters, who began to invoke her on 5 March 2014"
+        }
+      },
+      {
+        "source": "causesanti-maria-de-la-concepcion-barrecheguren-y-garcia",
+        "locus": "Miracolo",
+        "excerpt": "Il 25 marzo 2014 venne estubata e il 14 aprile 2014 fu dimessa.",
+        "excerptTranslation": {
+          "de": "Am 25. März 2014 wurde sie von der Beatmung genommen und am 14. April 2014 entlassen.",
+          "en": "On 25 March 2014 she was extubated and on 14 April 2014 discharged."
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "the miracle attributed to the intercession of the Venerable Servant of God Maria de la Concepción Barrecheguren",
+        "decidedOn": "2022-05-21",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im Mai 2022 ein Dekret des Vatikans: Die Heilung des Mädchens gilt als Wunder auf die Fürsprache von Conchita Barrecheguren. Dieses Wunder war der Weg zu ihrer Seligsprechung.",
+          "en": "Pope Francis approved a Vatican decree in May 2022: the healing of the girl is recognised as a miracle through the intercession of Conchita Barrecheguren. This miracle opened the way to her beatification."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "holysee-press-en-2022-05-21",
+          "locus": "Miracles",
+          "excerpt": "the miracle attributed to the intercession of the Venerable Servant of God Maria de la Concepción Barrecheguren",
+          "excerptTranslation": {
+            "de": "das Wunder, zugeschrieben der Fürsprache der ehrwürdigen Dienerin Gottes María de la Concepción Barrecheguren"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "concepcion-barrecheguren",
+        "note": "Fürsprecherin / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-montevideo-1936",
+    "approxDate": "1936-10-09",
+    "countryCode": "UY",
+    "location": {
+      "latitude": -34.90328,
+      "longitude": -56.18816,
+      "precision": "locality"
+    },
+    "locationNote": "GeoNames (cities.json 1.1.67): Montevideo",
+    "title": {
+      "de": "Fünfzehnjährige übersteht Blinddarmentzündung mit Abszess (Seligsprechung von Jacinto Vera)",
+      "en": "A fifteen-year-old survives appendicitis with abscess (beatification of Jacinto Vera)"
+    },
+    "summary": {
+      "de": "Eine 1921 geborene Uruguayerin erkrankte mit 15 Jahren; im September 1936 wurde eine akute Blinddarmentzündung festgestellt und sie in der Klinik Eduardo VII des Britischen Krankenhauses in Montevideo operiert. Am 8. Oktober 1936 legten Vater und Onkel ein Bild mit einer Reliquie von Jacinto Vera an ihr Bett; schon am 9. Oktober stellten die Ärzte eine sehr schnelle Heilung fest. 2022 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "A Uruguayan girl born in 1921 fell ill at 15; in September 1936 acute appendicitis was diagnosed and she was operated on at the Edward VII Clinic of the British Hospital in Montevideo. On 8 October 1936 her father and uncle placed an image with a relic of Jacinto Vera at her bedside; by 9 October the doctors observed a very rapid recovery. In 2022 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Montevideo (Uruguay)",
+      "en": "Montevideo (Uruguay)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-jacinto-vera",
+        "locus": "Miracolo",
+        "excerpt": "La sanata, nata nel 1921 in Uruguay, all'età di 15 anni cominciò ad accusare dolori addominali",
+        "excerptTranslation": {
+          "de": "Die Geheilte, 1921 in Uruguay geboren, bekam mit 15 Jahren Bauchschmerzen",
+          "en": "The healed woman, born in Uruguay in 1921, began to suffer abdominal pain at the age of 15"
+        }
+      },
+      {
+        "source": "causesanti-jacinto-vera",
+        "locus": "Miracolo",
+        "excerpt": "il giorno successivo, le fu diagnosticata un’appendicite acuta",
+        "excerptTranslation": {
+          "de": "am folgenden Tag wurde bei ihr eine akute Blinddarmentzündung festgestellt",
+          "en": "the following day she was diagnosed with acute appendicitis"
+        }
+      },
+      {
+        "source": "causesanti-jacinto-vera",
+        "locus": "Miracolo",
+        "excerpt": "L’operazione venne effettuata presso la Clinica Eduardo VII dell’Ospedale Britannico di Montevideo",
+        "excerptTranslation": {
+          "de": "Die Operation fand in der Klinik Eduardo VII des Britischen Krankenhauses in Montevideo statt",
+          "en": "The operation was carried out at the Edward VII Clinic of the British Hospital in Montevideo"
+        }
+      },
+      {
+        "source": "causesanti-jacinto-vera",
+        "locus": "Miracolo",
+        "excerpt": "L’8 ottobre 1936, il padre e lo zio de sanata, con un profondo senso di fede,",
+        "excerptTranslation": {
+          "de": "Am 8. Oktober 1936 [legten] Vater und Onkel der Geheilten in tiefem Glauben",
+          "en": "On 8 October 1936 the father and uncle of the healed girl, with deep faith,"
+        }
+      },
+      {
+        "source": "causesanti-jacinto-vera",
+        "locus": "Miracolo",
+        "excerpt": "fino ad una guarigione molto rapida riscontrata dai medici curanti già il 9 ottobre 1936",
+        "excerptTranslation": {
+          "de": "bis zu einer sehr schnellen Heilung, die die behandelnden Ärzte schon am 9. Oktober 1936 feststellten",
+          "en": "up to a very rapid recovery noted by the attending doctors as early as 9 October 1936"
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "The miracle attributed to the intercession of the Venerable Servant of God Jacinto Vera, Bishop of Montevideo",
+        "decidedOn": "2022-12-17",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im Dezember 2022 ein Dekret des Vatikans: Die Heilung der jungen Frau gilt als Wunder auf die Fürsprache von Jacinto Vera. Dieses Wunder war der Weg zu seiner Seligsprechung.",
+          "en": "Pope Francis approved a Vatican decree in December 2022: the healing of the young woman is recognised as a miracle through the intercession of Jacinto Vera. This miracle opened the way to his beatification."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "holysee-press-en-2022-12-17",
+          "locus": "Miracles",
+          "excerpt": "The miracle attributed to the intercession of the Venerable Servant of God Jacinto Vera, Bishop of Montevideo",
+          "excerptTranslation": {
+            "de": "das Wunder, zugeschrieben der Fürsprache des ehrwürdigen Dieners Gottes Jacinto Vera, Bischof von Montevideo"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "jacinto-vera",
+        "note": "Fürsprecher / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "ungeborenes-loreto-2018",
+    "approxDate": "2018-01-24",
+    "countryCode": "IT",
+    "location": {
+      "latitude": 43.43617,
+      "longitude": 13.61232,
+      "precision": "region"
+    },
+    "locationNote": "Belegt ist nur, dass die Familie in der Territorialprälatur Loreto lebte; Punkt: Loreto (GeoNames, cities.json 1.1.67)",
+    "title": {
+      "de": "Ungeborenes Mädchen trotz verschlossener Nabelarterie gesund (Seligsprechung von Elisa Martinez)",
+      "en": "An unborn girl healthy despite a blocked umbilical artery (beatification of Elisa Martinez)"
+    },
+    "summary": {
+      "de": "Bei einem ungeborenen Mädchen aus der Prälatur Loreto war eine Nabelarterie durch ein Blutgerinnsel vollständig verschlossen. Ordensschwestern beteten Novenen zu ihrer Gründerin Elisa Martinez; am 24. Januar 2018 zeigte der Ultraschall wieder normales Fruchtwasser. Das Kind kam am 19. März 2018 im Krankenhaus von Rimini zur Welt. 2023 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "In an unborn girl from the Prelature of Loreto one umbilical artery was completely blocked by a clot. Sisters prayed novenas to their foundress Elisa Martinez; on 24 January 2018 the ultrasound again showed a normal amount of amniotic fluid. The child was born on 19 March 2018 in the hospital of Rimini. In 2023 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Prälatur Loreto (Italien)",
+      "en": "Prelature of Loreto (Italy)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-elisa-martinez",
+        "locus": "Decreto sul miracolo",
+        "excerpt": "una bambina in fase ancora fetale residente nella Prelatura Territoriale di Loreto",
+        "excerptTranslation": {
+          "de": "ein noch ungeborenes Mädchen aus der Territorialprälatur Loreto",
+          "en": "a girl still in the foetal stage, resident in the Territorial Prelature of Loreto"
+        }
+      },
+      {
+        "source": "causesanti-elisa-martinez",
+        "locus": "Decreto sul miracolo",
+        "excerpt": "trombosi e occlusione completa calcificata dell’arteria ombelicale sinistra fetale",
+        "excerptTranslation": {
+          "de": "Thrombose und vollständiger, verkalkter Verschluss der linken Nabelarterie des Kindes",
+          "en": "thrombosis and complete calcified occlusion of the left foetal umbilical artery"
+        }
+      },
+      {
+        "source": "causesanti-elisa-martinez",
+        "locus": "Decreto sul miracolo",
+        "excerpt": "Il 24 gennaio 2018, al termine di un’ulteriore novena, un’ecografia rilevò la quantità regolare di liquido amniotico",
+        "excerptTranslation": {
+          "de": "Am 24. Januar 2018, am Ende einer weiteren Novene, zeigte ein Ultraschall die normale Fruchtwassermenge",
+          "en": "On 24 January 2018, at the end of a further novena, an ultrasound showed the normal amount of amniotic fluid"
+        }
+      },
+      {
+        "source": "causesanti-elisa-martinez",
+        "locus": "Beatificazione",
+        "excerpt": "La sanata è nata nell’Ospedale di Rimini il 19 marzo 2018.",
+        "excerptTranslation": {
+          "de": "Das geheilte Kind wurde am 19. März 2018 im Krankenhaus von Rimini geboren.",
+          "en": "The healed child was born in the hospital of Rimini on 19 March 2018."
+        }
+      },
+      {
+        "source": "causesanti-elisa-martinez",
+        "locus": "Decreto sul miracolo",
+        "excerpt": "la guarigione fu molto rapida, completa e duratura, nonché inspiegabile",
+        "excerptTranslation": {
+          "de": "die Heilung war sehr schnell, vollständig und dauerhaft und dazu unerklärlich",
+          "en": "the healing was very rapid, complete and lasting, and also unexplainable"
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "The miracle attributed to the intercession of the Venerable Servant of God Elisabetta Martinez",
+        "decidedOn": "2023-02-23",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im Februar 2023 ein Dekret des Vatikans: Die Heilung des ungeborenen Mädchens gilt als Wunder auf die Fürsprache von Elisa Martinez. Dieses Wunder war der Weg zu ihrer Seligsprechung.",
+          "en": "Pope Francis approved a Vatican decree in February 2023: the healing of the unborn girl is recognised as a miracle through the intercession of Elisa Martinez. This miracle opened the way to her beatification."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "holysee-press-en-2023-02-23",
+          "locus": "Miracles",
+          "excerpt": "The miracle attributed to the intercession of the Venerable Servant of God Elisabetta Martinez",
+          "excerptTranslation": {
+            "de": "das Wunder, zugeschrieben der Fürsprache der ehrwürdigen Dienerin Gottes Elisabetta (Elisa) Martinez"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "elisa-martinez",
+        "note": "Fürsprecherin / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-schlaganfall-santa-fe-mama-antula",
+    "countryCode": "AR",
+    "location": {
+      "latitude": -31.64881,
+      "longitude": -60.70868,
+      "precision": "locality"
+    },
+    "locationNote": "GeoNames (cities.json 1.1.67): Santa Fe",
+    "title": {
+      "de": "Mann übersteht schweren Schlaganfall (Heiligsprechung von Mama Antula)",
+      "en": "A man survives a severe stroke (canonisation of Mama Antula)"
+    },
+    "summary": {
+      "de": "Ein 1959 geborener Mann erlitt einen Schlaganfall mit Blutungen in mehreren Hirnbereichen und einem sehr ausgedehnten Hirnstamminfarkt und lag in tiefem Koma im Krankenhaus von Santa Fe (Argentinien). Es wurde um die Fürsprache der seligen María Antonia de San José gebetet; nach wenigen Tagen besserte sich sein Zustand deutlich, und nach Monaten der Therapie war er im Alltag wieder selbstständig. 2023 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "A man born in 1959 suffered a stroke with bleeding in several brain areas and a very extensive brainstem infarction and lay in a deep coma in the hospital of Santa Fe (Argentina). People prayed for the intercession of Blessed María Antonia of Saint Joseph; after a few days his condition improved markedly, and after months of therapy he was independent in daily life again. In 2023 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Santa Fe (Argentinien)",
+      "en": "Santa Fe (Argentina)"
+    },
+    "citations": [
+      {
+        "source": "vaticannews-es-2023-10-mama-antula",
+        "locus": "Milagro",
+        "excerpt": "Supervivencia milagrosa del Sr. C. P. (nacido en 1959)",
+        "excerptTranslation": {
+          "de": "Wundersames Überleben von Herrn C. P. (geboren 1959)",
+          "en": "Miraculous survival of Mr C. P. (born 1959)"
+        }
+      },
+      {
+        "source": "vaticannews-es-2023-10-mama-antula",
+        "locus": "Milagro",
+        "excerpt": "ictus isquémico con infarto hemorrágico en varias zonas, coma profundo",
+        "excerptTranslation": {
+          "de": "Schlaganfall mit Blutungen in mehreren Bereichen, tiefes Koma",
+          "en": "ischaemic stroke with haemorrhagic infarction in several areas, deep coma"
+        }
+      },
+      {
+        "source": "vaticannews-es-2023-10-mama-antula",
+        "locus": "Milagro",
+        "excerpt": "ocurrió en el hospital de Santa Fe en Argentina",
+        "excerptTranslation": {
+          "de": "geschah im Krankenhaus von Santa Fe in Argentinien",
+          "en": "took place in the hospital of Santa Fe in Argentina"
+        }
+      },
+      {
+        "source": "vaticannews-es-2023-10-mama-antula",
+        "locus": "Milagro",
+        "excerpt": "rezaron pidiendo la intercesión de la Beata María Antonia de San José",
+        "excerptTranslation": {
+          "de": "beteten um die Fürsprache der seligen María Antonia de San José",
+          "en": "prayed for the intercession of Blessed María Antonia de San José"
+        }
+      },
+      {
+        "source": "vaticannews-es-2023-10-mama-antula",
+        "locus": "Milagro",
+        "excerpt": "independiente, autónomo en su vida diaria",
+        "excerptTranslation": {
+          "de": "selbstständig, im Alltag unabhängig",
+          "en": "independent, autonomous in his daily life"
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "the miracle attributed to the intercession of Blessed María Antonia of Saint Joseph",
+        "decidedOn": "2023-10-24",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im Oktober 2023 ein Dekret des Vatikans: Die Heilung des Mannes in Santa Fe gilt als Wunder auf die Fürsprache von Mama Antula. Dieses Wunder war der Weg zu ihrer Heiligsprechung.",
+          "en": "Pope Francis approved a Vatican decree in October 2023: the healing of the man in Santa Fe is recognised as a miracle through the intercession of Mama Antula. This miracle opened the way to her canonisation."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "holysee-press-en-2023-10-24",
+          "locus": "Miracles",
+          "excerpt": "the miracle attributed to the intercession of Blessed María Antonia of Saint Joseph",
+          "excerptTranslation": {
+            "de": "das Wunder, zugeschrieben der Fürsprache der seligen María Antonia vom heiligen Josef"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "mama-antula",
+        "note": "Fürsprecherin / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-kleinkind-mar-del-plata-2006",
+    "approxDate": "2006-12-01",
+    "countryCode": "AR",
+    "location": {
+      "latitude": -38.00042,
+      "longitude": -57.5562,
+      "precision": "locality"
+    },
+    "locationNote": "GeoNames (cities.json 1.1.67): Mar del Plata",
+    "title": {
+      "de": "Kleinkind übersteht Vergiftung durch Metallpulver (Seligsprechung von Eduardo Pironio)",
+      "en": "A toddler survives poisoning by metallic powder (beatification of Eduardo Pironio)"
+    },
+    "summary": {
+      "de": "Am Nachmittag des 1. Dezember 2006 atmete ein 15 Monate alter Junge Bronzepulver (Porporina) ein, das seine Mutter für Restaurierungen nutzte, und kam mit akuter Vergiftung und schwerer Lungenentzündung in die Klinik „25 de Mayo“ in Mar del Plata (Argentinien). Seine Eltern riefen Kardinal Pironio um Fürsprache an. Die Heilung gilt als schnell, vollständig, dauerhaft und wissenschaftlich nicht erklärbar. 2023 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "On the afternoon of 1 December 2006 a 15-month-old boy inhaled bronze powder (porporina) that his mother used for restoration work and was taken with acute poisoning and severe pneumonia to the “25 de Mayo” clinic in Mar del Plata (Argentina). His parents invoked Cardinal Pironio. The healing is considered rapid, complete, lasting and scientifically unexplainable. In 2023 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Mar del Plata (Argentinien)",
+      "en": "Mar del Plata (Argentina)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-eduardo-francisco-pironio",
+        "locus": "Miracolo",
+        "excerpt": "un bambino di quindici mesi di età",
+        "excerptTranslation": {
+          "de": "ein 15 Monate altes Kind",
+          "en": "a child fifteen months old"
+        }
+      },
+      {
+        "source": "causesanti-eduardo-francisco-pironio",
+        "locus": "Miracolo",
+        "excerpt": "broncopolmonite acuta massima da inalazione di porporina",
+        "excerptTranslation": {
+          "de": "schwerste akute Lungenentzündung durch Einatmen von Bronzepulver",
+          "en": "most severe acute bronchopneumonia from inhaling bronze powder"
+        }
+      },
+      {
+        "source": "causesanti-eduardo-francisco-pironio",
+        "locus": "Miracolo",
+        "excerpt": "Nel pomeriggio del 1° dicembre 2006",
+        "excerptTranslation": {
+          "de": "Am Nachmittag des 1. Dezember 2006",
+          "en": "On the afternoon of 1 December 2006"
+        }
+      },
+      {
+        "source": "causesanti-eduardo-francisco-pironio",
+        "locus": "Miracolo",
+        "excerpt": "Clinica “25 de Mayo” di Mar del Plata",
+        "excerptTranslation": {
+          "de": "Klinik „25 de Mayo“ in Mar del Plata",
+          "en": "“25 de Mayo” clinic in Mar del Plata"
+        }
+      },
+      {
+        "source": "causesanti-eduardo-francisco-pironio",
+        "locus": "Miracolo",
+        "excerpt": "I genitori del bambino, da quel momento, cominciarono a chiederne l'intercessione",
+        "excerptTranslation": {
+          "de": "Die Eltern des Kindes begannen von da an, um seine Fürsprache zu bitten",
+          "en": "From that moment the child’s parents began to ask for his intercession"
+        }
+      },
+      {
+        "source": "causesanti-eduardo-francisco-pironio",
+        "locus": "Miracolo",
+        "excerpt": "guarigione rapida completa e duratura, non spiegabile scientificamente",
+        "excerptTranslation": {
+          "de": "schnelle, vollständige und dauerhafte Heilung, wissenschaftlich nicht erklärbar",
+          "en": "rapid, complete and lasting healing, not scientifically explainable"
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "The miracle attributed to the intercession of the Venerable Servant of God Edoardo Francesco Pironio",
+        "decidedOn": "2023-11-08",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im November 2023 ein Dekret des Vatikans: Die Heilung des Kleinkinds gilt als Wunder auf die Fürsprache von Kardinal Eduardo Pironio. Dieses Wunder war der Weg zu seiner Seligsprechung.",
+          "en": "Pope Francis approved a Vatican decree in November 2023: the healing of the toddler is recognised as a miracle through the intercession of Cardinal Eduardo Pironio. This miracle opened the way to his beatification."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "holysee-press-en-2023-11-08",
+          "locus": "Miracles",
+          "excerpt": "The miracle attributed to the intercession of the Venerable Servant of God Edoardo Francesco Pironio",
+          "excerptTranslation": {
+            "de": "das Wunder, zugeschrieben der Fürsprache des ehrwürdigen Dieners Gottes Eduardo Francisco Pironio"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "eduardo-pironio",
+        "note": "Fürsprecher / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "ungeborenes-leon-mexiko-2004",
+    "approxDate": "2004-06",
+    "countryCode": "MX",
+    "location": {
+      "latitude": 21.12183,
+      "longitude": -101.68253,
+      "precision": "region"
+    },
+    "locationNote": "Belegt ist nur das Bistum León (Mexiko); Punkt: León (GeoNames, cities.json 1.1.67)",
+    "title": {
+      "de": "Wassersucht eines Ungeborenen verschwindet (Seligsprechung von Moisés Lira Serafín)",
+      "en": "Hydrops in an unborn child disappears (beatification of Moisés Lira Serafín)"
+    },
+    "summary": {
+      "de": "2004 wurde im Bistum León (Mexiko) bei einem Ungeborenen in der 22. Schwangerschaftswoche eine Wassersucht festgestellt. Mutter und Großmutter beteten eine Novene zu Moisés Lira Serafín. Bei der Untersuchung am 18. Juni 2004 war keine Spur der Wassersucht mehr zu finden; am 6. September 2004 kam das Mädchen per Kaiserschnitt völlig gesund zur Welt. 2023 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "In 2004 in the Diocese of León (Mexico) hydrops was found in an unborn child in the 22nd week of pregnancy. The mother and grandmother prayed a novena to Moisés Lira Serafín. At the examination on 18 June 2004 there was no trace of hydrops left; on 6 September 2004 the girl was born perfectly healthy by caesarean section. In 2023 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Bistum León (Mexiko)",
+      "en": "Diocese of León (Mexico)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-moises-lira-serafin",
+        "locus": "Miracolo",
+        "excerpt": "sindrome di idrope fetale, alla 22ª settimana della gravidanza",
+        "excerptTranslation": {
+          "de": "Wassersucht des Ungeborenen in der 22. Schwangerschaftswoche",
+          "en": "foetal hydrops syndrome in the 22nd week of pregnancy"
+        }
+      },
+      {
+        "source": "causesanti-moises-lira-serafin",
+        "locus": "Miracolo",
+        "excerpt": "ricorsero alla intercessione del Venerabile Servo di Dio, tramite una novena",
+        "excerptTranslation": {
+          "de": "nahmen mit einer Novene Zuflucht zur Fürsprache des ehrwürdigen Dieners Gottes",
+          "en": "had recourse to the intercession of the Venerable Servant of God through a novena"
+        }
+      },
+      {
+        "source": "causesanti-moises-lira-serafin",
+        "locus": "Miracolo",
+        "excerpt": "non vi era più alcuna traccia di idrope",
+        "excerptTranslation": {
+          "de": "es war keine Spur der Wassersucht mehr vorhanden",
+          "en": "there was no longer any trace of hydrops"
+        }
+      },
+      {
+        "source": "causesanti-moises-lira-serafin",
+        "locus": "Miracolo",
+        "excerpt": "La piccola nacque il 6 settembre 2004 con taglio cesareo perfettamente sana.",
+        "excerptTranslation": {
+          "de": "Die Kleine kam am 6. September 2004 per Kaiserschnitt völlig gesund zur Welt.",
+          "en": "The little girl was born perfectly healthy by caesarean section on 6 September 2004."
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "il miracolo attribuito all’intercessione del Venerabile Servo di Dio Moisés Lira Serafín, Sacerdote professo",
+        "decidedOn": "2023-12-14",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im Dezember 2023 ein Dekret des Vatikans: Das Verschwinden der Wassersucht gilt als Wunder auf die Fürsprache von Moisés Lira Serafín. Dieses Wunder war der Weg zu seiner Seligsprechung.",
+          "en": "Pope Francis approved a Vatican decree in December 2023: the disappearance of the hydrops is recognised as a miracle through the intercession of Moisés Lira Serafín. This miracle opened the way to his beatification."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "holysee-press-2023-12-14",
+          "locus": "Promulgazione di Decreti",
+          "excerpt": "il miracolo attribuito all’intercessione del Venerabile Servo di Dio Moisés Lira Serafín, Sacerdote professo",
+          "excerptTranslation": {
+            "de": "das Wunder, zugeschrieben der Fürsprache des ehrwürdigen Dieners Gottes Moisés Lira Serafín, Ordenspriester",
+            "en": "the miracle attributed to the intercession of the Venerable Servant of God Moisés Lira Serafín, professed priest"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "moises-lira-serafin",
+        "note": "Fürsprecher / intercessor"
+      }
+    ]
   }
 ]

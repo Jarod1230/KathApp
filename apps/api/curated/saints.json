@@ -2855,5 +2855,230 @@
         }
       }
     ]
+  },
+  {
+    "key": "maria-costanza-panas",
+    "deathYear": 1963,
+    "name": {
+      "de": "Sel. Maria Costanza Panas",
+      "en": "Bl. Maria Costanza Panas"
+    },
+    "shortBio": {
+      "de": "Kapuzinerklarissin im Kloster von Fabriano, geboren am 5. Januar 1896 in Alano di Piave (Belluno), gestorben am 28. Mai 1963 in Fabriano. 2022 erkannte Papst Franziskus ein Wunder auf ihre Fürsprache an; am 9. Oktober 2022 wurde sie seliggesprochen.",
+      "en": "Capuchin Poor Clare of the monastery of Fabriano, born in Alano di Piave (Belluno) on 5 January 1896, died in Fabriano on 28 May 1963. In 2022 Pope Francis recognised a miracle attributed to her intercession; she was beatified on 9 October 2022."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-en-2022-02-18",
+        "locus": "Miracles"
+      },
+      {
+        "source": "causesanti-maria-costanza-panas-al-secolo-agnese-pacifica",
+        "locus": "Biografia",
+        "excerpt": "nacque il 5 gennaio 1896 ad Alano di Piave (Belluno, Italia)",
+        "excerptTranslation": {
+          "de": "wurde am 5. Januar 1896 in Alano di Piave (Belluno, Italien) geboren",
+          "en": "was born in Alano di Piave (Belluno, Italy) on 5 January 1896"
+        }
+      }
+    ]
+  },
+  {
+    "key": "artemide-zatti",
+    "deathYear": 1951,
+    "name": {
+      "de": "Hl. Artemide Zatti",
+      "en": "St Artemide Zatti"
+    },
+    "shortBio": {
+      "de": "Salesianer-Laienbruder, geboren am 12. Oktober 1880 in Boretto (Reggio Emilia), gestorben am 15. März 1951. Am 14. April 2002 von Papst Johannes Paul II. auf dem Petersplatz seliggesprochen; 2022 erkannte Papst Franziskus ein weiteres Wunder an; am 9. Oktober 2022 wurde er heiliggesprochen.",
+      "en": "Salesian lay brother, born in Boretto (Reggio Emilia) on 12 October 1880, died on 15 March 1951. Beatified by Pope John Paul II in St Peter’s Square on 14 April 2002; in 2022 Pope Francis recognised a further miracle; he was canonised on 9 October 2022."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-2022-04-09",
+        "locus": "Promulgazione di Decreti"
+      },
+      {
+        "source": "causesanti-artemide-zatti",
+        "locus": "Biografia",
+        "excerpt": "nacque a Boretto (Reggio Emilia) il 12 ottobre 1880",
+        "excerptTranslation": {
+          "de": "wurde am 12. Oktober 1880 in Boretto (Reggio Emilia) geboren",
+          "en": "was born in Boretto (Reggio Emilia) on 12 October 1880"
+        }
+      },
+      {
+        "source": "causesanti-artemide-zatti",
+        "locus": "Biografia",
+        "excerpt": "San Giovanni Paolo II presiedette la solenne Beatificazione in Piazza San Pietro il 14 aprile 2002.",
+        "excerptTranslation": {
+          "de": "Der heilige Johannes Paul II. leitete die feierliche Seligsprechung am 14. April 2002 auf dem Petersplatz.",
+          "en": "Saint John Paul II presided over the solemn beatification in St Peter’s Square on 14 April 2002."
+        }
+      }
+    ]
+  },
+  {
+    "key": "concepcion-barrecheguren",
+    "deathYear": 1927,
+    "name": {
+      "de": "Sel. María de la Concepción Barrecheguren",
+      "en": "Bl. María de la Concepción Barrecheguren"
+    },
+    "shortBio": {
+      "de": "Spanische Laiin („Conchita“), geboren am 27. November 1905 in Granada, gestorben dort am 13. Mai 1927 mit 22 Jahren. 2022 erkannte Papst Franziskus ein Wunder auf ihre Fürsprache an; am 6. Mai 2023 wurde sie seliggesprochen.",
+      "en": "Spanish laywoman (\"Conchita\"), born in Granada on 27 November 1905, died there on 13 May 1927 aged 22. In 2022 Pope Francis recognised a miracle attributed to her intercession; she was beatified on 6 May 2023."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-en-2022-05-21",
+        "locus": "Miracles"
+      },
+      {
+        "source": "causesanti-maria-de-la-concepcion-barrecheguren-y-garcia",
+        "locus": "Biografia",
+        "excerpt": "Morì a Granada (Spagna) il 13 maggio 1927, all'età di 22 anni.",
+        "excerptTranslation": {
+          "de": "Sie starb am 13. Mai 1927 in Granada (Spanien) im Alter von 22 Jahren.",
+          "en": "She died in Granada (Spain) on 13 May 1927, aged 22."
+        }
+      }
+    ]
+  },
+  {
+    "key": "jacinto-vera",
+    "deathYear": 1881,
+    "name": {
+      "de": "Sel. Jacinto Vera",
+      "en": "Bl. Jacinto Vera"
+    },
+    "shortBio": {
+      "de": "Bischof von Montevideo, geboren am 3. Juli 1813 auf einem Schiff auf dem Atlantik, gestorben am 6. Mai 1881 in Pan de Azúcar (Uruguay). 2022 erkannte Papst Franziskus ein Wunder auf seine Fürsprache an; am 6. Mai 2023 wurde er seliggesprochen.",
+      "en": "Bishop of Montevideo, born on 3 July 1813 aboard a ship on the Atlantic, died in Pan de Azúcar (Uruguay) on 6 May 1881. In 2022 Pope Francis recognised a miracle attributed to his intercession; he was beatified on 6 May 2023."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-en-2022-12-17",
+        "locus": "Miracles"
+      },
+      {
+        "source": "causesanti-jacinto-vera",
+        "locus": "Biografia",
+        "excerpt": "nacque il 3 luglio 1813, al largo dell'Oceano Atlantico, sulla nave",
+        "excerptTranslation": {
+          "de": "wurde am 3. Juli 1813 auf dem Atlantik an Bord eines Schiffes geboren",
+          "en": "was born on 3 July 1813 out on the Atlantic Ocean, aboard ship"
+        }
+      }
+    ]
+  },
+  {
+    "key": "elisa-martinez",
+    "deathYear": 1991,
+    "name": {
+      "de": "Sel. Elisa Martinez",
+      "en": "Bl. Elisa Martinez"
+    },
+    "shortBio": {
+      "de": "Gründerin der Töchter der heiligen Maria von Leuca, geboren am 25. März 1905 in Galatina (Lecce), gestorben am 8. Februar 1991 in Rom. 2023 erkannte Papst Franziskus ein Wunder auf ihre Fürsprache an; am 25. Juni 2023 wurde sie seliggesprochen.",
+      "en": "Foundress of the Daughters of Saint Mary of Leuca, born in Galatina (Lecce) on 25 March 1905, died in Rome on 8 February 1991. In 2023 Pope Francis recognised a miracle attributed to her intercession; she was beatified on 25 June 2023."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-en-2023-02-23",
+        "locus": "Miracles"
+      },
+      {
+        "source": "causesanti-elisa-martinez",
+        "locus": "Biografia",
+        "excerpt": "diede inizio all’Istituto delle “Figlie di Santa Maria di Leuca”",
+        "excerptTranslation": {
+          "de": "gründete das Institut der „Töchter der heiligen Maria von Leuca“",
+          "en": "founded the Institute of the “Daughters of Saint Mary of Leuca”"
+        }
+      }
+    ]
+  },
+  {
+    "key": "mama-antula",
+    "deathYear": 1799,
+    "name": {
+      "de": "Hl. María Antonia de Paz y Figueroa (Mama Antula)",
+      "en": "St María Antonia de Paz y Figueroa (Mama Antula)"
+    },
+    "shortBio": {
+      "de": "Argentinische geweihte Laiin, die in Buenos Aires ein Haus für geistliche Exerzitien gründete, geboren 1730 in Silipica (Santiago del Estero), gestorben am 7. März 1799 in Buenos Aires. Am 27. August 2016 in Santiago del Estero seliggesprochen; 2023 erkannte Papst Franziskus ein Wunder an; am 11. Februar 2024 wurde sie im Petersdom heiliggesprochen.",
+      "en": "Argentine consecrated laywoman who founded a house for spiritual exercises in Buenos Aires, born in 1730 in Silipica (Santiago del Estero), died in Buenos Aires on 7 March 1799. Beatified in Santiago del Estero on 27 August 2016; in 2023 Pope Francis recognised a miracle; she was canonised in St Peter’s Basilica on 11 February 2024."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-en-2023-10-24",
+        "locus": "Miracles"
+      },
+      {
+        "source": "causesanti-maria-antonia-de-san-jose",
+        "locus": "Biografia",
+        "excerpt": "nacque nel 1730 nella provincia di Tucumán, Argentina",
+        "excerptTranslation": {
+          "de": "wurde 1730 in der Provinz Tucumán (Argentinien) geboren",
+          "en": "was born in 1730 in the province of Tucumán, Argentina"
+        }
+      }
+    ]
+  },
+  {
+    "key": "eduardo-pironio",
+    "deathYear": 1998,
+    "name": {
+      "de": "Sel. Eduardo Francisco Pironio",
+      "en": "Bl. Eduardo Francisco Pironio"
+    },
+    "shortBio": {
+      "de": "Argentinischer Kardinal, geboren am 3. Dezember 1920 in Nueve de Julio, gestorben am 5. Februar 1998 in Rom. 2023 erkannte Papst Franziskus ein Wunder auf seine Fürsprache an; am 16. Dezember 2023 wurde er im Heiligtum Unserer Lieben Frau von Luján seliggesprochen.",
+      "en": "Argentine cardinal, born in Nueve de Julio on 3 December 1920, died in Rome on 5 February 1998. In 2023 Pope Francis recognised a miracle attributed to his intercession; he was beatified at the Shrine of Our Lady of Luján on 16 December 2023."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-en-2023-11-08",
+        "locus": "Miracles"
+      },
+      {
+        "source": "causesanti-eduardo-francisco-pironio",
+        "locus": "Biografia",
+        "excerpt": "nacque a Nueve de Julio (Argentina) il 3 dicembre 1920",
+        "excerptTranslation": {
+          "de": "wurde am 3. Dezember 1920 in Nueve de Julio (Argentinien) geboren",
+          "en": "was born in Nueve de Julio (Argentina) on 3 December 1920"
+        }
+      }
+    ]
+  },
+  {
+    "key": "moises-lira-serafin",
+    "deathYear": 1950,
+    "name": {
+      "de": "Sel. Moisés Lira Serafín",
+      "en": "Bl. Moisés Lira Serafín"
+    },
+    "shortBio": {
+      "de": "Mexikanischer Ordenspriester, der 1934 die Missionarinnen der Liebe Mariens der Unbefleckten gründete, geboren am 16. September 1893 in Zacatlán (Puebla), gestorben am 25. Juni 1950 in Mexiko-Stadt. 2023 erkannte Papst Franziskus ein Wunder auf seine Fürsprache an; am 14. September 2024 wurde er seliggesprochen.",
+      "en": "Mexican professed priest who founded the Missionaries of Charity of Mary Immaculate in 1934, born in Zacatlán (Puebla) on 16 September 1893, died in Mexico City on 25 June 1950. In 2023 Pope Francis recognised a miracle attributed to his intercession; he was beatified on 14 September 2024."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-2023-12-14",
+        "locus": "Promulgazione di Decreti"
+      },
+      {
+        "source": "causesanti-moises-lira-serafin",
+        "locus": "Biografia",
+        "excerpt": "nel 1934, fondò la Congregazione delle Missionarie della Carità di Maria Immacolata",
+        "excerptTranslation": {
+          "de": "gründete 1934 die Kongregation der Missionarinnen der Liebe Mariens der Unbefleckten",
+          "en": "in 1934 founded the Congregation of the Missionaries of Charity of Mary Immaculate"
+        }
+      }
+    ]
   }
 ]
