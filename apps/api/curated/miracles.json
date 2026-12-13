@@ -4423,5 +4423,767 @@
         "note": "Fürsprecherin / intercessor"
       }
     ]
+  },
+  {
+    "key": "heilung-maedchen-anaemie-1990",
+    "approxDate": "1990",
+    "countryCode": "IT",
+    "location": {
+      "latitude": 45.13325,
+      "longitude": 10.02129,
+      "precision": "region"
+    },
+    "locationNote": "Belegt ist nur, dass das Kirchengericht in Cremona tagte; Punkt: Cremona (GeoNames, cities.json 1.1.67)",
+    "title": {
+      "de": "Mädchen mit schwerer Blutarmut wird gesund (Heiligsprechung von Vincenzo Grossi)",
+      "en": "A girl with severe anaemia recovers (canonisation of Vincenzo Grossi)"
+    },
+    "summary": {
+      "de": "1990 wurde ein Mädchen von einer schweren angeborenen Blutarmut (kongenitale dyserythropoetische Anämie Typ II) geheilt. Das Kirchengericht des Bistums Cremona untersuchte den Fall; die Ärztekommission hielt die Heilung 2014 für wissenschaftlich unerklärlich. 2015 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "In 1990 a girl was cured of a severe congenital anaemia (congenital dyserythropoietic anaemia type II). The diocesan tribunal of Cremona examined the case; in 2014 the medical board found the healing scientifically unexplained. In 2015 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Bistum Cremona (Italien)",
+      "en": "Diocese of Cremona (Italy)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-vincenzo-grossi",
+        "locus": "Miracolo",
+        "excerpt": "la guarigione, attribuita al Beato, è avvenuta nel 1990 a favore di una bambina",
+        "excerptTranslation": {
+          "de": "die dem Seligen zugeschriebene Heilung geschah 1990 bei einem Mädchen",
+          "en": "the healing attributed to the Blessed occurred in 1990 in a girl"
+        }
+      },
+      {
+        "source": "causesanti-vincenzo-grossi",
+        "locus": "Miracolo",
+        "excerpt": "grave anemia diseritropoietica congenita di tipo II",
+        "excerptTranslation": {
+          "de": "schwere angeborene dyserythropoetische Anämie Typ II",
+          "en": "severe congenital dyserythropoietic anaemia type II"
+        }
+      },
+      {
+        "source": "causesanti-vincenzo-grossi",
+        "locus": "Miracolo",
+        "excerpt": "si è costituito il Tribunale Diocesano a Cremona",
+        "excerptTranslation": {
+          "de": "in Cremona wurde das Diözesangericht eingesetzt",
+          "en": "the diocesan tribunal was set up in Cremona"
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "un miracolo, attribuito all'intercessione del Beato Vincenzo Grossi",
+        "decidedOn": "2015-05-05",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im Mai 2015 ein Dekret des Vatikans: Die Heilung des Mädchens gilt als Wunder auf die Fürsprache von Vincenzo Grossi. Dieses Wunder war der Weg zu seiner Heiligsprechung.",
+          "en": "Pope Francis approved a Vatican decree in May 2015: the healing of the girl is recognised as a miracle through the intercession of Vincenzo Grossi. This miracle opened the way to his canonisation."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "holysee-press-2015-05-05",
+          "locus": "Promulgazione di Decreti",
+          "excerpt": "un miracolo, attribuito all'intercessione del Beato Vincenzo Grossi",
+          "excerptTranslation": {
+            "de": "das Wunder, zugeschrieben der Fürsprache des seligen Vincenzo Grossi",
+            "en": "the miracle attributed to the intercession of Blessed Vincenzo Grossi"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "vincenzo-grossi",
+        "note": "Fürsprecher / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-maedchen-la-palma-2004",
+    "approxDate": "2004",
+    "countryCode": "ES",
+    "location": {
+      "latitude": 37.38605,
+      "longitude": -6.55231,
+      "precision": "locality"
+    },
+    "locationNote": "GeoNames (cities.json 1.1.67): La Palma del Condado",
+    "title": {
+      "de": "Mädchen in La Palma del Condado wird gesund (Seligsprechung von Maria Salvat Romero)",
+      "en": "A girl in La Palma del Condado recovers (beatification of Maria Salvat Romero)"
+    },
+    "summary": {
+      "de": "2004 wurde in La Palma del Condado (Provinz Huelva) ein Mädchen von schweren Hirnschäden nach Sauerstoffmangel geheilt; es war zuvor wegen eines angeborenen Herzfehlers operiert worden. Am 27. März 2010 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "In 2004 a girl in La Palma del Condado (province of Huelva) was healed of severe brain damage caused by lack of oxygen; she had previously had surgery for a congenital heart defect. On 27 March 2010 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "La Palma del Condado (Huelva, Spanien)",
+      "en": "La Palma del Condado (Huelva, Spain)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-maria-dell-immacolata-concezione-salvat-y-romero",
+        "locus": "Miracolo",
+        "excerpt": "Nel 2004, nel paese di La Palma del Condado (Huelva), avvenne un miracolo attribuito all'intercessione della Serva di Dio.",
+        "excerptTranslation": {
+          "de": "2004 geschah in dem Ort La Palma del Condado (Huelva) ein Wunder, das der Fürsprache der Dienerin Gottes zugeschrieben wird.",
+          "en": "In 2004, in the town of La Palma del Condado (Huelva), a miracle occurred attributed to the intercession of the Servant of God."
+        }
+      },
+      {
+        "source": "causesanti-maria-dell-immacolata-concezione-salvat-y-romero",
+        "locus": "Litterae Apostolicae",
+        "excerpt": "Ad beatificationis causam exhibita est sanatio puellae",
+        "excerptTranslation": {
+          "de": "Für die Seligsprechung wurde die Heilung eines Mädchens vorgelegt",
+          "en": "For the beatification the healing of a girl was presented"
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "Il 27 marzo 2010, fu promulgato il Decreto sul miracolo.",
+        "decidedOn": "2010-03-27",
+        "authority": {
+          "de": "Papst Benedikt XVI., Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Benedict XVI, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Benedikt XVI. billigte im März 2010 ein Dekret des Vatikans: Die Heilung des Mädchens in La Palma del Condado gilt als Wunder auf die Fürsprache von Maria Salvat Romero. Dieses Wunder war der Weg zu ihrer Seligsprechung.",
+          "en": "Pope Benedict XVI approved a Vatican decree in March 2010: the healing of the girl in La Palma del Condado is recognised as a miracle through the intercession of Maria Salvat Romero. This miracle opened the way to her beatification."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "causesanti-maria-dell-immacolata-concezione-salvat-y-romero",
+          "locus": "Miracolo",
+          "excerpt": "Il 27 marzo 2010, fu promulgato il Decreto sul miracolo.",
+          "excerptTranslation": {
+            "de": "Am 27. März 2010 wurde das Dekret über das Wunder veröffentlicht.",
+            "en": "On 27 March 2010 the decree on the miracle was promulgated."
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "maria-salvat-romero",
+        "note": "Fürsprecherin / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-herzstillstand-sevilla",
+    "countryCode": "ES",
+    "location": {
+      "latitude": 37.38283,
+      "longitude": -5.97317,
+      "precision": "region"
+    },
+    "locationNote": "Belegt ist nur, dass das Kirchengericht in Sevilla tagte; Punkt: Sevilla (GeoNames, cities.json 1.1.67)",
+    "title": {
+      "de": "Heilung nach 27 Minuten Herzstillstand (Heiligsprechung von Maria Salvat Romero)",
+      "en": "Healing after a 27-minute cardiac arrest (canonisation of Maria Salvat Romero)"
+    },
+    "summary": {
+      "de": "Ein Mensch erlitt außerhalb eines Krankenhauses einen Herz- und Atemstillstand von 27 Minuten und danach eine sehr schwere, bleibende Hirnschädigung durch Sauerstoffmangel; davon wurde er geheilt. 2013 untersuchte ein Kirchengericht in Sevilla den Fall. Name und Jahr nennt die Quelle nicht. 2015 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "A person suffered a 27-minute cardiac and respiratory arrest outside hospital, followed by very severe chronic brain damage from lack of oxygen, and was healed of it. In 2013 a church tribunal in Seville examined the case. The source gives neither name nor year. In 2015 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Sevilla (Spanien)",
+      "en": "Seville (Spain)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-maria-dell-immacolata-concezione-salvat-y-romero",
+        "locus": "Miracolo",
+        "excerpt": "una presunta guarigione miracolosa da una gravissima encefalopatia anossica cronicizzata",
+        "excerptTranslation": {
+          "de": "eine vermutete wunderbare Heilung von einer sehr schweren, chronisch gewordenen Hirnschädigung durch Sauerstoffmangel",
+          "en": "an alleged miraculous healing from a very severe chronic anoxic encephalopathy"
+        }
+      },
+      {
+        "source": "causesanti-maria-dell-immacolata-concezione-salvat-y-romero",
+        "locus": "Miracolo",
+        "excerpt": "un arresto cardiorespiratorio extra-ospedaliero della durata di 27 minuti",
+        "excerptTranslation": {
+          "de": "ein Herz- und Atemstillstand außerhalb des Krankenhauses von 27 Minuten",
+          "en": "an out-of-hospital cardiac and respiratory arrest lasting 27 minutes"
+        }
+      },
+      {
+        "source": "causesanti-maria-dell-immacolata-concezione-salvat-y-romero",
+        "locus": "Miracolo",
+        "excerpt": "fu costituito a Siviglia un Tribunale diocesano",
+        "excerptTranslation": {
+          "de": "in Sevilla wurde ein Diözesangericht eingesetzt",
+          "en": "a diocesan tribunal was set up in Seville"
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "un miracolo, attribuito all'intercessione della Beata Maria dell'Immacolata Concezione",
+        "decidedOn": "2015-05-05",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im Mai 2015 ein Dekret des Vatikans: Die Heilung nach dem Herzstillstand gilt als Wunder auf die Fürsprache von Maria Salvat Romero. Dieses Wunder war der Weg zu ihrer Heiligsprechung.",
+          "en": "Pope Francis approved a Vatican decree in May 2015: the healing after the cardiac arrest is recognised as a miracle through the intercession of Maria Salvat Romero. This miracle opened the way to her canonisation."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "holysee-press-2015-05-05",
+          "locus": "Promulgazione di Decreti",
+          "excerpt": "un miracolo, attribuito all'intercessione della Beata Maria dell'Immacolata Concezione",
+          "excerptTranslation": {
+            "de": "das Wunder, zugeschrieben der Fürsprache der seligen Maria von der Unbefleckten Empfängnis",
+            "en": "the miracle attributed to the intercession of Blessed Mary of the Immaculate Conception"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "maria-salvat-romero",
+        "note": "Fürsprecherin / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-landarbeiter-vercelli-1907",
+    "approxDate": "1907-09-20",
+    "countryCode": "IT",
+    "location": {
+      "latitude": 45.32163,
+      "longitude": 8.41989,
+      "precision": "region"
+    },
+    "locationNote": "Belegt ist nur „in der Nähe von Vercelli“; Punkt: Vercelli (GeoNames, cities.json 1.1.67)",
+    "title": {
+      "de": "Junger Landarbeiter überlebt Verletzung durch Mistgabel (Seligsprechung von Giacomo Abbondo)",
+      "en": "Young farm worker survives a pitchfork wound (beatification of Giacomo Abbondo)"
+    },
+    "summary": {
+      "de": "Am 20. September 1907 verletzte sich bei Vercelli ein 14-jähriger Landarbeiter schwer: Eine Zinke einer Gabel durchbohrte sein rechtes Becken. Es gab damals noch keine Antibiotika. Er wurde schnell, vollständig und dauerhaft gesund. 2015 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "On 20 September 1907, near Vercelli, a 14-year-old farm worker was badly injured when the tine of a fork pierced his right pelvis. There were no antibiotics at the time. He recovered quickly, completely and lastingly. In 2015 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "bei Vercelli (Italien)",
+      "en": "near Vercelli (Italy)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-giacomo-abbondo",
+        "locus": "Miracolo",
+        "excerpt": "L'evento, infatti, accadde nei pressi di Vercelli (Italia), nel 1907.",
+        "excerptTranslation": {
+          "de": "Das Ereignis geschah 1907 in der Nähe von Vercelli (Italien).",
+          "en": "The event happened near Vercelli (Italy) in 1907."
+        }
+      },
+      {
+        "source": "causesanti-giacomo-abbondo",
+        "locus": "Miracolo",
+        "excerpt": "Il 20 settembre di quell'anno, all'età di quattordici anni, il giovane fu vittima di un incidente.",
+        "excerptTranslation": {
+          "de": "Am 20. September jenes Jahres hatte der Junge im Alter von vierzehn Jahren einen Unfall.",
+          "en": "On 20 September of that year, at the age of fourteen, the young man had an accident."
+        }
+      },
+      {
+        "source": "causesanti-giacomo-abbondo",
+        "locus": "Miracolo",
+        "excerpt": "ferita da punta di bidente trapassante il piccolo bacino destro con ingresso del perineo",
+        "excerptTranslation": {
+          "de": "Stichwunde durch die Zinke einer Gabel, die das rechte kleine Becken durchbohrte, mit Eintritt am Damm",
+          "en": "a wound from the tine of a fork piercing the right lesser pelvis, entering at the perineum"
+        }
+      },
+      {
+        "source": "causesanti-giacomo-abbondo",
+        "locus": "Miracolo",
+        "excerpt": "una guarigione rapida, completa e duratura",
+        "excerptTranslation": {
+          "de": "eine schnelle, vollständige und dauerhafte Heilung",
+          "en": "a rapid, complete and lasting healing"
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "un miracolo, attribuito all'intercessione del Venerabile Servo di Dio Giacomo Abbondo",
+        "decidedOn": "2015-05-05",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im Mai 2015 ein Dekret des Vatikans: Die Heilung des jungen Landarbeiters gilt als Wunder auf die Fürsprache von Giacomo Abbondo. Dieses Wunder war der Weg zu seiner Seligsprechung.",
+          "en": "Pope Francis approved a Vatican decree in May 2015: the healing of the young farm worker is recognised as a miracle through the intercession of Giacomo Abbondo. This miracle opened the way to his beatification."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "holysee-press-2015-05-05",
+          "locus": "Promulgazione di Decreti",
+          "excerpt": "un miracolo, attribuito all'intercessione del Venerabile Servo di Dio Giacomo Abbondo",
+          "excerptTranslation": {
+            "de": "das Wunder, zugeschrieben der Fürsprache des ehrwürdigen Dieners Gottes Giacomo Abbondo",
+            "en": "the miracle attributed to the intercession of the Venerable Servant of God Giacomo Abbondo"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "giacomo-abbondo",
+        "note": "Fürsprecher / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-einwohner-tres-pontas",
+    "countryCode": "BR",
+    "location": {
+      "latitude": -21.36667,
+      "longitude": -45.5125,
+      "precision": "region"
+    },
+    "locationNote": "Belegt ist nur, dass der Geheilte in Três Pontas wohnte; Punkt: Três Pontas (GeoNames, cities.json 1.1.67)",
+    "title": {
+      "de": "Ein Einwohner von Três Pontas wird gesund (Seligsprechung von Francisco de Paula Victor)",
+      "en": "A resident of Três Pontas recovers (beatification of Francisco de Paula Victor)"
+    },
+    "summary": {
+      "de": "Ein Einwohner von Três Pontas (Minas Gerais, Brasilien) wurde auf unerklärliche Weise geheilt. Ärzte und Theologen des Vatikans prüften den Fall. Name, Krankheit und Jahr hat der Heilige Stuhl nicht veröffentlicht. 2015 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "A resident of Três Pontas (Minas Gerais, Brazil) was healed in an unexplained way. Vatican doctors and theologians examined the case. The Holy See has not published the name, illness or year. In 2015 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Três Pontas (Minas Gerais, Brasilien)",
+      "en": "Três Pontas (Minas Gerais, Brazil)"
+    },
+    "citations": [
+      {
+        "source": "oimparcial-2015-victor",
+        "locus": "Artigo",
+        "excerpt": "é atribuído ao Padre Victor a cura inexplicável de um morador de Três Pontas.",
+        "excerptTranslation": {
+          "de": "Padre Victor wird die unerklärliche Heilung eines Einwohners von Três Pontas zugeschrieben.",
+          "en": "The unexplained healing of a resident of Três Pontas is attributed to Father Victor."
+        }
+      },
+      {
+        "source": "oimparcial-2015-victor",
+        "locus": "Artigo",
+        "excerpt": "No comunicado, a Santa Sé não detalhou o milagre.",
+        "excerptTranslation": {
+          "de": "In der Mitteilung nannte der Heilige Stuhl keine Einzelheiten zum Wunder.",
+          "en": "In its statement the Holy See gave no details of the miracle."
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "il miracolo, attribuito all'intercessione del Venerabile Servo di Dio Francesco di Paola Victor",
+        "decidedOn": "2015-06-05",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im Juni 2015 ein Dekret des Vatikans: Die Heilung des Einwohners von Três Pontas gilt als Wunder auf die Fürsprache von Francisco de Paula Victor. Dieses Wunder war der Weg zu seiner Seligsprechung.",
+          "en": "Pope Francis approved a Vatican decree in June 2015: the healing of the resident of Três Pontas is recognised as a miracle through the intercession of Francisco de Paula Victor. This miracle opened the way to his beatification."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "holysee-press-2015-06-05",
+          "locus": "Promulgazione di Decreti",
+          "excerpt": "il miracolo, attribuito all'intercessione del Venerabile Servo di Dio Francesco di Paola Victor",
+          "excerptTranslation": {
+            "de": "das Wunder, zugeschrieben der Fürsprache des ehrwürdigen Dieners Gottes Francisco de Paula Victor",
+            "en": "the miracle attributed to the intercession of the Venerable Servant of God Francisco de Paula Victor"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "francisco-de-paula-victor",
+        "note": "Fürsprecher / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-novizin-foggia-1955",
+    "approxDate": "1955-09-13",
+    "countryCode": "IT",
+    "location": {
+      "latitude": 41.45845,
+      "longitude": 15.55188,
+      "precision": "locality"
+    },
+    "locationNote": "GeoNames (cities.json 1.1.67): Foggia",
+    "title": {
+      "de": "Novizin in Foggia hört wieder (Seligsprechung von Maria Celeste Crostarosa)",
+      "en": "A novice in Foggia regains her hearing (beatification of Maria Celeste Crostarosa)"
+    },
+    "summary": {
+      "de": "Eine Novizin aus Foggia hatte als Kind eine schwere Ohrenentzündung mit durchlöchertem Trommelfell und hörte seither schlecht. Am Abend des 13. September 1955, bei der kirchlichen Öffnung des Grabes, legte sie ihr Ohr an den Leichnam von Maria Celeste Crostarosa und rief: „Ich fühle mich geheilt!“ Ihr Gehör kehrte zurück. 2015 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "A novice from Foggia had suffered a severe ear infection as a child with a perforated eardrum and had heard poorly since. On the evening of 13 September 1955, during the canonical recognition of the remains, she laid her ear against the body of Maria Celeste Crostarosa and cried: \"I feel healed!\" Her hearing returned. In 2015 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Foggia (Apulien, Italien)",
+      "en": "Foggia (Apulia, Italy)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-maria-celeste-crostarosa",
+        "locus": "Miracolo",
+        "excerpt": "L'evento ebbe luogo a Foggia nel 1955.",
+        "excerptTranslation": {
+          "de": "Das Ereignis fand 1955 in Foggia statt.",
+          "en": "The event took place in Foggia in 1955."
+        }
+      },
+      {
+        "source": "causesanti-maria-celeste-crostarosa",
+        "locus": "Miracolo",
+        "excerpt": "contrasse una grave forma di otite",
+        "excerptTranslation": {
+          "de": "zog sich eine schwere Ohrenentzündung zu",
+          "en": "contracted a severe ear infection"
+        }
+      },
+      {
+        "source": "causesanti-maria-celeste-crostarosa",
+        "locus": "Miracolo",
+        "excerpt": "Mi sento guarita!",
+        "excerptTranslation": {
+          "de": "Ich fühle mich geheilt!",
+          "en": "I feel healed!"
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "il miracolo, attribuito all'intercessione della Venerabile Serva di Dio Mariae Celeste Crostarosa",
+        "decidedOn": "2015-12-14",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im Dezember 2015 ein Dekret des Vatikans: Die Heilung der Novizin gilt als Wunder auf die Fürsprache von Maria Celeste Crostarosa. Dieses Wunder war der Weg zu ihrer Seligsprechung.",
+          "en": "Pope Francis approved a Vatican decree in December 2015: the healing of the novice is recognised as a miracle through the intercession of Maria Celeste Crostarosa. This miracle opened the way to her beatification."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "holysee-press-2015-12-14",
+          "locus": "Promulgazione di Decreti",
+          "excerpt": "il miracolo, attribuito all'intercessione della Venerabile Serva di Dio Mariae Celeste Crostarosa",
+          "excerptTranslation": {
+            "de": "das Wunder, zugeschrieben der Fürsprache der ehrwürdigen Dienerin Gottes Maria Celeste Crostarosa",
+            "en": "the miracle attributed to the intercession of the Venerable Servant of God Maria Celeste Crostarosa"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "maria-celeste-crostarosa",
+        "note": "Fürsprecherin / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "bewahrung-bauarbeiter-cinisi-2003",
+    "approxDate": "2003-09-19",
+    "countryCode": "IT",
+    "location": {
+      "latitude": 38.16082,
+      "longitude": 13.10099,
+      "precision": "locality"
+    },
+    "locationNote": "GeoNames (cities.json 1.1.67): Cinisi",
+    "title": {
+      "de": "Bauarbeiter übersteht Sturz aus 11 Metern (Seligsprechung von Maria di Gesù Santocanale)",
+      "en": "A building worker survives an 11-metre fall (beatification of Maria di Gesù Santocanale)"
+    },
+    "summary": {
+      "de": "Am 19. September 2003 stürzte in Cinisi (Sizilien) ein junger Bauarbeiter, der an der neuen Kapelle baute, aus 11 Metern Höhe auf Betonboden. Er trug weder tödliche noch schwere Verletzungen an Organen oder Knochen davon. 2015 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "On 19 September 2003 in Cinisi (Sicily) a young building worker who was working on the new chapel fell 11 metres onto concrete. He suffered neither fatal nor serious injuries to organs or bones. In 2015 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Cinisi (Sizilien, Italien)",
+      "en": "Cinisi (Sicily, Italy)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-maria-di-gesu-santocanale",
+        "locus": "Miracolo",
+        "excerpt": "Il fatto straordinario per la beatificazione si verificò il 19 settembre 2003 a Cinisi.",
+        "excerptTranslation": {
+          "de": "Das außergewöhnliche Ereignis für die Seligsprechung geschah am 19. September 2003 in Cinisi.",
+          "en": "The extraordinary event for the beatification occurred on 19 September 2003 in Cinisi."
+        }
+      },
+      {
+        "source": "causesanti-maria-di-gesu-santocanale",
+        "locus": "Miracolo",
+        "excerpt": "in un giovane manovale che stava costruendo la nuova cappella",
+        "excerptTranslation": {
+          "de": "bei einem jungen Bauarbeiter, der an der neuen Kapelle baute",
+          "en": "in a young labourer who was building the new chapel"
+        }
+      },
+      {
+        "source": "causesanti-maria-di-gesu-santocanale",
+        "locus": "Miracolo",
+        "excerpt": "caduta da un’altezza di 11 metri, con impatto al suolo cementato.",
+        "excerptTranslation": {
+          "de": "Sturz aus 11 Metern Höhe mit Aufprall auf Betonboden.",
+          "en": "a fall from a height of 11 metres, landing on concrete ground."
+        }
+      },
+      {
+        "source": "causesanti-maria-di-gesu-santocanale",
+        "locus": "Miracolo",
+        "excerpt": "assenza di conseguenze mortali e di gravi lesioni viscerali e scheletriche",
+        "excerptTranslation": {
+          "de": "keine tödlichen Folgen und keine schweren Verletzungen an Organen und Knochen",
+          "en": "absence of fatal consequences and of serious visceral and skeletal injuries"
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "il miracolo, attribuito all'intercessione della Venerabile Serva di Dio Maria di Gesù (al secolo: Carolina Santocanale)",
+        "decidedOn": "2015-12-14",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im Dezember 2015 ein Dekret des Vatikans: Die Bewahrung des Bauarbeiters gilt als Wunder auf die Fürsprache von Maria di Gesù Santocanale. Dieses Wunder war der Weg zu ihrer Seligsprechung.",
+          "en": "Pope Francis approved a Vatican decree in December 2015: the preservation of the building worker is recognised as a miracle through the intercession of Maria di Gesù Santocanale. This miracle opened the way to her beatification."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "holysee-press-2015-12-14",
+          "locus": "Promulgazione di Decreti",
+          "excerpt": "il miracolo, attribuito all'intercessione della Venerabile Serva di Dio Maria di Gesù (al secolo: Carolina Santocanale)",
+          "excerptTranslation": {
+            "de": "das Wunder, zugeschrieben der Fürsprache der ehrwürdigen Dienerin Gottes Maria di Gesù (bürgerlich: Carolina Santocanale)",
+            "en": "the miracle attributed to the intercession of the Venerable Servant of God Maria di Gesù (born Carolina Santocanale)"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "maria-di-gesu-santocanale",
+        "note": "Fürsprecherin / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-junge-frau-monreale-fruchtbarkeit",
+    "countryCode": "IT",
+    "location": {
+      "latitude": 38.08125,
+      "longitude": 13.28947,
+      "precision": "region"
+    },
+    "locationNote": "Belegt ist nur, dass die Untersuchung an der Kurie von Monreale stattfand; Punkt: Monreale (GeoNames, cities.json 1.1.67)",
+    "title": {
+      "de": "Junge Frau wird gesund und Mutter (Heiligsprechung von Maria di Gesù Santocanale)",
+      "en": "A young woman recovers and becomes a mother (canonisation of Maria di Gesù Santocanale)"
+    },
+    "summary": {
+      "de": "Eine junge Ehefrau litt an Myasthenia gravis, Hashimoto-Thyreoiditis und einer autoimmun bedingten Unfruchtbarkeit. Sie wurde von selbst und vollständig gesund und wieder fruchtbar; im Dezember 2016 wurde sie unerwartet schwanger und bekam ein gesundes Kind. 2018/19 untersuchte die Kurie von Monreale den Fall. Am 25. November 2021 genehmigte Papst Franziskus das Dekret über das Wunder.",
+      "en": "A young wife suffered from myasthenia gravis, Hashimoto's thyroiditis and autoimmune infertility. She recovered spontaneously and completely and became fertile again; in December 2016 she unexpectedly became pregnant and had a healthy child. In 2018/19 the curia of Monreale examined the case. On 25 November 2021 Pope Francis approved the decree on the miracle."
+    },
+    "placeName": {
+      "de": "Bistum Monreale (Sizilien, Italien)",
+      "en": "Diocese of Monreale (Sicily, Italy)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-maria-di-gesu-santocanale",
+        "locus": "Miracolo",
+        "excerpt": "miastenia gravis, tiroidite di Hashimoto, sindrome da insufficienza procreativa autoimmune.",
+        "excerptTranslation": {
+          "de": "Myasthenia gravis, Hashimoto-Thyreoiditis, autoimmun bedingte Unfruchtbarkeit.",
+          "en": "myasthenia gravis, Hashimoto's thyroiditis, autoimmune reproductive insufficiency syndrome."
+        }
+      },
+      {
+        "source": "causesanti-maria-di-gesu-santocanale",
+        "locus": "Miracolo",
+        "excerpt": "la ripresa spontanea e completa, con il ripristino della fertilità",
+        "excerptTranslation": {
+          "de": "die spontane und vollständige Genesung mit Wiederherstellung der Fruchtbarkeit",
+          "en": "the spontaneous and complete recovery, with the restoration of fertility"
+        }
+      },
+      {
+        "source": "causesanti-maria-di-gesu-santocanale",
+        "locus": "Miracolo",
+        "excerpt": "presso la Curia ecclesiastica di Monreale, dal 20 marzo 2018 al 10 aprile 2019.",
+        "excerptTranslation": {
+          "de": "an der kirchlichen Kurie von Monreale, vom 20. März 2018 bis 10. April 2019.",
+          "en": "at the ecclesiastical curia of Monreale, from 20 March 2018 to 10 April 2019."
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "Il Santo Padre Francesco ha poi autorizzato la promulgazione del decreto super miraculo il 25 novembre 2021.",
+        "decidedOn": "2021-11-25",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im November 2021 ein Dekret des Vatikans: Die Heilung der jungen Frau gilt als Wunder auf die Fürsprache von Maria di Gesù Santocanale. Dieses Wunder war der Weg zu ihrer Heiligsprechung.",
+          "en": "Pope Francis approved a Vatican decree in November 2021: the healing of the young woman is recognised as a miracle through the intercession of Maria di Gesù Santocanale. This miracle opened the way to her canonisation."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "causesanti-maria-di-gesu-santocanale",
+          "locus": "Miracolo",
+          "excerpt": "Il Santo Padre Francesco ha poi autorizzato la promulgazione del decreto super miraculo il 25 novembre 2021.",
+          "excerptTranslation": {
+            "de": "Papst Franziskus genehmigte dann am 25. November 2021 die Veröffentlichung des Dekrets über das Wunder.",
+            "en": "Pope Francis then authorised the promulgation of the decree on the miracle on 25 November 2021."
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "maria-di-gesu-santocanale",
+        "note": "Fürsprecherin / intercessor"
+      }
+    ]
+  },
+  {
+    "key": "heilung-kind-santa-clara-2005",
+    "approxDate": "2005",
+    "countryCode": "CU",
+    "location": {
+      "latitude": 22.40711,
+      "longitude": -79.96581,
+      "precision": "region"
+    },
+    "locationNote": "Belegt ist nur das Bistum Santa Clara; Punkt: Santa Clara (GeoNames, cities.json 1.1.67)",
+    "title": {
+      "de": "Zweijähriger Junge nach Hirntumor gesund (Heiligsprechung von Maria Elisabeth Hesselblad)",
+      "en": "Two-year-old boy recovers after a brain tumour (canonisation of Maria Elisabeth Hesselblad)"
+    },
+    "summary": {
+      "de": "Einem zweijährigen Jungen im Bistum Santa Clara (Kuba) wurde 2005 ein Tumor im Kleinhirn (Medulloblastom) entfernt; danach kam es zu Komplikationen. Er wurde gesund. Die Ärztekommission hielt die Heilung 2015 einstimmig für wissenschaftlich unerklärlich. Im Dezember 2015 wurde das Dekret über das Wunder veröffentlicht.",
+      "en": "In 2005 a two-year-old boy in the Diocese of Santa Clara (Cuba) had a tumour removed from his cerebellum (medulloblastoma), followed by complications. He recovered. In 2015 the medical board unanimously found the healing scientifically unexplained. In December 2015 the decree on the miracle was promulgated."
+    },
+    "placeName": {
+      "de": "Bistum Santa Clara (Kuba)",
+      "en": "Diocese of Santa Clara (Cuba)"
+    },
+    "citations": [
+      {
+        "source": "causesanti-maria-elisabeth-hesselblad",
+        "locus": "Miracolo",
+        "excerpt": "presunta guarigione miracolosa di un bambino di due anni",
+        "excerptTranslation": {
+          "de": "vermutete wunderbare Heilung eines zweijährigen Jungen",
+          "en": "alleged miraculous healing of a two-year-old boy"
+        }
+      },
+      {
+        "source": "causesanti-maria-elisabeth-hesselblad",
+        "locus": "Miracolo",
+        "excerpt": "rimozione di medullo-blastoma desmoplastico cerebellare (2005)",
+        "excerptTranslation": {
+          "de": "Entfernung eines desmoplastischen Medulloblastoms im Kleinhirn (2005)",
+          "en": "removal of a desmoplastic cerebellar medulloblastoma (2005)"
+        }
+      },
+      {
+        "source": "causesanti-maria-elisabeth-hesselblad",
+        "locus": "Miracolo",
+        "excerpt": "nella diocesi di Santa Clara, Cuba",
+        "excerptTranslation": {
+          "de": "im Bistum Santa Clara, Kuba",
+          "en": "in the Diocese of Santa Clara, Cuba"
+        }
+      },
+      {
+        "source": "causesanti-maria-elisabeth-hesselblad",
+        "locus": "Miracolo",
+        "excerpt": "riconobbe all'unanimità l'inspiegabilità scientifica della guarigione",
+        "excerptTranslation": {
+          "de": "erkannte einstimmig an, dass die Heilung wissenschaftlich unerklärlich ist",
+          "en": "unanimously recognised that the healing was scientifically unexplained"
+        }
+      }
+    ],
+    "recognitions": [
+      {
+        "track": "cause_of_saints",
+        "standing": "approved",
+        "determination": "il miracolo, attribuito all’intercessione della Beata Maria Elisabetta Hesselblad",
+        "decidedOn": "2015-12-14",
+        "authority": {
+          "de": "Papst Franziskus, Dekret der Kongregation für die Selig- und Heiligsprechungsprozesse",
+          "en": "Pope Francis, decree of the Congregation for the Causes of Saints"
+        },
+        "explanation": {
+          "de": "Papst Franziskus billigte im Dezember 2015 ein Dekret des Vatikans: Die Heilung des Jungen in Kuba gilt als Wunder auf die Fürsprache von Maria Elisabeth Hesselblad. Dieses Wunder war der Weg zu ihrer Heiligsprechung.",
+          "en": "Pope Francis approved a Vatican decree in December 2015: the healing of the boy in Cuba is recognised as a miracle through the intercession of Maria Elisabeth Hesselblad. This miracle opened the way to her canonisation."
+        },
+        "authorityLevel": "holy_see",
+        "citation": {
+          "source": "holysee-press-2015-12-14",
+          "locus": "Promulgazione di Decreti",
+          "excerpt": "il miracolo, attribuito all’intercessione della Beata Maria Elisabetta Hesselblad",
+          "excerptTranslation": {
+            "de": "das Wunder, zugeschrieben der Fürsprache der seligen Maria Elisabeth Hesselblad",
+            "en": "the miracle attributed to the intercession of Blessed Maria Elisabeth Hesselblad"
+          }
+        }
+      }
+    ],
+    "saints": [
+      {
+        "saint": "maria-elisabeth-hesselblad",
+        "note": "Fürsprecherin / intercessor"
+      }
+    ]
   }
 ]
