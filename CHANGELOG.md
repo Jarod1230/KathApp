@@ -16,6 +16,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- Kuratierte Inhalte: Wunder-Dekrete 2026 (Isacchi, Hoyek, Staltari); Quellentitel ab Juni 2022 nennen das Dikasterium.
 - Kuratierte Inhalte: Wunder-Dekrete 2025 (Poloni ×2, De Palma, Valera Parra, Shaw).
 - Kuratierte Inhalte: Wunder-Dekrete 2024 (Paradis, Douayhy, Torres Padilla, Costa de Beauregard, Elena Guerra, Allamano mit beiden Wundern, Merlini, Troncatti) – jetzt 152 Wunder, 120 Heilige, 249 Quellen.
 - Kuratierte Inhalte: Wunder-Dekrete 2022 und 2023 (Panas, Zatti, Barrecheguren, Jacinto Vera, Elisa Martinez, Mama Antula, Pironio, Moisés Lira) – jetzt 143 Wunder, 112 Heilige, 238 Quellen.
