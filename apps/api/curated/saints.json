@@ -3080,5 +3080,239 @@
         }
       }
     ]
+  },
+  {
+    "key": "marie-leonie-paradis",
+    "deathYear": 1912,
+    "name": {
+      "de": "Hl. Marie-Léonie Paradis",
+      "en": "St Marie-Léonie Paradis"
+    },
+    "shortBio": {
+      "de": "Kanadische Ordensfrau, die 1880 die Kleinen Schwestern von der Heiligen Familie gründete, geboren am 12. Mai 1840 in L’Acadie, gestorben am 3. Mai 1912 in Sherbrooke. Am 11. September 1984 von Papst Johannes Paul II. in Montréal seliggesprochen; 2024 erkannte Papst Franziskus ein weiteres Wunder an; am 20. Oktober 2024 wurde sie heiliggesprochen.",
+      "en": "Canadian religious who founded the Little Sisters of the Holy Family in 1880, born in L’Acadie on 12 May 1840, died in Sherbrooke on 3 May 1912. Beatified by Pope John Paul II in Montréal on 11 September 1984; in 2024 Pope Francis recognised a further miracle; she was canonised on 20 October 2024."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-en-2024-01-24",
+        "locus": "Miracles"
+      },
+      {
+        "source": "causesanti-marie-leonie-paradis",
+        "locus": "Biografia",
+        "excerpt": "Papa San Giovanni Paolo II l’ha proclamata Beata l’11 settembre 1984 a Montréal",
+        "excerptTranslation": {
+          "de": "Papst Johannes Paul II. sprach sie am 11. September 1984 in Montréal selig",
+          "en": "Pope Saint John Paul II proclaimed her Blessed on 11 September 1984 in Montréal"
+        }
+      }
+    ]
+  },
+  {
+    "key": "stefano-douayhy",
+    "deathYear": 1704,
+    "name": {
+      "de": "Sel. Stefano (Estephan) Douayhy",
+      "en": "Bl. Stephen (Estephan) Douayhy"
+    },
+    "shortBio": {
+      "de": "Maronitischer Patriarch von Antiochien, geboren am 2. August 1630 in Ehden (Nordlibanon), gestorben am 3. Mai 1704 in Kanoubin. 2024 erkannte Papst Franziskus ein Wunder auf seine Fürsprache an; am 2. August 2024 wurde er seliggesprochen.",
+      "en": "Maronite Patriarch of Antioch, born in Ehden (northern Lebanon) on 2 August 1630, died in Kanoubin on 3 May 1704. In 2024 Pope Francis recognised a miracle attributed to his intercession; he was beatified on 2 August 2024."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-en-2024-03-14",
+        "locus": "Miracles"
+      },
+      {
+        "source": "causesanti-stefano-douayhy",
+        "locus": "Biografia",
+        "excerpt": "era nato a Ehden, nel Libano settentrionale, il 2 agosto 1630",
+        "excerptTranslation": {
+          "de": "war am 2. August 1630 in Ehden im Nordlibanon geboren worden",
+          "en": "had been born in Ehden, northern Lebanon, on 2 August 1630"
+        }
+      }
+    ]
+  },
+  {
+    "key": "jose-torres-padilla",
+    "deathYear": 1878,
+    "name": {
+      "de": "Sel. José Torres Padilla",
+      "en": "Bl. José Torres Padilla"
+    },
+    "shortBio": {
+      "de": "Spanischer Diözesanpriester und Mitgründer der Schwestern von der Gesellschaft des Kreuzes, geboren am 25. August 1811 in San Sebastián de La Gomera, gestorben am 23. April 1878 in Sevilla. 2024 erkannte Papst Franziskus ein Wunder auf seine Fürsprache an; am 9. November 2024 wurde er seliggesprochen.",
+      "en": "Spanish diocesan priest and co-founder of the Sisters of the Company of the Cross, born in San Sebastián de La Gomera on 25 August 1811, died in Seville on 23 April 1878. In 2024 Pope Francis recognised a miracle attributed to his intercession; he was beatified on 9 November 2024."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-en-2024-03-14",
+        "locus": "Miracles"
+      },
+      {
+        "source": "causesanti-jose-torres-padilla",
+        "locus": "Biografia",
+        "excerpt": "nasce il 25 agosto 1811 a San Sebastián de La Gomera",
+        "excerptTranslation": {
+          "de": "wird am 25. August 1811 in San Sebastián de La Gomera geboren",
+          "en": "is born in San Sebastián de La Gomera on 25 August 1811"
+        }
+      }
+    ]
+  },
+  {
+    "key": "camille-costa-de-beauregard",
+    "deathYear": 1910,
+    "name": {
+      "de": "Sel. Camille Costa de Beauregard",
+      "en": "Bl. Camille Costa de Beauregard"
+    },
+    "shortBio": {
+      "de": "Französischer Diözesanpriester in Chambéry, „Vater der Waisen“ genannt, geboren dort am 17. Februar 1841, gestorben am 25. März 1910. 2024 erkannte Papst Franziskus ein Wunder auf seine Fürsprache an; am 17. Mai 2025 wurde er seliggesprochen.",
+      "en": "French diocesan priest in Chambéry, called the \"father of orphans\", born there on 17 February 1841, died on 25 March 1910. In 2024 Pope Francis recognised a miracle attributed to his intercession; he was beatified on 17 May 2025."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-en-2024-03-14",
+        "locus": "Miracles"
+      },
+      {
+        "source": "causesanti-camille-costa-de-beauregard",
+        "locus": "Biografia",
+        "excerpt": "nacque a Chambéry il 17 febbraio 1841, quinto di 11 figli",
+        "excerptTranslation": {
+          "de": "wurde am 17. Februar 1841 in Chambéry als fünftes von 11 Kindern geboren",
+          "en": "was born in Chambéry on 17 February 1841, the fifth of 11 children"
+        }
+      }
+    ]
+  },
+  {
+    "key": "elena-guerra",
+    "deathYear": 1914,
+    "name": {
+      "de": "Hl. Elena Guerra",
+      "en": "St Elena Guerra"
+    },
+    "shortBio": {
+      "de": "Italienische Ordensgründerin (Oblatinnen vom Heiligen Geist), geboren am 23. Juni 1835 in Lucca, gestorben dort am 11. April 1914. Am 26. April 1959 von Papst Johannes XXIII. seliggesprochen; 2024 erkannte Papst Franziskus ein weiteres Wunder an; am 20. Oktober 2024 wurde sie heiliggesprochen.",
+      "en": "Italian foundress (Oblates of the Holy Spirit), born in Lucca on 23 June 1835, died there on 11 April 1914. Beatified by Pope John XXIII on 26 April 1959; in 2024 Pope Francis recognised a further miracle; she was canonised on 20 October 2024."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-en-2024-04-13",
+        "locus": "Miracles"
+      },
+      {
+        "source": "causesanti-elena-guerra",
+        "locus": "Biografia",
+        "excerpt": "nacque a Lucca, Italia, il 23 giugno 1835",
+        "excerptTranslation": {
+          "de": "wurde am 23. Juni 1835 in Lucca (Italien) geboren",
+          "en": "was born in Lucca, Italy, on 23 June 1835"
+        }
+      },
+      {
+        "source": "causesanti-elena-guerra",
+        "locus": "Biografia",
+        "excerpt": "il 26 aprile 1959 San Giovanni XXIII ha elevato Elena Guerra all’onore degli altari",
+        "excerptTranslation": {
+          "de": "am 26. April 1959 hat der heilige Johannes XXIII. Elena Guerra seliggesprochen",
+          "en": "on 26 April 1959 Saint John XXIII raised Elena Guerra to the honours of the altar"
+        }
+      }
+    ]
+  },
+  {
+    "key": "giuseppe-allamano",
+    "deathYear": 1926,
+    "name": {
+      "de": "Hl. Giuseppe Allamano",
+      "en": "St Giuseppe Allamano"
+    },
+    "shortBio": {
+      "de": "Priester in Turin, gründete 1901 die Consolata-Missionare und 1910 die Consolata-Missionsschwestern, geboren am 21. Januar 1851 in Castelnuovo Don Bosco, gestorben am 16. Februar 1926 in Turin. Am 7. Oktober 1990 seliggesprochen; 2024 erkannte Papst Franziskus ein weiteres Wunder an; am 20. Oktober 2024 wurde er heiliggesprochen.",
+      "en": "Priest in Turin who founded the Consolata Missionaries in 1901 and the Consolata Missionary Sisters in 1910, born in Castelnuovo Don Bosco on 21 January 1851, died in Turin on 16 February 1926. Beatified on 7 October 1990; in 2024 Pope Francis recognised a further miracle; he was canonised on 20 October 2024."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-2024-05-23",
+        "locus": "Miracles"
+      },
+      {
+        "source": "causesanti-giuseppe-allamano",
+        "locus": "Biografia",
+        "excerpt": "il 29 gennaio 1901, fonda l’Istituto dei Missionari della Consolata",
+        "excerptTranslation": {
+          "de": "gründet am 29. Januar 1901 das Institut der Consolata-Missionare",
+          "en": "on 29 January 1901 founds the Institute of the Consolata Missionaries"
+        }
+      }
+    ]
+  },
+  {
+    "key": "giovanni-merlini",
+    "deathYear": 1873,
+    "name": {
+      "de": "Sel. Giovanni Merlini",
+      "en": "Bl. Giovanni Merlini"
+    },
+    "shortBio": {
+      "de": "Priester und Generalmoderator der Missionare vom Kostbaren Blut, geboren am 28. August 1795 in Spoleto, gestorben am 12. Januar 1873 in Rom. 2024 erkannte Papst Franziskus ein Wunder auf seine Fürsprache an; am 12. Januar 2025 wurde er in der Lateranbasilika seliggesprochen.",
+      "en": "Priest and Moderator General of the Missionaries of the Precious Blood, born in Spoleto on 28 August 1795, died in Rome on 12 January 1873. In 2024 Pope Francis recognised a miracle attributed to his intercession; he was beatified in the Lateran Basilica on 12 January 2025."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-2024-05-23",
+        "locus": "Miracles"
+      },
+      {
+        "source": "causesanti-giovanni-merlini",
+        "locus": "Biografia",
+        "excerpt": "nacque a Spoleto (Italia) il 28 agosto 1795",
+        "excerptTranslation": {
+          "de": "wurde am 28. August 1795 in Spoleto (Italien) geboren",
+          "en": "was born in Spoleto (Italy) on 28 August 1795"
+        }
+      }
+    ]
+  },
+  {
+    "key": "maria-troncatti",
+    "deathYear": 1969,
+    "name": {
+      "de": "Hl. Maria Troncatti",
+      "en": "St Maria Troncatti"
+    },
+    "shortBio": {
+      "de": "Don-Bosco-Schwester (Töchter Mariä Hilfe der Christen) und Missionarin in Ecuador, geboren am 16. Februar 1883 in Corteno Golgi (Brescia), gestorben am 25. August 1969 in Sucúa bei einem Flugzeugabsturz. Am 24. November 2012 seliggesprochen; 2024 erkannte Papst Franziskus ein weiteres Wunder an; am 19. Oktober 2025 wurde sie heiliggesprochen.",
+      "en": "Salesian sister (Daughters of Mary Help of Christians) and missionary in Ecuador, born in Corteno Golgi (Brescia) on 16 February 1883, died in a plane crash in Sucúa on 25 August 1969. Beatified on 24 November 2012; in 2024 Pope Francis recognised a further miracle; she was canonised on 19 October 2025."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-2024-11-25",
+        "locus": "Miracles"
+      },
+      {
+        "source": "causesanti-maria-troncatti",
+        "locus": "Biografia",
+        "excerpt": "Maria Troncatti nasce il 16 febbraio 1883 a Corteno Golgi, in provincia di Brescia (Italia).",
+        "excerptTranslation": {
+          "de": "Maria Troncatti wird am 16. Februar 1883 in Corteno Golgi in der Provinz Brescia (Italien) geboren.",
+          "en": "Maria Troncatti is born in Corteno Golgi, in the province of Brescia (Italy), on 16 February 1883."
+        }
+      },
+      {
+        "source": "causesanti-maria-troncatti",
+        "locus": "Biografia",
+        "excerpt": "Pochi secondi dopo il decollo si ode uno schianto e nell'incidente solo lei trova la morte.",
+        "excerptTranslation": {
+          "de": "Wenige Sekunden nach dem Start hört man einen Aufprall, und bei dem Unglück kommt nur sie ums Leben.",
+          "en": "A few seconds after take-off a crash is heard, and she alone dies in the accident."
+        }
+      }
+    ]
   }
 ]
