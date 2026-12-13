@@ -1257,5 +1257,185 @@
         "locus": "Promulgazione di Decreti"
       }
     ]
+  },
+  {
+    "key": "vincenzo-grossi",
+    "deathYear": 1917,
+    "name": {
+      "de": "Hl. Vincenzo Grossi",
+      "en": "St Vincenzo Grossi"
+    },
+    "shortBio": {
+      "de": "Diözesanpriester und Gründer der Töchter des Oratoriums, geboren am 9. März 1845 in Pizzighettone, gestorben am 7. November 1917 in Vicobellignano. Nach seiner Seligsprechung erkannte Papst Franziskus 2015 ein weiteres Wunder an; am 18. Oktober 2015 wurde er heiliggesprochen.",
+      "en": "Diocesan priest and founder of the Daughters of the Oratory, born in Pizzighettone on 9 March 1845, died in Vicobellignano on 7 November 1917. After his beatification, Pope Francis recognised a further miracle in 2015; he was canonised on 18 October 2015."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-2015-05-05",
+        "locus": "Promulgazione di Decreti"
+      },
+      {
+        "source": "causesanti-vincenzo-grossi",
+        "locus": "Biografia",
+        "excerpt": "nasce a Pizzighettone (Cremona) il 9 marzo 1845",
+        "excerptTranslation": {
+          "de": "wird am 9. März 1845 in Pizzighettone (Cremona) geboren",
+          "en": "is born in Pizzighettone (Cremona) on 9 March 1845"
+        }
+      }
+    ]
+  },
+  {
+    "key": "maria-salvat-romero",
+    "deathYear": 1998,
+    "name": {
+      "de": "Hl. Maria von der Unbefleckten Empfängnis (Salvat Romero)",
+      "en": "St Mary of the Immaculate Conception (Salvat Romero)"
+    },
+    "shortBio": {
+      "de": "Generaloberin der Schwestern der Gesellschaft vom Kreuz, geboren am 20. Februar 1926 in Madrid, gestorben am 31. Oktober 1998 in Sevilla. 2010 wurde ein erstes Wunder anerkannt; 2015 erkannte Papst Franziskus ein zweites an; am 18. Oktober 2015 wurde sie heiliggesprochen.",
+      "en": "Superior General of the Sisters of the Company of the Cross, born in Madrid on 20 February 1926, died in Seville on 31 October 1998. A first miracle was recognised in 2010; in 2015 Pope Francis recognised a second; she was canonised on 18 October 2015."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-2015-05-05",
+        "locus": "Promulgazione di Decreti"
+      },
+      {
+        "source": "causesanti-maria-dell-immacolata-concezione-salvat-y-romero",
+        "locus": "Biografia",
+        "excerpt": "nacque a Madrid (Spagna), il 20 febbraio del 1926",
+        "excerptTranslation": {
+          "de": "wurde am 20. Februar 1926 in Madrid (Spanien) geboren",
+          "en": "was born in Madrid (Spain) on 20 February 1926"
+        }
+      }
+    ]
+  },
+  {
+    "key": "giacomo-abbondo",
+    "deathYear": 1788,
+    "name": {
+      "de": "Sel. Giacomo Abbondo",
+      "en": "Bl. Giacomo Abbondo"
+    },
+    "shortBio": {
+      "de": "Diözesanpriester, geboren am 27. August 1720 in Salomino, gestorben am 9. Februar 1788 in Tronzano (Vercelli). 2015 erkannte Papst Franziskus ein Wunder auf seine Fürsprache an; am 11. Juni 2016 wurde er seliggesprochen.",
+      "en": "Diocesan priest, born in Salomino on 27 August 1720, died in Tronzano (Vercelli) on 9 February 1788. In 2015 Pope Francis recognised a miracle attributed to his intercession; he was beatified on 11 June 2016."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-2015-05-05",
+        "locus": "Promulgazione di Decreti"
+      },
+      {
+        "source": "causesanti-giacomo-abbondo",
+        "locus": "Biografia",
+        "excerpt": "Morì a Tronzano (Italia) il 9 febbraio 1788",
+        "excerptTranslation": {
+          "de": "Er starb am 9. Februar 1788 in Tronzano (Italien)",
+          "en": "He died in Tronzano (Italy) on 9 February 1788"
+        }
+      }
+    ]
+  },
+  {
+    "key": "francisco-de-paula-victor",
+    "deathYear": 1905,
+    "name": {
+      "de": "Sel. Francisco de Paula Victor",
+      "en": "Bl. Francisco de Paula Victor"
+    },
+    "shortBio": {
+      "de": "Diözesanpriester in Brasilien, geboren am 12. April 1827 in Campanha (Minas Gerais), gestorben am 23. September 1905 in Três Pontas. 2015 erkannte Papst Franziskus ein Wunder auf seine Fürsprache an; am 14. November 2015 wurde er in Três Pontas seliggesprochen.",
+      "en": "Diocesan priest in Brazil, born in Campanha (Minas Gerais) on 12 April 1827, died in Três Pontas on 23 September 1905. In 2015 Pope Francis recognised a miracle attributed to his intercession; he was beatified in Três Pontas on 14 November 2015."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-2015-06-05",
+        "locus": "Promulgazione di Decreti"
+      }
+    ]
+  },
+  {
+    "key": "maria-celeste-crostarosa",
+    "deathYear": 1755,
+    "name": {
+      "de": "Sel. Maria Celeste Crostarosa",
+      "en": "Bl. Maria Celeste Crostarosa"
+    },
+    "shortBio": {
+      "de": "Ordensfrau und Gründerin der Redemptoristinnen (Schwestern vom Heiligsten Erlöser), geboren am 31. Oktober 1696 in Neapel, gestorben am 14. September 1755 in Foggia. 2015 erkannte Papst Franziskus ein Wunder auf ihre Fürsprache an; am 18. Juni 2016 wurde sie seliggesprochen.",
+      "en": "Nun and foundress of the Redemptoristine Sisters (Sisters of the Most Holy Redeemer), born in Naples on 31 October 1696, died in Foggia on 14 September 1755. In 2015 Pope Francis recognised a miracle attributed to her intercession; she was beatified on 18 June 2016."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-2015-12-14",
+        "locus": "Promulgazione di Decreti"
+      },
+      {
+        "source": "causesanti-maria-celeste-crostarosa",
+        "locus": "Biografia",
+        "excerpt": "nacque a Napoli il 31 ottobre 1696",
+        "excerptTranslation": {
+          "de": "wurde am 31. Oktober 1696 in Neapel geboren",
+          "en": "was born in Naples on 31 October 1696"
+        }
+      }
+    ]
+  },
+  {
+    "key": "maria-di-gesu-santocanale",
+    "deathYear": 1923,
+    "name": {
+      "de": "Hl. Maria di Gesù Santocanale",
+      "en": "St Maria di Gesù Santocanale"
+    },
+    "shortBio": {
+      "de": "Gründerin der Kapuzinerinnen von der Unbefleckten von Lourdes (geboren als Carolina Santocanale), geboren am 2. Oktober 1852 in Palermo, gestorben am 27. Januar 1923 in Cinisi. 2015 und 2021 erkannte Papst Franziskus je ein Wunder an; 2016 wurde sie selig-, am 15. Mai 2022 heiliggesprochen.",
+      "en": "Foundress of the Capuchin Sisters of the Immaculate of Lourdes (born Carolina Santocanale), born in Palermo on 2 October 1852, died in Cinisi on 27 January 1923. Pope Francis recognised one miracle in 2015 and another in 2021; she was beatified in 2016 and canonised on 15 May 2022."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-2015-12-14",
+        "locus": "Promulgazione di Decreti"
+      },
+      {
+        "source": "causesanti-maria-di-gesu-santocanale",
+        "locus": "Biografia",
+        "excerpt": "la Serva di Dio morì il 27 gennaio 1923 a Cinisi (PA)",
+        "excerptTranslation": {
+          "de": "die Dienerin Gottes starb am 27. Januar 1923 in Cinisi (Palermo)",
+          "en": "the Servant of God died in Cinisi (Palermo) on 27 January 1923"
+        }
+      }
+    ]
+  },
+  {
+    "key": "maria-elisabeth-hesselblad",
+    "deathYear": 1957,
+    "name": {
+      "de": "Hl. Maria Elisabeth Hesselblad",
+      "en": "St Maria Elisabeth Hesselblad"
+    },
+    "shortBio": {
+      "de": "Schwedische Ordensfrau und Gründerin des Ordens vom Allerheiligsten Erlöser der hl. Birgitta, geboren am 4. Juni 1870 in Fåglavik, gestorben am 24. April 1957 in Rom. Am 9. April 2000 seliggesprochen; 2015 erkannte Papst Franziskus ein zweites Wunder an; im Juni 2016 wurde sie heiliggesprochen.",
+      "en": "Swedish religious sister and foundress of the Order of the Most Holy Saviour of St Bridget, born in Fåglavik on 4 June 1870, died in Rome on 24 April 1957. Beatified on 9 April 2000; in 2015 Pope Francis recognised a second miracle; she was canonised in June 2016."
+    },
+    "citations": [
+      {
+        "source": "holysee-press-2015-12-14",
+        "locus": "Promulgazione di Decreti"
+      },
+      {
+        "source": "causesanti-maria-elisabeth-hesselblad",
+        "locus": "Biografia",
+        "excerpt": "nacque nel piccolo villaggio di Fåglavik in Svezia il 4 giugno 1870.",
+        "excerptTranslation": {
+          "de": "wurde am 4. Juni 1870 im kleinen Dorf Fåglavik in Schweden geboren.",
+          "en": "was born in the small village of Fåglavik in Sweden on 4 June 1870."
+        }
+      }
+    ]
   }
 ]
