@@ -16,6 +16,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- Bilder: 62 weitere Porträts, Gemälde und Statuen von Heiligen und Seligen aus Wikimedia Commons (gemeinfrei oder CC), mit Bildbeschreibungen.
 - Kuratierte Inhalte: Wunder-Dekrete 2026 (Isacchi, Hoyek, Staltari); Quellentitel ab Juni 2022 nennen das Dikasterium.
 - Kuratierte Inhalte: Wunder-Dekrete 2025 (Poloni ×2, De Palma, Valera Parra, Shaw).
 - Kuratierte Inhalte: Wunder-Dekrete 2024 (Paradis, Douayhy, Torres Padilla, Costa de Beauregard, Elena Guerra, Allamano mit beiden Wundern, Merlini, Troncatti) – jetzt 152 Wunder, 120 Heilige, 249 Quellen.
