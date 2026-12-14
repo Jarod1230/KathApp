@@ -1253,6 +1253,2362 @@
           "sha256": "8e7e7630c88bb159849b9b285c46e5a4636a87e9301a219b23a2b817266e876f"
         }
       }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "nicola-da-longobardi"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:San Nicola Saggio da Longobardi (cropped).JPG",
+      "translations": {
+        "de": {
+          "alt": "Gemälde: Nicola da Longobardi im braunen Ordensgewand mit Kruzifix, zum Himmel blickend",
+          "caption": "Nicola da Longobardi, Gemälde"
+        },
+        "en": {
+          "alt": "Painting: Nicola da Longobardi in a brown habit holding a crucifix, looking up to heaven",
+          "caption": "Nicola da Longobardi, painting"
+        }
+      },
+      "creator": "C. Musio, Lodewijk Vadacchino",
+      "license": "CC-BY-SA-4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:San_Nicola_Saggio_da_Longobardi_(cropped).JPG",
+      "files": {
+        "large": {
+          "file": "saint-nicola-da-longobardi-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 930,
+          "height": 1280,
+          "sha256": "f6802f70abe8ec92c54d20643a5d806ed764270d742399ff768510192cec9300"
+        },
+        "thumb": {
+          "file": "saint-nicola-da-longobardi-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 349,
+          "height": 480,
+          "sha256": "9d267ce995d52921099dabfda68d175799c1282c29e7d5257f276dad2a64d0a1"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "irene-stefani"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Irene Stefani (headshot).png",
+      "translations": {
+        "de": {
+          "alt": "Schwarzweißfotografie von Irene Stefani mit Ordensschleier",
+          "caption": "Irene Stefani, Fotografie"
+        },
+        "en": {
+          "alt": "Black-and-white photograph of Irene Stefani wearing a religious veil",
+          "caption": "Irene Stefani, photograph"
+        }
+      },
+      "creator": null,
+      "license": "PD",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Irene_Stefani_(headshot).png",
+      "files": {
+        "large": {
+          "file": "saint-irene-stefani-0-large.png",
+          "mimeType": "image/png",
+          "width": 155,
+          "height": 120,
+          "sha256": "9b4fe7cb2e3ba4fd597ae66f11e49b9a2fe5462c6197f7c04482287a360c73b2"
+        },
+        "thumb": {
+          "file": "saint-irene-stefani-0-thumb.png",
+          "mimeType": "image/png",
+          "width": 155,
+          "height": 120,
+          "sha256": "9b4fe7cb2e3ba4fd597ae66f11e49b9a2fe5462c6197f7c04482287a360c73b2"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "maria-cristina-brando"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Maria Cristina Brando.jpg",
+      "translations": {
+        "de": {
+          "alt": "Schwarzweißfotografie von Maria Cristina Brando im Ordensgewand mit einem Buch in der Hand",
+          "caption": "Maria Cristina Brando, Fotografie"
+        },
+        "en": {
+          "alt": "Black-and-white photograph of Maria Cristina Brando in her religious habit holding a book",
+          "caption": "Maria Cristina Brando, photograph"
+        }
+      },
+      "creator": null,
+      "license": "PD",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maria_Cristina_Brando.jpg",
+      "files": {
+        "large": {
+          "file": "saint-maria-cristina-brando-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 525,
+          "height": 682,
+          "sha256": "b86799f0246c5d9a189916eb61949b55d890bfe175e5378e9de41be1081f33ab"
+        },
+        "thumb": {
+          "file": "saint-maria-cristina-brando-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 369,
+          "height": 480,
+          "sha256": "9f36e93d2d37fa941b4b1fd3b3d7fa0d608d149215052b32fb88dcd2bad5b138"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "marie-elisabeth-turgeon"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Marie-Élisabeth Turgeon (headshot).jpg",
+      "translations": {
+        "de": {
+          "alt": "Fotografie von Marie-Élisabeth Turgeon im Ordensgewand mit weißem Stirnband und schwarzem Schleier",
+          "caption": "Marie-Élisabeth Turgeon, Fotografie"
+        },
+        "en": {
+          "alt": "Photograph of Marie-Élisabeth Turgeon in her religious habit with a white headband and black veil",
+          "caption": "Marie-Élisabeth Turgeon, photograph"
+        }
+      },
+      "creator": null,
+      "license": "PD",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marie-%C3%89lisabeth_Turgeon_(headshot).jpg",
+      "files": {
+        "large": {
+          "file": "saint-marie-elisabeth-turgeon-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 315,
+          "height": 220,
+          "sha256": "ce23d49d5c59c695f01f384b06b88999813412b55f077257ea6fb88cbf2ebd21"
+        },
+        "thumb": {
+          "file": "saint-marie-elisabeth-turgeon-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 315,
+          "height": 220,
+          "sha256": "ce23d49d5c59c695f01f384b06b88999813412b55f077257ea6fb88cbf2ebd21"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "jeanne-emilie-de-villeneuve"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Jeanne Emilie de Villeneuve.jpg",
+      "translations": {
+        "de": {
+          "alt": "Gemälde: Jeanne-Émilie de Villeneuve im Ordensgewand mit weißem Kragen und Kreuz an einer Schnur, unten ihr Name und die Jahre 1811–1854",
+          "caption": "Jeanne-Émilie de Villeneuve, Gemälde"
+        },
+        "en": {
+          "alt": "Painting: Jeanne-Émilie de Villeneuve in her religious habit with a white collar and a cross on a cord, her name and the years 1811–1854 below",
+          "caption": "Jeanne-Émilie de Villeneuve, painting"
+        }
+      },
+      "creator": "Romitello",
+      "license": "CC-BY-SA-3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jeanne_Emilie_de_Villeneuve.jpg",
+      "files": {
+        "large": {
+          "file": "saint-jeanne-emilie-de-villeneuve-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 1222,
+          "height": 1199,
+          "sha256": "b2a5183ee47c1c47ee58ddfa031b2c8143e6fc3cdc6eda79dd39ced2ec901085"
+        },
+        "thumb": {
+          "file": "saint-jeanne-emilie-de-villeneuve-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 480,
+          "height": 471,
+          "sha256": "62dae5123e686180d341b6643e9d49985a06808e64a8d783b4b388cceb8582e4"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "marie-alphonsine-danil-ghattas"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Marie-Alphonsine-Danil-Ghattas (cropped).jpg",
+      "translations": {
+        "de": {
+          "alt": "Gemälde: Marie-Alphonsine Danil Ghattas im dunkelblauen Ordensgewand mit weißem Kragen, einen Rosenkranz in den Händen",
+          "caption": "Marie-Alphonsine Danil Ghattas, Gemälde"
+        },
+        "en": {
+          "alt": "Painting: Marie-Alphonsine Danil Ghattas in a dark blue habit with a white collar, holding a rosary",
+          "caption": "Marie-Alphonsine Danil Ghattas, painting"
+        }
+      },
+      "creator": "Tamar Hayardeni",
+      "license": "CC-BY-SA-4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marie-Alphonsine-Danil-Ghattas_(cropped).jpg",
+      "files": {
+        "large": {
+          "file": "saint-marie-alphonsine-danil-ghattas-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 424,
+          "height": 688,
+          "sha256": "c170be29161842ab4d7dfde7b65fe41802e186deaa48dc3191f4fbd9c61ff331"
+        },
+        "thumb": {
+          "file": "saint-marie-alphonsine-danil-ghattas-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 296,
+          "height": 480,
+          "sha256": "de5a2f23a8be2001d6a63c4ff065895738d2b0779d693070729affeb1939ef03"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "maria-baouardy"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:L srmariam.jpg",
+      "translations": {
+        "de": {
+          "alt": "Sepiafotografie von Mariam Baouardy mit weißem Schleier",
+          "caption": "Mariam Baouardy, Fotografie"
+        },
+        "en": {
+          "alt": "Sepia photograph of Mariam Baouardy wearing a white veil",
+          "caption": "Mariam Baouardy, photograph"
+        }
+      },
+      "creator": null,
+      "license": "PD",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:L_srmariam.jpg",
+      "files": {
+        "large": {
+          "file": "saint-maria-baouardy-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 550,
+          "height": 436,
+          "sha256": "5cfc767a1ff65dda7c262d35292015facd41604b71e7ea36fd0d58e865d1c751"
+        },
+        "thumb": {
+          "file": "saint-maria-baouardy-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 480,
+          "height": 381,
+          "sha256": "8d250fa0bc80dc25af24a66c394f6540380b35ecccb6102f5234bf151708737e"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "maria-di-gesu-santocanale"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Carolina Santocanale (headshot).png",
+      "translations": {
+        "de": {
+          "alt": "Schwarzweißfotografie von Maria di Gesù Santocanale mit dunklem Ordensschleier",
+          "caption": "Maria di Gesù Santocanale, Fotografie"
+        },
+        "en": {
+          "alt": "Black-and-white photograph of Maria di Gesù Santocanale wearing a dark veil",
+          "caption": "Maria di Gesù Santocanale, photograph"
+        }
+      },
+      "creator": null,
+      "license": "PD",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carolina_Santocanale_(headshot).png",
+      "files": {
+        "large": {
+          "file": "saint-maria-di-gesu-santocanale-0-large.png",
+          "mimeType": "image/png",
+          "width": 155,
+          "height": 150,
+          "sha256": "178ae467a018c551d203b8649a0dc3bf2c37a7fe7ffa54d8b486ad5fa95cee93"
+        },
+        "thumb": {
+          "file": "saint-maria-di-gesu-santocanale-0-thumb.png",
+          "mimeType": "image/png",
+          "width": 155,
+          "height": 150,
+          "sha256": "178ae467a018c551d203b8649a0dc3bf2c37a7fe7ffa54d8b486ad5fa95cee93"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "maria-elisabeth-hesselblad"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Elisabeth Hesselblad.jpg",
+      "translations": {
+        "de": {
+          "alt": "Schwarzweißfotografie der jungen Elisabeth Hesselblad mit dunklem Haar und hochgeschlossener dunkler Kleidung",
+          "caption": "Maria Elisabeth Hesselblad, Fotografie"
+        },
+        "en": {
+          "alt": "Black-and-white photograph of the young Elisabeth Hesselblad with dark hair and high-necked dark clothing",
+          "caption": "Maria Elisabeth Hesselblad, photograph"
+        }
+      },
+      "creator": null,
+      "license": "PD",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elisabeth_Hesselblad.jpg",
+      "files": {
+        "large": {
+          "file": "saint-maria-elisabeth-hesselblad-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 391,
+          "height": 587,
+          "sha256": "8750501efe853da7ff32195feb7f72998f3eed0283920591a24def0440d49e96"
+        },
+        "thumb": {
+          "file": "saint-maria-elisabeth-hesselblad-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 320,
+          "height": 480,
+          "sha256": "10bf508c6f9d211a8f8850047b24cee04a8f4bc0e270764db74dd4ca5d65e48e"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "stanislaw-papczynski"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Papczyński.jpg",
+      "translations": {
+        "de": {
+          "alt": "Gemälde: Stanisław Papczyński im weißen Ordensgewand mit Heiligenschein, ein Buch und ein Kreuz in den Händen",
+          "caption": "Stanisław Papczyński, Gemälde"
+        },
+        "en": {
+          "alt": "Painting: Stanisław Papczyński in a white habit with a halo, holding a book and a cross",
+          "caption": "Stanisław Papczyński, painting"
+        }
+      },
+      "creator": "Macpach1234",
+      "license": "CC-BY-SA-4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Papczy%C5%84ski.jpg",
+      "files": {
+        "large": {
+          "file": "saint-stanislaw-papczynski-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 925,
+          "height": 1280,
+          "sha256": "ff9ac8c36d9598c2c4ff64a04071a41be37e7c0f80b06f73e04b6e82943b3a0a"
+        },
+        "thumb": {
+          "file": "saint-stanislaw-papczynski-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 347,
+          "height": 480,
+          "sha256": "0f954ddccea71f55d9a9afe3003299bae4415d832ea442ad6eb15c4ca71778f1"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "alfonso-maria-fusco"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:AlfonsoMariaFusco.jpg",
+      "translations": {
+        "de": {
+          "alt": "Bild von Alfonso Maria Fusco als älterer Priester mit weißem Haar in schwarzer Soutane, vor blauem Himmel",
+          "caption": "Alfonso Maria Fusco"
+        },
+        "en": {
+          "alt": "Picture of Alfonso Maria Fusco as an older priest with white hair in a black cassock, against a blue sky",
+          "caption": "Alfonso Maria Fusco"
+        }
+      },
+      "creator": "Rodolfo Sanchez Ochoa",
+      "license": "CC-BY-SA-4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:AlfonsoMariaFusco.jpg",
+      "files": {
+        "large": {
+          "file": "saint-alfonso-maria-fusco-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 184,
+          "height": 273,
+          "sha256": "1c4b804f844c80ce12db3af25a55be7d0a6209f48cfab4ad867313c8b3a2f6c8"
+        },
+        "thumb": {
+          "file": "saint-alfonso-maria-fusco-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 184,
+          "height": 273,
+          "sha256": "1c4b804f844c80ce12db3af25a55be7d0a6209f48cfab4ad867313c8b3a2f6c8"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "salomon-leclercq"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Salomon Leclercq (cropped).JPG",
+      "translations": {
+        "de": {
+          "alt": "Rötelzeichnung von Salomon Leclercq, Kopf und Schultern",
+          "caption": "Salomon Leclercq, Zeichnung"
+        },
+        "en": {
+          "alt": "Red chalk drawing of Salomon Leclercq, head and shoulders",
+          "caption": "Salomon Leclercq, drawing"
+        }
+      },
+      "creator": "Dguendel",
+      "license": "CC-BY-4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salomon_Leclercq_(cropped).JPG",
+      "files": {
+        "large": {
+          "file": "saint-salomon-leclercq-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 817,
+          "height": 1020,
+          "sha256": "c049d59ff30482e93f196ae0eacaab778f49840e66f9c4042934239a193ce37b"
+        },
+        "thumb": {
+          "file": "saint-salomon-leclercq-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 384,
+          "height": 480,
+          "sha256": "144d170499059376a68d649f0587fe668fb97d7fdc99f23e43c65ac37f10bd64"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "louis-antoine-ormieres"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Padreormieres (headshot).jpg",
+      "translations": {
+        "de": {
+          "alt": "Gemälde: Louis-Antoine-Rose Ormières als älterer Priester mit grauem Haar",
+          "caption": "Louis-Antoine-Rose Ormières, Gemälde"
+        },
+        "en": {
+          "alt": "Painting: Louis-Antoine-Rose Ormières as an older priest with grey hair",
+          "caption": "Louis-Antoine-Rose Ormières, painting"
+        }
+      },
+      "creator": "Nicorm",
+      "license": "CC-BY-SA-3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Padreormieres_(headshot).jpg",
+      "files": {
+        "large": {
+          "file": "saint-louis-antoine-ormieres-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 170,
+          "height": 165,
+          "sha256": "c34c027a94eaf44fcc817408f0eea30e516284880ccb585cb803f8ad61805b93"
+        },
+        "thumb": {
+          "file": "saint-louis-antoine-ormieres-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 170,
+          "height": 165,
+          "sha256": "c34c027a94eaf44fcc817408f0eea30e516284880ccb585cb803f8ad61805b93"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "faustino-miguez"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:FAUSTINOMiguez.jpg",
+      "translations": {
+        "de": {
+          "alt": "Schwarzweißfotografie von Faustino Míguez mit runder Brille und schwarzer Soutane",
+          "caption": "Faustino Míguez, Fotografie"
+        },
+        "en": {
+          "alt": "Black-and-white photograph of Faustino Míguez with round glasses and a black cassock",
+          "caption": "Faustino Míguez, photograph"
+        }
+      },
+      "creator": null,
+      "license": "PD",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:FAUSTINOMiguez.jpg",
+      "files": {
+        "large": {
+          "file": "saint-faustino-miguez-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 414,
+          "height": 598,
+          "sha256": "fdaf64f5c9488c4ccc475d3699bc2cc7dd1ba70340d07c162e4b040663268482"
+        },
+        "thumb": {
+          "file": "saint-faustino-miguez-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 414,
+          "height": 598,
+          "sha256": "fdaf64f5c9488c4ccc475d3699bc2cc7dd1ba70340d07c162e4b040663268482"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "angelo-da-acri"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Angelo d'Acri (cropped).jpg",
+      "translations": {
+        "de": {
+          "alt": "Kupferstich: Angelo da Acri im Kapuzinerhabit mit Heiligenschein, umgeben von Engelsköpfen",
+          "caption": "Angelo da Acri, Kupferstich"
+        },
+        "en": {
+          "alt": "Engraving: Angelo of Acri in a Capuchin habit with a halo, surrounded by cherubs",
+          "caption": "Angelo of Acri, engraving"
+        }
+      },
+      "creator": "Roma: Dalla Tipografia Olivieri",
+      "license": "PD",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Angelo_d%27Acri_(cropped).jpg",
+      "files": {
+        "large": {
+          "file": "saint-angelo-da-acri-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 391,
+          "height": 490,
+          "sha256": "b88f0cc2bfbb355a3b8ea1c51cdef23265f3d14fa9e9e229aa7392d706c17783"
+        },
+        "thumb": {
+          "file": "saint-angelo-da-acri-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 391,
+          "height": 490,
+          "sha256": "b88f0cc2bfbb355a3b8ea1c51cdef23265f3d14fa9e9e229aa7392d706c17783"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "hanna-chrzanowska"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Hanna Chrzanowska (headshot).JPG",
+      "translations": {
+        "de": {
+          "alt": "Schwarzweißfotografie von Hanna Chrzanowska, Gesicht und Schultern",
+          "caption": "Hanna Chrzanowska, Fotografie"
+        },
+        "en": {
+          "alt": "Black-and-white photograph of Hanna Chrzanowska, face and shoulders",
+          "caption": "Hanna Chrzanowska, photograph"
+        }
+      },
+      "creator": null,
+      "license": "PD",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hanna_Chrzanowska_(headshot).JPG",
+      "files": {
+        "large": {
+          "file": "saint-hanna-chrzanowska-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 525,
+          "height": 480,
+          "sha256": "9bc225fe2ecc95fa8b39cc868f32825e84227d61e1f95d1beda0a9194f3e7a44"
+        },
+        "thumb": {
+          "file": "saint-hanna-chrzanowska-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 480,
+          "height": 439,
+          "sha256": "6b07f4d0731947b668d2267366c3516430e3409f142567fcd52d190f2bea1466"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "carmen-rendiles"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Joven Maria Carmen Rendiles.jpg",
+      "translations": {
+        "de": {
+          "alt": "Fotografie der jungen Carmen Rendiles mit zurückgekämmtem Haar und dunkler Kleidung",
+          "caption": "Carmen Rendiles in jungen Jahren, Fotografie"
+        },
+        "en": {
+          "alt": "Photograph of the young Carmen Rendiles with her hair combed back and dark clothing",
+          "caption": "Carmen Rendiles as a young woman, photograph"
+        }
+      },
+      "creator": null,
+      "license": "PD",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Joven_Maria_Carmen_Rendiles.jpg",
+      "files": {
+        "large": {
+          "file": "saint-carmen-rendiles-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 853,
+          "height": 1280,
+          "sha256": "882e466433a205b9cfd13e687c45b579c3eb671e3d5c119a13b877bd96e617c2"
+        },
+        "thumb": {
+          "file": "saint-carmen-rendiles-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 320,
+          "height": 480,
+          "sha256": "832a5fab75ec6b4377421d96be954d90e2382606937e1a79f6b666b0563bce06"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "maria-katharina-kasper"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Katharina Kasper (1820 - 1898).jpg",
+      "translations": {
+        "de": {
+          "alt": "Historische Abbildung: ovales Porträt von Katharina Kasper im Ordensgewand mit weißem Kragen, darunter eine Bildunterschrift",
+          "caption": "Katharina Kasper, Stifterin und erste Generaloberin"
+        },
+        "en": {
+          "alt": "Historic illustration: oval portrait of Katharina Kasper in her religious habit with a white collar, with a caption below",
+          "caption": "Katharina Kasper, foundress and first superior general"
+        }
+      },
+      "creator": "Dr. Max Domarus (1866 - 1946), Staatsarchivar, Wiesbaden",
+      "license": "PD",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Katharina_Kasper_(1820_-_1898).jpg",
+      "files": {
+        "large": {
+          "file": "saint-maria-katharina-kasper-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 979,
+          "height": 1280,
+          "sha256": "6ad8e1afba1070c2860a53d3a423cf1d6a0f0fbf13d6554ad93a44ae6ae2d353"
+        },
+        "thumb": {
+          "file": "saint-maria-katharina-kasper-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 367,
+          "height": 480,
+          "sha256": "7a1b6e7f4b2e417ed36d2dc361f3b5274ffedc78bbaaf8ef65fbeb02aea7fb67"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "vincenzo-romano"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Vinzenz Dominikus Romano.jpg",
+      "translations": {
+        "de": {
+          "alt": "Gemälde: Vincenzo Romano als älterer Priester mit rotem Umhang und einem Buch in der Hand",
+          "caption": "Vincenzo Romano, Gemälde"
+        },
+        "en": {
+          "alt": "Painting: Vincenzo Romano as an older priest in a red cape, holding a book",
+          "caption": "Vincenzo Romano, painting"
+        }
+      },
+      "creator": null,
+      "license": "PD",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vinzenz_Dominikus_Romano.jpg",
+      "files": {
+        "large": {
+          "file": "saint-vincenzo-romano-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 254,
+          "height": 340,
+          "sha256": "63f08cb8ff70249b08104e7b7361e8bb8e5723c5083ed06def890a32a3e50f2a"
+        },
+        "thumb": {
+          "file": "saint-vincenzo-romano-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 254,
+          "height": 340,
+          "sha256": "63f08cb8ff70249b08104e7b7361e8bb8e5723c5083ed06def890a32a3e50f2a"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "nazaria-ignacia-march-mesa"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Retrato de santa Nazaria Ignacia con placa descriptiva en la escuela María Goretti de Santa Cruz, Bolivia.jpg",
+      "translations": {
+        "de": {
+          "alt": "Gerahmtes Schwarzweißfoto von Nazaria Ignacia March Mesa im Ordensgewand an einer Wand, darunter eine Gedenktafel",
+          "caption": "Porträt von Nazaria Ignacia March Mesa in einer Schule in Santa Cruz (Bolivien)"
+        },
+        "en": {
+          "alt": "Framed black-and-white photograph of Nazaria Ignacia March Mesa in her religious habit on a wall, with a plaque below",
+          "caption": "Portrait of Nazaria Ignacia March Mesa in a school in Santa Cruz (Bolivia)"
+        }
+      },
+      "creator": "Aamariscal",
+      "license": "CC0-1.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Retrato_de_santa_Nazaria_Ignacia_con_placa_descriptiva_en_la_escuela_Mar%C3%ADa_Goretti_de_Santa_Cruz,_Bolivia.jpg",
+      "files": {
+        "large": {
+          "file": "saint-nazaria-ignacia-march-mesa-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 822,
+          "height": 1280,
+          "sha256": "9dae0ff87056bb08760015abe99ad58b6512b5e4ddb205f1511742b3e24fff6c"
+        },
+        "thumb": {
+          "file": "saint-nazaria-ignacia-march-mesa-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 308,
+          "height": 480,
+          "sha256": "867af112611a1ef0a822979120b0fa30dc28ed3876443960cc3d2104039618ee"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "edvige-carboni"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Edvige Carboni.jpg",
+      "translations": {
+        "de": {
+          "alt": "Schwarzweißfotografie von Edvige Carboni, Gesicht",
+          "caption": "Edvige Carboni, Fotografie"
+        },
+        "en": {
+          "alt": "Black-and-white photograph of Edvige Carboni, face",
+          "caption": "Edvige Carboni, photograph"
+        }
+      },
+      "creator": null,
+      "license": "PD",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Edvige_Carboni.jpg",
+      "files": {
+        "large": {
+          "file": "saint-edvige-carboni-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 1024,
+          "height": 682,
+          "sha256": "44f89e2626a6436eb3769cb7571298af44d85dc92cbd9fd7943f8bdf74cd9b08"
+        },
+        "thumb": {
+          "file": "saint-edvige-carboni-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 480,
+          "height": 320,
+          "sha256": "a9768574bc054c159065e1ce072a8de8172839e9a94c1055a27afc202bdfc0fa"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "benedetta-bianchi-porro"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Benedetta Bianchi Porro.png",
+      "translations": {
+        "de": {
+          "alt": "Schwarzweißfotografie der jungen Benedetta Bianchi Porro mit lockigem Haar, weißer Bluse und dunklem Pullover",
+          "caption": "Benedetta Bianchi Porro, Fotografie"
+        },
+        "en": {
+          "alt": "Black-and-white photograph of the young Benedetta Bianchi Porro with curly hair, a white blouse and a dark jumper",
+          "caption": "Benedetta Bianchi Porro, photograph"
+        }
+      },
+      "creator": null,
+      "license": "PD",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Benedetta_Bianchi_Porro.png",
+      "files": {
+        "large": {
+          "file": "saint-benedetta-bianchi-porro-0-large.png",
+          "mimeType": "image/png",
+          "width": 198,
+          "height": 280,
+          "sha256": "799ac4c9e10815758890c543f0eb653de983426dd94f7b6ff1b2fdc2f772bc20"
+        },
+        "thumb": {
+          "file": "saint-benedetta-bianchi-porro-0-thumb.png",
+          "mimeType": "image/png",
+          "width": 198,
+          "height": 280,
+          "sha256": "799ac4c9e10815758890c543f0eb653de983426dd94f7b6ff1b2fdc2f772bc20"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "donizetti-tavares-de-lima"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Donizetti Tavares de Lima.png",
+      "translations": {
+        "de": {
+          "alt": "Schwarzweißfotografie von Donizetti Tavares de Lima als junger Priester in Soutane",
+          "caption": "Donizetti Tavares de Lima, Fotografie"
+        },
+        "en": {
+          "alt": "Black-and-white photograph of Donizetti Tavares de Lima as a young priest in a cassock",
+          "caption": "Donizetti Tavares de Lima, photograph"
+        }
+      },
+      "creator": null,
+      "license": "PD",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Donizetti_Tavares_de_Lima.png",
+      "files": {
+        "large": {
+          "file": "saint-donizetti-tavares-de-lima-0-large.png",
+          "mimeType": "image/png",
+          "width": 456,
+          "height": 396,
+          "sha256": "575f410f975f193d112c5eeb56e7b887da7fbabddad183bece1ee801b07175af"
+        },
+        "thumb": {
+          "file": "saint-donizetti-tavares-de-lima-0-thumb.png",
+          "mimeType": "image/png",
+          "width": 456,
+          "height": 396,
+          "sha256": "575f410f975f193d112c5eeb56e7b887da7fbabddad183bece1ee801b07175af"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "sandra-sabattini"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Sandra Sabattini.jpg",
+      "translations": {
+        "de": {
+          "alt": "Farbfoto der jungen Sandra Sabattini mit langem dunklem Haar und rotem Pullover, lächelnd, vor einer Steinmauer",
+          "caption": "Sandra Sabattini, Fotografie"
+        },
+        "en": {
+          "alt": "Colour photograph of the young Sandra Sabattini with long dark hair and a red jumper, smiling, in front of a stone wall",
+          "caption": "Sandra Sabattini, photograph"
+        }
+      },
+      "creator": "Guido Rossi",
+      "license": "PD",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sandra_Sabattini.jpg",
+      "files": {
+        "large": {
+          "file": "saint-sandra-sabattini-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 666,
+          "height": 390,
+          "sha256": "097768027fd5c6b0d61f74b5c9bfe8bb3ea0edab8aa4b8df8ea569f73e1b3ae8"
+        },
+        "thumb": {
+          "file": "saint-sandra-sabattini-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 480,
+          "height": 281,
+          "sha256": "9b3fc54451759380feb163ecb06b1d20a1b6fdf3f256df3bd7ba54be3d2cb06f"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "luigi-maria-palazzolo"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Luigi Palazzolo.png",
+      "translations": {
+        "de": {
+          "alt": "Gemälde: Luigi Maria Palazzolo als Priester mit Birett",
+          "caption": "Luigi Maria Palazzolo, Gemälde"
+        },
+        "en": {
+          "alt": "Painting: Luigi Maria Palazzolo as a priest wearing a biretta",
+          "caption": "Luigi Maria Palazzolo, painting"
+        }
+      },
+      "creator": null,
+      "license": "PD",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Luigi_Palazzolo.png",
+      "files": {
+        "large": {
+          "file": "saint-luigi-maria-palazzolo-0-large.png",
+          "mimeType": "image/png",
+          "width": 768,
+          "height": 1024,
+          "sha256": "a819882fd82927aca7c422bb57aaa49f49fc73efe21063888fc58e67151533b1"
+        },
+        "thumb": {
+          "file": "saint-luigi-maria-palazzolo-0-thumb.png",
+          "mimeType": "image/png",
+          "width": 360,
+          "height": 480,
+          "sha256": "a20b8716bf3b147941d9bd14f34f26bfb4c2d74d163154c4e3bc90da33233b20"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "olinto-marella"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Olinto Marella.jpg",
+      "translations": {
+        "de": {
+          "alt": "Farbfoto von Olinto Marella als alter Mann mit weißem Bart, auf einem Hocker an einer Hauswand sitzend",
+          "caption": "Olinto Marella in Bologna, Fotografie"
+        },
+        "en": {
+          "alt": "Colour photograph of Olinto Marella as an old man with a white beard, sitting on a stool against a building wall",
+          "caption": "Olinto Marella in Bologna, photograph"
+        }
+      },
+      "creator": null,
+      "license": "PD",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Olinto_Marella.jpg",
+      "files": {
+        "large": {
+          "file": "saint-olinto-marella-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 450,
+          "height": 439,
+          "sha256": "8cfbbb0bd66e887b9f5e336540c85ea16929f89d6b750331f72e6002121e8174"
+        },
+        "thumb": {
+          "file": "saint-olinto-marella-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 450,
+          "height": 439,
+          "sha256": "8cfbbb0bd66e887b9f5e336540c85ea16929f89d6b750331f72e6002121e8174"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "giuseppe-ambrosoli"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Fr Ambrosoli Statue Kalongo.jpg",
+      "translations": {
+        "de": {
+          "alt": "Bronzestatue: Giuseppe Ambrosoli steht neben einem knienden Mann, im Hintergrund Palmen und ein Gebäude",
+          "caption": "Statue von Giuseppe Ambrosoli in Kalongo (Uganda)"
+        },
+        "en": {
+          "alt": "Bronze statue: Giuseppe Ambrosoli standing beside a kneeling man, with palm trees and a building behind",
+          "caption": "Statue of Giuseppe Ambrosoli in Kalongo (Uganda)"
+        }
+      },
+      "creator": "Odokonyeromari",
+      "license": "CC-BY-SA-4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fr_Ambrosoli_Statue_Kalongo.jpg",
+      "files": {
+        "large": {
+          "file": "saint-giuseppe-ambrosoli-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 600,
+          "height": 854,
+          "sha256": "20818061d16c894590dfccf8be2393a050e865381ab7589e5b3aef4a4929929a"
+        },
+        "thumb": {
+          "file": "saint-giuseppe-ambrosoli-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 337,
+          "height": 480,
+          "sha256": "18f3ddb9b7b0b46b851b10ebbdbd9bee6c0360bfe92b7956e15721e20c4afa77"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "devasahayam-pillai"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Devasahayam Pillai 2a.JPG",
+      "translations": {
+        "de": {
+          "alt": "Bemalte Statue von Devasahayam Pillai mit gefesselten Händen und Ketten, in einer Kirche",
+          "caption": "Statue von Devasahayam Pillai"
+        },
+        "en": {
+          "alt": "Painted statue of Devasahayam Pillai with bound hands and chains, in a church",
+          "caption": "Statue of Devasahayam Pillai"
+        }
+      },
+      "creator": "Kumbalam",
+      "license": "CC-BY-SA-3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Devasahayam_Pillai_2a.JPG",
+      "files": {
+        "large": {
+          "file": "saint-devasahayam-pillai-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 640,
+          "height": 1280,
+          "sha256": "a7857179e3013a7022bb6a8b4aa0bf092aac99ce7c2f7a30af495032fbd56e50"
+        },
+        "thumb": {
+          "file": "saint-devasahayam-pillai-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 240,
+          "height": 480,
+          "sha256": "b7b667cae356ac6c4931a085a2b16b12d6b8094ccf43a40fc0fc9d57c01a9680"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "maria-francesca-rubatto"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Anna Maria Rubatto.jpg",
+      "translations": {
+        "de": {
+          "alt": "Schwarzweißfotografie von Anna Maria Rubatto mit dunklem Ordensschleier",
+          "caption": "Maria Francesca Rubatto, Fotografie"
+        },
+        "en": {
+          "alt": "Black-and-white photograph of Anna Maria Rubatto wearing a dark veil",
+          "caption": "Maria Francesca Rubatto, photograph"
+        }
+      },
+      "creator": null,
+      "license": "PD",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anna_Maria_Rubatto.jpg",
+      "files": {
+        "large": {
+          "file": "saint-maria-francesca-rubatto-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 271,
+          "height": 398,
+          "sha256": "b3a7e95f34bd9916e4d8f6d753fb733e6e0bf2f8771a5cd539b96d65eff780b5"
+        },
+        "thumb": {
+          "file": "saint-maria-francesca-rubatto-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 271,
+          "height": 398,
+          "sha256": "b3a7e95f34bd9916e4d8f6d753fb733e6e0bf2f8771a5cd539b96d65eff780b5"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "cesar-de-bus"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Anonymous - Portrait de César de Bus (1544-1607), fondateur de la congrégation des Frères de la doctrine chrétienne - P2187 - Musée Carnavalet.jpg",
+      "translations": {
+        "de": {
+          "alt": "Gemälde in verziertem Goldrahmen: César de Bus mit Bart und gefalteten Händen",
+          "caption": "César de Bus, Gemälde (Musée Carnavalet)"
+        },
+        "en": {
+          "alt": "Painting in an ornate gilt frame: César de Bus with a beard and folded hands",
+          "caption": "César de Bus, painting (Musée Carnavalet)"
+        }
+      },
+      "creator": "School of French School",
+      "license": "PD",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anonymous_-_Portrait_de_C%C3%A9sar_de_Bus_(1544-1607),_fondateur_de_la_congr%C3%A9gation_des_Fr%C3%A8res_de_la_doctrine_chr%C3%A9tienne_-_P2187_-_Mus%C3%A9e_Carnavalet.jpg",
+      "files": {
+        "large": {
+          "file": "saint-cesar-de-bus-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 1149,
+          "height": 1280,
+          "sha256": "a5fbf0e8ffe6ac79717f4a8244b1de59c411751a70ebfb5809f52983dbeb3d43"
+        },
+        "thumb": {
+          "file": "saint-cesar-de-bus-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 431,
+          "height": 480,
+          "sha256": "dbb2d08adf62b9d90a72ab56c7ff4d3b2fdbc87eb6164aecda9591b4c0512838"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "michael-mcgivney"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Father McGivney 300 (cropped).jpg",
+      "translations": {
+        "de": {
+          "alt": "Sepiafotografie von Michael McGivney als junger Priester mit Kollar",
+          "caption": "Michael McGivney, Fotografie"
+        },
+        "en": {
+          "alt": "Sepia photograph of Michael McGivney as a young priest with a clerical collar",
+          "caption": "Michael McGivney, photograph"
+        }
+      },
+      "creator": null,
+      "license": "PD",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Father_McGivney_300_(cropped).jpg",
+      "files": {
+        "large": {
+          "file": "saint-michael-mcgivney-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 197,
+          "height": 294,
+          "sha256": "c6287f08d4897c4c776aa464cc30ac702d1a8beaa49b7a952634377c7cf2d165"
+        },
+        "thumb": {
+          "file": "saint-michael-mcgivney-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 197,
+          "height": 294,
+          "sha256": "c6287f08d4897c4c776aa464cc30ac702d1a8beaa49b7a952634377c7cf2d165"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "pauline-marie-jaricot"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Pauline Jaricot portrait officiel.jpg",
+      "translations": {
+        "de": {
+          "alt": "Gemälde: die junge Pauline-Marie Jaricot in hellem Kleid mit Halskette",
+          "caption": "Pauline-Marie Jaricot, Gemälde"
+        },
+        "en": {
+          "alt": "Painting: the young Pauline-Marie Jaricot in a light-coloured dress with a necklace",
+          "caption": "Pauline-Marie Jaricot, painting"
+        }
+      },
+      "creator": "Photo des Œuvres Pontificales Missionnaires de France.",
+      "license": "CC-BY-SA-4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pauline_Jaricot_portrait_officiel.jpg",
+      "files": {
+        "large": {
+          "file": "saint-pauline-marie-jaricot-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 1037,
+          "height": 1363,
+          "sha256": "dcf346a012743702b580a495b449b54f0407563988f051af04a6a37e1d037214"
+        },
+        "thumb": {
+          "file": "saint-pauline-marie-jaricot-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 365,
+          "height": 480,
+          "sha256": "62c30faeb9c9dfa69c21bc85dc7fe9602743bdc324a7aeaeb28f4716fa552dc3"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "franziskus-jordan"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Steinfeld Franziskus Maria vom Kreuze Jordan.jpg",
+      "translations": {
+        "de": {
+          "alt": "Bronzestatue von Franziskus Maria vom Kreuz Jordan mit Buch auf einem Sockel vor einem Gebäude",
+          "caption": "Statue von Franziskus Jordan in Steinfeld"
+        },
+        "en": {
+          "alt": "Bronze statue of Franziskus Maria of the Cross Jordan holding a book, on a pedestal in front of a building",
+          "caption": "Statue of Franziskus Jordan in Steinfeld"
+        }
+      },
+      "creator": "Karl-Heinz Meurer (Charlie1965nrw)",
+      "license": "CC-BY-SA-3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Steinfeld_Franziskus_Maria_vom_Kreuze_Jordan.jpg",
+      "files": {
+        "large": {
+          "file": "saint-franziskus-jordan-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 960,
+          "height": 1280,
+          "sha256": "b5d2f3daf344b4d2d37827bb3dafa097405479e6302505d8a74ba4e6edafbf1b"
+        },
+        "thumb": {
+          "file": "saint-franziskus-jordan-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 360,
+          "height": 480,
+          "sha256": "65880b691a806f899a61a3f81d954651da157339b51f464ce65eacab15d6fd36"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "giustino-maria-russolillo"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:San Giustino Russolillo di Licusati (SA) Italy.jpg",
+      "translations": {
+        "de": {
+          "alt": "Gemälde: Giustino Maria Russolillo in Soutane mit runder Brille und Heiligenschein, ein Buch in der Hand, vor einer Landschaft",
+          "caption": "Giustino Maria Russolillo, Gemälde"
+        },
+        "en": {
+          "alt": "Painting: Giustino Maria Russolillo in a cassock with round glasses and a halo, holding a book, in front of a landscape",
+          "caption": "Giustino Maria Russolillo, painting"
+        }
+      },
+      "creator": "Licusati76",
+      "license": "CC-BY-SA-4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:San_Giustino_Russolillo_di_Licusati_(SA)_Italy.jpg",
+      "files": {
+        "large": {
+          "file": "saint-giustino-maria-russolillo-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 893,
+          "height": 1280,
+          "sha256": "f57b02426ed156f30d9510afaee965897fe9459a69631ca4f475e324a4112d06"
+        },
+        "thumb": {
+          "file": "saint-giustino-maria-russolillo-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 335,
+          "height": 480,
+          "sha256": "64eebb69469c1a4f38f13daa7949c76b8090836136995ff95493db107657f34b"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "elzbieta-roza-czacka"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Róża Czacka 1918.jpg",
+      "translations": {
+        "de": {
+          "alt": "Sepiafotografie von Elżbieta Róża Czacka im Ordensgewand mit Gehstock",
+          "caption": "Elżbieta Róża Czacka, Fotografie"
+        },
+        "en": {
+          "alt": "Sepia photograph of Elżbieta Róża Czacka in her religious habit with a walking stick",
+          "caption": "Elżbieta Róża Czacka, photograph"
+        }
+      },
+      "creator": null,
+      "license": "PD",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:R%C3%B3%C5%BCa_Czacka_1918.jpg",
+      "files": {
+        "large": {
+          "file": "saint-elzbieta-roza-czacka-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 475,
+          "height": 815,
+          "sha256": "4ecdc72ff7eb1b250c055eaa6f1eae3b3d2578a02b029e97904b229408f7a8f3"
+        },
+        "thumb": {
+          "file": "saint-elzbieta-roza-czacka-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 280,
+          "height": 480,
+          "sha256": "53de5fa2a548f9ad17db7e76d40785f621036b6f4befeab9007be82342a61436"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "armida-barelli"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Armida Barelli.jpg",
+      "translations": {
+        "de": {
+          "alt": "Schwarzweißfotografie der jungen Armida Barelli mit großem, blumengeschmücktem Hut und Pelzkragen",
+          "caption": "Armida Barelli, Fotografie"
+        },
+        "en": {
+          "alt": "Black-and-white photograph of the young Armida Barelli in a large hat decorated with flowers and a fur collar",
+          "caption": "Armida Barelli, photograph"
+        }
+      },
+      "creator": null,
+      "license": "PD",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Armida_Barelli.jpg",
+      "files": {
+        "large": {
+          "file": "saint-armida-barelli-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 421,
+          "height": 421,
+          "sha256": "cd4929890b1ed29d0483635d9e97270b02fba3a891ff9a0a5598718ebb26aea3"
+        },
+        "thumb": {
+          "file": "saint-armida-barelli-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 421,
+          "height": 421,
+          "sha256": "cd4929890b1ed29d0483635d9e97270b02fba3a891ff9a0a5598718ebb26aea3"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "johann-philipp-jeningen"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Philipp Jeningen.jpg",
+      "translations": {
+        "de": {
+          "alt": "Gemälde: Johann Philipp Jeningen, Kopf und Schultern, in dunkler Kleidung",
+          "caption": "Johann Philipp Jeningen, Gemälde"
+        },
+        "en": {
+          "alt": "Painting: Johann Philipp Jeningen, head and shoulders, in dark clothing",
+          "caption": "Johann Philipp Jeningen, painting"
+        }
+      },
+      "creator": null,
+      "license": "PD",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Philipp_Jeningen.jpg",
+      "files": {
+        "large": {
+          "file": "saint-johann-philipp-jeningen-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 175,
+          "height": 224,
+          "sha256": "94917df838c1f541e67c430fe5d7c34fd1454c54011ff3e465ff0a62abf73b8c"
+        },
+        "thumb": {
+          "file": "saint-johann-philipp-jeningen-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 175,
+          "height": 224,
+          "sha256": "94917df838c1f541e67c430fe5d7c34fd1454c54011ff3e465ff0a62abf73b8c"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "maria-berenice-duque-hencker"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Beata Maria Berenice Duque.jpg",
+      "translations": {
+        "de": {
+          "alt": "Bild von María Berenice Duque Hencker im grauen Ordensgewand mit Brille und Kreuz, im Hintergrund Kirchen",
+          "caption": "María Berenice Duque Hencker"
+        },
+        "en": {
+          "alt": "Picture of María Berenice Duque Hencker in a grey religious habit with glasses and a cross, churches in the background",
+          "caption": "María Berenice Duque Hencker"
+        }
+      },
+      "creator": "Santiago Pareja E",
+      "license": "CC-BY-SA-4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beata_Maria_Berenice_Duque.jpg",
+      "files": {
+        "large": {
+          "file": "saint-maria-berenice-duque-hencker-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 764,
+          "height": 1280,
+          "sha256": "5ea3001550c6cec1edaf3d77ae290e83eef5879ae24adc11836593f15d8ad060"
+        },
+        "thumb": {
+          "file": "saint-maria-berenice-duque-hencker-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 286,
+          "height": 480,
+          "sha256": "26e45d294749b7bb354d0f849a0c62917ed852001593435152d88dac7c94f918"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "titus-brandsma"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:TitusBrandsma.jpg",
+      "translations": {
+        "de": {
+          "alt": "Schwarzweißfotografie von Titus Brandsma mit runder Brille im Ordensgewand, die Hand an der Wange",
+          "caption": "Titus Brandsma, Fotografie"
+        },
+        "en": {
+          "alt": "Black-and-white photograph of Titus Brandsma with round glasses in his religious habit, his hand at his cheek",
+          "caption": "Titus Brandsma, photograph"
+        }
+      },
+      "creator": null,
+      "license": "PD",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:TitusBrandsma.jpg",
+      "files": {
+        "large": {
+          "file": "saint-titus-brandsma-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 814,
+          "height": 1280,
+          "sha256": "76d01021b44d7295f932e6a1dac18da3f54b0598840e41a2de73f41dd6cd37f5"
+        },
+        "thumb": {
+          "file": "saint-titus-brandsma-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 305,
+          "height": 480,
+          "sha256": "31e925b18cec8ba01b92abdd7f6f12ee3efbc2d66a8da4e41966d7e917459b47"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "marie-rivier"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Vitrail Marie Rivier.jpg",
+      "translations": {
+        "de": {
+          "alt": "Kirchenfenster: Marie Rivier mit Heiligenschein unterrichtet Kinder",
+          "caption": "Marie Rivier, Kirchenfenster"
+        },
+        "en": {
+          "alt": "Stained-glass window: Marie Rivier with a halo teaching children",
+          "caption": "Marie Rivier, stained-glass window"
+        }
+      },
+      "creator": null,
+      "license": "PD",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vitrail_Marie_Rivier.jpg",
+      "files": {
+        "large": {
+          "file": "saint-marie-rivier-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 720,
+          "height": 1280,
+          "sha256": "9780f6ee967579273d14eb730fbfee3207acca47bc7ee418bee68bb74fb7158a"
+        },
+        "thumb": {
+          "file": "saint-marie-rivier-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 270,
+          "height": 480,
+          "sha256": "4b09086803a3008645de7be353273d28dc918b4c953f137dc3783fd876163bba"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "artemide-zatti"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Artémides Zatti (cropped).JPG",
+      "translations": {
+        "de": {
+          "alt": "Gemälde: Artemide Zatti mit Schnurrbart im weißen Kittel mit Krawatte, lächelnd",
+          "caption": "Artemide Zatti, Gemälde"
+        },
+        "en": {
+          "alt": "Painting: Artemide Zatti with a moustache in a white coat and tie, smiling",
+          "caption": "Artemide Zatti, painting"
+        }
+      },
+      "creator": "Gabriel Sozzi",
+      "license": "CC-BY-SA-4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Art%C3%A9mides_Zatti_(cropped).JPG",
+      "files": {
+        "large": {
+          "file": "saint-artemide-zatti-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 605,
+          "height": 695,
+          "sha256": "1fad8722eb9b11621cad0f186bffe46ea4117237d8c86d1efede1bacc46910bd"
+        },
+        "thumb": {
+          "file": "saint-artemide-zatti-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 418,
+          "height": 480,
+          "sha256": "a8523250d3ded4a895b6710d0a3c9abcc47ec952b1ff9d307e30da00b7ea751a"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "concepcion-barrecheguren"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Conchita Barrecheguren.jpg",
+      "translations": {
+        "de": {
+          "alt": "Fotografie der jungen Concepción Barrecheguren mit kurzem dunklem Haar und Schal, lächelnd",
+          "caption": "María de la Concepción Barrecheguren, Fotografie"
+        },
+        "en": {
+          "alt": "Photograph of the young Concepción Barrecheguren with short dark hair and a scarf, smiling",
+          "caption": "María de la Concepción Barrecheguren, photograph"
+        }
+      },
+      "creator": "FranciscoCSSR",
+      "license": "CC-BY-SA-4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Conchita_Barrecheguren.jpg",
+      "files": {
+        "large": {
+          "file": "saint-concepcion-barrecheguren-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 391,
+          "height": 551,
+          "sha256": "dc552f1e201778a2b72cb8566c1c812b5b549cc0ff1088b8803a85c8bd3aa656"
+        },
+        "thumb": {
+          "file": "saint-concepcion-barrecheguren-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 391,
+          "height": 551,
+          "sha256": "dc552f1e201778a2b72cb8566c1c812b5b549cc0ff1088b8803a85c8bd3aa656"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "jacinto-vera"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Mons. Jacinto Vera, Primer Obispo de Montevideo, 1878.jpg",
+      "translations": {
+        "de": {
+          "alt": "Gemälde: Bischof Jacinto Vera in rotem Gewand mit Brustkreuz, in einem Sessel sitzend",
+          "caption": "Jacinto Vera, erster Bischof von Montevideo, 1878"
+        },
+        "en": {
+          "alt": "Painting: Bishop Jacinto Vera in red vestments with a pectoral cross, seated in an armchair",
+          "caption": "Jacinto Vera, first bishop of Montevideo, 1878"
+        }
+      },
+      "creator": null,
+      "license": "PD",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mons._Jacinto_Vera,_Primer_Obispo_de_Montevideo,_1878.jpg",
+      "files": {
+        "large": {
+          "file": "saint-jacinto-vera-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 298,
+          "height": 410,
+          "sha256": "e2df4b6665d7bfbed1052596cecf01e21c2230afd79f7d6019021da0a59fe22a"
+        },
+        "thumb": {
+          "file": "saint-jacinto-vera-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 298,
+          "height": 410,
+          "sha256": "e2df4b6665d7bfbed1052596cecf01e21c2230afd79f7d6019021da0a59fe22a"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "moises-lira-serafin"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Padre Moisés Lira Serafín.jpg",
+      "translations": {
+        "de": {
+          "alt": "Schwarzweißfotografie von Moisés Lira Serafín als Priester, auf der Brust das Zeichen IHS mit Kreuz",
+          "caption": "Moisés Lira Serafín, Fotografie"
+        },
+        "en": {
+          "alt": "Black-and-white photograph of Moisés Lira Serafín as a priest, with the IHS emblem and a cross on his chest",
+          "caption": "Moisés Lira Serafín, photograph"
+        }
+      },
+      "creator": null,
+      "license": "PD",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Padre_Mois%C3%A9s_Lira_Seraf%C3%ADn.jpg",
+      "files": {
+        "large": {
+          "file": "saint-moises-lira-serafin-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 552,
+          "height": 556,
+          "sha256": "b44ab652e99c28785c5ef2018cfba357ff06c68d43e0e98380abf837f28e92b9"
+        },
+        "thumb": {
+          "file": "saint-moises-lira-serafin-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 477,
+          "height": 480,
+          "sha256": "2f399f65f42b7df285d21f869bcb7fbfe448fa5759fcde4f91c7f63829d64937"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "marie-leonie-paradis"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Marie-Léonie Paradis, 1872.jpg",
+      "translations": {
+        "de": {
+          "alt": "Schwarzweißfotografie von Marie-Léonie Paradis im Ordensgewand mit großer weißer Haube",
+          "caption": "Marie-Léonie Paradis, 1872"
+        },
+        "en": {
+          "alt": "Black-and-white photograph of Marie-Léonie Paradis in her religious habit with a large white bonnet",
+          "caption": "Marie-Léonie Paradis, 1872"
+        }
+      },
+      "creator": "Centre Marie-Léonie Paradis",
+      "license": "PD",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marie-L%C3%A9onie_Paradis,_1872.jpg",
+      "files": {
+        "large": {
+          "file": "saint-marie-leonie-paradis-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 707,
+          "height": 1094,
+          "sha256": "1fc9cbb33604ab3b3df54be6c3fe8bc4e5f677b46face9e4696ab5dec6718115"
+        },
+        "thumb": {
+          "file": "saint-marie-leonie-paradis-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 310,
+          "height": 480,
+          "sha256": "bf27476845155edec0a3f22a7f7554f0286f58345b75b14cf29a61c0682fe62f"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "elena-guerra"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Guerra Elena.png",
+      "translations": {
+        "de": {
+          "alt": "Fotografie von Elena Guerra mit dunklem Schleier und weißem Kragen",
+          "caption": "Elena Guerra, Fotografie"
+        },
+        "en": {
+          "alt": "Photograph of Elena Guerra with a dark veil and a white collar",
+          "caption": "Elena Guerra, photograph"
+        }
+      },
+      "creator": null,
+      "license": "PD",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Guerra_Elena.png",
+      "files": {
+        "large": {
+          "file": "saint-elena-guerra-0-large.png",
+          "mimeType": "image/png",
+          "width": 110,
+          "height": 163,
+          "sha256": "bfc5bf019a4b3a0a341499f1471c11b3f309f075899645f82255410096e4d0c8"
+        },
+        "thumb": {
+          "file": "saint-elena-guerra-0-thumb.png",
+          "mimeType": "image/png",
+          "width": 110,
+          "height": 163,
+          "sha256": "bfc5bf019a4b3a0a341499f1471c11b3f309f075899645f82255410096e4d0c8"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "giuseppe-allamano"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Giuseppe Allamano.jpg",
+      "translations": {
+        "de": {
+          "alt": "Schwarzweißfotografie von Giuseppe Allamano als älterer Priester mit Scheitelkäppchen, lächelnd",
+          "caption": "Giuseppe Allamano, Fotografie"
+        },
+        "en": {
+          "alt": "Black-and-white photograph of Giuseppe Allamano as an older priest with a skullcap, smiling",
+          "caption": "Giuseppe Allamano, photograph"
+        }
+      },
+      "creator": null,
+      "license": "PD",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giuseppe_Allamano.jpg",
+      "files": {
+        "large": {
+          "file": "saint-giuseppe-allamano-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 936,
+          "height": 1280,
+          "sha256": "74900166d51c955249993cb8a87163ddd13e0c1b949c69d7cdd98c63c08ba966"
+        },
+        "thumb": {
+          "file": "saint-giuseppe-allamano-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 351,
+          "height": 480,
+          "sha256": "4fed974e1c4eeea7c41cc7c019bee3476e306893a80561fc713252407b5caa06"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "giovanni-merlini"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Giovanni Merlini (cropped).jpg",
+      "translations": {
+        "de": {
+          "alt": "Gemälde: Giovanni Merlini als Priester mit Birett, einen Kelch in der Hand",
+          "caption": "Giovanni Merlini, Gemälde"
+        },
+        "en": {
+          "alt": "Painting: Giovanni Merlini as a priest wearing a biretta, holding a chalice",
+          "caption": "Giovanni Merlini, painting"
+        }
+      },
+      "creator": "Fraychero",
+      "license": "CC-BY-SA-4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giovanni_Merlini_(cropped).jpg",
+      "files": {
+        "large": {
+          "file": "saint-giovanni-merlini-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 900,
+          "height": 1280,
+          "sha256": "cbad387af9911e176a6888da6495c3c10659e191db5eae2b00bd4c534d30804f"
+        },
+        "thumb": {
+          "file": "saint-giovanni-merlini-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 337,
+          "height": 480,
+          "sha256": "b318173142e8cd0026e9c6d98d0781af34673335890ce8894588db0a6b513d25"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "vincenza-maria-poloni"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Vincenza Maria Poloni 2.jpg",
+      "translations": {
+        "de": {
+          "alt": "Gemälde: Vincenza Maria Poloni im dunklen Ordensgewand mit weißem Brusttuch, ein Buch in der Hand",
+          "caption": "Vincenza Maria Poloni, Gemälde"
+        },
+        "en": {
+          "alt": "Painting: Vincenza Maria Poloni in a dark religious habit with a white bib, holding a book",
+          "caption": "Vincenza Maria Poloni, painting"
+        }
+      },
+      "creator": null,
+      "license": "PD",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vincenza_Maria_Poloni_2.jpg",
+      "files": {
+        "large": {
+          "file": "saint-vincenza-maria-poloni-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 319,
+          "height": 450,
+          "sha256": "a2173996b2a9405b47b693fd5041bbcf4acd2762b7e2ed9f7ce12ad694a0f1dd"
+        },
+        "thumb": {
+          "file": "saint-vincenza-maria-poloni-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 319,
+          "height": 450,
+          "sha256": "a2173996b2a9405b47b693fd5041bbcf4acd2762b7e2ed9f7ce12ad694a0f1dd"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "salvador-valera-parra"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Cura-valera.jpg",
+      "translations": {
+        "de": {
+          "alt": "Schwarzweißfotografie von Salvador Valera Parra als alter Priester mit Scheitelkäppchen und Orden an der Brust",
+          "caption": "Salvador Valera Parra, Fotografie"
+        },
+        "en": {
+          "alt": "Black-and-white photograph of Salvador Valera Parra as an old priest with a skullcap and a decoration on his chest",
+          "caption": "Salvador Valera Parra, photograph"
+        }
+      },
+      "creator": null,
+      "license": "PD",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cura-valera.jpg",
+      "files": {
+        "large": {
+          "file": "saint-salvador-valera-parra-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 270,
+          "height": 321,
+          "sha256": "e1138568d330ffe80fbd9ca69f35c18ce423a795f2c84d9a7eeb1846d6135304"
+        },
+        "thumb": {
+          "file": "saint-salvador-valera-parra-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 270,
+          "height": 321,
+          "sha256": "e1138568d330ffe80fbd9ca69f35c18ce423a795f2c84d9a7eeb1846d6135304"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "enrique-shaw"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Enrique Shaw (cropped).JPG",
+      "translations": {
+        "de": {
+          "alt": "Schwarzweißfotografie von Enrique Shaw mit Brille, Anzug und Krawatte",
+          "caption": "Enrique Shaw, Fotografie"
+        },
+        "en": {
+          "alt": "Black-and-white photograph of Enrique Shaw with glasses, suit and tie",
+          "caption": "Enrique Shaw, photograph"
+        }
+      },
+      "creator": "Acdeano",
+      "license": "PD",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Enrique_Shaw_(cropped).JPG",
+      "files": {
+        "large": {
+          "file": "saint-enrique-shaw-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 441,
+          "height": 638,
+          "sha256": "596a7410110b7f7f0dbaeb31c73616a0f1f526005e1165e3184035e9ff0e78ab"
+        },
+        "thumb": {
+          "file": "saint-enrique-shaw-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 441,
+          "height": 638,
+          "sha256": "596a7410110b7f7f0dbaeb31c73616a0f1f526005e1165e3184035e9ff0e78ab"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "elia-hoyek"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Elie Hoyek 1899.jpg",
+      "translations": {
+        "de": {
+          "alt": "Historischer Stich: Patriarch Elias Hoyek mit langem Bart und Kopfbedeckung, Orden auf der Brust, darunter eine Bildunterschrift",
+          "caption": "Patriarch Elias Hoyek, Stich"
+        },
+        "en": {
+          "alt": "Historic engraving: Patriarch Elias Hoyek with a long beard and head covering, decorations on his chest, with a caption below",
+          "caption": "Patriarch Elias Hoyek, engraving"
+        }
+      },
+      "creator": null,
+      "license": "PD",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elie_Hoyek_1899.jpg",
+      "files": {
+        "large": {
+          "file": "saint-elia-hoyek-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 265,
+          "height": 357,
+          "sha256": "a9c7b85f0f7bb5da6ff6c18b1bd8de070017fbbf1449c2bd5c32fb6d498af406"
+        },
+        "thumb": {
+          "file": "saint-elia-hoyek-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 265,
+          "height": 357,
+          "sha256": "a9c7b85f0f7bb5da6ff6c18b1bd8de070017fbbf1449c2bd5c32fb6d498af406"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "louis-martin"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Louis Martin-edt.jpg",
+      "translations": {
+        "de": {
+          "alt": "Schwarzweißfotografie von Louis Martin als älterer Mann mit weißem Bart, in dunklem Anzug",
+          "caption": "Louis Martin, Fotografie"
+        },
+        "en": {
+          "alt": "Black-and-white photograph of Louis Martin as an older man with a white beard, in a dark suit",
+          "caption": "Louis Martin, photograph"
+        }
+      },
+      "creator": "Gérard Janot",
+      "license": "PD",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Louis_Martin-edt.jpg",
+      "files": {
+        "large": {
+          "file": "saint-louis-martin-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 370,
+          "height": 504,
+          "sha256": "db6f132a0b0201be8bd4d100ebe0f6a59b97b5861b782a30b960d376b93be393"
+        },
+        "thumb": {
+          "file": "saint-louis-martin-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 370,
+          "height": 504,
+          "sha256": "db6f132a0b0201be8bd4d100ebe0f6a59b97b5861b782a30b960d376b93be393"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "jose-gabriel-brochero"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Cura Brochero 01 (cropped).jpg",
+      "translations": {
+        "de": {
+          "alt": "Schwarzweißfotografie von José Gabriel Brochero mit breitkrempigem Hut und dunklem Mantel",
+          "caption": "José Gabriel Brochero, Fotografie"
+        },
+        "en": {
+          "alt": "Black-and-white photograph of José Gabriel Brochero wearing a wide-brimmed hat and a dark coat",
+          "caption": "José Gabriel Brochero, photograph"
+        }
+      },
+      "creator": null,
+      "license": "PD",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cura_Brochero_01_(cropped).jpg",
+      "files": {
+        "large": {
+          "file": "saint-jose-gabriel-brochero-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 327,
+          "height": 310,
+          "sha256": "5952d4db863f0396fea5b00aa09c54d2c3bde047ecca68be790245ccea6fd99a"
+        },
+        "thumb": {
+          "file": "saint-jose-gabriel-brochero-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 327,
+          "height": 310,
+          "sha256": "5952d4db863f0396fea5b00aa09c54d2c3bde047ecca68be790245ccea6fd99a"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "elisabeth-von-der-dreifaltigkeit"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Visage d'Elisabeth de la Trinité.jpg",
+      "translations": {
+        "de": {
+          "alt": "Schwarzweißfotografie von Elisabeth von der Dreifaltigkeit im Karmelitinnenhabit mit schwarzem Schleier",
+          "caption": "Elisabeth von der Dreifaltigkeit, Fotografie"
+        },
+        "en": {
+          "alt": "Black-and-white photograph of Elisabeth of the Trinity in the Carmelite habit with a black veil",
+          "caption": "Elisabeth of the Trinity, photograph"
+        }
+      },
+      "creator": "Willuconquer",
+      "license": "CC-BY-SA-3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Visage_d%27Elisabeth_de_la_Trinit%C3%A9.jpg",
+      "files": {
+        "large": {
+          "file": "saint-elisabeth-von-der-dreifaltigkeit-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 928,
+          "height": 1299,
+          "sha256": "f0442eb0eaeb1331410ddde7cf9b38337f78e88e82b3a53b8c8dccc4f31f7933"
+        },
+        "thumb": {
+          "file": "saint-elisabeth-von-der-dreifaltigkeit-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 343,
+          "height": 480,
+          "sha256": "1d01cb4f4aa11467ec665bf8029c3e743ccbcedb226594df27429fc4cf8b877b"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "maria-theresia-bonzel"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Мария Терезия Бонзель (1830 - 1905).jpg",
+      "translations": {
+        "de": {
+          "alt": "Schwarzweißfotografie von Maria Theresia Bonzel im Ordensgewand, sitzend mit einem Buch, neben ihr ein Tisch mit Kruzifix",
+          "caption": "Maria Theresia Bonzel, Fotografie"
+        },
+        "en": {
+          "alt": "Black-and-white photograph of Maria Theresia Bonzel in her religious habit, seated with a book, beside a table with a crucifix",
+          "caption": "Maria Theresia Bonzel, photograph"
+        }
+      },
+      "creator": null,
+      "license": "PD",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%80%D0%B8%D1%8F_%D0%A2%D0%B5%D1%80%D0%B5%D0%B7%D0%B8%D1%8F_%D0%91%D0%BE%D0%BD%D0%B7%D0%B5%D0%BB%D1%8C_(1830_-_1905).jpg",
+      "files": {
+        "large": {
+          "file": "saint-maria-theresia-bonzel-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 1012,
+          "height": 1280,
+          "sha256": "2b3807acfb5bc278c657a9a4e9796de3cfde9c0f9713a5731189b71e1b8146d8"
+        },
+        "thumb": {
+          "file": "saint-maria-theresia-bonzel-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 379,
+          "height": 480,
+          "sha256": "0a33308e882b8010dd47d248afe31e8e7f41cc3571db240d1c1dcf389df92619"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "speranza-di-gesu"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Statua Madre Speranza Santuario Amore Misericordioso (cropped).jpg",
+      "translations": {
+        "de": {
+          "alt": "Holzstatue von Madre Speranza im Ordensgewand mit ausgebreiteten Händen, davor Blumen",
+          "caption": "Statue von Madre Speranza, Heiligtum der Barmherzigen Liebe (Collevalenza)"
+        },
+        "en": {
+          "alt": "Wooden statue of Mother Speranza in her religious habit with open hands, flowers in front",
+          "caption": "Statue of Mother Speranza, Sanctuary of Merciful Love (Collevalenza)"
+        }
+      },
+      "creator": "Dulceridentem",
+      "license": "CC-BY-SA-4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Statua_Madre_Speranza_Santuario_Amore_Misericordioso_(cropped).jpg",
+      "files": {
+        "large": {
+          "file": "saint-speranza-di-gesu-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 1161,
+          "height": 1450,
+          "sha256": "d5048cac95142195e126123016f68d23b832ee05740aadebadb7354213a59b14"
+        },
+        "thumb": {
+          "file": "saint-speranza-di-gesu-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 384,
+          "height": 480,
+          "sha256": "db97aadbcff5d489552ed6c57dbbcec4a770b35eb03fcbd5c7d1c51a13c1773a"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "maria-cristina-di-savoia"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Maria Cristina di Savoia, regina delle Due Sicilie.jpg",
+      "translations": {
+        "de": {
+          "alt": "Gemälde: Maria Cristina von Savoyen mit Kopfschmuck, Schleier und Perlenkette",
+          "caption": "Maria Cristina von Savoyen, Königin beider Sizilien, Gemälde"
+        },
+        "en": {
+          "alt": "Painting: Maria Cristina of Savoy with a headdress, veil and pearl necklace",
+          "caption": "Maria Cristina of Savoy, Queen of the Two Sicilies, painting"
+        }
+      },
+      "creator": "Giuseppe Navarra",
+      "license": "PD",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maria_Cristina_di_Savoia,_regina_delle_Due_Sicilie.jpg",
+      "files": {
+        "large": {
+          "file": "saint-maria-cristina-di-savoia-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 800,
+          "height": 973,
+          "sha256": "8a0e3e8d793124b5f8069bf59eef0f4f4757db486cd6840fcb3f27e2a4e09dff"
+        },
+        "thumb": {
+          "file": "saint-maria-cristina-di-savoia-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 395,
+          "height": 480,
+          "sha256": "0e79d0708f1f59786a93d877c89453409f85b16815165646a5c482b3b362e536"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "maria-bolognesi"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Chiesa di San Sebastiano, interno, tomba Maria Bolognesi (Bosaro) 01.jpg",
+      "translations": {
+        "de": {
+          "alt": "Innenraum der Kirche San Sebastiano in Bosaro mit dem Grab von Maria Bolognesi, darüber ein gerahmtes Porträt",
+          "caption": "Grab von Maria Bolognesi, Kirche San Sebastiano, Bosaro"
+        },
+        "en": {
+          "alt": "Interior of the church of San Sebastiano in Bosaro with the tomb of Maria Bolognesi and a framed portrait above",
+          "caption": "Tomb of Maria Bolognesi, church of San Sebastiano, Bosaro"
+        }
+      },
+      "creator": "Threecharlie",
+      "license": "CC-BY-SA-4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chiesa_di_San_Sebastiano,_interno,_tomba_Maria_Bolognesi_(Bosaro)_01.jpg",
+      "files": {
+        "large": {
+          "file": "saint-maria-bolognesi-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 573,
+          "height": 1280,
+          "sha256": "d31be57459b0515636bdc7f89edbceff2dea8bd8092a812c656e187a950a0dc2"
+        },
+        "thumb": {
+          "file": "saint-maria-bolognesi-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 215,
+          "height": 480,
+          "sha256": "6b7e2a445e96e441e32ce8767e82710aa53b18695876130e96579a9e1e05a2d3"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "giovanni-antonio-farina"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Giovanni-Antonio-Farina-photo.jpg",
+      "translations": {
+        "de": {
+          "alt": "Schwarzweißfotografie von Bischof Giovanni Antonio Farina, sitzend, mit Brustkreuz; an der Wand ein Kruzifix",
+          "caption": "Giovanni Antonio Farina, Fotografie"
+        },
+        "en": {
+          "alt": "Black-and-white photograph of Bishop Giovanni Antonio Farina, seated, wearing a pectoral cross; a crucifix on the wall",
+          "caption": "Giovanni Antonio Farina, photograph"
+        }
+      },
+      "creator": null,
+      "license": "PD",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giovanni-Antonio-Farina-photo.jpg",
+      "files": {
+        "large": {
+          "file": "saint-giovanni-antonio-farina-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 500,
+          "height": 345,
+          "sha256": "b0d2383f17a1af57e3e3b773dfd5538285f26055de0bb1760a2a6dd43c8e7a2b"
+        },
+        "thumb": {
+          "file": "saint-giovanni-antonio-farina-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 500,
+          "height": 345,
+          "sha256": "b0d2383f17a1af57e3e3b773dfd5538285f26055de0bb1760a2a6dd43c8e7a2b"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "ludovico-da-casoria"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Ludovico da Casoria.jpg",
+      "translations": {
+        "de": {
+          "alt": "Marmorstatue von Ludovico da Casoria in einer Wandnische",
+          "caption": "Statue von Ludovico da Casoria"
+        },
+        "en": {
+          "alt": "Marble statue of Ludovico da Casoria in a wall niche",
+          "caption": "Statue of Ludovico da Casoria"
+        }
+      },
+      "creator": "Dario Crespi",
+      "license": "CC-BY-SA-4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ludovico_da_Casoria.jpg",
+      "files": {
+        "large": {
+          "file": "saint-ludovico-da-casoria-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 853,
+          "height": 1280,
+          "sha256": "406bc6790a4f6367c1de6bc238654efe461b3b1fb0fdc86c513955d2435885eb"
+        },
+        "thumb": {
+          "file": "saint-ludovico-da-casoria-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 320,
+          "height": 480,
+          "sha256": "d2f36c06f4e1109733ecd6dea21349f86572e94f4f176310493a9310b0ae3cc1"
+        }
+      }
+    },
+    {
+      "subject": {
+        "type": "saint",
+        "key": "amato-ronconi"
+      },
+      "position": 0,
+      "status": "published",
+      "commonsFile": "File:Sant'Amato Ronconi.jpg",
+      "translations": {
+        "de": {
+          "alt": "Gemälde: Amato Ronconi in braunem Gewand, kniend und nach oben blickend",
+          "caption": "Amato Ronconi, Gemälde"
+        },
+        "en": {
+          "alt": "Painting: Amato Ronconi in a brown robe, kneeling and looking upwards",
+          "caption": "Amato Ronconi, painting"
+        }
+      },
+      "creator": "Francesco Podesti (1800-1895)",
+      "license": "PD",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sant%27Amato_Ronconi.jpg",
+      "files": {
+        "large": {
+          "file": "saint-amato-ronconi-0-large.jpg",
+          "mimeType": "image/jpeg",
+          "width": 432,
+          "height": 600,
+          "sha256": "a690ba6cf232ee00f07908ee4a50285cf18c82a135335dc21133a6a01a46527d"
+        },
+        "thumb": {
+          "file": "saint-amato-ronconi-0-thumb.jpg",
+          "mimeType": "image/jpeg",
+          "width": 432,
+          "height": 600,
+          "sha256": "a690ba6cf232ee00f07908ee4a50285cf18c82a135335dc21133a6a01a46527d"
+        }
+      }
     }
   ]
 }
